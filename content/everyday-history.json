@@ -40057,6 +40057,1317 @@
         "outcome": "Gil packs their leftover pita and returns the mistakenly delivered dips; Dana checks the container before leaving"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-prepares-an-appointment-question-list",
+      "domain": "government_documents",
+      "scenario": "resident_sorts_appointment_forms_and_puts_question_marked_form_at_top_of_folder",
+      "lexicalThemes": [
+        "appointment preparation",
+        "forms",
+        "organizing papers"
+      ],
+      "targetVocabulary": [
+        "form",
+        "folder",
+        "unfinished",
+        "question"
+      ],
+      "brief": "A resident sorts her appointment papers into completed and unfinished forms, writes a question beside the unfinished form, and puts it at the top of her folder.",
+      "storyPattern": {
+        "goal": "Keep appointment papers easy to review and mark one unresolved detail",
+        "relationship": "Resident preparing her own documents",
+        "interaction": "Separate completed papers from unfinished ones and note a question beside the unfinished form",
+        "outcome": "Place the form with the question at the top of the folder"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "coworker-asks-to-clarify-a-task-deadline",
+      "domain": "employment_jobs",
+      "scenario": "employee_clarifies_report_timing_before_prioritizing_work",
+      "lexicalThemes": [
+        "work priorities",
+        "timing",
+        "clarifying expectations"
+      ],
+      "targetVocabulary": [
+        "report",
+        "meeting",
+        "needed",
+        "later"
+      ],
+      "brief": "At work, an employee asks her supervisor whether a short report is needed for the morning meeting or later. The supervisor says it can wait until the afternoon, so the employee starts the work that is due first.",
+      "storyPattern": {
+        "goal": "Know when a newly assigned task is needed before changing priorities",
+        "relationship": "Employee and supervisor",
+        "interaction": "Ask which of two time windows applies to a new task",
+        "outcome": "Learn the task can wait and begin the earlier-priority work"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "tenant-clarifies-a-shared-utility-cupboard",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_shared_spare_bulb_and_replaces_burnt_out_hallway_bulb",
+      "lexicalThemes": [
+        "building supplies",
+        "shared spaces",
+        "clarifying ownership"
+      ],
+      "targetVocabulary": [
+        "נורה נוספת",
+        "משותף",
+        "מסדרון",
+        "להחליף"
+      ],
+      "brief": "A tenant checks with the building caretaker that a spare bulb in the shared cupboard is for shared use, then uses it to replace the burnt-out hallway bulb.",
+      "storyPattern": {
+        "goal": "Use a building supply for its intended shared purpose",
+        "relationship": "Tenant and building caretaker",
+        "interaction": "Ask whether a spare item in a common cupboard is available for shared use",
+        "outcome": "Get confirmation and replace the burnt-out common-area bulb"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "employee-clarifies-a-deduction-line-on-a-pay-record",
+      "domain": "work_pay",
+      "scenario": "employee_asks_about_unfamiliar_pay_slip_line_and_notes_its_name_to_compare_with_personal_records",
+      "lexicalThemes": [
+        "pay records",
+        "clarifying a label",
+        "personal records"
+      ],
+      "targetVocabulary": [
+        "pay slip",
+        "unfamiliar line",
+        "deduction",
+        "compare records"
+      ],
+      "brief": "Mia sees an unfamiliar line on her pay slip and asks the payroll assistant what it means. He explains that it is a deduction from her pay but cannot remember the amount, so Mia writes down the line's name to compare it with her records.",
+      "storyPattern": {
+        "goal": "Understand what an unfamiliar label on a pay slip refers to without assuming its amount",
+        "relationship": "Employee and payroll assistant",
+        "interaction": "The employee asks what the listed line means; the assistant identifies it as a deduction but cannot recall the amount",
+        "outcome": "The employee writes down the line's name to compare it with her personal records"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-asks-about-a-municipal-form-location",
+      "domain": "municipal_services",
+      "scenario": "resident_marks_an_unclear_location_field_on_a_municipal_form_before_submitting",
+      "lexicalThemes": [
+        "municipal forms",
+        "location details",
+        "asking for clarification"
+      ],
+      "targetVocabulary": [
+        "location",
+        "cross street",
+        "building number",
+        "submit"
+      ],
+      "brief": "A resident filling out a municipal form is unsure whether the location field asks for a nearby street or a building number. She leaves the line blank, marks it, and plans to ask before submitting the form.",
+      "storyPattern": {
+        "goal": "Avoid guessing what location detail a form requests",
+        "relationship": "Resident completing a municipal form",
+        "interaction": "Notice an unclear field and mark it rather than entering a guess",
+        "outcome": "Leave the line ready to clarify before submission"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "subscriber-asks-to-match-a-phone-plan-to-household-use",
+      "domain": "phone_internet",
+      "scenario": "subscriber_uses_per_line_usage_view_to_understand_different_household_phone_needs",
+      "lexicalThemes": [
+        "phone plans",
+        "household use",
+        "account features"
+      ],
+      "targetVocabulary": [
+        "data",
+        "usage",
+        "line",
+        "account"
+      ],
+      "brief": "A subscriber checks the household's phone data use and opens the account view that separates usage by line.",
+      "storyPattern": {
+        "goal": "See how phone use differs across household lines before considering a plan choice",
+        "relationship": "Subscriber and provider representative",
+        "interaction": "Explain differing usage and ask whether it can be viewed separately",
+        "outcome": "Open the account view that separates usage by line"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "parent-and-child-prepare-a-school-project-item",
+      "domain": "school_childcare",
+      "scenario": "father_and_daughter_choose_an_empty_box_for_a_school_project",
+      "lexicalThemes": [
+        "school routines",
+        "family responsibilities",
+        "explaining a need"
+      ],
+      "targetVocabulary": [
+        "class",
+        "project",
+        "box",
+        "cupboard",
+        "school bag"
+      ],
+      "brief": "A girl tells her father that her class needs an old box for a project. The box she first chose is still being used at home, so she and her father choose an empty box from the cupboard and she packs it in her school bag.",
+      "storyPattern": {
+        "goal": "Find an available household item for a school activity",
+        "relationship": "Parent and child preparing for school",
+        "interaction": "The child explains that her first choice is still in use, and she and her father choose a suitable alternative together",
+        "outcome": "The child packs the empty box for the project"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-labels-an-envelope-for-a-postal-return",
+      "domain": "postal_parcels",
+      "scenario": "sender_corrects_the_orientation_of_addresses_on_a_return_envelope",
+      "lexicalThemes": [
+        "mail",
+        "addresses",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "envelope",
+        "destination",
+        "return address",
+        "write"
+      ],
+      "brief": "A sender notices that she has written an address on the wrong side of an envelope. She turns it over, writes the recipient's address on the front, and adds her own address in a back corner.",
+      "storyPattern": {
+        "goal": "Make both addresses easy to identify on a mailing",
+        "relationship": "Sender preparing her own envelope",
+        "interaction": "Notice the address placement is confusing and rewrite the destination and return details clearly",
+        "outcome": "Finish the envelope with both addresses in distinct places"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "recipient-asks-delivery-worker-to-leave-a-clear-message",
+      "domain": "delivery_customer_service",
+      "scenario": "resident_arranges_for_a_parcel_to_be_left_with_building_reception_when_she_cannot_answer_the_door",
+      "lexicalThemes": [
+        "deliveries",
+        "explaining availability",
+        "placement request"
+      ],
+      "targetVocabulary": [
+        "outside",
+        "reception desk",
+        "leave",
+        "confirm"
+      ],
+      "brief": "A resident cannot come to the door when the delivery worker calls from outside. She asks him to leave the parcel with reception, and he confirms that he will.",
+      "storyPattern": {
+        "goal": "Arrange a practical delivery handoff while away from the door",
+        "relationship": "Resident and delivery worker",
+        "interaction": "The resident explains that she cannot come down and asks for the parcel to be left at reception",
+        "outcome": "The delivery worker confirms that he will leave the parcel with reception"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "shopper-chooses-trousers-with-room-to-move",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_trouser_fit_while_standing_and_sitting",
+      "lexicalThemes": [
+        "clothes",
+        "fit",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "trousers",
+        "tight",
+        "comfortable",
+        "try on"
+      ],
+      "brief": "A shopper tries on two pairs of trousers and chooses the pair that feels comfortable both standing and sitting, returning the tighter pair to the rack.",
+      "storyPattern": {
+        "goal": "Choose clothing that stays comfortable during ordinary movement",
+        "relationship": "Shopper acting independently",
+        "interaction": "Test two options by sitting as well as standing",
+        "outcome": "Choose the pair that feels comfortable in both positions"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "neighbors-coordinate-use-of-a-shared-entry-shelf",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_checks_ownership_of_package_on_shared_entry_shelf",
+      "lexicalThemes": [
+        "neighbors",
+        "shared building space",
+        "checking ownership"
+      ],
+      "targetVocabulary": [
+        "חבילה",
+        "מדף",
+        "שלה",
+        "פנוי"
+      ],
+      "brief": "A neighbor sees a small package on the shared entry shelf and asks the nearby resident whether it belongs to her. The neighbor takes it inside, leaving the shelf clear.",
+      "storyPattern": {
+        "goal": "Keep a shared entry area clear without moving someone else's belongings",
+        "relationship": "Neighbors sharing a building entrance",
+        "interaction": "Ask whether a package on the common shelf belongs to the nearby resident",
+        "outcome": "The owner takes the package inside and the shelf is clear"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "employee-clarifies-a-new-assignment",
+      "domain": "employment_jobs",
+      "scenario": "new_employee_clarifies_client_handout_requirements_and_updates_a_draft",
+      "lexicalThemes": [
+        "starting a new task",
+        "clarifying expectations",
+        "work materials",
+        "reviewing a draft",
+        "sharing completed work"
+      ],
+      "targetVocabulary": [
+        "assignment",
+        "handout",
+        "template",
+        "outdated",
+        "include",
+        "draft",
+        "review",
+        "edit",
+        "finished"
+      ],
+      "brief": "In her second week at a small office, Dana receives a new assignment to prepare a short handout for clients. She asks what it should include and whether to use the old template. Her supervisor explains that it should answer the three questions clients ask most often and that the old phone number is incorrect. Dana checks the contact details, prepares a draft, and shows it to her supervisor. They change one word, and Dana sends the handout to the team for use in the morning.",
+      "storyPattern": {
+        "goal": "Clarify the content and format needed for a new work assignment",
+        "relationship": "New employee and supervisor",
+        "interaction": "Ask what the handout should cover, identify an outdated detail, and review a draft together",
+        "outcome": "Make a small revision and share the completed handout with the team"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-documents-a-bicycle-damage-claim",
+      "domain": "insurance_claims",
+      "scenario": "yael_reports_bicycle_damage_and_sends_photos",
+      "lexicalThemes": [
+        "reporting damage",
+        "explaining what happened",
+        "photos and records",
+        "clarifying facts",
+        "waiting for a decision"
+      ],
+      "targetVocabulary": [
+        "claim",
+        "damage",
+        "cracked",
+        "stationary",
+        "notice",
+        "describe",
+        "photo",
+        "confirmation",
+        "decision"
+      ],
+      "brief": "Yael reports bicycle damage after it fell while stationary near her building. She asks the insurance claims representative what to include, then sends a short factual account and photos, saves the confirmation, and waits for a decision without assuming coverage.",
+      "storyPattern": {
+        "goal": "Submit a clear factual account of damage for a claim",
+        "relationship": "Bicycle owner and claims representative",
+        "interaction": "Ask what information would help explain the incident and clarify the sequence of events",
+        "outcome": "Send a concise account and photos, save confirmation, and await a decision without assuming coverage"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "recipient-prepares-a-fragile-parcel-for-posting",
+      "domain": "postal_parcels",
+      "scenario": "sender_pads_a_fragile_ceramic_bowl_before_handing_over_a_parcel",
+      "lexicalThemes": [
+        "posting a parcel",
+        "fragile objects",
+        "packaging",
+        "asking for practical help",
+        "checking a parcel"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "fragile",
+        "box",
+        "padding",
+        "wrap",
+        "move",
+        "seal",
+        "hand over",
+        "post"
+      ],
+      "brief": "Liat brings a small ceramic bowl to the post office to send to her sister. She explains that it is fragile, asks how to pack it, wraps it in paper while the clerk holds the box, checks that it cannot move, seals the parcel, and hands it over for posting.",
+      "storyPattern": {
+        "goal": "Package a fragile personal item securely before mailing it",
+        "relationship": "Sender and postal clerk",
+        "interaction": "Explain the item's fragility, ask about packing options, and notice the box needs more padding",
+        "outcome": "Wrap and secure the item, check that it does not move, and hand over the parcel"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "parent-and-teacher-adjust-a-reading-routine",
+      "domain": "school_childcare",
+      "scenario": "parent_and_teacher_choose_short_home_reading_sections",
+      "lexicalThemes": [
+        "school routines",
+        "reading practice",
+        "describing a difficulty",
+        "clarifying expectations",
+        "agreeing on a manageable plan"
+      ],
+      "targetVocabulary": [
+        "reading routine",
+        "assigned pages",
+        "tired",
+        "read aloud",
+        "section",
+        "unfamiliar word",
+        "practice",
+        "choose",
+        "agree"
+      ],
+      "brief": "Noa and Eitan, her child’s teacher, discuss how to make reading at home manageable. They agree that Noa will help the child choose a short section to read each evening, and Eitan will ask in class which part the child liked.",
+      "storyPattern": {
+        "goal": "Make home reading practice manageable and consistent",
+        "relationship": "Parent and child’s teacher",
+        "interaction": "Describe what makes the routine difficult, clarify the teacher’s expectations, and discuss a smaller practical adjustment",
+        "outcome": "Agree on short daily reading sections and a simple way for the teacher to encourage interest in class"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "subscriber-and-provider-discuss-a-household-phone-plan",
+      "domain": "phone_internet",
+      "scenario": "subscriber_compares_household_phone_plan_options_before_deciding_with_family",
+      "lexicalThemes": [
+        "phone plans",
+        "household needs",
+        "explaining usage",
+        "comparing options",
+        "deferring a decision"
+      ],
+      "targetVocabulary": [
+        "phone plan",
+        "line",
+        "data",
+        "Wi-Fi",
+        "option",
+        "feature",
+        "current number",
+        "change",
+        "discuss"
+      ],
+      "brief": "Subscriber Rina talks with provider representative Omer about phone-plan options for her household. Her brother needs reliable phone data while traveling for work, while she mostly uses Wi-Fi at home. Omer explains two general options and offers to review what each line includes and check whether their current numbers can stay. Rina decides not to change anything yet, will discuss the options with her family, and writes down who uses each line before a follow-up conversation.",
+      "storyPattern": {
+        "goal": "Understand phone-plan options for different household needs before deciding",
+        "relationship": "Subscriber and provider representative",
+        "interaction": "Explain differing usage patterns, clarify what a change would involve, and compare options without assuming a price or commitment",
+        "outcome": "Keep the current arrangement for now and agree to discuss the summarized options with family"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-prepares-an-appointment-question-list",
+      "domain": "government_documents",
+      "scenario": "resident_groups_appointment_papers_and_marks_one_unfinished_form_with_a_question",
+      "lexicalThemes": [
+        "appointment preparation",
+        "forms",
+        "organizing papers"
+      ],
+      "targetVocabulary": [
+        "טופס",
+        "תיקייה",
+        "לא סיימתי",
+        "שאלה"
+      ],
+      "brief": "A resident sorts papers for an appointment into completed and unfinished forms, writes a question beside the unfinished form, and puts it at the top of her folder.",
+      "storyPattern": {
+        "goal": "Keep appointment papers easy to review and mark one unresolved detail",
+        "relationship": "Resident preparing her own documents",
+        "interaction": "Separate completed papers from unfinished ones and note a question beside the unfinished form",
+        "outcome": "Place the form with the question at the top of the folder"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "coworker-asks-to-clarify-a-task-deadline",
+      "domain": "employment_jobs",
+      "scenario": "worker_checks_when_a_new_report_is_needed_before_reordering_tasks",
+      "lexicalThemes": [
+        "work priorities",
+        "timing",
+        "clarifying expectations"
+      ],
+      "targetVocabulary": [
+        "דוח",
+        "פגישה",
+        "צריך",
+        "אחר כך"
+      ],
+      "brief": "At work, a manager gives an employee a short report to prepare. The employee asks whether it is needed for the morning meeting or later in the day. The manager says it can wait until later, so the employee starts the task that must be finished first.",
+      "storyPattern": {
+        "goal": "Know when a newly assigned task is needed before changing priorities",
+        "relationship": "Employee and supervisor",
+        "interaction": "Ask which of two time windows applies to a new task",
+        "outcome": "Learn the task can wait and begin the earlier-priority work"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "tenant-clarifies-a-shared-utility-cupboard",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_and_uses_a_shared_spare_bulb",
+      "lexicalThemes": [
+        "building supplies",
+        "shared spaces",
+        "clarifying intended use"
+      ],
+      "targetVocabulary": [
+        "נורה נוספת",
+        "ארון משותף",
+        "אב הבית",
+        "שטח משותף",
+        "להחליף"
+      ],
+      "brief": "A tenant found a spare bulb in the building's shared cupboard, checked with the caretaker that it was for shared use, and replaced the burnt-out bulb in the common area by the stairs.",
+      "storyPattern": {
+        "goal": "Use a building supply for its intended shared purpose",
+        "relationship": "Tenant and building caretaker",
+        "interaction": "Ask whether a spare item in a common cupboard is available for shared use",
+        "outcome": "Get confirmation and replace the burnt-out common-area bulb"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-asks-about-a-municipal-form-location",
+      "domain": "municipal_services",
+      "scenario": "resident_circles_unclear_location_field_before_asking",
+      "lexicalThemes": [
+        "municipal forms",
+        "location details",
+        "asking for clarification"
+      ],
+      "targetVocabulary": [
+        "location",
+        "nearest street",
+        "building number",
+        "submit"
+      ],
+      "brief": "A resident filling out a municipal form is unsure whether the location field asks for the nearest cross street or the building number. She leaves it blank, circles it, and plans to ask before submitting the form.",
+      "storyPattern": {
+        "goal": "Avoid guessing what location detail a form requests",
+        "relationship": "Resident completing a municipal form",
+        "interaction": "Notice an unclear field and mark it rather than entering a guess",
+        "outcome": "Leave the line ready to clarify before submission"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "subscriber-asks-to-match-a-phone-plan-to-household-use",
+      "domain": "phone_internet",
+      "scenario": "subscriber_uses_per_line_usage_view_to_understand_different_household_phone_needs",
+      "lexicalThemes": [
+        "phone plans",
+        "household use",
+        "account features"
+      ],
+      "targetVocabulary": [
+        "data",
+        "usage",
+        "line",
+        "account"
+      ],
+      "brief": "A subscriber tells a provider representative that most of her household uses data during the week while she usually uses home Wi-Fi, and learns where to view usage separately for each line in her account.",
+      "storyPattern": {
+        "goal": "See how phone use differs across household lines before considering a plan choice",
+        "relationship": "Subscriber and provider representative",
+        "interaction": "Explain differing usage and ask whether it can be viewed separately",
+        "outcome": "Open the account view that separates usage by line"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "parent-and-child-prepare-a-school-project-item",
+      "domain": "school_childcare",
+      "scenario": "parent_and_child_choose_an_unused_container_for_a_school_project",
+      "lexicalThemes": [
+        "school routines",
+        "family responsibilities",
+        "explaining a need"
+      ],
+      "targetVocabulary": [
+        "class",
+        "project",
+        "container",
+        "school bag"
+      ],
+      "brief": "Mia tells her father that her class needs a reusable container for a project. The container she first chose is still in use, so they find an empty one in the cupboard, and she packs it in her school bag.",
+      "storyPattern": {
+        "goal": "Find an available household item for a school activity",
+        "relationship": "Parent and child preparing for school",
+        "interaction": "Explain that the first choice is still in use and choose a suitable alternative together",
+        "outcome": "Pack the available container for the project"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-labels-an-envelope-for-a-postal-return",
+      "domain": "postal_parcels",
+      "scenario": "sender_corrects_address_placement_on_a_return_envelope",
+      "lexicalThemes": [
+        "mail",
+        "addresses",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "מעטפה",
+        "כתובת היעד",
+        "כתובת השולחת",
+        "לכתוב",
+        "דואר"
+      ],
+      "brief": "A sender prepares a small document for mailing, notices that she put the destination address on the wrong side of the envelope, turns it over, writes the destination clearly, and adds her own address in the return corner.",
+      "storyPattern": {
+        "goal": "Make both addresses easy to identify on a mailing",
+        "relationship": "Sender preparing her own envelope",
+        "interaction": "She notices the address placement is confusing, turns the envelope over, and writes the destination and return details clearly",
+        "outcome": "The destination address is on the front and her own address is in the return corner"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "recipient-asks-delivery-worker-to-leave-a-clear-message",
+      "domain": "delivery_customer_service",
+      "scenario": "resident_arranges_for_a_parcel_to_be_left_with_building_reception_when_she_cannot_answer_the_door",
+      "lexicalThemes": [
+        "deliveries",
+        "explaining availability",
+        "placement request"
+      ],
+      "targetVocabulary": [
+        "outside",
+        "reception desk",
+        "leave",
+        "confirm"
+      ],
+      "brief": "A resident is about to leave when the delivery worker calls to say he is outside. She cannot come to the door immediately, so she asks him to leave the parcel with the building reception desk. He confirms that he will leave it there.",
+      "storyPattern": {
+        "goal": "Arrange a practical delivery handoff while away from the door",
+        "relationship": "Resident and delivery worker",
+        "interaction": "Explain that she cannot come down and request a specific handoff location",
+        "outcome": "Worker confirms the parcel will be left with reception"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "shopper-chooses-trousers-with-room-to-move",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_trouser_fit_while_standing_and_sitting",
+      "lexicalThemes": [
+        "clothes",
+        "fit",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "מכנסיים",
+        "צמוד",
+        "נוח",
+        "למדוד"
+      ],
+      "brief": "A shopper tries on two pairs of trousers, checks how each feels while standing and sitting, and chooses the pair that is comfortable in both positions.",
+      "storyPattern": {
+        "goal": "Choose clothing that stays comfortable during ordinary movement",
+        "relationship": "Shopper acting independently",
+        "interaction": "Test two options by sitting as well as standing",
+        "outcome": "Choose the pair that feels comfortable in both positions"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "neighbors-coordinate-use-of-a-shared-entry-shelf",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_checks_and_moves_her_package_from_the_shared_entry_shelf",
+      "lexicalThemes": [
+        "neighbors",
+        "shared building space",
+        "checking ownership"
+      ],
+      "targetVocabulary": [
+        "חבילה",
+        "מדף",
+        "שייך ל",
+        "פנוי"
+      ],
+      "brief": "A neighbor notices a small package on the shared entry shelf and asks the neighbor beside it whether it belongs to her. The owner recognizes it, takes it inside, and leaves the shelf clear.",
+      "storyPattern": {
+        "goal": "Keep a shared entry area clear without moving someone else's belongings",
+        "relationship": "Neighbors sharing a building entrance",
+        "interaction": "Ask whether a package on the common shelf belongs to the nearby resident",
+        "outcome": "The owner takes the package inside and the shelf is clear"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "parent-and-child-check-a-school-bag-pocket",
+      "domain": "school_childcare",
+      "scenario": "A child and her father look for the class key in the school bag before leaving for school.",
+      "lexicalThemes": [
+        "school belongings",
+        "asking for help",
+        "where things are"
+      ],
+      "targetVocabulary": [
+        "מפתח",
+        "תיק",
+        "כיס",
+        "לחפש",
+        "למצוא"
+      ],
+      "brief": "Before school, a girl looks for her class key in her bag. Her father suggests checking the front pocket, where she finds it.",
+      "storyPattern": {
+        "goal": "Find a small school item before leaving home",
+        "relationship": "A child and her father getting ready for school",
+        "interaction": "The child asks for help, and her father suggests checking the front pocket",
+        "outcome": "The child finds the class key in the front pocket"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "employee-clarifies-a-new-assignment",
+      "domain": "employment_jobs",
+      "scenario": "new_employee_clarifies_client_handout_requirements_and_updates_a_draft",
+      "lexicalThemes": [
+        "starting a new task",
+        "clarifying expectations",
+        "work materials",
+        "reviewing a draft",
+        "sharing completed work"
+      ],
+      "targetVocabulary": [
+        "assignment",
+        "handout",
+        "template",
+        "outdated",
+        "include",
+        "draft",
+        "review",
+        "edit",
+        "finished"
+      ],
+      "brief": "In her second week at a small office, Dana receives an assignment to prepare a short handout for clients. She asks her supervisor, Noa, what it should include and whether to use the old handout. Noa explains that it should answer the three questions clients ask most often. Dana notices that the old phone number is no longer correct, checks the current contact details with Noa, drafts the handout, and shows it to her. They change one sentence, and Dana sends the finished handout to the team for use the next morning.",
+      "storyPattern": {
+        "goal": "Clarify the content and format needed for a new work assignment",
+        "relationship": "New employee and supervisor",
+        "interaction": "Ask what the handout should cover, identify an outdated detail, and review a draft together",
+        "outcome": "Make a small revision and share the completed handout with the team"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-documents-a-bicycle-damage-claim",
+      "domain": "insurance_claims",
+      "scenario": "cyclist_submits_a_factual_account_and_photos_for_a_bicycle_damage_claim",
+      "lexicalThemes": [
+        "reporting bicycle damage",
+        "explaining what happened",
+        "photos and records",
+        "clarifying the sequence of events",
+        "waiting for a decision"
+      ],
+      "targetVocabulary": [
+        "claim",
+        "damage",
+        "crack",
+        "mudguard",
+        "stationary",
+        "notice",
+        "describe",
+        "photo",
+        "confirmation",
+        "decision"
+      ],
+      "brief": "Yael found a crack in her bicycle's mudguard after the bicycle fell beside her building. She called a claims representative to ask what details to include, clarified that the bicycle had been stationary when it fell and that she noticed the crack afterward, then sent a short account and photos, saved the confirmation, and is waiting for a decision.",
+      "storyPattern": {
+        "goal": "Submit a clear factual account of bicycle damage for a claim",
+        "relationship": "Bicycle owner and claims representative",
+        "interaction": "Ask what information would help explain the incident and clarify the sequence of events",
+        "outcome": "Send a concise account and photos, save confirmation, and await a decision without assuming coverage"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "recipient-prepares-a-fragile-parcel-for-posting",
+      "domain": "postal_parcels",
+      "scenario": "sender_pads_a_fragile_ceramic_bowl_before_handing_over_a_parcel",
+      "lexicalThemes": [
+        "posting a parcel",
+        "fragile objects",
+        "packaging",
+        "asking for practical help",
+        "checking a parcel"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "fragile",
+        "box",
+        "padding",
+        "wrap",
+        "move",
+        "seal",
+        "hand over",
+        "post"
+      ],
+      "brief": "Liat takes a small ceramic bowl to the post office to mail to her sister. When the clerk points out that the box leaves too much room around it, she adds paper padding, checks that the bowl cannot move, seals the parcel, and hands it over.",
+      "storyPattern": {
+        "goal": "Package a fragile personal item securely before mailing it",
+        "relationship": "Sender and postal clerk",
+        "interaction": "Explain the item's fragility, ask about packing options, and notice the box needs more padding",
+        "outcome": "Wrap and secure the item, check that it does not move, and hand over the parcel"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "parent-and-teacher-adjust-a-reading-routine",
+      "domain": "school_childcare",
+      "scenario": "parent_and_teacher_adapt_a_childs_home_reading_routine",
+      "lexicalThemes": [
+        "school routines",
+        "reading practice",
+        "describing a difficulty",
+        "clarifying expectations",
+        "agreeing on a manageable plan"
+      ],
+      "targetVocabulary": [
+        "reading routine",
+        "assigned pages",
+        "tired",
+        "read aloud",
+        "section",
+        "unfamiliar word",
+        "practice",
+        "choose",
+        "agree"
+      ],
+      "brief": "Noa and Eitan agree on a manageable home reading routine: Noa will help her child choose a short section each evening, and Eitan will ask in class which part interested the child.",
+      "storyPattern": {
+        "goal": "Make home reading practice manageable and consistent",
+        "relationship": "Parent and child’s teacher",
+        "interaction": "Describe what makes the routine difficult, clarify the teacher’s expectations, and discuss a smaller practical adjustment",
+        "outcome": "Agree on short daily reading sections and a simple way for the teacher to encourage interest in class"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "subscriber-and-provider-discuss-a-household-phone-plan",
+      "domain": "phone_internet",
+      "scenario": "subscriber_compares_household_phone_plan_options_before_deciding_with_family",
+      "lexicalThemes": [
+        "phone plans",
+        "household needs",
+        "explaining usage",
+        "comparing options",
+        "deferring a decision"
+      ],
+      "targetVocabulary": [
+        "phone plan",
+        "line",
+        "data",
+        "Wi-Fi",
+        "option",
+        "feature",
+        "current number",
+        "change",
+        "discuss"
+      ],
+      "brief": "Rina talks with provider representative Omer to understand household phone-plan options that may better fit different family members’ data use. She asks about keeping current numbers and whether changes affect everyone, then leaves the plan unchanged while she discusses the options with her family.",
+      "storyPattern": {
+        "goal": "Understand phone-plan options for different household needs before deciding",
+        "relationship": "Subscriber and provider representative",
+        "interaction": "Explain differing usage patterns, clarify what a change would involve, and compare options without assuming a price or commitment",
+        "outcome": "Keep the current arrangement for now and agree to discuss the summarized options with family"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-prepares-an-appointment-question-list",
+      "domain": "government_documents",
+      "scenario": "resident_sorts_appointment_forms_and_places_question_marked_form_at_top_of_folder",
+      "lexicalThemes": [
+        "appointment preparation",
+        "forms",
+        "organizing papers"
+      ],
+      "targetVocabulary": [
+        "form",
+        "folder",
+        "unfinished",
+        "question"
+      ],
+      "brief": "Before an appointment, a resident sorts completed forms into one pile and unfinished forms into another. She writes a short question beside the unfinished form and places it at the top of her folder so she can review the detail at the appointment.",
+      "storyPattern": {
+        "goal": "Keep appointment papers easy to review and mark one unresolved detail",
+        "relationship": "Resident preparing her own documents",
+        "interaction": "Separate completed papers from unfinished ones and note a question beside the unfinished form",
+        "outcome": "Place the form with the question at the top of the folder"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "coworker-asks-to-clarify-a-task-deadline",
+      "domain": "employment_jobs",
+      "scenario": "employee_clarifies_report_timing_then_starts_earlier_priority_task",
+      "lexicalThemes": [
+        "work priorities",
+        "timing",
+        "clarifying expectations"
+      ],
+      "targetVocabulary": [
+        "דוח",
+        "ישיבה",
+        "צריך",
+        "אחר הצהריים",
+        "משימה"
+      ],
+      "brief": "An employee asks her supervisor whether a newly assigned short report is needed for the morning meeting or later in the day. The supervisor says it can wait, so the employee starts the task that is due first.",
+      "storyPattern": {
+        "goal": "Know when a newly assigned task is needed before changing priorities",
+        "relationship": "Employee and supervisor",
+        "interaction": "Ask whether the new report is needed for the morning meeting or later in the day",
+        "outcome": "Learn that the report can wait and begin the task that is needed first"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "tenant-clarifies-a-shared-utility-cupboard",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_the_use_of_a_shared_spare_bulb_and_replaces_a_common_area_bulb",
+      "lexicalThemes": [
+        "building supplies",
+        "shared spaces",
+        "clarifying ownership"
+      ],
+      "targetVocabulary": [
+        "spare",
+        "shared",
+        "bulb",
+        "landing"
+      ],
+      "brief": "A tenant finds a spare light bulb in the building’s shared utility cupboard and asks the caretaker whether it is for the hallway or for residents to borrow. The caretaker confirms that it is a shared spare, and the tenant uses it to replace a burnt-out bulb in the common stairwell.",
+      "storyPattern": {
+        "goal": "Use a building supply for its intended shared purpose",
+        "relationship": "Tenant and building caretaker",
+        "interaction": "Ask whether a spare item in a common cupboard is available for shared use",
+        "outcome": "Get confirmation and replace the burnt-out common-area bulb"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "employee-clarifies-a-deduction-line-on-a-pay-record",
+      "domain": "work_pay",
+      "scenario": "employee_asks_about_an_unfamiliar_pay_record_deduction_and_writes_down_the_label",
+      "lexicalThemes": [
+        "pay records",
+        "clarifying a label",
+        "personal records"
+      ],
+      "targetVocabulary": [
+        "pay record",
+        "label",
+        "deduction",
+        "compare"
+      ],
+      "brief": "An employee notices an unfamiliar label on her pay record and asks the payroll assistant what it refers to. The assistant explains that it is a workplace deduction but cannot recall the amount, so the employee writes down the label to compare it with her own records.",
+      "storyPattern": {
+        "goal": "Understand what an unfamiliar label on a pay record refers to without assuming its meaning",
+        "relationship": "Employee and payroll assistant",
+        "interaction": "Ask what the listed label refers to; hear that it names a workplace deduction but the specific amount needs checking",
+        "outcome": "Write down the label to compare it with personal records"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-asks-about-a-municipal-form-location",
+      "domain": "municipal_services",
+      "scenario": "resident_marks_unclear_location_field_on_municipal_form_to_clarify_before_submission",
+      "lexicalThemes": [
+        "municipal forms",
+        "location details",
+        "asking for clarification"
+      ],
+      "targetVocabulary": [
+        "location",
+        "cross street",
+        "building number",
+        "submit"
+      ],
+      "brief": "Michal is filling out a municipal form and is unsure whether the location field asks for the nearest cross street or a building number. She leaves the line blank, circles it, and plans to ask before submitting the form.",
+      "storyPattern": {
+        "goal": "Avoid guessing what location detail a form requests",
+        "relationship": "Resident completing a municipal form",
+        "interaction": "Notice an unclear field and mark it rather than entering a guess",
+        "outcome": "Leave the line ready to clarify before submission"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "subscriber-asks-to-match-a-phone-plan-to-household-use",
+      "domain": "phone_internet",
+      "scenario": "checking_household_mobile_data_by_line",
+      "lexicalThemes": [
+        "phone plans",
+        "household data use",
+        "account usage views"
+      ],
+      "targetVocabulary": [
+        "data",
+        "usage",
+        "line",
+        "account"
+      ],
+      "brief": "A subscriber checks how household members use mobile data and asks a provider representative where to see usage separately for each line in the account.",
+      "storyPattern": {
+        "goal": "See how phone use differs across household lines before considering a plan choice",
+        "relationship": "Subscriber and provider representative",
+        "interaction": "Explain differing usage and ask whether it can be viewed separately",
+        "outcome": "Open the account view that separates usage by line"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "parent-and-child-prepare-a-school-project-item",
+      "domain": "school_childcare",
+      "scenario": "parent_and_child_choose_an_unused_container_for_a_school_project",
+      "lexicalThemes": [
+        "school routines",
+        "family responsibilities",
+        "explaining a need"
+      ],
+      "targetVocabulary": [
+        "class",
+        "project",
+        "container",
+        "school bag"
+      ],
+      "brief": "A daughter tells her father that her class needs a recycled container for a project. The container she first chose is still being used, so they pick an empty one from the cupboard, which she packs in her school bag.",
+      "storyPattern": {
+        "goal": "Find an available household item for a school activity",
+        "relationship": "Parent and child preparing for school",
+        "interaction": "Explain that the first choice is still in use and choose a suitable alternative together",
+        "outcome": "Pack the available container for the project"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-labels-an-envelope-for-a-postal-return",
+      "domain": "postal_parcels",
+      "scenario": "sender_corrects_the_orientation_of_addresses_on_a_return_envelope",
+      "lexicalThemes": [
+        "mail",
+        "addresses",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "envelope",
+        "destination",
+        "return address",
+        "write"
+      ],
+      "brief": "A sender returning a small document by mail notices that the recipient's address is on the confusing side of the envelope. She turns the envelope over, writes the destination clearly on the front, and adds her own address in the return-address corner.",
+      "storyPattern": {
+        "goal": "Make both addresses easy to identify on a mailing",
+        "relationship": "Sender preparing her own envelope",
+        "interaction": "Notice the address placement is confusing and rewrite the destination and return details clearly",
+        "outcome": "Finish the envelope with both addresses in distinct places"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "recipient-asks-delivery-worker-to-leave-a-clear-message",
+      "domain": "delivery_customer_service",
+      "scenario": "resident_arranges_for_a_parcel_to_be_left_with_building_reception_when_she_cannot_answer_the_door",
+      "lexicalThemes": [
+        "deliveries",
+        "explaining availability",
+        "placement request"
+      ],
+      "targetVocabulary": [
+        "outside",
+        "reception desk",
+        "leave",
+        "confirm"
+      ],
+      "brief": "A resident is about to leave when the delivery worker calls to say he is outside. She cannot come down, so she asks him to leave the parcel with the building reception desk, and he confirms.",
+      "storyPattern": {
+        "goal": "Arrange a practical delivery handoff while away from the door",
+        "relationship": "Resident and delivery worker",
+        "interaction": "Explain that she cannot come down and request a specific handoff location",
+        "outcome": "Worker confirms the parcel will be left with reception"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "shopper-chooses-trousers-with-room-to-move",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_trouser_fit_while_standing_and_sitting",
+      "lexicalThemes": [
+        "clothes",
+        "fit",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "trousers",
+        "tight",
+        "comfortable",
+        "try on"
+      ],
+      "brief": "A shopper independently tries on two pairs of trousers, checking how each feels while standing and sitting. She chooses the pair that is comfortable in both positions and returns the other pair to the rack.",
+      "storyPattern": {
+        "goal": "Choose clothing that stays comfortable during ordinary movement",
+        "relationship": "Shopper acting independently",
+        "interaction": "Test two options by sitting as well as standing",
+        "outcome": "Choose the pair that feels comfortable in both positions"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "neighbors-coordinate-use-of-a-shared-entry-shelf",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_checks_ownership_of_a_package_on_a_shared_entry_shelf",
+      "lexicalThemes": [
+        "neighbors",
+        "shared building space",
+        "checking ownership"
+      ],
+      "targetVocabulary": [
+        "package",
+        "shelf",
+        "belong to",
+        "clear"
+      ],
+      "brief": "A neighbor sees a small package on the shared entry shelf, checks whether it belongs to the nearby resident, realizes it is hers, and takes it inside, leaving the shelf clear.",
+      "storyPattern": {
+        "goal": "Keep a shared entry area clear without moving someone else's belongings",
+        "relationship": "Neighbors sharing a building entrance",
+        "interaction": "Ask whether a package on the common shelf belongs to the nearby resident",
+        "outcome": "The owner takes the package inside and the shelf is clear"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "employee-clarifies-a-new-assignment",
+      "domain": "employment_jobs",
+      "scenario": "new_employee_clarifies_client_handout_requirements_and_updates_a_draft",
+      "lexicalThemes": [
+        "starting a new task",
+        "clarifying expectations",
+        "work materials",
+        "reviewing a draft",
+        "sharing completed work"
+      ],
+      "targetVocabulary": [
+        "assignment",
+        "handout",
+        "template",
+        "outdated",
+        "include",
+        "draft",
+        "review",
+        "edit",
+        "finished"
+      ],
+      "brief": "In her second week at a small office, Dana clarifies what to include in a short client handout, checks current contact details, revises the draft with her supervisor, and sends the finished version to the team for use the next morning.",
+      "storyPattern": {
+        "goal": "Clarify the content and format needed for a new work assignment",
+        "relationship": "New employee and supervisor",
+        "interaction": "Ask what the handout should cover, identify an outdated detail, and review a draft together",
+        "outcome": "Make a small revision and share the completed handout with the team"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "resident-documents-a-bicycle-damage-claim",
+      "domain": "insurance_claims",
+      "scenario": "cyclist_submits_a_factual_account_and_photos_for_a_bicycle_damage_claim",
+      "lexicalThemes": [
+        "reporting damage",
+        "explaining what happened",
+        "photos and records",
+        "clarifying facts",
+        "waiting for a decision"
+      ],
+      "targetVocabulary": [
+        "claim",
+        "damage",
+        "cracked",
+        "stationary",
+        "notice",
+        "describe",
+        "photo",
+        "confirmation",
+        "decision"
+      ],
+      "brief": "Yael finds a cracked bicycle mudguard after her stationary bicycle falls near her building. She asks a claims representative what details will help explain the incident, clarifies the sequence, sends a concise factual account and photos, saves the submission confirmation, and waits for the insurer's decision without assuming coverage.",
+      "storyPattern": {
+        "goal": "Submit a clear factual account of damage for a claim",
+        "relationship": "Bicycle owner and claims representative",
+        "interaction": "Ask what information would help explain the incident and clarify the sequence of events",
+        "outcome": "Send a concise account and photos, save confirmation, and await a decision without assuming coverage"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "recipient-prepares-a-fragile-parcel-for-posting",
+      "domain": "postal_parcels",
+      "scenario": "sender_pads_a_fragile_ceramic_bowl_before_handing_over_a_parcel",
+      "lexicalThemes": [
+        "posting a parcel",
+        "fragile objects",
+        "packaging",
+        "asking for practical help",
+        "checking a parcel"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "fragile",
+        "box",
+        "padding",
+        "wrap",
+        "move",
+        "seal",
+        "hand over",
+        "post"
+      ],
+      "brief": "Liat prepares a small ceramic bowl for mailing to her sister. At the post office, she explains that it is fragile and asks about packing it. With the clerk's help, she adds paper padding, checks that the bowl cannot move in the box, seals the parcel, and hands it over for posting.",
+      "storyPattern": {
+        "goal": "Package a fragile personal item securely before mailing it",
+        "relationship": "Sender and postal clerk",
+        "interaction": "Explain the item's fragility, ask about packing options, and notice the box needs more padding",
+        "outcome": "Wrap and secure the item, check that it does not move, and hand over the parcel"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "parent-and-teacher-adjust-a-reading-routine",
+      "domain": "school_childcare",
+      "scenario": "parent_and_teacher_agree_on_short_daily_reading_sections",
+      "lexicalThemes": [
+        "school routines",
+        "reading practice",
+        "describing tiredness",
+        "clarifying expectations",
+        "agreeing on a manageable plan"
+      ],
+      "targetVocabulary": [
+        "reading routine",
+        "assigned pages",
+        "tired",
+        "read aloud",
+        "short section",
+        "unfamiliar word",
+        "practice",
+        "choose",
+        "agree"
+      ],
+      "brief": "Noa and Eitan, her child's teacher, discuss a tiring home reading routine and agree on short daily reading sections, with the child noting unfamiliar words and Eitan asking which part was most interesting in class.",
+      "storyPattern": {
+        "goal": "Make home reading practice manageable and consistent",
+        "relationship": "Parent and child's teacher",
+        "interaction": "Noa explains that long assigned reading tires the child; Eitan suggests a short section read aloud and explains that steady practice matters more than finishing every page. They settle on a manageable routine.",
+        "outcome": "Noa will help the child choose a short section each evening, and Eitan will ask which part of the book was most interesting in class."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-29",
+      "storyId": "subscriber-and-provider-discuss-a-household-phone-plan",
+      "domain": "phone_internet",
+      "scenario": "subscriber_compares_household_phone_plan_options_before_deciding_with_family",
+      "lexicalThemes": [
+        "phone plans",
+        "household needs",
+        "explaining usage",
+        "comparing options",
+        "deferring a decision"
+      ],
+      "targetVocabulary": [
+        "phone plan",
+        "line",
+        "data",
+        "Wi-Fi",
+        "option",
+        "feature",
+        "current number",
+        "change",
+        "discuss"
+      ],
+      "brief": "Subscriber Rina speaks with provider representative Omer about household phone-plan options. She explains that a family member needs reliable data while traveling for work and another mostly uses Wi-Fi at home. Omer compares two general arrangements and clarifies that they can review each line and current numbers before any change. Rina keeps the plan unchanged for now and will discuss the options with her family first.",
+      "storyPattern": {
+        "goal": "Understand phone-plan options for different household needs before deciding",
+        "relationship": "Subscriber and provider representative",
+        "interaction": "Explain differing usage patterns, clarify what a change would involve, and compare options without assuming a price or commitment",
+        "outcome": "Keep the current arrangement for now and agree to discuss the summarized options with family"
+      },
+      "edition": "bet"
     }
   ]
 }
