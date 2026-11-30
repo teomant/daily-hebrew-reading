@@ -1,11 +1,9 @@
 # Shared generated-scenario diversity guide
 
 Apply this guide to EVERYDAY, DIALOG, and individual SHORTS together.
-Use the supplied topic list as the main direction, including on retries and same-day appends.
-Choose fresh situations within those areas first.
-Use another underrepresented allowed area only when the preferred areas repeat supplied material or cannot cover the requested pool mix.
-Keep the canonical domains, pool targets, format contracts, and recent-scenario exclusions.
-The areas are not recurring plots, mandatory quotas, or reasons to reduce a batch or discard a usable article.
+Use the supplied domain preferences to give less recently featured parts of ordinary life more room, including on retries and same-day appends.
+Pick a concrete activity or situation within the domain. The preferred domains are editorial guidance, and all allowed domains are available for a fresh idea or a better fit.
+Keep the canonical domains, format contracts, and recent-scenario exclusions. Apply pool targets as specified in the request.
 
 Before drafting detailed briefs, choose each scenario's goal, relationship, interaction, and outcome in `everydayMeta.storyPattern`.
 Describe these in compact English phrases without names, places, or replaceable objects.
@@ -15,27 +13,25 @@ If several differ mainly in objects or locations, change what happens before exp
 A new domain or format alone does not make a new plot.
 Keep useful repeated vocabulary while varying goals, relationships, actions, and results.
 
-Choose situations by what a learner needs to say or understand in ordinary adult life in Israel.
-Useful speech includes preferences, explanations, offers, refusals, reactions, and agreements as well as service requests.
-People can cooperate, demonstrate a task, negotiate, act independently, or respond to a discovery.
-These are possibilities, not a fixed list or daily rotation.
+Choose a specific thing the learner needs to say or understand, independently of the domain. Reflect it in the pattern's interaction.
+Across the issue, vary that purpose: express a preference and give a reason, decline an offer politely, admit a mistake, disagree and propose a compromise, explain how something works, react to a discovery, or pass on what someone said.
+Choose speech purposes that fit the situation in ordinary adult life in Israel, and vary them across full stories and SHORTS.
 Neither a problem nor an employee who supplies the answer is required.
 Do not build most of a collection around customer asks, employee checks, customer confirms or waits.
 Give each situation a concrete action or exchange and an actual result.
 Skip context-free pleasant moments and abstract decisions to start an activity.
 
 Do not use shared calendars or organizing digital files as topics.
-Keep hobbies, workshops, cultural outings, and organized group activities occasional.
-Experience domains have no reserved daily slots.
-They may replace an essential or routine target when they offer useful speech and improve variety.
-Cooking is optional and must not become the default alternative.
+Social, cultural, recreational, and community situations can carry a story through a specific exchange and an outcome.
+Switch between kinds of experiences as well as activities within each kind.
 
 Compare topic clusters as well as domain labels.
 Treat `health_appointments`, `injuries_symptoms`, and `pharmacy_prescriptions` as one medical cluster.
 Aim for at most one medical situation across full stories and SHORTS, including existing and selected items.
 After a recent medical cluster, favor non-medical situations; medicine is not a daily assignment.
-Also compare repeated paperwork, service calls, cooking adjustments, and appointment changes across formats.
-Choose a different activity when recent or selected stories already concentrate on one sequence.
+Give narrow activities and practical problems a break after they appear in the supplied recent records or in this issue, even when the characters, venue, speech purpose, or format would change.
+A broad domain can return with a different activity. Recognize the same activity across domain labels and across full stories and SHORTS.
+If several ideas share the same sequence of actions, change what people do before writing their briefs.
 
 Expand the selected patterns into briefs that meet each format's length and interaction needs.
 Keep each planned goal, relationship, and interaction clear enough to guide independent writing at every level.

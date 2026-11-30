@@ -240,7 +240,7 @@ CURRENT and HISTORY editions share the subject, sources, factual brief, and requ
 Optional detail and explanation may vary with the reader's level.
 Keep historical time, attribution, and uncertainty accurate.
 
-EVERYDAY, DIALOG, and SHORTS retain the selected topic, goal, relationship, and interaction from `everydayMeta.storyPattern`.
+EVERYDAY, DIALOG, and SHORTS retain the activity in the brief and the selected goal, relationship, and communicative purpose from `everydayMeta.storyPattern`.
 Use the goal and interaction in the brief when pattern metadata is absent.
 Details, complications, useful answers, and outcomes may differ by level.
 Keep the domain and planned dialogue participants and roles.
@@ -260,7 +260,7 @@ Fresh generated metadata includes `everydayMeta.storyPattern` with exactly four 
 Full stories and individual SHORTS store it under `everydayMeta`; history and compact prompt records flatten it to `storyPattern`.
 Missing legacy values remain valid.
 Preserve patterns and individual SHORTS briefs in recent and same-day append context.
-Planners compare the patterns across domains and prefer less-used interactions without fixed taxonomy quotas. Pass only the previous seven days of compact scenario records into generation prompts; older records remain stored.
+Planners compare patterns across domains and vary the communicative purpose. Detailed scenario context covers seven days plus the existing issue. A separate domain ranking uses 28 prior calendar days and counts each domain once per issue date across editions and formats.
 
 For a new complete issue, the generated allocation targets one ten-item VERBS page, three EVERYDAY stories, two DIALOG stories, and one SHORTS page with eleven items; zero valid SHORTS items omit only that page.
 The normal sourced target is two CURRENT and three HISTORY stories.
@@ -274,8 +274,8 @@ Missing sourced slots do not expand the generated allocation.
 
 Generated topic selection uses three non-overlapping domain pools: essential situations, ordinary routines, and worthwhile experiences.
 Across the five full generated stories, planning targets two essential and three routine situations; eleven planned SHORTS target five essential and six routine situations.
-Experience domains remain allowed but have no reserved daily slots.
-An experience topic may replace a targeted item when it provides useful everyday speech and improves the recent mix.
+Aim for at least one full story in an underused experience domain when a fresh situation offers useful everyday speech.
+An experience topic can replace an essential or routine target in either format.
 Retry prompts account for retained items and prioritize underrepresented targeted pools.
 These are editorial targets, not publication gates: a valid story or short item is not dropped solely because the mix differs, and same-day appends have no fixed pool quota.
 
@@ -287,7 +287,9 @@ This updates card and article-navigation order.
 
 ## 12. Generated-scenario domains
 
-The essential pool covers banking and credit; bills and taxes; government documents; health appointments; injuries and symptoms; pharmacies and prescriptions; housing and landlords; home repairs and utilities; work and pay; insurance claims; travel documents; municipal services; employment and job search; and social benefits. The routine pool covers supermarket queues; shopping returns; pets and veterinary care; transport routes and fares; driving and parking; delivery and customer service; digital accounts; school and childcare; neighbors and building issues; food service orders; phone and internet service; and post and parcels. The experience pool covers cooking; day trips and travel; arts and events; and nature and outdoor activities. These pools guide variety, not fixed plots, and may be extended.
+The essential pool covers banking and credit, bills and taxes, government documents, health appointments, injuries and symptoms, pharmacies and prescriptions, housing and landlords, home repairs and utilities, work and pay, insurance claims, travel documents, municipal services, employment and job search, and social benefits.
+The routine pool covers supermarket queues, shopping returns, pets and veterinary care, transport routes and fares, driving and parking, delivery and customer service, digital accounts, school and childcare, neighbors and building issues, food service orders, phone and internet service, post and parcels, and everyday relationships with family and friends.
+The experience pool covers cooking, day trips and travel, arts and events, nature and outdoor activities, books and reading, recreational sports, creative hobbies, and community activities.
 
 ## 13. Do not repeat scenarios
 
@@ -423,27 +425,18 @@ Inspect substantially more candidates than the two final CURRENT slots, filter o
 Read the recent scenario-history data, remove overly similar ideas, select three EVERYDAY situations, create scenario briefs, and adapt them into the configured levels. Planning uses canonical domains from the three pools and keeps the five full generated stories on distinct domains within the issue. Vary the goal, interaction, and outcome; each brief must identify reusable language and a concrete action or result. Cooking, trips, and other experiences are welcome when something happens beyond deciding to start an activity. Mark every generated story visibly as fully AI-generated.
 
 EVERYDAY, DIALOG, and SHORTS planning share `prompts/scenario-diversity.md`.
-`GENERATED_WEEKDAY_TOPICS` in `src/generate_issue.py` defines eight practical topic areas for each weekday.
-The shared `_weekday_topic_guidance` helper selects the target date's list for both planning requests, including retries and appends.
-Each planning request receives the selected topics without a publication date or weekday label.
-The lists emphasize work and school on Monday, housing and household needs on Tuesday, money and services on Wednesday, appointments and transport on Thursday, groceries and meals on Friday, household life on Saturday, and routine family errands on Sunday.
-Prioritize language adults learning Hebrew need for normal life in Israel.
-Exclude shared calendars and organizing digital files as topics, and keep hobbies, workshops, cultural outings, and organized group activities occasional.
-Choose each scenario by what a learner would need to say or understand in ordinary life.
-Experience topics are optional, and cooking must not become the default replacement for leisure activities.
-Compare cooking scenarios across full stories and SHORTS, and prefer another domain after recent clusters.
-These broad areas are the main direction for selection, not fixed scenarios or recurring weekly plots.
-Choose another underrepresented area only when the preferred areas cannot supply fresh scenarios or the requested pool mix.
-Keep canonical domains, requested counts, and novelty exclusions unchanged.
-Do not add a theme quota or reject a usable article solely for departing from the preferred areas.
-Before expanding briefs, select each `everydayMeta.storyPattern` and compare goals, relationships, interactions, and outcomes across the proposed batch and supplied records.
-Changing objects, locations, or formats alone does not create a fresh plot.
-Useful speech includes cooperation, preferences, offers, refusals, explanations, and reactions, without requiring a service problem.
-The interaction categories are possibilities, not a fixed rotation.
+`_rank_generated_domains` in `src/generate_issue.py` ranks domains within each pool using the preceding 28 calendar days.
+It favors domains absent from the most recent issue, then domains used on fewer issue dates, then domains whose last use was earlier.
+Both planners receive up to six preferred domains per pool after removing domains already present in existing or retained scenarios for this issue.
+This applies to retries, replacement short items, and same-day appends.
+The planners can choose any allowed domain for a fresher situation or a better fit with the requested pool mix.
+Before expanding briefs, choose a concrete activity and a communicative purpose useful in ordinary adult life in Israel. Reflect both in the brief and the selected `everydayMeta.storyPattern`.
+Compare goals, relationships, interactions, and outcomes across formats. Vary purposes such as admitting a mistake, declining an offer, explaining a choice, or passing on what someone said.
+Give narrow activities and practical problems from the detailed recent and same-issue records a break. Apply this preference across different venues, domains, and formats.
+Exclude shared calendars and organizing digital files as topics.
 The prompt treats health appointments, symptoms, and pharmacy scenarios as one medical cluster.
 It aims for at most one medical situation across full generated stories and SHORTS in an issue, and favors non-medical topics after a recent medical cluster.
-It also compares repeated paperwork, service-call, cooking, and rescheduling patterns across formats.
-These are editorial instructions, not new validation gates or automatic content removal.
+The ranking and preferences operate within existing planning calls and publication checks.
 
 ## 29. DIALOG generation
 

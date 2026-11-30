@@ -23,7 +23,7 @@ No word-count target or automatic difficulty gate is added.
 
 ## Topic selection and writing
 
-Select topics once using the existing weekday lists and recent-topic exclusions.
+Select topics once using recent domain usage and scenario exclusions.
 Research CURRENT and HISTORY subjects once.
 Each sourced edition keeps the same subject, factual brief, sources, and required historical facts.
 Optional detail and explanations may differ.
@@ -32,7 +32,7 @@ Do not invent conversations in sourced articles.
 
 Write each topic separately for each configured level.
 Each writing request receives only that level's guidance and response fields.
-EVERYDAY, DIALOG, and SHORTS keep the selected topic, goal, relationship, and interaction from `everydayMeta.storyPattern`.
+EVERYDAY, DIALOG, and SHORTS keep the activity in the brief and the selected goal, relationship, and communicative purpose from `everydayMeta.storyPattern`.
 When a seed has no pattern metadata, use the goal and interaction in its brief.
 Details, complications, useful answers, and outcomes may differ by level.
 Keep the topic domain and the planned dialogue participants and roles.

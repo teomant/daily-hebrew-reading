@@ -165,21 +165,13 @@ Skipped generation and failures before the generator starts have no report artif
 Sourced discovery has up to three attempts: CURRENT remains local, while HISTORY has two Israel-focused passes and one Jewish-history fallback.
 Selected HISTORY research normally uses one batched call; two consecutive research request failures abort generation.
 Generated scenarios keep all three topic pools, but full stories now target two essential and three routine situations; SHORTS target five essential and six routine situations.
-Experience topics have no reserved daily slots and remain optional when they add useful spoken language and variety.
-Cooking is not the default alternative, and repeated cooking prompts have been reduced in the weekday lists.
-EVERYDAY, DIALOG, and SHORTS receive a topic list selected in `src/generate_issue.py` from the target publication weekday, plus a shared [diversity guide](prompts/scenario-diversity.md).
-Its themes rotate through work and school, housing and household needs, money and services, appointments and transport, groceries and meals, household life, and routine family errands.
-Each weekday has eight practical topic areas; the request includes the selected list without the publication date or weekday label.
-Topics prioritize language adults need for normal life in Israel, exclude shared calendars, and reduce hobbies and organized activities.
-The preferred areas are the main direction for the date, without prescribing recurring plots.
-Planners use another underrepresented area only when the preferred areas cannot provide fresh situations or the requested pool mix.
-These preferences do not impose a quota or prevent publication of a usable article.
-The guide treats clinic, symptom, and pharmacy scenarios as one medical cluster, aims for at most one across the issue, and favors non-medical topics after a recent medical cluster.
-These are prompt instructions, with no new Python rejection, trimming, or validation rules.
-Planners choose `everydayMeta.storyPattern` before expanding a detailed brief.
-Its compact English goal, relationship, interaction, and outcome guide selection across the batch.
-Changing only objects or locations does not provide variety; useful speech also includes cooperation, preferences, offers, and reactions.
-Recent and same-day context includes those patterns and individual SHORTS briefs so planners can compare plots across domains.
+Full-story planning aims to include a fresh experience with useful spoken language. It can take the place of an essential or routine target.
+EVERYDAY, DIALOG, and SHORTS receive ranked domains from the previous 28 calendar days and a shared [diversity guide](prompts/scenario-diversity.md).
+The ranking favors domains absent from the most recent issue, then domains used on fewer issue dates. Each domain counts once per date across editions and formats.
+Planning gives priority to domains unused in the current issue, including on retries and appends.
+Planners choose a specific activity and a communicative purpose, such as declining an offer or proposing a compromise, before expanding `everydayMeta.storyPattern` into a brief.
+Seven days of detailed scenario history and same-issue context help planners give narrow activities and repeated plot patterns a break across formats.
+These preferences are editorial guidance within the existing planning calls.
 HISTORY excludes fourteen days of recent subjects; CURRENT and generated scenarios use seven days.
 Older stored content without pattern metadata remains supported.
 

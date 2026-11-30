@@ -73,6 +73,8 @@ EVERYDAY_TARGET = 3
 DIALOG_TARGET = 2
 SHORTS_TARGET = 11
 SHORTS_REPLACEMENT_LIMIT = 11
+GENERATED_TOPIC_HISTORY_DAYS = 28
+GENERATED_TOPIC_PREFERENCES_PER_POOL = 6
 STORY_DISPLAY_ORDER = {"verbs": 0, "shorts": 1, "everyday": 2, "dialog": 3, "current": 4, "history": 5}
 GENERATED_SCENARIO_POOLS = {
     "essential": [
@@ -104,93 +106,25 @@ GENERATED_SCENARIO_POOLS = {
         "food_service_orders",
         "phone_internet",
         "postal_parcels",
+        "family_friends",
     ],
     "experience": [
         "food_cooking",
         "travel_day_trips",
         "arts_events",
         "nature_outdoors",
+        "books_reading",
+        "sports_recreation",
+        "creative_hobbies",
+        "community_activities",
     ],
 }
 GENERATED_SCENARIO_DOMAINS = [
     domain for domains in GENERATED_SCENARIO_POOLS.values() for domain in domains
 ]
-# Experience domains remain allowed, but no daily slot is reserved for them.
+# Experiences can substitute for these editorial targets.
 FULL_STORY_POOL_TARGETS = {"essential": 2, "routine": 3}
 SHORTS_POOL_TARGETS = {"essential": 5, "routine": 6}
-# Monday first, matching date.weekday(); topics are prompt preferences, not gates.
-GENERATED_WEEKDAY_TOPICS = (
-    ("Monday", (
-        "Work tasks, teamwork, and shift handovers",
-        "Job interviews, work experience, and availability",
-        "Pay, work hours, and travel expenses",
-        "Attendance, time off, and communication with a manager",
-        "School messages and attendance",
-        "Phone conversations and messages",
-        "Lunch during the working day",
-        "Work supplies and shared responsibilities",
-    )),
-    ("Tuesday", (
-        "Rental housing and household space needs",
-        "Household tools, maintenance, and repair work",
-        "Rent, deposits, and household charges",
-        "Shared building life and neighbor relationships",
-        "Home deliveries and household coordination",
-        "Household purchases, sizes, and suitability",
-        "Laundry, cleaning, and household appliances",
-        "Moving home, access, and furnishings",
-    )),
-    ("Wednesday", (
-        "Bank accounts, cash, cards, and transfers",
-        "Bills, household spending, and payments",
-        "Benefit paperwork and household circumstances",
-        "Parcels, identification, and delivery details",
-        "Digital account access and verification",
-        "Subscriptions and recurring charges",
-        "Receipts, change, and shared expenses",
-        "Food quantities and purchases by weight",
-    )),
-    ("Thursday", (
-        "Service appointments and availability",
-        "Service counters, queues, and turn-taking",
-        "Forms, names, addresses, and personal details",
-        "Public transport, transfers, and meeting points",
-        "Taxi journeys and destinations",
-        "Directions, entrances, and local orientation",
-        "Travel tickets and bookings",
-        "Food and drinks during a journey",
-    )),
-    ("Friday", (
-        "Food prices, offers, and budgets",
-        "Product availability and alternatives",
-        "Food labels, ingredients, and preferences",
-        "Grocery planning, produce, and package sizes",
-        "Food orders and shared meals",
-        "Bakery and deli purchases and quantities",
-        "Meal preparation, serving, and food storage",
-        "Takeaway meals and order details",
-    )),
-    ("Saturday", (
-        "Water, electricity, and household upkeep",
-        "Home access and use of shared spaces",
-        "Home internet and connected devices",
-        "Borrowing, lending, and shared household resources",
-        "Pet care, supplies, and daily routines",
-        "Family visits, timing, and shared plans",
-        "Household equipment and replacement choices",
-        "Eating out and shared restaurant meals",
-    )),
-    ("Sunday", (
-        "Starting work, learning tasks, and work priorities",
-        "Phone and internet plans and household needs",
-        "Documents and appointment preparation",
-        "School routines, childcare, and family responsibilities",
-        "Mail, parcels, and local errands",
-        "Deliveries alongside work and family commitments",
-        "Service appointments and changes of plan",
-        "Clothes, shoes, fit, and exchanges",
-    )),
-)
 HISTORY_FAMILIES = ["person", "israeliIndustry", "culture", "event", "place", "archaeology"]
 HISTORY_FAMILY_LIMITS = {"place": 2, "archaeology": 1}
 HISTORY_BEAT_ROLES = ["setup", "action", "turningPoint", "outcome", "consequence", "detail"]
@@ -1208,20 +1142,52 @@ def _duplicate_review_findings(
     return rejected_indexes, findings
 
 
-def _weekday_topic_guidance(target_date: str) -> str:
-    _, topics = GENERATED_WEEKDAY_TOPICS[date.fromisoformat(target_date).weekday()]
+def _rank_generated_domains(history: dict[str, Any], target: date) -> dict[str, list[str]]:
+    cutoff = target - timedelta(days=GENERATED_TOPIC_HISTORY_DAYS)
+    issue_days: dict[str, set[date]] = {domain: set() for domain in GENERATED_SCENARIO_DOMAINS}
+    for item in history.get("items", []):
+        try:
+            issue_date = date.fromisoformat(item["date"])
+            domain_days = issue_days[item["domain"]]
+        except (KeyError, TypeError, ValueError):
+            continue
+        if cutoff <= issue_date < target:
+            domain_days.add(issue_date)
+
+    last_used = {domain: max(days, default=date.min) for domain, days in issue_days.items()}
+    latest_issue = max(last_used.values())
+    return {
+        pool: sorted(domains, key=lambda domain: (
+            last_used[domain] == latest_issue, len(issue_days[domain]), last_used[domain], domain,
+        ))
+        for pool, domains in GENERATED_SCENARIO_POOLS.items()
+    }
+
+
+def _generated_topic_guidance(
+    ranked_domains: dict[str, list[str]],
+    retained_stories: list[dict[str, Any]],
+) -> str:
+    used_domains = {
+        story.get("domain") or (story.get("everydayMeta") or {}).get("domain")
+        for story in retained_stories
+    }
+    preferred = {
+        pool: [domain for domain in domains if domain not in used_domains][:GENERATED_TOPIC_PREFERENCES_PER_POOL]
+        for pool, domains in ranked_domains.items()
+    }
     return (
-        "PREFERRED EVERYDAY TOPICS\n"
-        + "\n".join(f"- {topic}" for topic in topics)
-        + "\nChoose situations within these areas first; they are the main direction for these stories. "
-        "Use another underrepresented topic only when these areas cannot provide a fresh situation "
-        "or the requested pool mix. These are broad areas, not recurring plots or mandatory quotas. "
-        "Keep the supplied format, domain, and pool contracts."
+        "PREFERRED GENERATED DOMAINS\n"
+        + "\n".join(f"- {pool}: {', '.join(domains)}" for pool, domains in preferred.items() if domains)
+        + "\nPrefer these less recently featured domains within each pool, in the listed order when ideas are equally useful. "
+        "Use other allowed domains when they offer a fresher activity or a better fit. "
+        "A preferred domain can support many activities. Choose a different narrow activity from those in the supplied "
+        "recent and same-issue records, even if the domain is preferred."
     )
 
 
 def _generated_planning_request(
-    target_date: str,
+    ranked_domains: dict[str, list[str]],
     target_count: int,
     everyday_count: int,
     dialog_count: int,
@@ -1231,6 +1197,7 @@ def _generated_planning_request(
     selected_stories: list[dict[str, Any]],
     feedback: list[str] | None = None,
     retained_generated: list[dict[str, Any]] | None = None,
+    existing_scenarios: list[dict[str, Any]] | None = None,
 ) -> str:
     mode = "append new stories to the existing issue" if is_append else "complete the new issue after sourced discovery"
     retained_generated = retained_generated or []
@@ -1254,7 +1221,7 @@ def _generated_planning_request(
     )
     return f"""
 Task: {mode}.
-{_weekday_topic_guidance(target_date)}
+{_generated_topic_guidance(ranked_domains, [*(existing_scenarios or []), *retained_generated])}
 Generate exactly {target_count} new stories, using only EVERYDAY and DIALOG. {f'Return exactly {everyday_count} EVERYDAY and {dialog_count} DIALOG stories.' if not is_append else 'For this same-day append, either generated type may be used.'} Do not use web search and do not produce CURRENT or HISTORY stories.
 
 Create each scenario independently from a concrete situation in the life of someone living in Israel. Prioritize what a learner needs to say or understand in ordinary life. Give every story a goal or need, an interaction or shared action, useful questions or explanations, a meaningful development, and an outcome or next step. A reader should be able to reuse language from the story in a comparable situation. Return only English scenario briefs and metadata; do not write Hebrew adaptations.
@@ -1264,8 +1231,8 @@ TOPIC POOLS AND STORY VALUE
 - Pool membership: {json.dumps(GENERATED_SCENARIO_POOLS)}.
 - {pool_guidance}
 - Give every scenario in this batch a different domain, including from generated stories already selected for this issue. Recent history may reuse a broad domain; it forbids repeated situations, not the domain itself.
-- Essential covers health, money, documents, housing, and work problems. Routine covers shopping, transport, services, pets, and family logistics. Experience covers cooking, day trips, cultural events, and outdoor activities. The owner's examples are not a fixed or exhaustive list.
-- Experience topics are optional alternatives to the essential/routine targets, not reserved daily slots. Choose one only when it offers useful everyday speech and improves the recent mix. Do not default to cooking or leisure when filling a slot.
+- Use essential, routine, and experience domains to tell stories about life in Israel. The examples in the instructions are not a fixed or exhaustive list.
+- Aim for at least one full story in an underused experience domain per issue when a fresh idea gives learners useful speech. It can replace an essential or routine target. If a retained full story already meets this preference, prioritize variety in the remaining slots. Use this as an editorial preference, including for appends.
 - Vary goals, people, services, questions, and outcomes. Delays, mistakes, missing items, and repairs are useful when the response teaches a specific action; avoid five copies of the same phone-call-and-wait plot.
 - For banking, tax, medical, government, insurance, and pricing situations, the no-web brief must not assert current Israeli rules, exact fees or rates, deadlines, eligibility, coverage, diagnoses, or entitlements. Use concrete ordinary fictional observations, answers, choices, and actions. Refer to applicable terms only when needed, not as the default plot or ending. Keep speaker roles and who pays or does what consistent. Vary the interactions across the batch; do not hide an explanation behind “they read it and understood.”
 
@@ -1297,13 +1264,14 @@ Write every `brief` in English and make the id and slug identical. Supply comple
 
 
 def _short_planning_request(
-    target_date: str,
+    ranked_domains: dict[str, list[str]],
     target_count: int,
     forbidden_stories: list[dict[str, Any]],
     recent_history: list[dict[str, Any]],
     selected_stories: list[dict[str, Any]],
     feedback: list[str] | None = None,
     retained_shorts: list[dict[str, Any]] | None = None,
+    retained_full_stories: list[dict[str, Any]] | None = None,
 ) -> str:
     requested_pools = _requested_pool_counts(
         SHORTS_POOL_TARGETS,
@@ -1316,12 +1284,12 @@ def _short_planning_request(
         if feedback else ""
     )
     return f"""
-{_weekday_topic_guidance(target_date)}
+{_generated_topic_guidance(ranked_domains, [*(retained_full_stories or []), *(retained_shorts or [])])}
 Generate up to {target_count} independent mini-situations for one SHORTS page. Return them as EVERYDAY planning records; Python will mark them as short items and adapt each one separately. Do not use web search or write Hebrew prose.
 
 - Use only these canonical `domain` values: {json.dumps(GENERATED_SCENARIO_DOMAINS)}.
 - Pool membership: {json.dumps(GENERATED_SCENARIO_POOLS)}. Across eleven planned items, target {json.dumps(SHORTS_POOL_TARGETS)}; for these {target_count} remaining items, aim for {json.dumps(requested_pools)}. This is an editorial target, not a reason to discard a useful short item.
-- Give each item one tiny interaction or action and its immediate result, suitable for one compact paragraph of exactly two or three complete sentences. Prioritize useful spoken language for essential needs and routine errands. Experience topics remain optional alternatives, not reserved daily slots; do not default to cooking or leisure to fill the collection.
+- Give each item one tiny interaction or action and its immediate result, suitable for one compact paragraph of exactly two or three complete sentences. Use speech from essential needs, ordinary routines, and worthwhile experiences. Experience topics are optional alternatives to the pool targets.
 - Skip context-free pleasant moments. Vary situations, relationships, useful wording, and outcomes. A broad domain may repeat when the scenario itself is different.
 - Do not invent current rules, fees, deadlines, diagnoses, or entitlements in these no-web items; ask how to check or clarify them.
 - Include the `storyPattern` selected before expanding the brief under the shared diversity guide.
@@ -1832,7 +1800,7 @@ def _adaptation_request(
 This is independent article writing for the requested edition. Topic selection and sourced research are complete. Write only the requested level, as a standalone article for its reader; no other edition's text is supplied or needs to be matched.
 Create title, teaser, paragraphs, lexical segmentation, translations, and `coveredStoryBeatIds` for every listed story and requested level. For CURRENT and HISTORY, the subject, factual brief, sources, and HISTORY story-beat contract are frozen. Keep the central event and all required facts, attribution, and uncertainty. Choose optional detail and explanation to fit this reader; do not invent facts, quotations, or dialogue. Every researched HISTORY edition must cover every required beat ID. Return each story ID exactly once and no other IDs. For non-HISTORY stories, return an empty covered-story-beat list.
 
-For a seed with `_independentEdition: true`, keep the selected practical topic, domain, goal, relationship, and interaction from `everydayMeta.storyPattern`, plus the two supplied DIALOG speaker identities and roles. If pattern metadata is absent, use the goal and interaction in the brief. You may change fictional details, complications, useful answers, and outcomes to fit this level while preserving that intent. Simplify language without replacing the planned activity with a generic missing-object or staff-question plot. Make Alef concrete and mainly present-focused, with occasional familiar past forms for completed actions or brief background. Make Alef Plus actively practice common past forms alongside present tense, with occasional common future forms for simple plans, next steps, or practical requests. Use clear time cues when switching tense; do not force the additional tense into every article. Bet should use connected language and future forms where natural. Return `scenario` with an English brief and complete everydayMeta describing the ACTUAL finished story, including its scenario name, lexical themes, target vocabulary, and storyPattern. Do not silently retain metadata for a different story. Do not drift into another selected topic or generic service advice. Never invent current official rules, exact fees, rates, deadlines, eligibility, diagnoses, or entitlements; show a useful ordinary interaction and ask how to confirm any such detail when needed.
+For a seed with `_independentEdition: true`, keep the specific activity in the brief and the selected domain, goal, relationship, and communicative purpose from `everydayMeta.storyPattern`, plus the two supplied DIALOG speaker identities and roles. If pattern metadata is absent, use the goal and interaction in the brief. You may change fictional details, complications, useful answers, and outcomes to fit this level while preserving that intent. Simplify language without replacing the planned activity with a generic missing-object or staff-question plot. Make Alef concrete and mainly present-focused, with occasional familiar past forms for completed actions or brief background. Make Alef Plus actively practice common past forms alongside present tense, with occasional common future forms for simple plans, next steps, or practical requests. Use clear time cues when switching tense; do not force the additional tense into every article. Bet should use connected language and future forms where natural. Return `scenario` with an English brief and complete everydayMeta describing the ACTUAL finished story, including its scenario name, lexical themes, target vocabulary, and storyPattern. Do not silently retain metadata for a different story. Do not drift into another selected topic or generic service advice. Never invent current official rules, exact fees, rates, deadlines, eligibility, diagnoses, or entitlements; show a useful ordinary interaction and ask how to confirm any such detail when needed.
 
 When a seed has `_shortItem: true`, return exactly one compact body paragraph containing exactly two or three complete sentences. For `_targetVerb` items only, two or three sentences remain the target, but one to four complete sentences are acceptable. Cover only one tiny practical action or question and its immediate answer or result. Do not add background, a second event, or a full-article arc. Each edition remains compact.
 
@@ -2592,6 +2560,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
         daily_verbs(root, target_date)
     standard_story_target = target_count - int(include_shorts_page) - int(include_verbs_page)
     exclusions = _existing_exclusions(existing)
+    ranked_domains = _rank_generated_domains(history, target)
     recent = _recent_history(history, target, int(site["everydayHistoryDays"]))
     recent_issues = _recent_issue_context(
         content_dir,
@@ -2976,7 +2945,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                 os.environ["OPENAI_MODEL"],
                 generated_instructions,
                 _generated_planning_request(
-                    target_date,
+                    ranked_domains,
                     request_target,
                     requested_everyday,
                     requested_dialog,
@@ -2986,6 +2955,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                     [_compact_story_record(story) for story in [*sourced_seeds, *generated_seeds]],
                     generated_feedback,
                     same_issue_generated,
+                    exclusions["stories"],
                 ),
                 _seed_batch_schema(
                     0,
@@ -3085,7 +3055,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                     os.environ["OPENAI_MODEL"],
                     short_instructions,
                     _short_planning_request(
-                        target_date,
+                        ranked_domains,
                         request_target,
                         forbidden_generated,
                         recent,
@@ -3095,6 +3065,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                         ],
                         short_feedback,
                         short_seeds,
+                        generated_seeds,
                     ),
                     _seed_batch_schema(
                         request_target,
@@ -3201,7 +3172,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                         os.environ["OPENAI_MODEL"],
                         short_instructions,
                         _short_planning_request(
-                            target_date,
+                            ranked_domains,
                             1,
                             forbidden_generated,
                             recent,
@@ -3211,6 +3182,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                             ],
                             replacement_feedback,
                             adapted_short_items,
+                            new_stories,
                         ),
                         _seed_batch_schema(1, 1, levels, locales, image_locales, ["everyday"]),
                         use_web_search=False,

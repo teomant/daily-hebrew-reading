@@ -155,7 +155,7 @@ class VerbTests(unittest.TestCase):
 
                 def respond(model, instructions, request, schema, **kwargs):
                     self.assertFalse(kwargs["use_web_search"])
-                    self.assertNotIn("PREFERRED EVERYDAY TOPICS", instructions)
+                    self.assertNotIn("PREFERRED GENERATED DOMAINS", instructions)
                     self.assertNotIn("Target publication weekday:", instructions)
                     seeds, _ = json.JSONDecoder().raw_decode(
                         request.split("Selected topics and binding sourced research:\n", 1)[1].lstrip())

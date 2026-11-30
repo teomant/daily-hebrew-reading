@@ -1,5 +1,14 @@
 # Implementation log
 
+## 2026-11-30
+
+- Replaced weekday topic lists for EVERYDAY, DIALOG, and SHORTS with a 28-day domain ranking. Each domain counts once per issue date across editions and formats.
+- Prioritized domains absent from the latest issue and filtered the preferences using existing and retained scenarios, including for retries, SHORTS replacements, and same-day appends.
+- Added domains for family and friends, reading, recreational sports, creative hobbies, and community activities. Full issues aim to include a fresh experience with useful speech.
+- Made the communicative purpose part of scenario planning. The diversity guide gives narrow activities a break across formats, and adaptation retains the planned activity and purpose across editions.
+- Added offline regressions for the ranking window, edition deduplication, and retained-topic guidance. The change uses existing planning calls and publication checks.
+- All 150 tests, repository content validation, and the whitespace check passed offline. No paid generation or deployment was run.
+
 ## 2026-11-22
 
 - Keep weekday-based topic selection for EVERYDAY, DIALOG, and SHORTS in Python. Planning prompts receive the selected topics without the publication date or weekday label.

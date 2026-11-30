@@ -51,6 +51,7 @@ from src.generate_issue import (
     _history_research_request,
     _ordered_issue_stories,
     _pop_history_reserve,
+    _rank_generated_domains,
     _repair_alphabetic_separator_units,
     _repair_dialog_labels,
     _requested_pool_counts,
@@ -1012,7 +1013,7 @@ class GenerationTests(unittest.TestCase):
 
     def test_generated_planning_forbids_exact_recent_scenarios(self) -> None:
         request = _generated_planning_request(
-            "2026-09-07",
+            _rank_generated_domains({}, date(2026, 9, 7)),
             6,
             3,
             3,
@@ -1065,7 +1066,8 @@ class GenerationTests(unittest.TestCase):
             {"essential": 0, "routine": 1},
         )
         retry_request = _generated_planning_request(
-            "2026-10-09", 1, 1, 0, False, [], [], [], retained_generated=retained,
+            _rank_generated_domains({}, date(2026, 10, 9)),
+            1, 1, 0, False, [], [], [], retained_generated=retained,
         )
         self.assertIn('aim for {"essential": 0, "routine": 1}', retry_request)
         retained.append({"everydayMeta": {"domain": "food_cooking"}})
@@ -1080,15 +1082,56 @@ class GenerationTests(unittest.TestCase):
         self.assertNotIn("experience", extra)
 
     def test_append_has_no_fixed_pool_quota_and_shorts_allow_optional_experiences(self) -> None:
+        ranked_domains = _rank_generated_domains({}, date(2026, 10, 9))
         append_request = _generated_planning_request(
-            "2026-10-09", 2, 0, 0, True, [], [], [],
+            ranked_domains, 2, 0, 0, True, [], [], [],
         )
         self.assertIn("there is no fixed pool quota", append_request)
         self.assertNotIn("normal five-story issue targets", append_request)
-        shorts_request = _short_planning_request("2026-10-09", 11, [], [], [])
+        shorts_request = _short_planning_request(ranked_domains, 11, [], [], [])
         self.assertIn('target {"essential": 5, "routine": 6}', shorts_request)
         self.assertIn("food_cooking", shorts_request)
-        self.assertIn("optional alternatives, not reserved daily slots", shorts_request)
+        self.assertIn("optional alternatives to the pool targets", shorts_request)
+
+    def test_topic_ranking_uses_distinct_issue_days_in_the_previous_four_weeks(self) -> None:
+        history = {"items": [
+            {"date": "2026-11-01", "domain": "community_activities"},
+            {"date": "2026-11-02", "domain": "creative_hobbies"},
+            {"date": "2026-11-06", "domain": "food_cooking"},
+            {"date": "2026-11-07", "domain": "food_cooking"},
+            *[{"date": "2026-11-10", "domain": "books_reading", "edition": edition}
+              for edition in ("alef", "alefPlus", "bet")],
+            {"date": "2026-11-29", "domain": "arts_events"},
+            {"date": "2026-11-30", "domain": "community_activities"},
+            {"date": "2026-12-01", "domain": "community_activities"},
+        ]}
+        ranked = _rank_generated_domains(history, date(2026, 11, 30))["experience"]
+        used_domains = {
+            "community_activities", "creative_hobbies", "books_reading", "food_cooking", "arts_events",
+        }
+        self.assertEqual([domain for domain in ranked if domain in used_domains], [
+            "community_activities", "creative_hobbies", "books_reading", "food_cooking", "arts_events",
+        ])
+
+    def test_topic_guidance_accounts_for_existing_and_retained_scenarios_across_formats(self) -> None:
+        ranked_domains = _rank_generated_domains({}, date(2026, 11, 30))
+        full_story = {"everydayMeta": {"domain": "arts_events"}}
+        full_request = _generated_planning_request(
+            ranked_domains, 1, 0, 0, True, [], [], [], feedback=["retry"],
+            retained_generated=[full_story], existing_scenarios=[{"domain": "books_reading"}],
+        )
+        shorts_request = _short_planning_request(
+            ranked_domains, 1, [], [], [], feedback=["retry"],
+            retained_full_stories=[full_story], retained_shorts=[{"everydayMeta": {"domain": "books_reading"}}],
+        )
+        for request in (full_request, shorts_request):
+            guidance = request.split("PREFERRED GENERATED DOMAINS\n", 1)[1].split("\nPrefer", 1)[0]
+            self.assertNotIn("arts_events", guidance)
+            self.assertNotIn("books_reading", guidance)
+            self.assertIn("sports_recreation", guidance)
+            self.assertIn("Choose a different narrow activity", request)
+            self.assertNotIn("2026-11-30", request)
+        self.assertIn("at least one full story in an underused experience domain", full_request)
 
     def test_generated_domain_diversity_keeps_first_story_per_current_issue_domain(self) -> None:
         def generated(story_id: str, domain: str) -> dict:
