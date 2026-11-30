@@ -41368,6 +41368,1275 @@
         "outcome": "Keep the current arrangement for now and agree to discuss the summarized options with family"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-trade-a-quick-task-demonstration",
+      "domain": "employment_jobs",
+      "scenario": "new_employee_asks_coworker_to_demonstrate_a_package_labeling_step",
+      "lexicalThemes": [
+        "work tasks",
+        "demonstration",
+        "learning a task"
+      ],
+      "targetVocabulary": [
+        "show me",
+        "like this",
+        "next one",
+        "got it"
+      ],
+      "brief": "At work, a new employee asks her experienced coworker, Dana, to show her once how to put a label on a finished package. Dana demonstrates, and the new employee uses the method on the next package.",
+      "storyPattern": {
+        "goal": "Learn one practical step in a new task",
+        "relationship": "New employee and experienced coworker",
+        "interaction": "Ask for a brief demonstration and try the step independently",
+        "outcome": "Complete the next item using the demonstrated method"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-clarifies-a-short-personal-break",
+      "domain": "employment_jobs",
+      "scenario": "employee_notifies_manager_and_coworker_before_briefly_leaving_workstation",
+      "lexicalThemes": [
+        "work attendance",
+        "brief absence",
+        "coworker communication"
+      ],
+      "targetVocabulary": [
+        "step out",
+        "for a few minutes",
+        "cover the desk",
+        "be right back"
+      ],
+      "brief": "An employee asks her manager whether to tell Adi, the coworker covering her desk, before stepping out briefly to make a personal call. The manager agrees, and the employee gives Adi a quick heads-up before leaving.",
+      "storyPattern": {
+        "goal": "Step away briefly without leaving a coworker uncertain about coverage",
+        "relationship": "Employee, manager, and desk-covering coworker",
+        "interaction": "Explain the brief need to the manager and agree on a simple handoff",
+        "outcome": "Notify the coworker and step away with the desk covered"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-choose-a-clear-shift-handover-note",
+      "domain": "employment_jobs",
+      "scenario": "coworker_shows_incoming_worker_spare_supply_box_at_shift_change",
+      "lexicalThemes": [
+        "shift handover",
+        "shared supplies",
+        "practical updates"
+      ],
+      "targetVocabulary": [
+        "כמעט ריקה",
+        "קופסה נוספת",
+        "בארון",
+        "תודה"
+      ],
+      "brief": "At the end of her shift, Michal tells her incoming coworker that a supply box is nearly empty and shows her the spare box in the cabinet. The incoming worker thanks Michal and takes the spare box to the work area.",
+      "storyPattern": {
+        "goal": "Pass on a useful supply update at shift change",
+        "relationship": "Outgoing and incoming coworkers",
+        "interaction": "Point out a low supply and show where the replacement is kept",
+        "outcome": "The incoming worker brings the spare supply to the work area"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-explains-a-late-arrival-to-her-manager",
+      "domain": "employment_jobs",
+      "scenario": "employee_calls_manager_and_messages_coworker_about_delayed_bus",
+      "lexicalThemes": [
+        "work attendance",
+        "work communication",
+        "arrival time"
+      ],
+      "targetVocabulary": [
+        "האוטובוס מתעכב (the bus is delayed)",
+        "מאחרת (running late)",
+        "התקשרתי (I called)",
+        "שלחתי הודעה (I sent a message)",
+        "בדרך (on my way)"
+      ],
+      "brief": "A woman’s bus is delayed, so she will arrive late at work. She calls her manager and messages her coworker to say she is on her way; both know she is delayed.",
+      "storyPattern": {
+        "goal": "Let the workplace know about a delayed arrival",
+        "relationship": "An employee, her manager, and her coworker",
+        "interaction": "The employee calls her manager with a short explanation and messages her coworker",
+        "outcome": "Both coworkers know that she is delayed but on her way"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-asks-how-to-record-a-work-trip",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_which_facts_to_include_in_a_work_trip_record",
+      "lexicalThemes": [
+        "work travel",
+        "expense records",
+        "factual details"
+      ],
+      "targetVocabulary": [
+        "trip",
+        "destination",
+        "meeting",
+        "include both"
+      ],
+      "brief": "An employee filling in a work travel form asks her manager whether to write the trip's destination or its purpose. The manager says to include both if she remembers them, and she records the destination and meeting.",
+      "storyPattern": {
+        "goal": "Describe a work trip clearly in a record",
+        "relationship": "Employee completing a work travel record and manager",
+        "interaction": "Explain the uncertainty and ask which details to include",
+        "outcome": "Record the remembered destination and purpose"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "parent-asks-school-to-repeat-a-dismissal-time",
+      "domain": "school_childcare",
+      "scenario": "parent_confirms_school_dismissal_time_by_phone",
+      "lexicalThemes": [
+        "school messages",
+        "time clarification",
+        "phone calls"
+      ],
+      "targetVocabulary": [
+        "dismissal time",
+        "repeat that",
+        "write it down",
+        "did I get that right"
+      ],
+      "brief": "A mother calls the school office because she did not hear the children's dismissal time clearly. The staff member repeats that it is at one o’clock; the mother writes it down and reads it back to confirm.",
+      "storyPattern": {
+        "goal": "Understand the time stated in a school message",
+        "relationship": "Parent and school office staff member",
+        "interaction": "Ask for the time to be repeated and read it back",
+        "outcome": "Write down the confirmed dismissal time"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-send-a-voice-message-instead-of-calling",
+      "domain": "phone_internet",
+      "scenario": "worker_sends_a_voice_message_while_helping_a_customer",
+      "lexicalThemes": [
+        "phone calls",
+        "voice messages",
+        "work communication"
+      ],
+      "targetVocabulary": [
+        "can't talk right now",
+        "leave a message",
+        "call back",
+        "that works"
+      ],
+      "brief": "A worker is helping a customer and cannot answer her coworker’s call, so she sends a voice message saying she will call back after the customer leaves. Her coworker says that works, and she continues helping the customer.",
+      "storyPattern": {
+        "goal": "Respond to a coworker without interrupting an immediate task",
+        "relationship": "Coworkers coordinating by phone",
+        "interaction": "Send a brief voice message explaining when a call can happen",
+        "outcome": "The coworker acknowledges the plan and the worker continues helping the customer"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworker-corrects-a-misheard-lunch-order",
+      "domain": "food_service_orders",
+      "scenario": "coworkers_correct_a_misheard_tea_order_during_lunch",
+      "lexicalThemes": [
+        "lunch break",
+        "drink preferences",
+        "small misunderstanding"
+      ],
+      "targetVocabulary": [
+        "tea",
+        "coffee",
+        "sorry",
+        "instead",
+        "that's right"
+      ],
+      "brief": "During a lunch break, coworker Dana asks for tea, but Noa hears coffee and brings it by mistake. Noa apologizes and offers tea instead; Dana switches the drinks and confirms that the tea is right.",
+      "storyPattern": {
+        "goal": "Fix a simple drink mix-up at lunch",
+        "relationship": "Coworkers sharing a lunch break",
+        "interaction": "Notice the mismatch, apologize, and offer the requested drink",
+        "outcome": "Exchange the drinks and confirm the correct choice"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "shopper-changes-her-mind-about-a-shopping-basket",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_switches_from_hand_basket_to_cart_for_bulky_items",
+      "lexicalThemes": [
+        "supermarket",
+        "choosing a basket or cart",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "hand basket",
+        "cart",
+        "bulky items",
+        "put it back"
+      ],
+      "brief": "A shopper picks up a hand basket at the supermarket, realizes a few bulky items will be easier to carry in a cart, returns the basket, and takes a cart.",
+      "storyPattern": {
+        "goal": "Choose a practical way to carry a grocery shop",
+        "relationship": "Shopper acting independently in a supermarket",
+        "interaction": "Notice the basket will not suit the items and switch to a cart",
+        "outcome": "Return the basket and take a cart"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "user-retries-a-message-after-choosing-the-wrong-recipient",
+      "domain": "digital_accounts",
+      "scenario": "user_corrects_message_recipient_before_sending_a_work_update",
+      "lexicalThemes": [
+        "digital messaging",
+        "checking details",
+        "work update"
+      ],
+      "targetVocabulary": [
+        "wrong person",
+        "change the name",
+        "before sending",
+        "send it"
+      ],
+      "brief": "A woman writing a short work update notices she selected the wrong coworker and changes the recipient before sending the message to the intended coworker.",
+      "storyPattern": {
+        "goal": "Send a work update to the intended recipient",
+        "relationship": "Employee using a messaging app to contact a coworker",
+        "interaction": "Notice the recipient error and correct it before sending",
+        "outcome": "Send the message to the intended coworker"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworker-offers-to-carry-one-lunch-bag",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_share_the_carrying_after_lunch",
+      "lexicalThemes": [
+        "lunch break",
+        "offering help",
+        "accepting help"
+      ],
+      "targetVocabulary": [
+        "want me to carry",
+        "one of these",
+        "thanks",
+        "I'll take this one"
+      ],
+      "brief": "On the way back from lunch, Noa sees that Mia is carrying two bags and offers to take one. Mia accepts, and they each carry one bag back to the office.",
+      "storyPattern": {
+        "goal": "Make the walk back from lunch easier for a coworker",
+        "relationship": "Teammates returning to work together",
+        "interaction": "Offer to carry one bag and accept the offer",
+        "outcome": "Each coworker carries one bag back"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-requests-a-shift-off-for-a-family-commitment",
+      "domain": "employment_jobs",
+      "scenario": "worker_swaps_a_shift_for_a_family_meal",
+      "lexicalThemes": [
+        "work schedules",
+        "family commitments",
+        "shift changes",
+        "availability",
+        "personal notes"
+      ],
+      "targetVocabulary": [
+        "משמרת",
+        "להחליף",
+        "פנויה",
+        "אפשר",
+        "עבודה",
+        "יומן"
+      ],
+      "brief": "A worker has a family meal on a day she is scheduled to work. She asks her manager to switch shifts, accepts an evening shift later that week, and writes down the change.",
+      "storyPattern": {
+        "goal": "Resolve a personal scheduling conflict by arranging a workable shift change",
+        "relationship": "Employee and manager discussing the employee’s schedule",
+        "interaction": "Explain the family commitment, offer to work another shift, and check whether the proposed evening shift fits",
+        "outcome": "Confirm the evening shift later that week and write down the change"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "parent-clarifies-a-school-pickup-change",
+      "domain": "school_childcare",
+      "scenario": "mother_arranges_for_her_sister_to_pick_up_yael_from_school",
+      "lexicalThemes": [
+        "school pickup",
+        "family logistics",
+        "contact details",
+        "explaining a change",
+        "confirming arrangements"
+      ],
+      "targetVocabulary": [
+        "לא אוכל",
+        "לאסוף",
+        "במקום",
+        "מספר טלפון",
+        "אין בעיה",
+        "הודעה קצרה"
+      ],
+      "brief": "A mother cannot pick up Yael from school on time because work is running late. She calls the school, explains that her sister can come instead, gives the office the sister’s missing phone number and confirms it, then gets her sister’s agreement, sends the school a confirmation, and tells Yael about the change.",
+      "storyPattern": {
+        "goal": "Arrange a safe alternative pickup when the usual parent cannot arrive on time",
+        "relationship": "A mother coordinating with the school office and her sister",
+        "interaction": "Explain the change, provide and confirm the sister’s missing phone number, and ask whether the sister can collect Yael",
+        "outcome": "The sister agrees to pick up Yael, the school receives confirmation, and Yael is told about the change"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "shopper-chooses-a-practical-lunch-bag",
+      "domain": "shopping_returns",
+      "scenario": "shopper_tests_lunch_bag_access_and_cleanable_lining_before_buying",
+      "lexicalThemes": [
+        "shopping",
+        "comparing products",
+        "lunch at work",
+        "asking about features",
+        "making a choice"
+      ],
+      "targetVocabulary": [
+        "תיק",
+        "להכניס",
+        "רוכסן",
+        "לנקות",
+        "נראה לי",
+        "עדיף"
+      ],
+      "brief": "A shopper compares two lunch bags at a household-goods shop, asks whether the lining can be wiped clean, tests a lunch container in each design, and buys the smaller bag because it is easier to use.",
+      "storyPattern": {
+        "goal": "Choose a reusable lunch bag that is practical to pack and clean",
+        "relationship": "Shopper and shop clerk",
+        "interaction": "Compare two designs, ask about a feature, and test how a container fits",
+        "outcome": "Choose the option that is easier to use and buy it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-coordinate-a-staggered-lunch-break",
+      "domain": "work_pay",
+      "scenario": "coworkers_stagger_lunch_breaks_around_front_desk_coverage",
+      "lexicalThemes": [
+        "lunch break",
+        "work coverage",
+        "timing",
+        "availability",
+        "cooperation"
+      ],
+      "targetVocabulary": [
+        "הפסקה",
+        "רעבה",
+        "לכסות",
+        "עוד מעט",
+        "בערך",
+        "אני כבר בדרך"
+      ],
+      "brief": "Coworkers Yael and Amir coordinate short lunch breaks so their shared front desk stays covered. Yael takes her break first while Amir prepares for an upcoming call, returns on time, and Amir takes his break after the call.",
+      "storyPattern": {
+        "goal": "Take lunch breaks while keeping a shared work station covered",
+        "relationship": "Coworkers sharing responsibility for a front desk",
+        "interaction": "Explain competing needs, compare timing, and agree on an order for the breaks",
+        "outcome": "Yael takes a short break first and returns before Amir's call; Amir takes lunch after the call"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "friends-adjust-a-cafe-lunch-order-for-sharing",
+      "domain": "food_service_orders",
+      "scenario": "friends_choose_and_clarify_a_shared_cafe_lunch_order",
+      "lexicalThemes": [
+        "ordering lunch",
+        "preferences",
+        "sharing food",
+        "clarifying an order",
+        "responding to information"
+      ],
+      "targetVocabulary": [
+        "צהריים",
+        "מרק",
+        "כריך",
+        "לחלוק",
+        "בצד",
+        "מספיק"
+      ],
+      "brief": "Friends Noa and Eitan order a shared café lunch during the workday. They choose one sandwich, one soup, and one salad after learning that the soup comes with bread. They confirm the order and share the salad when the meal arrives.",
+      "storyPattern": {
+        "goal": "Put together a shared lunch that suits two different preferences",
+        "relationship": "Friends ordering lunch together at a café",
+        "interaction": "State different preferences, learn what comes with one choice, and revise the shared order",
+        "outcome": "Confirm the final order and share the meal"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-trade-a-quick-task-demonstration",
+      "domain": "employment_jobs",
+      "scenario": "new_employee_asks_coworker_to_demonstrate_a_package_labeling_step",
+      "lexicalThemes": [
+        "work tasks",
+        "demonstration",
+        "learning a task"
+      ],
+      "targetVocabulary": [
+        "show me",
+        "like this",
+        "next one",
+        "got it"
+      ],
+      "brief": "At work, new employee Maya did not know how to attach a label to a finished package. She asked her experienced coworker Noa to show her once, then used the method on the next package herself.",
+      "storyPattern": {
+        "goal": "Learn one practical step in a new task",
+        "relationship": "New employee and experienced coworker",
+        "interaction": "Ask for a brief demonstration and try the step independently",
+        "outcome": "Complete the next item using the demonstrated method"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-clarifies-a-short-personal-break",
+      "domain": "employment_jobs",
+      "scenario": "employee_notifies_manager_and_coworker_before_briefly_leaving_workstation",
+      "lexicalThemes": [
+        "work attendance",
+        "brief absence",
+        "coworker communication"
+      ],
+      "targetVocabulary": [
+        "step out",
+        "for a few minutes",
+        "cover the workstation",
+        "be right back"
+      ],
+      "brief": "An employee needed to step away briefly for a personal phone call. She asked her manager whether to tell the coworker covering her workstation, then gave the coworker a quick heads-up before stepping out.",
+      "storyPattern": {
+        "goal": "Step away briefly without leaving a coworker uncertain about coverage",
+        "relationship": "Employee, manager, and desk-covering coworker",
+        "interaction": "Explain the brief need to the manager and agree on a simple handoff",
+        "outcome": "Notify the coworker and step away with the workstation covered"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-choose-a-clear-shift-handover-note",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_pass_on_a_low_glove_supply_update_at_shift_change",
+      "lexicalThemes": [
+        "shift handover",
+        "shared supplies",
+        "practical updates"
+      ],
+      "targetVocabulary": [
+        "כמעט נגמרו הכפפות",
+        "קופסה נוספת",
+        "איפה הקופסה נמצאת",
+        "תודה"
+      ],
+      "brief": "At the end of her shift, one worker noticed that the box of gloves was almost empty. She told Noa, the coworker arriving for the next shift, where the spare box was kept. Noa thanked her and took it to the work area.",
+      "storyPattern": {
+        "goal": "Pass on a useful supply update at shift change",
+        "relationship": "Outgoing and incoming coworkers",
+        "interaction": "Point out that the gloves are nearly gone and tell the incoming coworker where the spare box is kept",
+        "outcome": "The incoming worker thanks her and brings the spare box to the work area"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-explains-a-late-arrival-to-her-manager",
+      "domain": "employment_jobs",
+      "scenario": "employee_calls_manager_and_messages_coworker_about_bus_delay",
+      "lexicalThemes": [
+        "attendance",
+        "work communication",
+        "arrival time"
+      ],
+      "targetVocabulary": [
+        "running late",
+        "on my way",
+        "bus is delayed",
+        "thanks for letting me know"
+      ],
+      "brief": "An employee calls her manager to explain that a delayed bus will make her late. The manager acknowledges the update, and the employee messages her coworker to say she is running late but on her way.",
+      "storyPattern": {
+        "goal": "Let the workplace know about a delayed arrival",
+        "relationship": "Employee, manager, and teammate",
+        "interaction": "Call the manager with a concise explanation and update a teammate",
+        "outcome": "Both coworkers know the employee is delayed but on her way"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-asks-how-to-record-a-work-trip",
+      "domain": "work_pay",
+      "scenario": "employee_records_destination_and_purpose_of_work_trip",
+      "lexicalThemes": [
+        "work travel",
+        "work forms",
+        "trip details"
+      ],
+      "targetVocabulary": [
+        "נסיעה",
+        "טופס",
+        "לאן",
+        "פגישה",
+        "שניהם"
+      ],
+      "brief": "An employee filling in a work travel form was unsure whether to record the destination or the reason for the trip. She asked her manager, who advised her to include both, and she recorded that she traveled to Haifa for a meeting.",
+      "storyPattern": {
+        "goal": "Describe a work trip clearly in a record",
+        "relationship": "An employee completing a work travel record and her manager",
+        "interaction": "The employee explains her uncertainty and asks which trip details to include; the manager answers",
+        "outcome": "The employee records the destination and purpose she remembers"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "parent-asks-school-to-repeat-a-dismissal-time",
+      "domain": "school_childcare",
+      "scenario": "parent_confirms_school_dismissal_time_by_phone",
+      "lexicalThemes": [
+        "school messages",
+        "time clarification",
+        "phone calls"
+      ],
+      "targetVocabulary": [
+        "dismissal time",
+        "repeat that",
+        "write it down",
+        "did I get that right"
+      ],
+      "brief": "A parent receives an unclear school message about the children's dismissal time, calls the school office to ask for the time again, reads it back to confirm, and writes it down.",
+      "storyPattern": {
+        "goal": "Understand the time stated in a school message",
+        "relationship": "Parent and school office staff member",
+        "interaction": "Ask for the time to be repeated and read it back",
+        "outcome": "Write down the confirmed dismissal time"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-send-a-voice-message-instead-of-calling",
+      "domain": "phone_internet",
+      "scenario": "worker_sends_a_voice_message_while_helping_a_customer",
+      "lexicalThemes": [
+        "phone calls",
+        "voice messages",
+        "work communication"
+      ],
+      "targetVocabulary": [
+        "can't talk right now",
+        "leave a message",
+        "call back",
+        "that works"
+      ],
+      "brief": "While helping a customer, a worker cannot answer her coworker’s call, so she sends a voice message saying she will call back after the customer leaves. Her coworker says that works, and the worker returns to helping the customer.",
+      "storyPattern": {
+        "goal": "Respond to a coworker without interrupting an immediate task",
+        "relationship": "Coworkers coordinating by phone",
+        "interaction": "Send a brief voice message explaining when a call can happen",
+        "outcome": "The coworker acknowledges the plan and the worker continues helping the customer"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworker-corrects-a-misheard-lunch-order",
+      "domain": "food_service_orders",
+      "scenario": "coworker_corrects_a_simple_drink_mix_up_during_lunch",
+      "lexicalThemes": [
+        "lunch break",
+        "drink preferences",
+        "small misunderstanding"
+      ],
+      "targetVocabulary": [
+        "חשבתי שאמרת",
+        "סליחה",
+        "החלפתי את הכוסות",
+        "זה נכון"
+      ],
+      "brief": "During a lunch break, one coworker mishears Noa asking for tea and brings coffee by mistake. She apologizes, swaps the drinks, and Noa confirms that the tea is right.",
+      "storyPattern": {
+        "goal": "Fix a simple drink mix-up at lunch",
+        "relationship": "Coworkers sharing a lunch break",
+        "interaction": "Notice the mismatch, apologize, and offer the requested drink",
+        "outcome": "Exchange the drinks and confirm the correct choice"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "shopper-changes-her-mind-about-a-shopping-basket",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_switches_from_hand_basket_to_cart_for_bulky_items",
+      "lexicalThemes": [
+        "supermarket",
+        "choosing a basket or cart",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "hand basket",
+        "cart",
+        "bulky items",
+        "put it back"
+      ],
+      "brief": "At a supermarket, a shopper takes a hand basket, realizes she has a few large items, returns the basket to the stack, and takes a cart instead.",
+      "storyPattern": {
+        "goal": "Choose a practical way to carry a grocery shop",
+        "relationship": "Shopper acting independently in a supermarket",
+        "interaction": "Notice the basket will not suit the items and switch to a cart",
+        "outcome": "Return the basket and take a cart"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "user-retries-a-message-after-choosing-the-wrong-recipient",
+      "domain": "digital_accounts",
+      "scenario": "correcting_a_work_message_recipient_before_sending",
+      "lexicalThemes": [
+        "digital messaging",
+        "checking recipient details",
+        "work update"
+      ],
+      "targetVocabulary": [
+        "עדכון",
+        "הודעה",
+        "שם",
+        "לפני ששלחתי",
+        "שיניתי",
+        "שלחתי"
+      ],
+      "brief": "In the morning, a woman writes a work update in a messaging app. Before sending it, she notices that she selected another female coworker's name, changes the recipient, and sends the message to the intended coworker.",
+      "storyPattern": {
+        "goal": "Send a work update to the intended recipient",
+        "relationship": "An employee using a messaging app to contact a coworker",
+        "interaction": "She notices the recipient error and corrects it before sending",
+        "outcome": "She sends the message to the intended coworker"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworker-offers-to-carry-one-lunch-bag",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_share_the_carrying_after_lunch",
+      "lexicalThemes": [
+        "lunch break",
+        "offering help",
+        "accepting help"
+      ],
+      "targetVocabulary": [
+        "want me to carry",
+        "one of these",
+        "thanks",
+        "I'll take this one"
+      ],
+      "brief": "After lunch, a coworker notices that her teammate is carrying two bags, offers to take one, and they each carry one bag back to the office.",
+      "storyPattern": {
+        "goal": "Make the walk back from lunch easier for a coworker",
+        "relationship": "Teammates returning to work together",
+        "interaction": "Offer to carry one bag and accept the offer",
+        "outcome": "Each coworker carries one bag back"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-requests-a-shift-off-for-a-family-commitment",
+      "domain": "employment_jobs",
+      "scenario": "worker_swaps_friday_shift_for_family_meal",
+      "lexicalThemes": [
+        "work schedules",
+        "family commitments",
+        "shift swaps",
+        "checking availability",
+        "updating personal notes"
+      ],
+      "targetVocabulary": [
+        "משמרת",
+        "להחליף",
+        "מנהלת",
+        "שעות",
+        "התאימו",
+        "אישרתי",
+        "עדכנתי"
+      ],
+      "brief": "An employee discovers she is scheduled to work during a family meal, explains the conflict to her manager, and agrees to swap into a later shift that week after checking that the hours work for her. She updates her phone note with the change.",
+      "storyPattern": {
+        "goal": "Resolve a work scheduling conflict so the employee can attend a family meal",
+        "relationship": "Employee and manager discussing the employee’s work schedule",
+        "interaction": "The employee explains the conflict and offers to swap; the manager proposes a later shift that week, and the employee checks the hours and confirms",
+        "outcome": "The shift swap is confirmed, and the employee updates her phone note"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "parent-clarifies-a-school-pickup-change",
+      "domain": "school_childcare",
+      "scenario": "parent_updates_school_about_an_alternate_pickup_person",
+      "lexicalThemes": [
+        "school pickup",
+        "family logistics",
+        "contact details",
+        "explaining a change",
+        "confirming arrangements"
+      ],
+      "targetVocabulary": [
+        "לא אוכל",
+        "לאסוף",
+        "במקום",
+        "מספר טלפון",
+        "אמרו לי ש",
+        "אין בעיה"
+      ],
+      "brief": "Maya's work ran late, so she called her son's school to arrange for her sister to pick him up instead. She added her sister's missing phone number to the contact details, confirmed it, and then told both the school and her son about the change.",
+      "storyPattern": {
+        "goal": "Arrange a safe alternative pickup when the usual parent cannot arrive",
+        "relationship": "Parent coordinating with the school office and a family member",
+        "interaction": "Explain the change, add a missing contact detail, and confirm the alternate adult’s availability",
+        "outcome": "The alternate adult agrees to collect the child and the school receives confirmation"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "shopper-chooses-a-practical-lunch-bag",
+      "domain": "shopping_returns",
+      "scenario": "shopper_tests_lunch_bag_access_and_cleanable_lining_before_buying",
+      "lexicalThemes": [
+        "shopping",
+        "comparing products",
+        "lunch at work",
+        "asking about features",
+        "making a choice"
+      ],
+      "targetVocabulary": [
+        "תיק",
+        "להכניס",
+        "רוכסן",
+        "לנקות",
+        "נראה לי",
+        "עדיף"
+      ],
+      "brief": "A shopper compares two lunch bags in a household-goods shop. She asks whether the lining can be wiped clean, tests her food container in each bag, and chooses the bag with the wider opening because it is easier to use.",
+      "storyPattern": {
+        "goal": "Choose a reusable lunch bag that is practical to pack and clean",
+        "relationship": "Shopper and shop clerk",
+        "interaction": "Compare two designs, ask about the lining, and test how a food container fits",
+        "outcome": "Choose the bag that is easier to use and take it to the checkout"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-coordinate-a-staggered-lunch-break",
+      "domain": "work_pay",
+      "scenario": "coworkers_stagger_lunch_breaks_around_front_desk_coverage",
+      "lexicalThemes": [
+        "lunch break",
+        "work coverage",
+        "timing",
+        "availability",
+        "cooperation"
+      ],
+      "targetVocabulary": [
+        "הפסקה",
+        "רעבה",
+        "לכסות",
+        "עוד מעט",
+        "בערך",
+        "אני כבר בדרך"
+      ],
+      "brief": "At their shared front desk, Yael and Amir compare their lunch-break timing. Amir covers the desk while Yael takes a short break and returns before his call; he takes his break after the call.",
+      "storyPattern": {
+        "goal": "Take lunch breaks while keeping a shared front desk covered",
+        "relationship": "Coworkers Yael and Amir share responsibility for a front desk",
+        "interaction": "They explain competing needs, compare timing, and agree on an order for the breaks",
+        "outcome": "Yael takes a short break first and returns on time; Amir takes lunch after his call"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "friends-adjust-a-cafe-lunch-order-for-sharing",
+      "domain": "food_service_orders",
+      "scenario": "friends_choose_and_clarify_a_shared_cafe_lunch_order",
+      "lexicalThemes": [
+        "ordering lunch",
+        "preferences",
+        "sharing food",
+        "clarifying an order",
+        "responding to information"
+      ],
+      "targetVocabulary": [
+        "צהריים",
+        "מרק",
+        "כריך",
+        "לחלוק",
+        "בצד",
+        "מספיק"
+      ],
+      "brief": "Friends Noa and Eitan order lunch together at a café. They choose one sandwich, one soup, and a side salad to share, confirm the order, and divide the salad when the food arrives.",
+      "storyPattern": {
+        "goal": "Put together a shared lunch that suits two different preferences",
+        "relationship": "Friends ordering lunch together at a café",
+        "interaction": "State different preferences, learn that soup comes with bread, and revise and confirm the shared order",
+        "outcome": "Confirm one sandwich, one soup, and one side salad, then share the meal"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-trade-a-quick-task-demonstration",
+      "domain": "employment_jobs",
+      "scenario": "new_employee_learns_package_labeling_step_from_coworker",
+      "lexicalThemes": [
+        "work tasks",
+        "demonstration",
+        "learning a task"
+      ],
+      "targetVocabulary": [
+        "להראות לי (show me)",
+        "ככה (like this)",
+        "החבילה הבאה (the next package)",
+        "לבד (by myself)"
+      ],
+      "brief": "A new employee asks an experienced coworker to demonstrate how to attach a label to a finished package, then uses the method on the next package by herself while the coworker returns to her own task.",
+      "storyPattern": {
+        "goal": "Learn one practical step in a new task",
+        "relationship": "New employee and experienced coworker",
+        "interaction": "Ask for a brief demonstration and try the step independently",
+        "outcome": "Complete the next package using the demonstrated method; the coworker returns to her own task"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-clarifies-a-short-personal-break",
+      "domain": "employment_jobs",
+      "scenario": "employee_notifies_manager_and_coworker_before_briefly_leaving_workstation",
+      "lexicalThemes": [
+        "work attendance",
+        "brief absence",
+        "coworker communication"
+      ],
+      "targetVocabulary": [
+        "step out",
+        "for a few minutes",
+        "cover the desk",
+        "be right back"
+      ],
+      "brief": "An employee asks her manager to step out briefly for a personal phone call. The manager agrees and asks her to notify Adi, who will cover the desk; the employee tells Adi she will be right back, and Adi stays at the desk.",
+      "storyPattern": {
+        "goal": "Step away briefly without leaving a coworker uncertain about coverage",
+        "relationship": "Employee, manager, and desk-covering coworker",
+        "interaction": "Explain the brief need to the manager and agree on a simple handoff",
+        "outcome": "Notify the coworker and step away with the desk covered"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-choose-a-clear-shift-handover-note",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_share_a_low_supply_update_at_shift_change",
+      "lexicalThemes": [
+        "shift handover",
+        "shared supplies",
+        "practical updates"
+      ],
+      "targetVocabulary": [
+        "nearly empty",
+        "spare box",
+        "where it is",
+        "thanks for telling me"
+      ],
+      "brief": "At shift change, the outgoing coworker tells the incoming coworker that a supply box is nearly empty and shows where the spare box is kept. The incoming coworker thanks her and takes the spare box to the work area.",
+      "storyPattern": {
+        "goal": "Pass on a useful supply update at shift change",
+        "relationship": "Outgoing and incoming coworkers",
+        "interaction": "Point out a low supply and show where the replacement is kept",
+        "outcome": "The incoming worker brings the spare supply to the work area"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-explains-a-late-arrival-to-her-manager",
+      "domain": "employment_jobs",
+      "scenario": "employee_updates_manager_and_teammate_about_a_late_arrival",
+      "lexicalThemes": [
+        "attendance",
+        "work communication",
+        "arrival time"
+      ],
+      "targetVocabulary": [
+        "running late",
+        "on my way",
+        "bus is delayed",
+        "thanks for letting me know"
+      ],
+      "brief": "An employee calls her manager to explain that a delayed bus will make her arrive late, then messages her teammate to say she is on her way. Both coworkers know she is delayed.",
+      "storyPattern": {
+        "goal": "Let the workplace know about a delayed arrival",
+        "relationship": "Employee, manager, and teammate",
+        "interaction": "Call the manager with a concise explanation and update a teammate",
+        "outcome": "Both coworkers know the employee is delayed but on her way"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-asks-how-to-record-a-work-trip",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_which_facts_to_include_in_a_work_trip_record",
+      "lexicalThemes": [
+        "work travel",
+        "expense records",
+        "factual details"
+      ],
+      "targetVocabulary": [
+        "trip",
+        "destination",
+        "meeting",
+        "include both"
+      ],
+      "brief": "An employee filling in a work travel form is unsure whether to describe the trip by its destination or its purpose. She asks her manager, who says to include both if she remembers them, and she records the destination and the meeting she attended.",
+      "storyPattern": {
+        "goal": "Describe a work trip clearly in a record",
+        "relationship": "Employee completing a work travel record and manager",
+        "interaction": "Explain the uncertainty and ask which details to include",
+        "outcome": "Record the remembered destination and purpose"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "parent-asks-school-to-repeat-a-dismissal-time",
+      "domain": "school_childcare",
+      "scenario": "parent_confirms_school_dismissal_time_by_phone",
+      "lexicalThemes": [
+        "school messages",
+        "time clarification",
+        "phone calls"
+      ],
+      "targetVocabulary": [
+        "dismissal time",
+        "repeat that",
+        "write it down",
+        "did I get that right"
+      ],
+      "brief": "A parent does not clearly hear the dismissal time in a school message, so she calls the school office, asks the staff member to repeat it, writes it down, and reads it back to confirm she heard correctly.",
+      "storyPattern": {
+        "goal": "Understand the time stated in a school message",
+        "relationship": "Parent and school office staff member",
+        "interaction": "Ask for the time to be repeated and read it back",
+        "outcome": "Write down the confirmed dismissal time"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-send-a-voice-message-instead-of-calling",
+      "domain": "phone_internet",
+      "scenario": "worker_uses_a_voice_message_to_respond_when_unavailable_for_a_call",
+      "lexicalThemes": [
+        "phone calls",
+        "voice messages",
+        "work communication"
+      ],
+      "targetVocabulary": [
+        "can't talk right now",
+        "leave a message",
+        "call back",
+        "that works"
+      ],
+      "brief": "While helping a customer, Noa cannot answer her coworker's call, so she sends a short voice message saying she will call back after the customer leaves. Her coworker says that works, and Noa returns to helping the customer.",
+      "storyPattern": {
+        "goal": "Respond to a coworker without interrupting an immediate task",
+        "relationship": "Coworkers coordinating by phone",
+        "interaction": "Send a brief voice message explaining when a call can happen",
+        "outcome": "The coworker acknowledges the plan and the worker continues helping the customer"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworker-corrects-a-misheard-lunch-order",
+      "domain": "food_service_orders",
+      "scenario": "coworker_corrects_a_simple_drink_mix_up_during_lunch",
+      "lexicalThemes": [
+        "lunch break",
+        "drink preferences",
+        "correcting a small misunderstanding"
+      ],
+      "targetVocabulary": [
+        "חשבתי שביקשת",
+        "סליחה",
+        "החלפתי בין הכוסות",
+        "נכון"
+      ],
+      "brief": "During a lunch break, a worker mistakenly brings her coworker coffee after hearing her ask for tea. She apologizes, swaps the drinks, and her coworker confirms the tea is right.",
+      "storyPattern": {
+        "goal": "Fix a simple drink mix-up at lunch",
+        "relationship": "Coworkers sharing a lunch break",
+        "interaction": "Notice the mismatch, apologize, and offer the requested drink",
+        "outcome": "Exchange the drinks and confirm the correct choice"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "shopper-changes-her-mind-about-a-shopping-basket",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_switches_from_hand_basket_to_cart_for_bulky_items",
+      "lexicalThemes": [
+        "supermarket",
+        "choosing a basket or cart",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "hand basket",
+        "cart",
+        "bulky items",
+        "put it back"
+      ],
+      "brief": "A shopper begins with a hand basket, realizes she will buy several bulky groceries, returns the basket to its stack, and takes a cart instead.",
+      "storyPattern": {
+        "goal": "Choose a practical way to carry a grocery shop",
+        "relationship": "Shopper acting independently in a supermarket",
+        "interaction": "Notice the basket will not suit the items and switch to a cart",
+        "outcome": "Return the basket and take a cart"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "user-retries-a-message-after-choosing-the-wrong-recipient",
+      "domain": "digital_accounts",
+      "scenario": "correcting_a_work_message_recipient_before_sending",
+      "lexicalThemes": [
+        "digital messaging",
+        "checking details",
+        "work update"
+      ],
+      "targetVocabulary": [
+        "wrong recipient",
+        "change the name",
+        "before sending",
+        "send an update"
+      ],
+      "brief": "An employee writes a work update in a messaging app, notices she selected the wrong coworker before sending, changes the recipient, and sends the update to the intended coworker.",
+      "storyPattern": {
+        "goal": "Send a work update to the intended recipient",
+        "relationship": "An employee using a messaging app to contact a coworker",
+        "interaction": "Notice the recipient error and correct it before sending",
+        "outcome": "Send the message to the intended coworker"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworker-offers-to-carry-one-lunch-bag",
+      "domain": "employment_jobs",
+      "scenario": "teammates_share_carrying_bags_on_return_from_lunch",
+      "lexicalThemes": [
+        "lunch break",
+        "offering help",
+        "accepting help",
+        "carrying bags"
+      ],
+      "targetVocabulary": [
+        "להציע עזרה",
+        "לקחת שקית",
+        "תודה",
+        "לשאת שקית"
+      ],
+      "brief": "On the way back from lunch, Dana sees her teammate Noa carrying two bags. Dana offers to take one; Noa accepts, and each carries one bag back to the office.",
+      "storyPattern": {
+        "goal": "Make the walk back from lunch easier for a coworker",
+        "relationship": "Teammates returning to work together",
+        "interaction": "Offer to carry one bag and accept the offer",
+        "outcome": "Each coworker carries one bag back to the office"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "employee-requests-a-shift-off-for-a-family-commitment",
+      "domain": "employment_jobs",
+      "scenario": "worker_negotiates_a_shift_swap_for_a_family_commitment",
+      "lexicalThemes": [
+        "work schedules",
+        "family commitments",
+        "shift swaps",
+        "availability",
+        "confirming changes"
+      ],
+      "targetVocabulary": [
+        "משמרת",
+        "להחליף",
+        "פנויה",
+        "שעות",
+        "מתאימות",
+        "ההחלפה"
+      ],
+      "brief": "Michal has a family commitment on a day she is scheduled to work. She asks her manager to swap shifts, accepts a later shift that week after confirming the hours, and updates her personal notes.",
+      "storyPattern": {
+        "goal": "Resolve a personal scheduling conflict by arranging a workable shift change",
+        "relationship": "Employee and manager discussing the employee’s schedule",
+        "interaction": "Explain the family conflict, offer another shift, and check whether the proposed hours fit",
+        "outcome": "Confirm the revised shifts and update personal notes"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "parent-clarifies-a-school-pickup-change",
+      "domain": "school_childcare",
+      "scenario": "parent_updates_school_about_an_alternate_pickup_person",
+      "lexicalThemes": [
+        "school pickup",
+        "family logistics",
+        "contact details",
+        "explaining a change",
+        "confirming arrangements"
+      ],
+      "targetVocabulary": [
+        "לא אוכל",
+        "לאסוף",
+        "במקום",
+        "מספר טלפון",
+        "אין בעיה",
+        "לא מופיע",
+        "לוודא",
+        "לאשר"
+      ],
+      "brief": "A parent cannot reach school in time because a work task is running late. She contacts the school office, provides her sister's missing phone number, confirms it, gets her sister's agreement to pick up her son, and confirms the change with the school and her child.",
+      "storyPattern": {
+        "goal": "Arrange a safe alternative pickup when the usual parent cannot arrive",
+        "relationship": "A parent coordinating with the school office and her sister",
+        "interaction": "Explain the change to the school, add and confirm the sister's missing contact detail, and ask the sister to collect the child",
+        "outcome": "The sister agrees to collect the child; the parent confirms the arrangement with the school and tells her son"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "shopper-chooses-a-practical-lunch-bag",
+      "domain": "shopping_returns",
+      "scenario": "shopper_tests_lunch_bag_access_and_cleanable_lining_before_buying",
+      "lexicalThemes": [
+        "shopping",
+        "comparing products",
+        "lunch at work",
+        "asking about features",
+        "making a choice"
+      ],
+      "targetVocabulary": [
+        "תיק",
+        "להכניס",
+        "רוכסן",
+        "לנקות",
+        "נראה לי",
+        "עדיף"
+      ],
+      "brief": "A shopper compares two reusable lunch bags at a household-goods shop, asks whether the lining can be wiped clean, tests her lunch container in each display model, and buys the smaller bag with the wider opening because it is easier to use.",
+      "storyPattern": {
+        "goal": "Choose a reusable lunch bag that is practical to pack and clean",
+        "relationship": "Shopper and shop clerk",
+        "interaction": "Compare two designs, ask about a feature, and test how a container fits",
+        "outcome": "Choose the option that is easier to use and buy it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "coworkers-coordinate-a-staggered-lunch-break",
+      "domain": "work_pay",
+      "scenario": "coworkers_take_lunch_breaks_in_turns_while_covering_front_desk",
+      "lexicalThemes": [
+        "lunch break",
+        "front-desk coverage",
+        "work call",
+        "timing",
+        "coworker coordination"
+      ],
+      "targetVocabulary": [
+        "הפסקה",
+        "רעבה",
+        "לכסות",
+        "עוד מעט",
+        "בערך",
+        "בדרך חזרה"
+      ],
+      "brief": "At a small workplace, Yael and Amir coordinate short lunch breaks so the front desk remains covered. Yael goes first while Amir prepares for an upcoming call; she returns on time, and Amir takes his break after the call.",
+      "storyPattern": {
+        "goal": "Take lunch breaks while keeping a shared work station covered",
+        "relationship": "Coworkers sharing responsibility for a front desk",
+        "interaction": "Explain competing needs, compare timing, and agree on an order for the breaks",
+        "outcome": "Yael takes a short break first and returns before Amir's call; Amir takes lunch after the call"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-11-30",
+      "storyId": "friends-adjust-a-cafe-lunch-order-for-sharing",
+      "domain": "food_service_orders",
+      "scenario": "friends_choose_and_clarify_a_shared_cafe_lunch_order",
+      "lexicalThemes": [
+        "ordering lunch",
+        "preferences",
+        "sharing food",
+        "clarifying an order",
+        "responding to information"
+      ],
+      "targetVocabulary": [
+        "צהריים",
+        "מרק",
+        "כריך",
+        "לחלוק",
+        "בצד",
+        "מספיק"
+      ],
+      "brief": "Noa and Eitan order lunch at a café. They choose one sandwich, one soup that comes with bread, and a side salad to share. They confirm the order, then divide the salad when the meal arrives.",
+      "storyPattern": {
+        "goal": "Put together a shared lunch that suits two different preferences",
+        "relationship": "Friends ordering lunch together at a café",
+        "interaction": "State different preferences, learn what comes with one choice, and revise the shared order",
+        "outcome": "Confirm the final order and share the meal"
+      },
+      "edition": "bet"
     }
   ]
 }
