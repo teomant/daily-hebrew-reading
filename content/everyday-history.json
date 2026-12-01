@@ -42637,6 +42637,1342 @@
         "outcome": "Confirm the final order and share the meal"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-asks-how-to-describe-a-damaged-appliance-claim",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_calls_to_report_kettle_failure_after_power_interruption_without_guessing_the_cause",
+      "lexicalThemes": [
+        "insurance",
+        "kettle",
+        "power interruption",
+        "accurate description"
+      ],
+      "targetVocabulary": [
+        "insurance",
+        "stopped working",
+        "cause",
+        "guess"
+      ],
+      "brief": "A resident calls her insurer after her kettle stops working during a power interruption. She reports what she observed and notes that the cause has not been confirmed.",
+      "storyPattern": {
+        "goal": "Report an appliance problem accurately without guessing its cause",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Describe what happened and distinguish the observation from an unconfirmed cause",
+        "outcome": "Record the representative's clarification while leaving the cause unresolved"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "applicant-clarifies-a-social-benefit-letter",
+      "domain": "social_benefits",
+      "scenario": "resident_calls_to_clarify_a_line_in_a_benefit_letter",
+      "lexicalThemes": [
+        "benefits",
+        "letter",
+        "clarification",
+        "eligibility"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "phrase",
+        "explain",
+        "qualify"
+      ],
+      "brief": "A resident receives a benefit letter, calls the office to ask what an unclear line refers to, and writes down the explanation without assuming she is eligible.",
+      "storyPattern": {
+        "goal": "Understand an unclear phrase in a benefits letter",
+        "relationship": "Resident and office worker",
+        "interaction": "Read the phrase aloud and ask what it refers to",
+        "outcome": "Write down the explanation without assuming eligibility"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-asks-what-to-check-on-a-renewed-document",
+      "domain": "government_documents",
+      "scenario": "resident_checks_name_and_address_on_new_identity_document",
+      "lexicalThemes": [
+        "identity document",
+        "personal details",
+        "comparison",
+        "accuracy"
+      ],
+      "targetVocabulary": [
+        "new",
+        "details",
+        "compare",
+        "check"
+      ],
+      "brief": "A resident receives a new identity document and notices one line looks different. She asks a service clerk what to compare, then checks the printed name and address.",
+      "storyPattern": {
+        "goal": "Check that key personal details are correct on a renewed document",
+        "relationship": "Resident and service clerk",
+        "interaction": "Point out a changed-looking line and ask which details to compare",
+        "outcome": "Check the name and address on the new document"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "tenant-asks-landlord-before-moving-a-heavy-plant",
+      "domain": "housing_landlord",
+      "scenario": "tenant_pauses_moving_a_heavy_planter_to_a_shared_landing_until_access_is_checked",
+      "lexicalThemes": [
+        "rental home",
+        "shared landing",
+        "access",
+        "permission"
+      ],
+      "targetVocabulary": [
+        "planter",
+        "landing",
+        "in the way",
+        "check"
+      ],
+      "brief": "A tenant wants to move a heavy planter from her balcony to a shared landing. She asks her landlord whether it could obstruct the passage and leaves it on the balcony until they can check the space together.",
+      "storyPattern": {
+        "goal": "Avoid obstructing shared access while deciding where to place a heavy item",
+        "relationship": "Tenant and landlord",
+        "interaction": "Explain the intended move and raise the concern that it may block the landing",
+        "outcome": "Leave the item in place until they can check the shared space"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "friend-politely-declines-a-late-dinner-invitation",
+      "domain": "family_friends",
+      "scenario": "friend_declines_late_dinner_and_suggests_coffee_another_day",
+      "lexicalThemes": [
+        "friends",
+        "invitation",
+        "polite refusal",
+        "early morning",
+        "alternative plan"
+      ],
+      "targetVocabulary": [
+        "invite",
+        "rather",
+        "early",
+        "another day"
+      ],
+      "brief": "Dana invites her friend Michal to a late dinner. Michal warmly declines because she gets up early tomorrow and suggests coffee another day. Dana gladly accepts.",
+      "storyPattern": {
+        "goal": "Decline an invitation while showing interest in meeting another time",
+        "relationship": "Two friends",
+        "interaction": "Give a simple reason for declining and suggest an alternative",
+        "outcome": "The friend accepts the proposed coffee another day"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "sender-adds-a-short-note-to-a-letter",
+      "domain": "postal_parcels",
+      "scenario": "A woman reopens a letter to her cousin to add a brief note about a borrowed book, then seals it again.",
+      "lexicalThemes": [
+        "letter",
+        "envelope",
+        "family",
+        "forgotten note",
+        "borrowed book"
+      ],
+      "targetVocabulary": [
+        "close",
+        "open",
+        "add",
+        "borrow"
+      ],
+      "brief": "A woman seals a letter to her cousin, remembers that she forgot to mention returning a borrowed book, then opens the envelope, adds a short note, and seals it again.",
+      "storyPattern": {
+        "goal": "Include a missing detail in a letter before sending it",
+        "relationship": "A woman writing to her cousin",
+        "interaction": "She notices the omission and reopens the envelope to add a brief note",
+        "outcome": "She seals the letter again with the note inside"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "passenger-tells-a-driver-she-has-left-a-scarf",
+      "domain": "driving_parking",
+      "scenario": "taxi_passenger_calls_driver_after_leaving_a_scarf_in_the_back_seat",
+      "lexicalThemes": [
+        "taxi",
+        "lost item",
+        "description",
+        "phone call"
+      ],
+      "targetVocabulary": [
+        "scarf",
+        "back seat",
+        "left behind",
+        "found"
+      ],
+      "brief": "After getting out of a taxi, Maya realizes she left her scarf on the back seat. She calls the driver and describes it. He confirms that he found it and will keep it with him for now.",
+      "storyPattern": {
+        "goal": "Identify a personal item accidentally left in a vehicle",
+        "relationship": "Former taxi passenger and driver",
+        "interaction": "Explain what was left behind and describe the item",
+        "outcome": "The driver confirms finding it and keeps it for now"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "neighbors-agree-to-lower-music-for-a-call",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_explains_upstairs_music_is_interrupting_a_phone_call",
+      "lexicalThemes": [
+        "neighbors",
+        "noise",
+        "phone call",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "volume",
+        "lower",
+        "hear",
+        "apologize"
+      ],
+      "brief": "A neighbor is on a phone call and cannot hear well because of loud music from upstairs. The upstairs neighbor apologizes and turns the music down.",
+      "storyPattern": {
+        "goal": "Make a phone conversation easier to hear by reducing nearby noise",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Explain that the music makes the call hard to hear and ask for a small adjustment",
+        "outcome": "The upstairs neighbor apologizes and lowers the music"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "friends-choose-a-shorter-bike-ride",
+      "domain": "sports_recreation",
+      "scenario": "friends_take_a_shorter_bike_loop_when_one_has_less_time",
+      "lexicalThemes": [
+        "cycling",
+        "friends",
+        "limited time",
+        "choosing a shorter route"
+      ],
+      "targetVocabulary": [
+        "bike ride",
+        "shorter",
+        "loop",
+        "turn"
+      ],
+      "brief": "Two friends set out for a bike ride. One has less time than expected, so they turn onto a nearby path and take the shorter loop together.",
+      "storyPattern": {
+        "goal": "Continue a shared activity while accommodating one friend's limited time",
+        "relationship": "Friends cycling together",
+        "interaction": "One friend explains she has less time, and they choose the shorter route",
+        "outcome": "Both turn onto the nearby path and take the shorter loop"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "hiker-waits-for-a-friend-at-a-trail-sign",
+      "domain": "nature_outdoors",
+      "scenario": "Two friends choose a trail together at a fork",
+      "lexicalThemes": [
+        "walking trail",
+        "sign",
+        "meeting point",
+        "shared choice"
+      ],
+      "targetVocabulary": [
+        "fork",
+        "path",
+        "arrow",
+        "wait"
+      ],
+      "brief": "On a walk, one friend reaches a fork in the path before the other and waits by the sign. When her friend arrives, she points out the two arrows, and they choose the marked path together.",
+      "storyPattern": {
+        "goal": "Choose the intended route together after reaching a trail fork separately",
+        "relationship": "Friends walking outdoors",
+        "interaction": "Wait at a visible sign and point out the available directions",
+        "outcome": "Choose a marked path together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-signs-out-of-a-shared-tablet",
+      "domain": "digital_accounts",
+      "scenario": "adult_sibling_signs_out_of_personal_account_on_shared_tablet_before_leaving_it_for_next_user",
+      "lexicalThemes": [
+        "shared devices",
+        "account privacy",
+        "signing out"
+      ],
+      "targetVocabulary": [
+        "shared tablet",
+        "account",
+        "sign out",
+        "welcome screen"
+      ],
+      "brief": "An adult tells her brother that her account is still open on their shared tablet, signs out so the next person cannot see it, and sees the welcome screen.",
+      "storyPattern": {
+        "goal": "Protect personal account privacy on a shared device",
+        "relationship": "Adult siblings sharing a tablet",
+        "interaction": "Explain the reason for signing out before leaving the device for someone else",
+        "outcome": "Sign out and return the tablet to its welcome screen"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "patient-describes-a-small-hand-injury",
+      "domain": "injuries_symptoms",
+      "scenario": "noa_shows_doctor_a_small_palm_cut_that_reopens_during_work",
+      "lexicalThemes": [
+        "minor injury",
+        "when it happened",
+        "pain with movement",
+        "demonstrating a movement",
+        "simple wound care",
+        "daily tasks"
+      ],
+      "targetVocabulary": [
+        "חתך",
+        "כף היד",
+        "כואב",
+        "לכופף",
+        "להראות",
+        "לשטוף",
+        "פלסטר",
+        "גינה"
+      ],
+      "brief": "Noa visits her doctor about a small palm cut that reopens during work. She explains when it happened and that bending her hand hurts, then demonstrates the movement. The doctor examines her hand and explains simple care; Noa pauses gardening until moving her hand feels comfortable.",
+      "storyPattern": {
+        "goal": "Explain a minor hand injury and understand a practical next step",
+        "relationship": "Adult patient and doctor",
+        "interaction": "Describe when the cut happened, explain that bending the hand hurts, and demonstrate the movement",
+        "outcome": "The doctor examines the hand and explains simple care; Noa pauses gardening until moving her hand feels comfortable"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-chooses-a-neighborhood-book-club-book",
+      "domain": "books_reading",
+      "scenario": "reader_chooses_a_short_standalone_story_for_a_neighborhood_reading_group",
+      "lexicalThemes": [
+        "reading preferences",
+        "explaining limited time",
+        "asking about a book's structure",
+        "choosing among options",
+        "joining a local group"
+      ],
+      "targetVocabulary": [
+        "short story",
+        "collection",
+        "stand alone",
+        "in any order",
+        "prefer",
+        "choose",
+        "borrow",
+        "discussion"
+      ],
+      "brief": "Dana visits her neighborhood library's reading-group meeting, explains that she has little time and wants a short book, asks whether the suggested collection can be read in any order, then chooses and borrows a short standalone story to bring to the next meeting.",
+      "storyPattern": {
+        "goal": "Find a manageable book to read with a neighborhood group",
+        "relationship": "Reader, librarian, and reading-group member",
+        "interaction": "Express a preference for a short read and ask whether the suggested collection can be read in any order",
+        "outcome": "Choose and borrow a shorter standalone story for the next discussion"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "cat-owner-clarifies-a-veterinary-visit",
+      "domain": "pets_veterinary",
+      "scenario": "cat_owner_describes_ear_scratching_at_veterinary_clinic",
+      "lexicalThemes": [
+        "pet behavior",
+        "describing observations",
+        "asking about the visit",
+        "forgetting notes",
+        "following care instructions"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "ear",
+        "carrier",
+        "wait",
+        "bring out",
+        "notice",
+        "forget",
+        "write down"
+      ],
+      "brief": "Mia takes her cat to a veterinary clinic because it has been scratching one ear often. She describes what she has noticed, learns when to bring the cat into the examination room, and explains what information she can share after forgetting her usual food notes. The veterinarian examines the cat, explains immediate care and what to watch for at home, and Mia writes it down before leaving.",
+      "storyPattern": {
+        "goal": "Explain a pet's observed behavior and understand the next practical step at a veterinary visit",
+        "relationship": "Cat owner and veterinary worker",
+        "interaction": "Describe the repeated scratching without guessing at a cause, learn when to bring the cat into the room, and share available information",
+        "outcome": "The veterinarian explains immediate care and what to watch for at home; the owner writes it down and leaves."
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "siblings-plan-a-family-visit-around-a-travel-document",
+      "domain": "travel_documents",
+      "scenario": "siblings_prepare_questions_about_a_worn_passport_before_committing_to_travel",
+      "lexicalThemes": [
+        "travel documents",
+        "describing visible condition",
+        "distinguishing known from unknown",
+        "passing on uncertainty",
+        "planning a next step"
+      ],
+      "targetVocabulary": [
+        "passport",
+        "cover",
+        "worn",
+        "valid",
+        "check",
+        "not sure",
+        "before deciding",
+        "write down"
+      ],
+      "brief": "Adult siblings Yael and Amir discuss Yael's worn passport. They separate what they can see from what they do not know about its validity, then agree that Yael will write down the details and contact the relevant official service before committing to a family visit.",
+      "storyPattern": {
+        "goal": "Decide what to clarify about a visibly worn travel document before making plans",
+        "relationship": "Adult siblings discussing one sibling's passport",
+        "interaction": "Describe the document's condition, separate observations from uncertainty about official validity, and agree what question to ask",
+        "outcome": "Yael records the details and will contact the relevant official service before committing to travel"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "neighbors-organize-a-community-seed-swap",
+      "domain": "community_activities",
+      "scenario": "neighbors_set_up_a_seed_swap_without_blocking_the_courtyard_walkway",
+      "lexicalThemes": [
+        "community activity",
+        "sharing supplies",
+        "expressing a concern",
+        "compromise",
+        "describing and labeling items"
+      ],
+      "targetVocabulary": [
+        "seed packet",
+        "table",
+        "entrance",
+        "block",
+        "unlabeled",
+        "separate",
+        "tray",
+        "walkway"
+      ],
+      "brief": "Neighbors Liat and Oren set up a courtyard seed swap, keeping the walkway clear and separating seed packets without labels before inviting neighbors to join.",
+      "storyPattern": {
+        "goal": "Set up a community exchange that is easy to browse and keeps shared access open",
+        "relationship": "Neighbors organizing a courtyard activity together",
+        "interaction": "Liat prefers a table near the entrance while Oren raises an access concern; they clarify how to handle packets without labels and agree on a practical setup",
+        "outcome": "Place the table in a wider corner, separate unidentified packets in a marked tray, and invite neighbors to join with the walkway clear"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-asks-how-to-describe-a-damaged-appliance-claim",
+      "domain": "insurance_claims",
+      "scenario": "resident_reports_coffee_machine_failure_after_power_outage",
+      "lexicalThemes": [
+        "insurance",
+        "appliance",
+        "power interruption",
+        "reporting a problem"
+      ],
+      "targetVocabulary": [
+        "claim",
+        "damage",
+        "describe",
+        "confirm"
+      ],
+      "brief": "After a power interruption, a resident's coffee machine stops working. She calls her insurance representative, reports what she observed, and records that the cause has not been confirmed.",
+      "storyPattern": {
+        "goal": "Report an appliance problem accurately without guessing its cause",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Describe what happened and distinguish the observation from an unconfirmed cause",
+        "outcome": "Record the representative's clarification while leaving the cause unresolved"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "applicant-clarifies-a-social-benefit-letter",
+      "domain": "social_benefits",
+      "scenario": "resident_calls_about_an_unclear_line_in_a_benefit_letter",
+      "lexicalThemes": [
+        "benefits",
+        "letter",
+        "clarification",
+        "eligibility"
+      ],
+      "targetVocabulary": [
+        "מכתב",
+        "משפט",
+        "להסביר",
+        "זכאית"
+      ],
+      "brief": "A resident receives a letter about a benefit, calls an office worker to clarify who an unclear line refers to, and writes down the explanation without assuming she qualifies.",
+      "storyPattern": {
+        "goal": "Understand an unclear phrase in a benefits letter",
+        "relationship": "Resident and office worker",
+        "interaction": "Read the phrase aloud and ask what it refers to",
+        "outcome": "Write down the explanation without assuming eligibility"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-asks-what-to-check-on-a-renewed-document",
+      "domain": "government_documents",
+      "scenario": "resident_checks_name_and_address_on_renewed_identity_document",
+      "lexicalThemes": [
+        "identity document",
+        "personal details",
+        "comparison",
+        "accuracy"
+      ],
+      "targetVocabulary": [
+        "renewed",
+        "details",
+        "compare",
+        "check"
+      ],
+      "brief": "A resident receives a renewed identity document, notices that one line looks different from the old copy, asks a service clerk which details to compare, and checks the printed name and address.",
+      "storyPattern": {
+        "goal": "Check that key personal details are correct on a renewed document",
+        "relationship": "Resident and service clerk",
+        "interaction": "Point out a changed-looking line and ask which details to compare",
+        "outcome": "Check the name and address on the new document"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "tenant-asks-landlord-before-moving-a-heavy-plant",
+      "domain": "housing_landlord",
+      "scenario": "tenant_waits_to_check_shared_landing_before_moving_heavy_planter",
+      "lexicalThemes": [
+        "rental home",
+        "shared landing",
+        "access",
+        "permission"
+      ],
+      "targetVocabulary": [
+        "planter",
+        "landing",
+        "in the way",
+        "check"
+      ],
+      "brief": "A tenant wanted to move a heavy planter from her balcony to the shared landing, but was unsure whether it would obstruct the passage. She asked her landlord about checking the space together and left the planter on the balcony for now.",
+      "storyPattern": {
+        "goal": "Avoid obstructing shared access while deciding where to place a heavy item",
+        "relationship": "Tenant and landlord",
+        "interaction": "Explain the intended move and raise the concern that it may block the landing",
+        "outcome": "Leave the item in place until they can check the shared space"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-asks-which-details-to-include-in-a-service-report",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_a_broken_park_bench_and_gives_both_the_entrance_landmark_and_exact_location",
+      "lexicalThemes": [
+        "public space",
+        "location",
+        "report",
+        "landmark"
+      ],
+      "targetVocabulary": [
+        "bench",
+        "entrance",
+        "nearby",
+        "location"
+      ],
+      "brief": "A resident calls the municipal service line to report a broken bench in a park. Unsure whether to give only the park entrance or the exact spot too, she gives both details from a note, and the worker records the location.",
+      "storyPattern": {
+        "goal": "Give enough location detail for a public-space report",
+        "relationship": "Resident and municipal service worker",
+        "interaction": "Explain the location uncertainty and provide both a landmark and a specific spot",
+        "outcome": "The worker records the bench's location"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "friend-politely-declines-a-late-dinner-invitation",
+      "domain": "family_friends",
+      "scenario": "A friend politely declines a late dinner invitation and suggests coffee another day",
+      "lexicalThemes": [
+        "friends",
+        "invitation",
+        "polite refusal",
+        "alternative plan"
+      ],
+      "targetVocabulary": [
+        "invite",
+        "prefer",
+        "early",
+        "another day"
+      ],
+      "brief": "Yesterday, Noa invited her friend to a late dinner. The friend declined warmly because she has to get up early tomorrow, and suggested coffee another day. Noa happily accepted.",
+      "storyPattern": {
+        "goal": "Decline an invitation while showing interest in meeting another time",
+        "relationship": "Two friends",
+        "interaction": "Give a simple reason for declining and suggest an alternative",
+        "outcome": "The friend accepts the proposed coffee another day"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "sender-adds-a-short-note-to-a-letter",
+      "domain": "postal_parcels",
+      "scenario": "sender_reopens_a_letter_to_include_a_brief_note_about_returning_a_borrowed_book",
+      "lexicalThemes": [
+        "letter",
+        "envelope",
+        "family",
+        "forgotten note",
+        "borrowed book"
+      ],
+      "targetVocabulary": [
+        "seal",
+        "open",
+        "include",
+        "borrowed",
+        "return"
+      ],
+      "brief": "A woman seals a letter to her cousin, then remembers to include a short note about when she will return a book she borrowed from her. She reopens the envelope, adds the note, and seals it again.",
+      "storyPattern": {
+        "goal": "Include a missing detail in a letter before sending it",
+        "relationship": "Sender writing to her cousin",
+        "interaction": "Notice the omission and reopen the envelope to add a brief note about returning the borrowed book",
+        "outcome": "Reseal the letter with the note inside"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "passenger-tells-a-driver-she-has-left-a-scarf",
+      "domain": "driving_parking",
+      "scenario": "passenger_calls_taxi_driver_about_a_striped_scarf_left_on_the_back_seat",
+      "lexicalThemes": [
+        "taxi",
+        "lost item",
+        "describing clothing",
+        "phone call"
+      ],
+      "targetVocabulary": [
+        "scarf",
+        "back seat",
+        "left behind",
+        "found",
+        "stripes"
+      ],
+      "brief": "After getting out of a taxi, a passenger notices that her blue scarf with white stripes was left on the back seat. She calls the driver and describes it; he confirms that he found it and will keep it with him for now.",
+      "storyPattern": {
+        "goal": "Identify a personal item accidentally left in a vehicle",
+        "relationship": "Former taxi passenger and driver",
+        "interaction": "Explain what was left behind and describe the item",
+        "outcome": "The driver confirms finding it and keeps it for now"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "neighbors-agree-to-lower-music-for-a-call",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_explains_that_upstairs_music_is_interrupting_a_phone_call",
+      "lexicalThemes": [
+        "neighbors",
+        "noise",
+        "phone call",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "volume",
+        "lower",
+        "hear",
+        "apologize"
+      ],
+      "brief": "While talking on the phone with his sister, a resident asks his upstairs neighbor to lower the loud music. The neighbor apologizes and lowers the volume, making the call easier to hear.",
+      "storyPattern": {
+        "goal": "Make a phone conversation easier to hear by reducing nearby noise",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Explain the effect of the music and ask for a small adjustment",
+        "outcome": "The neighbor lowers the volume, so the phone conversation is easier to hear"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "friends-choose-a-shorter-bike-ride",
+      "domain": "sports_recreation",
+      "scenario": "friends_choose_a_nearby_shorter_bike_loop_after_one_has_less_time",
+      "lexicalThemes": [
+        "cycling",
+        "friends",
+        "time constraint",
+        "compromise"
+      ],
+      "targetVocabulary": [
+        "bike ride",
+        "shorter",
+        "loop",
+        "turn"
+      ],
+      "brief": "Two friends set out on a bike ride. When one realizes she has less time than expected, she proposes a shorter loop, and they both turn onto the nearby path instead of continuing toward the longer route.",
+      "storyPattern": {
+        "goal": "Continue a shared activity while accommodating one friend's limited time",
+        "relationship": "Friends cycling together",
+        "interaction": "One friend explains her time constraint and proposes the shorter route",
+        "outcome": "Both friends turn onto the nearby path rather than continue toward the longer route"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "hiker-waits-for-a-friend-at-a-trail-sign",
+      "domain": "nature_outdoors",
+      "scenario": "friends_wait_at_trail_fork_and_choose_marked_path",
+      "lexicalThemes": [
+        "walking trail",
+        "trail sign",
+        "waiting for a friend",
+        "choosing a route"
+      ],
+      "targetVocabulary": [
+        "פיצול",
+        "שביל",
+        "חצים",
+        "לחכות"
+      ],
+      "brief": "On a walk, one friend reaches a fork in the path before the other and waits by the trail sign. When her friend catches up, she points out the arrows, and they choose the marked path together.",
+      "storyPattern": {
+        "goal": "Choose the intended route together after reaching a trail fork separately",
+        "relationship": "Friends walking outdoors",
+        "interaction": "Wait at a visible sign and point out the available directions",
+        "outcome": "Choose a marked path together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "patient-describes-a-small-hand-injury",
+      "domain": "injuries_symptoms",
+      "scenario": "patient_describes_a_small_palm_cut_that_reopens_during_daily_tasks",
+      "lexicalThemes": [
+        "minor injury",
+        "describing when something happened",
+        "explaining what makes it hurt",
+        "asking what to do next",
+        "daily tasks"
+      ],
+      "targetVocabulary": [
+        "cut",
+        "palm",
+        "hurt",
+        "bend",
+        "reopen",
+        "show",
+        "care for",
+        "appointment"
+      ],
+      "brief": "An adult visits a clinic after a rough garden pot causes a small cut on her palm that reopens during work. She describes when it happened and what she tried, asks whether to keep her appointment, and demonstrates the painful hand movement. The clinician examines the cut and explains simple care; she pauses gardening until her hand feels comfortable.",
+      "storyPattern": {
+        "goal": "Explain a minor hand injury and understand a practical next step",
+        "relationship": "Adult patient and clinician",
+        "interaction": "Describe when the cut happened, explain when it hurts, and demonstrate the movement that bothers the patient",
+        "outcome": "Receive an explanation of how to care for the cut and pause the task that aggravates it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-chooses-a-neighborhood-book-club-book",
+      "domain": "books_reading",
+      "scenario": "reader_chooses_a_short_standalone_story_for_a_neighborhood_reading_group",
+      "lexicalThemes": [
+        "reading preferences",
+        "explaining limited time",
+        "asking about a book's structure",
+        "choosing among options",
+        "joining a local group"
+      ],
+      "targetVocabulary": [
+        "short story",
+        "collection",
+        "stand alone",
+        "in any order",
+        "prefer",
+        "choose",
+        "borrow",
+        "discussion"
+      ],
+      "brief": "A resident visits a neighborhood library reading group, explains that she has little time to read, and asks whether a suggested collection can be read in any order. A group member explains that each story stands alone, though one is longer. The resident chooses a shorter story, borrows it from the librarian, and plans to bring it to the next discussion.",
+      "storyPattern": {
+        "goal": "Find a manageable book to read with a neighborhood group",
+        "relationship": "Reader, librarian, and reading-group member",
+        "interaction": "Express a preference for a short read and ask whether the suggested collection can be read in any order",
+        "outcome": "Choose and borrow a shorter standalone story for the next discussion"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "cat-owner-clarifies-a-veterinary-visit",
+      "domain": "pets_veterinary",
+      "scenario": "cat_owner_describes_ear_scratching_and_clarifies_examination_steps",
+      "lexicalThemes": [
+        "pet behavior",
+        "describing observations",
+        "asking about the visit",
+        "forgotten notes",
+        "following care instructions"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "ear",
+        "carrier",
+        "wait",
+        "bring out",
+        "notice",
+        "forget",
+        "write down"
+      ],
+      "brief": "A cat owner visits a veterinary clinic because her cat has been scratching one ear more than usual. She describes what she has observed, asks whether the cat should stay in its carrier, explains that she forgot the food notes, and receives the veterinarian's immediate care instructions, which she writes down.",
+      "storyPattern": {
+        "goal": "Explain a pet's observed behavior and understand the next practical step at a veterinary visit",
+        "relationship": "Cat owner and veterinary worker",
+        "interaction": "Describe repeated scratching without guessing at a cause, clarify when to bring the cat into the examination room, and explain what information the owner remembers",
+        "outcome": "The veterinarian examines the cat and explains immediate care; the owner writes down the instructions and knows what to watch for"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "siblings-plan-a-family-visit-around-a-travel-document",
+      "domain": "travel_documents",
+      "scenario": "siblings_prepare_questions_about_a_worn_passport_before_committing_to_travel",
+      "lexicalThemes": [
+        "travel documents",
+        "describing visible condition",
+        "distinguishing known from unknown",
+        "passing on uncertainty",
+        "planning a next step"
+      ],
+      "targetVocabulary": [
+        "passport",
+        "cover",
+        "worn",
+        "valid",
+        "check",
+        "not sure",
+        "before deciding",
+        "write down"
+      ],
+      "brief": "Adult siblings Yael and Amir discuss Yael's passport, whose cover is worn. They distinguish the visible condition from the unanswered question of official validity, and Yael decides to record the document details and contact the relevant official service before committing to a family visit. Amir offers to help write down questions, while Yael keeps the passport and makes the inquiry herself.",
+      "storyPattern": {
+        "goal": "Decide what to clarify about a visibly worn travel document before making plans",
+        "relationship": "Adult siblings discussing one sibling's passport",
+        "interaction": "Describe the document's condition, separate observations from uncertainty about official validity, and agree what question to ask",
+        "outcome": "Yael records the details and will contact the relevant official service before committing to travel"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "neighbors-organize-a-community-seed-swap",
+      "domain": "community_activities",
+      "scenario": "neighbors_set_up_a_seed_swap_without_blocking_the_courtyard_walkway",
+      "lexicalThemes": [
+        "community activity",
+        "sharing supplies",
+        "expressing a concern",
+        "compromise",
+        "describing and labeling items"
+      ],
+      "targetVocabulary": [
+        "seed packet",
+        "table",
+        "entrance",
+        "block",
+        "unlabeled",
+        "separate",
+        "tray",
+        "walkway"
+      ],
+      "brief": "Neighbors Liat and Oren set up a small courtyard seed swap, placing the table in a wider corner, keeping the walkway clear, and sorting unlabeled seed packets into a separate tray before inviting neighbors to join.",
+      "storyPattern": {
+        "goal": "Set up a community exchange that is easy to browse and keeps shared access open",
+        "relationship": "Neighbors organizing a courtyard activity together",
+        "interaction": "Liat suggests a setup; Oren raises an access concern, and they clarify how to sort unlabeled seed packets before agreeing on a solution",
+        "outcome": "Move the table to a wider corner, put unidentified packets in a separate tray, and invite neighbors while keeping the walkway clear"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-asks-how-to-describe-a-damaged-appliance-claim",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_reports_kettle_failure_after_power_interruption_without_assuming_cause",
+      "lexicalThemes": [
+        "insurance",
+        "appliance",
+        "power interruption",
+        "describing a problem",
+        "uncertainty"
+      ],
+      "targetVocabulary": [
+        "claim",
+        "damage",
+        "describe",
+        "confirm"
+      ],
+      "brief": "Tamar calls her insurance representative to report that her small kettle stopped working after a power interruption. She describes what she observed, avoids assuming the cause, and records that it has not been confirmed.",
+      "storyPattern": {
+        "goal": "Report an appliance problem accurately without guessing its cause",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Describe what happened and distinguish the observation from an unconfirmed cause",
+        "outcome": "Record the representative's clarification while leaving the cause unresolved"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-asks-what-to-check-on-a-renewed-document",
+      "domain": "government_documents",
+      "scenario": "resident_compares_personal_details_on_a_renewed_identity_document",
+      "lexicalThemes": [
+        "identity document",
+        "personal details",
+        "comparison",
+        "accuracy"
+      ],
+      "targetVocabulary": [
+        "renewed",
+        "details",
+        "compare",
+        "check"
+      ],
+      "brief": "A resident receives a renewed identity card, notices that one line looks different from the old copy, asks a clerk what details to compare, and checks the name and address on the new card.",
+      "storyPattern": {
+        "goal": "Check that key personal details are correct on a renewed document",
+        "relationship": "Resident and service clerk",
+        "interaction": "Point out a changed-looking line and ask which details to compare",
+        "outcome": "Check the name and address on the new document"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "tenant-asks-landlord-before-moving-a-heavy-plant",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_shared_landing_before_moving_heavy_planter",
+      "lexicalThemes": [
+        "rental home",
+        "shared landing",
+        "access",
+        "permission"
+      ],
+      "targetVocabulary": [
+        "עציץ (planter)",
+        "שטח משותף (shared landing)",
+        "להפריע במעבר (get in the way)",
+        "לבדוק (check)"
+      ],
+      "brief": "A tenant considers moving a heavy planter from her balcony to the shared landing, asks the landlord whether it could obstruct access, and leaves it on the balcony until they can check the space together.",
+      "storyPattern": {
+        "goal": "Avoid obstructing shared access while deciding where to place a heavy item",
+        "relationship": "Tenant and landlord",
+        "interaction": "Explain the intended move and raise the concern that it may block the landing",
+        "outcome": "Leave the item in place until they can check the shared space"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-asks-which-details-to-include-in-a-service-report",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_broken_park_bench_and_gives_both_park_entrance_and_exact_location",
+      "lexicalThemes": [
+        "public space",
+        "location",
+        "report",
+        "landmark"
+      ],
+      "targetVocabulary": [
+        "bench",
+        "entrance",
+        "nearby",
+        "location"
+      ],
+      "brief": "A resident calls a municipal service line to report a broken bench in a park. Unsure whether to give the park entrance or the exact spot, she gives both details from a note, and the worker records the location.",
+      "storyPattern": {
+        "goal": "Give enough location detail for a public-space report",
+        "relationship": "Resident and municipal service worker",
+        "interaction": "Explain the location uncertainty and provide both a landmark and a specific spot",
+        "outcome": "The worker records the bench's location"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "friend-politely-declines-a-late-dinner-invitation",
+      "domain": "family_friends",
+      "scenario": "A friend declines a late dinner invitation and suggests coffee another day",
+      "lexicalThemes": [
+        "friends",
+        "invitation",
+        "polite refusal",
+        "early morning",
+        "alternative plan"
+      ],
+      "targetVocabulary": [
+        "הזמינה",
+        "מוקדם",
+        "סירבתי",
+        "ביום אחר",
+        "לקפה"
+      ],
+      "brief": "A friend invites the narrator to a late dinner. The narrator declines warmly because she has to get up early the next morning, suggests coffee another day, and her friend agrees.",
+      "storyPattern": {
+        "goal": "Decline an invitation while showing interest in meeting another time",
+        "relationship": "Two friends",
+        "interaction": "Give a simple reason for declining and suggest an alternative",
+        "outcome": "The friend accepts the proposed coffee another day"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "sender-adds-a-short-note-to-a-letter",
+      "domain": "postal_parcels",
+      "scenario": "sender_reopens_a_letter_to_include_a_brief_note_about_a_borrowed_book",
+      "lexicalThemes": [
+        "letter",
+        "envelope",
+        "family",
+        "forgotten note",
+        "borrowed book"
+      ],
+      "targetVocabulary": [
+        "seal",
+        "open",
+        "include",
+        "borrowed"
+      ],
+      "brief": "A woman seals a letter to her cousin, remembers that she has not mentioned returning a borrowed book, then opens the envelope, adds a short note, and seals it again.",
+      "storyPattern": {
+        "goal": "Include a missing detail in a letter before sending it",
+        "relationship": "A woman writing to her cousin",
+        "interaction": "She notices the omission and reopens the envelope to add a brief note",
+        "outcome": "She seals the letter again with the note inside"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "passenger-tells-a-driver-she-has-left-a-scarf",
+      "domain": "driving_parking",
+      "scenario": "taxi_passenger_calls_driver_after_leaving_a_scarf_in_the_back_seat",
+      "lexicalThemes": [
+        "taxi",
+        "lost item",
+        "description",
+        "phone call"
+      ],
+      "targetVocabulary": [
+        "scarf",
+        "back seat",
+        "left behind",
+        "found"
+      ],
+      "brief": "A woman realizes after leaving a taxi that she left her scarf on the back seat. She calls the driver, describes it, and he confirms that he found it and will keep it with him for now.",
+      "storyPattern": {
+        "goal": "Identify a personal item accidentally left in a vehicle",
+        "relationship": "Former taxi passenger and driver",
+        "interaction": "Explain what was left behind and describe the item",
+        "outcome": "The driver confirms finding it and keeps it for now"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "neighbors-agree-to-lower-music-for-a-call",
+      "domain": "neighbors_building",
+      "scenario": "resident_politely_asks_upstairs_neighbor_to_lower_music_during_phone_call",
+      "lexicalThemes": [
+        "neighbors",
+        "noise",
+        "phone call",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "music volume",
+        "lower the volume",
+        "hear",
+        "apologize",
+        "follow a conversation"
+      ],
+      "brief": "During a phone call, a resident tells the upstairs neighbor that her loud music makes it hard to hear. The neighbor apologizes and lowers the volume, making the call easier to follow.",
+      "storyPattern": {
+        "goal": "Make a phone conversation easier to hear by reducing nearby noise",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Explain how the music affects the call and ask for a small adjustment",
+        "outcome": "The neighbor apologizes and lowers the volume, so the call is easier to follow"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "friends-choose-a-shorter-bike-ride",
+      "domain": "sports_recreation",
+      "scenario": "friends_choose_nearby_shorter_bike_loop_when_time_is_limited",
+      "lexicalThemes": [
+        "cycling",
+        "friends",
+        "limited time",
+        "choosing a shorter route"
+      ],
+      "targetVocabulary": [
+        "bike ride",
+        "shorter",
+        "loop",
+        "turn"
+      ],
+      "brief": "Two friends go cycling together. When one realizes she has less time than expected, they agree to take a nearby shorter loop instead of continuing toward the longer route.",
+      "storyPattern": {
+        "goal": "Continue a shared activity while accommodating one friend's limited time",
+        "relationship": "Friends cycling together",
+        "interaction": "One friend explains her time constraint, and the other suggests the shorter route",
+        "outcome": "Both turn onto the nearby shorter loop instead of continuing toward the longer route"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "hiker-waits-for-a-friend-at-a-trail-sign",
+      "domain": "nature_outdoors",
+      "scenario": "friends_wait_at_a_trail_fork_and_choose_the_marked_path_together",
+      "lexicalThemes": [
+        "walking trail",
+        "trail sign",
+        "waiting for a friend",
+        "arrows and directions",
+        "choosing a path together"
+      ],
+      "targetVocabulary": [
+        "פיצול",
+        "שביל",
+        "חצים",
+        "מחכה",
+        "בוחרות"
+      ],
+      "brief": "On a walk, Michal reaches a fork in the path before Noa and waits by the trail sign. When Noa catches up, Michal points out the arrows, and they choose the marked path together.",
+      "storyPattern": {
+        "goal": "Choose the intended route together after reaching a trail fork separately",
+        "relationship": "Friends walking outdoors",
+        "interaction": "Wait at a visible sign and point out the available directions",
+        "outcome": "Choose a marked path together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-signs-out-of-a-shared-tablet",
+      "domain": "digital_accounts",
+      "scenario": "adult_sister_signs_out_of_open_personal_account_on_shared_tablet_before_next_user",
+      "lexicalThemes": [
+        "shared devices",
+        "account privacy",
+        "signing out",
+        "welcome screen"
+      ],
+      "targetVocabulary": [
+        "shared tablet",
+        "account",
+        "sign out",
+        "welcome screen"
+      ],
+      "brief": "An adult checks her personal account on a shared tablet, notices it is still open, tells her brother she is signing out so the next person cannot see her details, and signs out; the tablet returns to its welcome screen.",
+      "storyPattern": {
+        "goal": "Protect personal account privacy on a shared device",
+        "relationship": "Adult siblings sharing a tablet",
+        "interaction": "Explain the reason for signing out before leaving the device for someone else",
+        "outcome": "Sign out and return the tablet to its welcome screen"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "patient-describes-a-small-hand-injury",
+      "domain": "injuries_symptoms",
+      "scenario": "patient_describes_a_small_palm_cut_that_reopens_during_daily_tasks",
+      "lexicalThemes": [
+        "minor injury",
+        "describing when something happened",
+        "explaining what makes it hurt",
+        "demonstrating a painful movement",
+        "asking what to do next",
+        "daily tasks"
+      ],
+      "targetVocabulary": [
+        "חתך",
+        "כף היד",
+        "כואב",
+        "לכופף",
+        "נפתח שוב",
+        "להראות",
+        "לטפל",
+        "תור"
+      ],
+      "brief": "An adult visits a clinician after a small cut on her palm reopens during work. She explains when it happened, describes pain when bending her hand, and demonstrates the movement. The clinician examines the cut and explains how to care for it; she pauses gardening until moving her hand feels comfortable.",
+      "storyPattern": {
+        "goal": "Explain a minor hand injury and understand a practical next step",
+        "relationship": "Adult patient and clinician",
+        "interaction": "Describe when the cut happened, explain when it hurts, and demonstrate the movement that bothers the patient",
+        "outcome": "Receive an explanation of how to care for the cut and pause gardening until the hand feels comfortable"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "resident-chooses-a-neighborhood-book-club-book",
+      "domain": "books_reading",
+      "scenario": "reader_chooses_a_short_standalone_story_for_a_neighborhood_reading_group",
+      "lexicalThemes": [
+        "reading preferences",
+        "explaining limited time",
+        "asking about a book's structure",
+        "choosing among options",
+        "joining a local group"
+      ],
+      "targetVocabulary": [
+        "short story",
+        "collection",
+        "stand alone",
+        "in any order",
+        "prefer",
+        "choose",
+        "borrow",
+        "discussion"
+      ],
+      "brief": "A resident joins a neighborhood library reading group and explains that she has limited reading time and prefers something short. A group member recommends a collection of standalone stories, noting that one is longer. She chooses and borrows a shorter story to bring to the next discussion.",
+      "storyPattern": {
+        "goal": "Find a manageable book to read with a neighborhood group",
+        "relationship": "Reader, librarian, and reading-group member",
+        "interaction": "Express a preference for a short read and ask whether the suggested collection can be read in any order",
+        "outcome": "Choose and borrow a shorter standalone story for the next discussion"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "cat-owner-clarifies-a-veterinary-visit",
+      "domain": "pets_veterinary",
+      "scenario": "cat_owner_describes_repeated_ear_scratching_during_a_veterinary_visit",
+      "lexicalThemes": [
+        "pet behavior",
+        "describing observations",
+        "asking about the visit",
+        "admitting something was forgotten",
+        "following care instructions"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "ear",
+        "carrier",
+        "wait",
+        "bring out",
+        "notice",
+        "forget",
+        "write down"
+      ],
+      "brief": "Noa takes her cat to a veterinary clinic after noticing it scratching one ear more than usual. She describes what she observed, asks whether the cat should stay in its carrier, and explains that she forgot the cat's usual food notes. The veterinary worker tells her to bring the cat out when called. After the examination, the vet explains the immediate care plan, and Noa writes down what to watch for.",
+      "storyPattern": {
+        "goal": "Explain a pet's observed behavior and understand the next practical step at a veterinary visit",
+        "relationship": "Cat owner and veterinary worker",
+        "interaction": "Describe the repeated scratching without proposing a diagnosis, clarify when to bring the cat into the room, and explain what information is available",
+        "outcome": "The owner receives the vet's care instructions, writes them down, and knows what to watch for"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "siblings-plan-a-family-visit-around-a-travel-document",
+      "domain": "travel_documents",
+      "scenario": "siblings_prepare_questions_about_a_worn_passport_before_committing_to_travel",
+      "lexicalThemes": [
+        "travel documents",
+        "describing visible condition",
+        "distinguishing known from unknown",
+        "passing on uncertainty",
+        "planning a next step"
+      ],
+      "targetVocabulary": [
+        "passport",
+        "cover",
+        "worn",
+        "valid",
+        "check",
+        "not sure",
+        "before deciding",
+        "write down"
+      ],
+      "brief": "Adult siblings Yael and Amir discuss Yael's worn passport. They distinguish the visible wear from uncertainty about whether it is valid for travel, and decide that Yael will record its details and questions, then contact the relevant official service before committing to travel plans. Amir offers to help write the questions; Yael keeps the passport and makes the inquiry herself.",
+      "storyPattern": {
+        "goal": "Decide what to clarify about a visibly worn travel document before making plans",
+        "relationship": "Adult siblings discussing one sibling's passport",
+        "interaction": "Describe the document's condition, separate observations from uncertainty about official validity, and agree what question to ask",
+        "outcome": "Yael records the passport details and questions, then contacts the relevant official service herself before committing to travel"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-01",
+      "storyId": "neighbors-organize-a-community-seed-swap",
+      "domain": "community_activities",
+      "scenario": "neighbors_set_up_a_seed_swap_without_blocking_the_courtyard_walkway",
+      "lexicalThemes": [
+        "community activity",
+        "sharing supplies",
+        "expressing a concern",
+        "compromise",
+        "describing and labeling items"
+      ],
+      "targetVocabulary": [
+        "seed packet",
+        "table",
+        "entrance",
+        "block",
+        "unlabeled",
+        "separate",
+        "tray",
+        "walkway"
+      ],
+      "brief": "Neighbors Liat and Oren set up a small community seed swap in their building courtyard. They place the table in a wider corner so the entrance and walkway remain clear, separate unlabeled seed packets in a marked tray, and prepare an invitation to open the swap.",
+      "storyPattern": {
+        "goal": "Set up a community exchange that is easy to browse and keeps shared access open",
+        "relationship": "Neighbors organizing a courtyard activity together",
+        "interaction": "Liat proposes placing the table near the entrance; Oren raises an access concern, and they agree how to separate unlabeled packets and arrange the space",
+        "outcome": "Move the table to a wider corner, put unidentified packets in a clearly marked tray, leave the walkway open, and invite neighbors to join"
+      },
+      "edition": "bet"
     }
   ]
 }
