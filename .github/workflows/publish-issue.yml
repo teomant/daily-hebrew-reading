@@ -167,23 +167,10 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
           overwrite: true
-      - name: Validate generated content and build
-        run: |
-          python -m src.validate_content
-          python -m src.build_site
-      - name: Commit generated content
+      - name: Validate, build, and push the issue
         env:
           TARGET_DATE: ${{ needs.inspect-trigger.outputs.target_date }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content
-          if git diff --cached --quiet; then
-            echo "No content changes to commit."
-          else
-            git commit -m "content: update $TARGET_DATE issue"
-            git push origin HEAD:master
-          fi
+        run: bash .github/scripts/publish-issue.sh "$TARGET_DATE"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

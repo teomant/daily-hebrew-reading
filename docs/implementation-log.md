@@ -2,6 +2,9 @@
 
 ## 2026-12-02
 
+- Diagnosed the failed manual generation run `46925303972`. Generation and the build succeeded, but a configuration push advanced `master` before the issue could be pushed. Recovered the completed issue from that run's checkpoint with zero model requests.
+- Updated publication to reapply generated content to newer `master` revisions that have no content changes. It validates and rebuilds before pushing the updated revision, allows up to three attempts, and preserves published content and the checkpoint if the branch diverges or content changes.
+- Verified the restored files against the checkpoint, validated and built the site offline, and ran 11 focused tests. Local Git remotes reproduced an advance before publication, a rejected push during the build, a concurrent content change, and a push denial.
 - Scheduled generation every 90 minutes with two UTC cron expressions, preserving the 01:37 slot.
 - Added a shared overlap check for scheduled and manual starts, including append and recovery requests. An earlier active generation run causes the new run to skip publication before model access.
 - Kept a concurrency group around the reusable publication workflow through deployment. The issue check reads the latest branch revision, and generation uses the revision that was checked.

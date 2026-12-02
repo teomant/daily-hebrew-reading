@@ -211,7 +211,7 @@ Discovery receives only the editorial screening prompt and does not create HISTO
 New generation flags units over four words and whole multiword sentence targets for targeted repair.
 Single-word replies, a small set of conventional short replies, and short name-only units are allowed. Individual empty translations are allowed, but each story level must reach at least 75% coverage per language.
 
-The generation workflow commits with the GitHub Actions bot, then deploys the already validated build. The generated commit does not need to trigger a second workflow.
+The generation workflow commits with the GitHub Actions bot, then deploys the validated build. If `master` advances without content changes, it reapplies the generated commit, validates and rebuilds against the new revision, and tries the push again. Publication allows up to three push attempts and stops if the branch history diverges or published content changes. The recovery artifact is saved before publication.
 
 ## Security
 

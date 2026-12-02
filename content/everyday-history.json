@@ -43973,6 +43973,1336 @@
         "outcome": "Move the table to a wider corner, put unidentified packets in a clearly marked tray, leave the walkway open, and invite neighbors to join"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "employee-asks-payroll-to-explain-a-pay-period",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_pay_slip_dates_and_notes_them_for_later_comparison",
+      "lexicalThemes": [
+        "pay slip",
+        "dates",
+        "work notes",
+        "pay period"
+      ],
+      "targetVocabulary": [
+        "תלוש שכר",
+        "תקופה",
+        "תאריכים",
+        "להשוות"
+      ],
+      "brief": "An employee sees unexpected dates on her pay slip, asks the payroll assistant which period it covers, and writes down the dates to compare with her work notes later.",
+      "storyPattern": {
+        "goal": "Understand which work period a pay record describes",
+        "relationship": "Employee and payroll assistant",
+        "interaction": "Point out a difference in expected dates and ask what period the record covers",
+        "outcome": "Identify the dates shown and note them for later comparison"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "housemates-sort-receipts-before-checking-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "Housemates sort grocery receipts by date and separate checked from unchecked receipts beside their household bill",
+      "lexicalThemes": [
+        "household bill",
+        "receipts",
+        "dates",
+        "sorting"
+      ],
+      "targetVocabulary": [
+        "קבלה",
+        "חשבון",
+        "תאריך",
+        "בדקנו"
+      ],
+      "brief": "Two housemates sort grocery receipts by date to see which ones they have already checked, then keep the unchecked receipts together beside their shared household bill.",
+      "storyPattern": {
+        "goal": "Separate checked household expenses from unreviewed ones",
+        "relationship": "Housemates sharing household costs",
+        "interaction": "Notice that receipts have not all been reviewed and sort them by date",
+        "outcome": "Keep the unchecked receipts together beside the bill"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "coworkers-compromise-on-a-shared-workstation",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_share_a_workstation_by_taking_short_turns",
+      "lexicalThemes": [
+        "coworkers",
+        "shared workstation",
+        "large screen",
+        "taking turns",
+        "preparing papers"
+      ],
+      "targetVocabulary": [
+        "עמדה משותפת",
+        "מסך גדול",
+        "קודם",
+        "מכינה"
+      ],
+      "brief": "Two coworkers need the shared workstation's large screen for different tasks. Dana needs it briefly, so she uses it first while Yael prepares her papers nearby.",
+      "storyPattern": {
+        "goal": "Share a needed work resource without delaying either task",
+        "relationship": "Coworkers using the same workstation",
+        "interaction": "Explain competing needs and propose a short turn-taking compromise",
+        "outcome": "Dana uses the workstation first while Yael prepares nearby"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "policyholder-asks-what-to-keep-after-a-minor-car-scrape",
+      "domain": "insurance_claims",
+      "scenario": "driver_calls_insurer_and_photographs_a_new_car_mark",
+      "lexicalThemes": [
+        "car mark",
+        "insurer",
+        "notes",
+        "photos"
+      ],
+      "targetVocabulary": [
+        "mark",
+        "take a photo",
+        "notes",
+        "what happened"
+      ],
+      "brief": "A driver calls her insurer after noticing a fresh mark on her parked car. The representative advises her to keep notes and photograph the visible damage; she does so without guessing what caused it.",
+      "storyPattern": {
+        "goal": "Keep a clear record of newly noticed vehicle damage",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "The driver asks what to preserve and receives guidance to keep notes and photograph the mark without assuming its cause",
+        "outcome": "She photographs the visible mark and keeps notes without claiming to know what happened"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "tenant-and-landlord-agree-on-a-quieter-door-close",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_landlord_adjust_a_doorstop_to_reduce_a_loud_apartment_door_close",
+      "lexicalThemes": [
+        "apartment door",
+        "doorstop",
+        "noise",
+        "small adjustment"
+      ],
+      "targetVocabulary": [
+        "door",
+        "slam",
+        "adjust",
+        "quietly"
+      ],
+      "brief": "A tenant tells her landlord that her apartment door slams when she closes it. He shifts the doorstop slightly, and she tests the door once; it closes more quietly.",
+      "storyPattern": {
+        "goal": "Make an apartment door close more quietly",
+        "relationship": "Tenant and landlord",
+        "interaction": "Describe the noise and suggest trying a small adjustment",
+        "outcome": "Test the adjusted door and find that it closes more quietly"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "recipient-tells-delivery-worker-a-parcel-is-for-the-next-door",
+      "domain": "delivery_customer_service",
+      "scenario": "resident_points_out_neighboring_apartment_number_on_parcel",
+      "lexicalThemes": [
+        "parcel",
+        "apartment number",
+        "address",
+        "neighbor"
+      ],
+      "targetVocabulary": [
+        "מיועדת ל־",
+        "דירה ליד",
+        "מספר הדירה",
+        "לבדוק"
+      ],
+      "brief": "Noa notices that a parcel handed to her is addressed to the apartment next door. She points out the apartment number, and the delivery worker takes the parcel back to check the address.",
+      "storyPattern": {
+        "goal": "Avoid accepting a parcel intended for another home",
+        "relationship": "Resident and delivery worker",
+        "interaction": "Point out that the parcel is addressed to the neighboring apartment",
+        "outcome": "The delivery worker takes the parcel back to check the address"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "bus-rider-explains-why-she-needs-the-accessible-seat",
+      "domain": "transport_fares_routes",
+      "scenario": "bus_passenger_with_a_walking_stick_requests_a_seat_and_sits",
+      "lexicalThemes": [
+        "bus",
+        "seat",
+        "walking stick",
+        "making room"
+      ],
+      "targetVocabulary": [
+        "walking stick",
+        "stand",
+        "sit here",
+        "move the bag"
+      ],
+      "brief": "On a bus, a woman carrying a walking stick asks another passenger if she can sit in the open seat beside the door. The passenger moves her bag, and the woman sits down.",
+      "storyPattern": {
+        "goal": "Sit down on a bus while carrying a walking stick",
+        "relationship": "Two passengers sharing a bus",
+        "interaction": "Explain that standing is difficult and ask to use a seat occupied by a bag",
+        "outcome": "The other passenger moves the bag and the rider sits down"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "caller-switches-to-speakerphone-to-hear-a-family-member",
+      "domain": "phone_internet",
+      "scenario": "caller_uses_speakerphone_to_hear_a_family_member_while_cooking",
+      "lexicalThemes": [
+        "phone call",
+        "speakerphone",
+        "cooking",
+        "hearing"
+      ],
+      "targetVocabulary": [
+        "I can’t hear",
+        "speakerphone",
+        "hands free",
+        "clearly"
+      ],
+      "brief": "While cooking, a woman cannot hear her brother clearly on the phone. She tells him she will switch to speakerphone; he agrees, and she can hear him while keeping her hands free.",
+      "storyPattern": {
+        "goal": "Continue a call while keeping hands free for an ongoing task",
+        "relationship": "Siblings speaking by phone",
+        "interaction": "Explain the hearing difficulty and suggest switching to speakerphone",
+        "outcome": "The other person agrees and the caller can hear clearly"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "parent-passes-on-a-childs-question-about-a-class-project",
+      "domain": "school_childcare",
+      "scenario": "A child writes a brief question to her teacher about which part of a class project to bring.",
+      "lexicalThemes": [
+        "class project",
+        "teacher",
+        "question",
+        "message"
+      ],
+      "targetVocabulary": [
+        "which part",
+        "bring",
+        "ask",
+        "message"
+      ],
+      "brief": "A child is unsure which part of a class project to bring. Her father helps her write a short question to the teacher, and she sends it before packing her bag.",
+      "storyPattern": {
+        "goal": "Clarify one unclear detail about a class project",
+        "relationship": "Child and parent preparing for school",
+        "interaction": "The child explains what is unclear, and her father helps her compose a concise question for the teacher",
+        "outcome": "The child sends the question before packing for school"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "shopper-returns-a-mug-with-a-loose-handle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_shows_clerk_a_new_mug_with_a_loose_handle_and_receives_another_to_check",
+      "lexicalThemes": [
+        "mug",
+        "loose handle",
+        "exchange",
+        "shop"
+      ],
+      "targetVocabulary": [
+        "handle",
+        "loose",
+        "exchange",
+        "another one"
+      ],
+      "brief": "A shopper brings a newly bought mug with a loose handle to the shop, asks to exchange it, and receives another mug to check.",
+      "storyPattern": {
+        "goal": "Replace a newly bought item with a visibly loose part",
+        "relationship": "Shopper and shop clerk",
+        "interaction": "Demonstrate the loose handle and request an exchange",
+        "outcome": "Receive another mug to inspect"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "diner-corrects-a-soup-order-before-it-is-served",
+      "domain": "food_service_orders",
+      "scenario": "diner_corrects_server_who_repeats_lentil_soup_instead_of_requested_vegetable_soup",
+      "lexicalThemes": [
+        "soup",
+        "order",
+        "correction",
+        "server"
+      ],
+      "targetVocabulary": [
+        "I asked for",
+        "vegetable soup",
+        "not",
+        "that's right"
+      ],
+      "brief": "At a small restaurant, a diner orders vegetable soup. The server repeats the order as lentil soup, so she politely corrects him. He repeats the vegetable soup order, and she confirms it.",
+      "storyPattern": {
+        "goal": "Make sure the intended soup is ordered",
+        "relationship": "Diner and server",
+        "interaction": "Point out a misheard order and restate the requested choice",
+        "outcome": "The server repeats the corrected order"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "resident-arranges-access-for-an-electrician-to-check-a-flickering-light",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_arranges_a_morning_electrician_visit_for_a_flickering_kitchen_light",
+      "lexicalThemes": [
+        "describing a household problem",
+        "explaining a first repair attempt",
+        "arranging access to the home",
+        "preparing the repair area",
+        "checking whether the light works"
+      ],
+      "targetVocabulary": [
+        "מהבהב",
+        "מתג",
+        "נורה",
+        "חשמלאי",
+        "בבית",
+        "בוקר אחר",
+        "מפנה את השולחן",
+        "בודק"
+      ],
+      "brief": "Noa coordinates a morning visit with her landlord so an electrician can check the kitchen light that still flickers after she replaces the bulb. She meets the electrician, shows him the switch, and confirms that the light stays on steadily after the check.",
+      "storyPattern": {
+        "goal": "Arrange a repair visit for a kitchen light that still flickers after replacing its bulb",
+        "relationship": "Tenant and landlord coordinating access to the tenant’s home",
+        "interaction": "Explain what was tried, decline a visit time when nobody will be home, and agree on a workable morning",
+        "outcome": "Meet the electrician, show him the switch, and confirm that the light stays on steadily afterward"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "reader-chooses-a-printmaking-session-at-a-local-arts-event",
+      "domain": "arts_events",
+      "scenario": "visitor_chooses_a_small_paper_printmaking_activity_after_clarifying_what_beginner_participants_will_do",
+      "lexicalThemes": [
+        "asking what an event activity involves",
+        "expressing a preference with a reason",
+        "trying a creative process",
+        "responding to a first result",
+        "sharing materials considerately"
+      ],
+      "targetVocabulary": [
+        "arts afternoon",
+        "facilitator",
+        "printmaking",
+        "prepared design",
+        "paper size",
+        "rather",
+        "press",
+        "first attempt"
+      ],
+      "brief": "At a neighborhood arts afternoon, a visitor who has never tried printmaking asks the facilitator what the activity involves. She learns she can use a prepared design and one color, chooses a small sheet to avoid wasting much paper if her first try goes wrong, makes a clear print, takes it home, and leaves the larger sheets for others.",
+      "storyPattern": {
+        "goal": "Take part in an unfamiliar creative activity in a comfortable, low-pressure way",
+        "relationship": "Event visitor and activity facilitator",
+        "interaction": "Ask what the activity involves, then state a preference for a smaller material choice and explain why",
+        "outcome": "Make a successful print and leave shared supplies available for others"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "shopper-revises-a-grocery-list-after-learning-a-recipe-needs-less",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_corrects_a_grocery_list_quantity_after_clarifying_how_much_lentil_her_meal_needs",
+      "lexicalThemes": [
+        "asking about an ingredient quantity",
+        "clarifying a written list",
+        "admitting a small mistake",
+        "choosing how much to buy",
+        "continuing an errand"
+      ],
+      "targetVocabulary": [
+        "shopping list",
+        "dried lentils",
+        "amount",
+        "package",
+        "recipe",
+        "enough",
+        "wrote it down wrong",
+        "cross out"
+      ],
+      "brief": "Dana is shopping for a family dinner and asks a produce worker whether the small amount of lentils in her basket is enough. After learning one bag is enough for her dish, she realizes she wrote the amount incorrectly, crosses out the extra quantity, and continues shopping.",
+      "storyPattern": {
+        "goal": "Buy an appropriate quantity of an ingredient after spotting an error in a shopping list",
+        "relationship": "Shopper and produce worker",
+        "interaction": "Explain the planned dish, ask whether the quantity seems right, and acknowledge a mistaken note after a useful clarification",
+        "outcome": "Choose the amount that fits the meal, correct the list, and continue shopping"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "account-holder-and-bank-clerk-clarify-a-duplicate-pending-card-entry",
+      "domain": "banking_credit",
+      "scenario": "account_holder_clarifies_a_second_pending_display_of_one_card_purchase_without_treating_it_as_a_second_completed_charge",
+      "lexicalThemes": [
+        "describing an account entry",
+        "distinguishing pending from completed",
+        "checking a purchase record",
+        "asking what action is needed",
+        "leaving an outcome open"
+      ],
+      "targetVocabulary": [
+        "account view",
+        "card purchase",
+        "pending",
+        "completed",
+        "receipt",
+        "date",
+        "amount",
+        "check again"
+      ],
+      "brief": "Rina sees one card purchase listed once as completed and once as pending. Bank clerk Eyal confirms the completed entry, explains that he cannot know how the pending entry will appear later, and says she can keep her receipt and check the account again. Rina decides not to pay again now and notes what to review.",
+      "storyPattern": {
+        "goal": "Understand an apparent duplicate card entry before deciding whether to act",
+        "relationship": "Account holder and bank clerk",
+        "interaction": "Explain that only one purchase was made, ask whether both entries are completed, and clarify what the pending display means without assuming the final result",
+        "outcome": "Keep the receipt, avoid treating the pending entry as a second completed payment, and note what to review later"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "patient-and-pharmacist-clarify-a-prescription-label-after-a-dose-question",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "patient_and_pharmacist_read_a_prescription_label_together_then_patient_calls_prescribing_clinic",
+      "lexicalThemes": [
+        "explaining different understandings",
+        "reading written directions together",
+        "confirming what a line says",
+        "recognizing unanswered information",
+        "contacting the prescribing clinic"
+      ],
+      "targetVocabulary": [
+        "מרשם",
+        "חבילת תרופה",
+        "תווית",
+        "שורה",
+        "מתי לקחת",
+        "עם אוכל",
+        "לא בטוחה",
+        "מרפאה"
+      ],
+      "brief": "Maya asks pharmacist Noam to read her prescription label with her because it differs from what she remembers hearing. They clarify what the label says about when to take the medicine, but it does not answer whether to take it with food. Noam suggests she contact the clinic before taking a dose if she is still unsure; Maya keeps the package with the prescription and calls the clinic from outside the pharmacy.",
+      "storyPattern": {
+        "goal": "Understand the written prescription directions without guessing about an unanswered detail",
+        "relationship": "Patient Maya and pharmacist Noam discussing Maya’s prescription",
+        "interaction": "Maya explains her uncertainty; Noam reads the label with her, explains what it does and does not say, and directs her to the prescribing clinic for the unresolved question",
+        "outcome": "Maya keeps the prescription and package together and calls the clinic before acting while still unsure"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "employee-asks-payroll-to-explain-a-pay-period",
+      "domain": "work_pay",
+      "scenario": "employee_checks_pay_stub_dates_and_notes_them_for_comparison",
+      "lexicalThemes": [
+        "pay record",
+        "dates",
+        "work notes",
+        "pay period"
+      ],
+      "targetVocabulary": [
+        "pay record",
+        "period",
+        "dates",
+        "compare"
+      ],
+      "brief": "An employee checks her pay stub, asks the payroll assistant which dates it covers, and writes those dates beside her work notes to compare later.",
+      "storyPattern": {
+        "goal": "Understand which work period a pay record describes",
+        "relationship": "Employee and payroll assistant",
+        "interaction": "The employee notes that she expected a different period and asks which dates the record covers; the assistant points out the dates",
+        "outcome": "She writes the dates beside her work notes to compare later"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "housemates-sort-receipts-before-checking-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "housemates_sort_household_purchase_receipts_by_date_to_identify_which_have_been_checked",
+      "lexicalThemes": [
+        "household bill",
+        "receipts",
+        "dates",
+        "sorting"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "bill",
+        "date",
+        "already checked"
+      ],
+      "brief": "Two housemates found grocery receipts beside their shared household bill, sorted them by date, and kept the receipts they had not checked together beside the bill.",
+      "storyPattern": {
+        "goal": "Separate checked household expenses from unreviewed ones",
+        "relationship": "Housemates sharing household costs",
+        "interaction": "Notice that receipts have not all been reviewed and sort them by date",
+        "outcome": "Keep the unchecked receipts together beside the bill"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "coworkers-compromise-on-a-shared-workstation",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_agree_to_take_short_turns_at_a_shared_workstation",
+      "lexicalThemes": [
+        "coworkers",
+        "shared workstation",
+        "large screen",
+        "taking turns",
+        "preparing papers"
+      ],
+      "targetVocabulary": [
+        "עמדה משותפת",
+        "מסך גדול",
+        "כמה דקות",
+        "בינתיים",
+        "להתחלף"
+      ],
+      "brief": "Two coworkers arrive at their shared workstation at the same time. Both need its large screen for different tasks; one needs it briefly, so she uses it first while the other prepares her papers nearby, and then they switch.",
+      "storyPattern": {
+        "goal": "Share a needed work resource without delaying either task",
+        "relationship": "Two coworkers using the same workstation",
+        "interaction": "They explain their competing needs and agree on a short turn-taking compromise",
+        "outcome": "One coworker uses the workstation first while the other prepares her papers nearby; then they switch"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "policyholder-asks-what-to-keep-after-a-minor-car-scrape",
+      "domain": "insurance_claims",
+      "scenario": "driver_documents_a_new_car_scrape_without_assuming_its_cause",
+      "lexicalThemes": [
+        "car scrape",
+        "insurance company",
+        "notes",
+        "photos"
+      ],
+      "targetVocabulary": [
+        "scrape",
+        "call the insurer",
+        "notes",
+        "take a photo",
+        "what happened"
+      ],
+      "brief": "Yesterday, a driver noticed a new scrape on her parked car and called her insurer. The representative suggested keeping notes and clear photos. The driver wrote down what she saw and photographed the scrape without guessing how it happened.",
+      "storyPattern": {
+        "goal": "Keep a clear record of newly noticed vehicle damage",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Describe the observation and ask what records to preserve without claiming a known cause",
+        "outcome": "Save notes and photograph the visible damage without guessing how it happened"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "tenant-and-landlord-agree-on-a-quieter-door-close",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_landlord_test_a_small_doorstop_adjustment",
+      "lexicalThemes": [
+        "apartment door",
+        "doorstop",
+        "noise",
+        "small adjustment"
+      ],
+      "targetVocabulary": [
+        "door",
+        "slam",
+        "adjust",
+        "quietly"
+      ],
+      "brief": "A tenant tells her landlord that the apartment door slams and makes noise. He moves the doorstop slightly, and she closes the door once to check that it is quieter.",
+      "storyPattern": {
+        "goal": "Make an apartment door close more quietly",
+        "relationship": "Tenant and landlord",
+        "interaction": "The tenant describes the noise, and the landlord tries a small adjustment",
+        "outcome": "The tenant tests the adjusted door and finds that it closes more quietly"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "recipient-tells-delivery-worker-a-parcel-is-for-the-next-door",
+      "domain": "delivery_customer_service",
+      "scenario": "resident_notices_neighbor_apartment_number_and_returns_parcel_for_label_check",
+      "lexicalThemes": [
+        "parcel",
+        "apartment number",
+        "label",
+        "neighbor"
+      ],
+      "targetVocabulary": [
+        "addressed to",
+        "next door",
+        "label",
+        "check"
+      ],
+      "brief": "A resident notices that a parcel is addressed to the apartment next door, points out the mismatch, and the delivery worker takes it back to check the label.",
+      "storyPattern": {
+        "goal": "Avoid accepting a parcel intended for another home",
+        "relationship": "Resident and delivery worker",
+        "interaction": "Point out the mismatch between the parcel label and the recipient's apartment",
+        "outcome": "The worker takes the parcel back to check its label"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "bus-rider-explains-why-she-needs-the-accessible-seat",
+      "domain": "transport_fares_routes",
+      "scenario": "bus_rider_requests_seat_beside_door",
+      "lexicalThemes": [
+        "bus",
+        "seat",
+        "walking stick",
+        "making room"
+      ],
+      "targetVocabulary": [
+        "open seat",
+        "beside the door",
+        "move",
+        "sit down"
+      ],
+      "brief": "On a bus, a woman carrying a walking stick asks another passenger if she can use the seat beside the door, which has the passenger's bag on it. The passenger moves the bag, and the woman sits down.",
+      "storyPattern": {
+        "goal": "Sit down on a bus while carrying a walking stick",
+        "relationship": "Two passengers sharing a bus",
+        "interaction": "Explain a practical need and ask to use a seat occupied by a bag",
+        "outcome": "The other passenger moves the bag and the rider sits"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "caller-switches-to-speakerphone-to-hear-a-family-member",
+      "domain": "phone_internet",
+      "scenario": "caller_uses_speakerphone_to_hear_her_brother_while_cooking",
+      "lexicalThemes": [
+        "phone call",
+        "speakerphone",
+        "cooking",
+        "hearing"
+      ],
+      "targetVocabulary": [
+        "לא שמעתי טוב",
+        "רמקול",
+        "ידיים פנויות",
+        "שומעת ברור"
+      ],
+      "brief": "While cooking, a woman has trouble hearing her brother on the phone. She tells him she will switch to speakerphone; he agrees, and she hears him clearly while keeping her hands free.",
+      "storyPattern": {
+        "goal": "Continue a call while keeping hands free for an ongoing task",
+        "relationship": "Siblings speaking by phone",
+        "interaction": "Explain the hearing difficulty and suggest switching to speakerphone",
+        "outcome": "Her brother agrees, and she can hear him clearly while cooking"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "parent-passes-on-a-childs-question-about-a-class-project",
+      "domain": "school_childcare",
+      "scenario": "child_writes_a_brief_question_to_teacher_about_which_part_of_a_class_project_to_bring",
+      "lexicalThemes": [
+        "class project",
+        "teacher",
+        "question",
+        "message"
+      ],
+      "targetVocabulary": [
+        "which part",
+        "bring",
+        "ask",
+        "message"
+      ],
+      "brief": "Noa was unsure which part of a class project to bring. Her father helped her write a short question to the teacher, and she sent it before packing her bag.",
+      "storyPattern": {
+        "goal": "Clarify one unclear detail about a class project",
+        "relationship": "Child and parent preparing for school",
+        "interaction": "Explain the confusion and compose a concise question for the teacher",
+        "outcome": "Send the question before packing for school"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "shopper-returns-a-mug-with-a-loose-handle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_returns_mug_with_loose_handle_and_checks_replacement",
+      "lexicalThemes": [
+        "mug",
+        "loose handle",
+        "exchange",
+        "shop"
+      ],
+      "targetVocabulary": [
+        "ידית",
+        "רופפת",
+        "להחליף",
+        "ספל אחר"
+      ],
+      "brief": "A shopper buys a new mug, notices its handle moves, and asks a shop clerk to exchange it. The clerk gives her another mug to check.",
+      "storyPattern": {
+        "goal": "Replace a newly bought item with a visibly loose part",
+        "relationship": "Shopper and shop clerk",
+        "interaction": "Show the loose handle and request an exchange",
+        "outcome": "Receive another mug to inspect"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "diner-corrects-a-soup-order-before-it-is-served",
+      "domain": "food_service_orders",
+      "scenario": "diner_corrects_server_who_repeats_lentil_soup_instead_of_requested_vegetable_soup",
+      "lexicalThemes": [
+        "soup",
+        "order",
+        "correction",
+        "server"
+      ],
+      "targetVocabulary": [
+        "I asked for",
+        "vegetable soup",
+        "not",
+        "that's right"
+      ],
+      "brief": "At a small restaurant, a diner politely corrects the server, who repeats her order as lentil soup instead of the vegetable soup she asked for. The server repeats the corrected order.",
+      "storyPattern": {
+        "goal": "Make sure the intended soup is ordered",
+        "relationship": "Diner and server",
+        "interaction": "Point out a misheard order and restate the requested choice",
+        "outcome": "The server repeats the corrected order"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "resident-arranges-access-for-an-electrician-to-check-a-flickering-light",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_arranges_a_morning_electrician_visit_for_a_kitchen_light_that_keeps_flickering",
+      "lexicalThemes": [
+        "describing a household problem",
+        "explaining what was tried",
+        "arranging a repair visit",
+        "making space for a repair",
+        "checking whether a light works"
+      ],
+      "targetVocabulary": [
+        "נורה",
+        "להבהב",
+        "מתג",
+        "חשמלאי",
+        "להיות בבית",
+        "לפנות שולחן",
+        "לבדוק"
+      ],
+      "brief": "A tenant replaces a flickering kitchen bulb, contacts her landlady when the light still flickers, arranges a morning visit when she can be home, and shows the electrician the switch. After he checks it, the light stays on steadily.",
+      "storyPattern": {
+        "goal": "Arrange a repair visit for a light that still flickers after replacing the bulb",
+        "relationship": "Tenant and landlady coordinating access to the tenant’s home",
+        "interaction": "Explain what was tried, say she will not be home at the suggested time, and agree on a morning visit",
+        "outcome": "Meet the electrician, show him the switch, and confirm that the light stays on steadily"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "reader-chooses-a-printmaking-session-at-a-local-arts-event",
+      "domain": "arts_events",
+      "scenario": "visitor_chooses_a_small_paper_printmaking_activity_after_clarifying_what_beginner_participants_will_do",
+      "lexicalThemes": [
+        "asking what an event activity involves",
+        "expressing a preference with a reason",
+        "trying a creative process",
+        "responding to a first result",
+        "sharing materials considerately"
+      ],
+      "targetVocabulary": [
+        "arts afternoon",
+        "facilitator",
+        "printmaking",
+        "prepared design",
+        "paper size",
+        "rather",
+        "press",
+        "first attempt"
+      ],
+      "brief": "At a neighborhood arts afternoon, I asked the facilitator what the printmaking activity involved. After learning that a prepared design could be printed in one color, I chose a small sheet to avoid wasting paper if my first attempt failed. I made a clear print, took it home, and left the larger sheets for other visitors.",
+      "storyPattern": {
+        "goal": "Take part in an unfamiliar creative activity in a comfortable, low-pressure way",
+        "relationship": "Event visitor and activity facilitator",
+        "interaction": "Ask what the activity involves, then state a preference for a smaller material choice and explain why",
+        "outcome": "Make a successful print and leave shared supplies available for others"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "shopper-revises-a-grocery-list-after-learning-a-recipe-needs-less",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_corrects_a_grocery_list_quantity_after_clarifying_how_much_lentil_her_meal_needs",
+      "lexicalThemes": [
+        "asking about an ingredient quantity",
+        "clarifying a written list",
+        "admitting a small mistake",
+        "choosing how much to buy",
+        "continuing an errand"
+      ],
+      "targetVocabulary": [
+        "shopping list",
+        "dried lentils",
+        "amount",
+        "package",
+        "recipe",
+        "enough",
+        "wrote it down wrong",
+        "cross out"
+      ],
+      "brief": "A shopper shopping for a family dinner asks a produce worker about the amount of dried lentils for her recipe, realizes she confused the package size with the quantity needed, corrects her list, and continues shopping.",
+      "storyPattern": {
+        "goal": "Buy an appropriate quantity of an ingredient after spotting an error in a shopping list",
+        "relationship": "Shopper and produce worker",
+        "interaction": "Explain the planned dish, ask whether the quantity seems right, and acknowledge a mistaken note after a useful clarification",
+        "outcome": "Choose the amount that fits the meal, correct the list, and continue shopping"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "account-holder-and-bank-clerk-clarify-a-duplicate-pending-card-entry",
+      "domain": "banking_credit",
+      "scenario": "account_holder_and_bank_clerk_review_one_completed_card_purchase_and_a_second_pending_display",
+      "lexicalThemes": [
+        "describing an account entry",
+        "distinguishing pending from completed",
+        "checking a purchase date and amount",
+        "asking what action is needed",
+        "leaving a later account display unresolved"
+      ],
+      "targetVocabulary": [
+        "account view",
+        "card purchase",
+        "pending",
+        "completed",
+        "receipt",
+        "date",
+        "amount",
+        "check again"
+      ],
+      "brief": "Rina asks bank clerk Eyal about one card purchase that appears twice in her account, with one entry still pending. They check the date and amount; Eyal distinguishes the completed entry from the pending display and says he cannot confirm how it will appear later. Rina keeps the receipt, does not make a second payment, and notes to check the account again.",
+      "storyPattern": {
+        "goal": "Understand an apparent duplicate card entry before deciding whether to act",
+        "relationship": "Account holder Rina and bank clerk Eyal",
+        "interaction": "Rina explains that she made one purchase and asks whether both entries are completed; Eyal clarifies the completed and pending entries without promising how they will appear later",
+        "outcome": "Rina keeps the receipt, avoids making a second payment or assuming an error is final, and notes to review the account again"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "patient-and-pharmacist-clarify-a-prescription-label-after-a-dose-question",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "patient_and_pharmacist_clarify_label_and_patient_calls_prescribing_clinic_about_food_instruction",
+      "lexicalThemes": [
+        "explaining a mismatch in understanding",
+        "asking someone to read written directions",
+        "repeating an explanation to confirm",
+        "admitting uncertainty",
+        "contacting the prescriber"
+      ],
+      "targetVocabulary": [
+        "prescription",
+        "medicine package",
+        "label",
+        "directions",
+        "line",
+        "with food",
+        "not sure",
+        "prescribing clinic"
+      ],
+      "brief": "Maya brings her prescription and medicine package to pharmacist Noam because she remembers the appointment directions differently from the label. Noam reads the label with her and explains that it says when to take the medicine, but it does not make clear whether to take it with food. He suggests contacting the prescribing clinic before taking a dose if she is still unsure. Maya keeps the prescription and package together and decides to call the clinic from outside the pharmacy.",
+      "storyPattern": {
+        "goal": "Understand the written prescription directions without guessing about an unanswered detail",
+        "relationship": "Patient and pharmacist discussing the patient's prescription",
+        "interaction": "Maya explains what she remembers, asks Noam to clarify the label, repeats what it says, and asks about food; Noam distinguishes what the label answers from what remains unclear",
+        "outcome": "Maya keeps the prescription and package together and calls the prescribing clinic before taking a dose to clarify the unresolved food instruction"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "employee-asks-payroll-to-explain-a-pay-period",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_pay_record_dates_and_notes_them_for_comparison",
+      "lexicalThemes": [
+        "pay record",
+        "dates",
+        "work notes",
+        "pay period"
+      ],
+      "targetVocabulary": [
+        "pay record",
+        "period",
+        "dates",
+        "compare"
+      ],
+      "brief": "An employee notices that her pay record shows dates different from the ones she expected. She asks the payroll assistant which period it covers; he points out the dates, and she writes them beside her work notes to compare later.",
+      "storyPattern": {
+        "goal": "Understand which work period a pay record describes",
+        "relationship": "Employee and payroll assistant",
+        "interaction": "Point out a difference in expected dates and ask what period the record covers",
+        "outcome": "Identify the dates shown and note them for later comparison"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "housemates-sort-receipts-before-checking-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "housemates_sort_household_purchase_receipts_by_date_to_identify_which_have_been_checked",
+      "lexicalThemes": [
+        "household bill",
+        "receipts",
+        "dates",
+        "sorting"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "bill",
+        "date",
+        "already checked"
+      ],
+      "brief": "Two housemates notice several grocery receipts beside their shared household bill and are unsure which expenses they have already checked. They sort the receipts by date and put the unchecked ones together beside the bill.",
+      "storyPattern": {
+        "goal": "Separate checked household expenses from unreviewed ones",
+        "relationship": "Housemates sharing household costs",
+        "interaction": "Notice that receipts have not all been reviewed and sort them by date",
+        "outcome": "Keep the unchecked receipts together beside the bill"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "coworkers-compromise-on-a-shared-workstation",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_share_a_workstation_by_taking_short_turns",
+      "lexicalThemes": [
+        "coworkers",
+        "shared workstation",
+        "large screen",
+        "turn-taking",
+        "compromise"
+      ],
+      "targetVocabulary": [
+        "shared",
+        "screen",
+        "briefly",
+        "take turns",
+        "prepare papers"
+      ],
+      "brief": "Two coworkers arrive at their shared workstation at the same time. Both need the large screen for different tasks; Dana needs it briefly to finish a spreadsheet. They agree that Dana will use the workstation first while Noa prepares her papers nearby.",
+      "storyPattern": {
+        "goal": "Share a needed work resource without delaying either task",
+        "relationship": "Coworkers using the same workstation",
+        "interaction": "Explain competing needs and agree on a short turn-taking compromise",
+        "outcome": "Dana uses the workstation first while Noa prepares her papers nearby"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "policyholder-asks-what-to-keep-after-a-minor-car-scrape",
+      "domain": "insurance_claims",
+      "scenario": "driver_documents_a_new_car_scrape_and_keeps_observations_without_assuming_its_cause",
+      "lexicalThemes": [
+        "car scrape",
+        "insurer",
+        "notes",
+        "photos"
+      ],
+      "targetVocabulary": [
+        "scrape",
+        "take a photo",
+        "notes",
+        "what happened"
+      ],
+      "brief": "A driver notices a fresh scrape on her parked car and calls her insurer to ask what information she should keep while she checks what happened. The representative suggests she save her own notes and any clear photos, and she photographs the mark without guessing how it occurred.",
+      "storyPattern": {
+        "goal": "Keep a clear record of newly noticed vehicle damage",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Describe the observation and ask what records to preserve without claiming a known cause",
+        "outcome": "Save notes and photograph the visible damage"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "tenant-and-landlord-agree-on-a-quieter-door-close",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_landlord_adjust_a_doorstop_to_reduce_a_loud_apartment_door_close",
+      "lexicalThemes": [
+        "apartment door",
+        "doorstop",
+        "noise",
+        "small adjustment"
+      ],
+      "targetVocabulary": [
+        "door",
+        "slam",
+        "adjust",
+        "quietly"
+      ],
+      "brief": "A tenant tells her landlord that the apartment door slams when it closes. He shifts the doorstop slightly, and she closes the door once to check that it shuts more quietly.",
+      "storyPattern": {
+        "goal": "Make an apartment door close more quietly",
+        "relationship": "Tenant and landlord",
+        "interaction": "Describe the noise and suggest trying a small adjustment",
+        "outcome": "Test the adjusted door and find that it closes more quietly"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "recipient-tells-delivery-worker-a-parcel-is-for-the-next-door",
+      "domain": "delivery_customer_service",
+      "scenario": "resident_notices_neighbor_apartment_number_on_parcel_and_delivery_worker_takes_it_back_to_check_label",
+      "lexicalThemes": [
+        "parcel",
+        "apartment number",
+        "label",
+        "neighbor"
+      ],
+      "targetVocabulary": [
+        "מיועדת ל־ (addressed to)",
+        "דירה ליד (next-door apartment)",
+        "מדבקה (label)",
+        "לבדוק (check)"
+      ],
+      "brief": "A resident notices that a parcel handed to her is addressed to the neighboring apartment. She points out the apartment number, and the delivery worker takes the parcel back to check the label.",
+      "storyPattern": {
+        "goal": "Avoid accepting a parcel intended for another home",
+        "relationship": "Resident and delivery worker",
+        "interaction": "The resident points out that the parcel label does not match her apartment number",
+        "outcome": "The delivery worker takes the parcel back to check its label"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "bus-rider-explains-why-she-needs-the-accessible-seat",
+      "domain": "transport_fares_routes",
+      "scenario": "bus_passenger_with_a_walking_stick_requests_an_open_seat_near_the_door_and_sits",
+      "lexicalThemes": [
+        "bus",
+        "seat",
+        "walking stick",
+        "balance",
+        "making room"
+      ],
+      "targetVocabulary": [
+        "walking stick",
+        "keep one's balance",
+        "ask to sit",
+        "available seat",
+        "move a bag",
+        "sit down"
+      ],
+      "brief": "On a bus, a woman carrying a walking stick explains that standing is difficult for her and asks a fellow passenger to use the open seat by the door. The passenger moves her bag, and the woman sits down.",
+      "storyPattern": {
+        "goal": "Sit down on a bus while carrying a walking stick",
+        "relationship": "Two passengers sharing a bus",
+        "interaction": "Explain a practical need and ask to use a seat occupied by a bag",
+        "outcome": "The other passenger moves the bag and the rider sits"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "caller-switches-to-speakerphone-to-hear-a-family-member",
+      "domain": "phone_internet",
+      "scenario": "caller_uses_speakerphone_to_hear_a_family_member_while_cooking",
+      "lexicalThemes": [
+        "phone call",
+        "speakerphone",
+        "cooking",
+        "hearing"
+      ],
+      "targetVocabulary": [
+        "I can’t hear",
+        "speakerphone",
+        "hands free",
+        "clearly"
+      ],
+      "brief": "A woman is cooking when her brother calls. She has trouble hearing him, tells him she will switch the call to speakerphone, and then hears him clearly while continuing to cook with her hands free.",
+      "storyPattern": {
+        "goal": "Continue a call while keeping hands free for an ongoing task",
+        "relationship": "A sister and her brother speaking by phone",
+        "interaction": "She explains that she cannot hear him well and suggests switching to speakerphone; he agrees",
+        "outcome": "She hears him clearly and continues cooking with her hands free"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "parent-passes-on-a-childs-question-about-a-class-project",
+      "domain": "school_childcare",
+      "scenario": "A child sends her teacher a brief question about which part of a class project to bring.",
+      "lexicalThemes": [
+        "class project",
+        "teacher",
+        "question",
+        "message"
+      ],
+      "targetVocabulary": [
+        "which part",
+        "bring",
+        "ask",
+        "message"
+      ],
+      "brief": "A daughter is unsure which part of a class project she needs to bring. Her father helps her write a short question to the teacher, and she sends it before packing her school bag.",
+      "storyPattern": {
+        "goal": "Clarify one unclear detail about a class project",
+        "relationship": "Child and parent preparing for school",
+        "interaction": "The child explains her confusion, and her father helps her compose a concise question for the teacher",
+        "outcome": "She sends the question before packing her school bag"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "shopper-returns-a-mug-with-a-loose-handle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_exchanges_a_mug_with_a_loose_handle",
+      "lexicalThemes": [
+        "mug",
+        "loose handle",
+        "exchange",
+        "shop"
+      ],
+      "targetVocabulary": [
+        "handle",
+        "loose",
+        "exchange",
+        "another mug"
+      ],
+      "brief": "A shopper brings a newly bought mug with a loose handle back to the shop, asks to exchange it, and receives another mug to inspect.",
+      "storyPattern": {
+        "goal": "Replace a newly bought item with a visibly loose part",
+        "relationship": "Shopper and shop clerk",
+        "interaction": "Show the loose handle and request an exchange",
+        "outcome": "Receive another mug to inspect"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "benefit-recipient-checks-the-phone-number-on-file",
+      "domain": "social_benefits",
+      "scenario": "resident_calls_to_check_the_phone_number_listed_on_her_account",
+      "lexicalThemes": [
+        "contact details",
+        "phone numbers",
+        "account information"
+      ],
+      "targetVocabulary": [
+        "phone number",
+        "on file",
+        "current number",
+        "write down"
+      ],
+      "brief": "A resident calls the social benefits office to check which phone number is recorded on her account. The worker reads back the number, and the resident writes it down to compare it with her current number.",
+      "storyPattern": {
+        "goal": "Check which phone number is recorded on a benefits account",
+        "relationship": "Resident and social benefits office worker",
+        "interaction": "Explain uncertainty about the contact number and listen as the worker reads back the number on file",
+        "outcome": "Write down the recorded number to compare it with the current one"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "resident-arranges-access-for-an-electrician-to-check-a-flickering-light",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_arranges_a_morning_electrician_visit_for_a_flickering_kitchen_light",
+      "lexicalThemes": [
+        "describing a household electrical problem",
+        "explaining what has already been tried",
+        "arranging a repair visit",
+        "making space for a repair",
+        "checking whether a light works"
+      ],
+      "targetVocabulary": [
+        "flicker",
+        "light switch",
+        "bulb",
+        "electrician",
+        "be home",
+        "another time",
+        "clear the table",
+        "test"
+      ],
+      "brief": "A tenant replaces a bulb in a flickering kitchen ceiling light, but the problem continues. She stops using the switch, contacts her landlord, and arranges a morning visit when she can be home. She clears the table, shows the electrician the switch, and tests the light after he checks it; it stays steady.",
+      "storyPattern": {
+        "goal": "Arrange a repair visit for a kitchen light that still flickers after the bulb is replaced",
+        "relationship": "Tenant and landlord coordinating access to the tenant's home",
+        "interaction": "Explain the attempted fix, say that nobody will be home at the suggested time, and agree on a morning visit instead",
+        "outcome": "Meet the electrician, show him the switch, and confirm that the light stays on steadily after he checks it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "reader-chooses-a-printmaking-session-at-a-local-arts-event",
+      "domain": "arts_events",
+      "scenario": "visitor_chooses_a_small_paper_printmaking_activity_after_clarifying_what_beginner_participants_will_do",
+      "lexicalThemes": [
+        "asking what an event activity involves",
+        "expressing a preference with a reason",
+        "trying a creative process",
+        "responding to a first result",
+        "sharing materials considerately"
+      ],
+      "targetVocabulary": [
+        "arts afternoon",
+        "facilitator",
+        "printmaking",
+        "prepared design",
+        "paper size",
+        "rather",
+        "press",
+        "first attempt"
+      ],
+      "brief": "At a neighborhood arts afternoon, Michal asks the facilitator what the printmaking activity involves and learns that participants roll ink onto a prepared design, press a sheet of paper, and lift it to reveal a print. She chooses the smaller paper size because less paper would be wasted if her first attempt failed. Her print is clear, so she takes it home and leaves the larger sheets for later visitors.",
+      "storyPattern": {
+        "goal": "Take part in an unfamiliar creative activity in a comfortable, low-pressure way",
+        "relationship": "Event visitor and activity facilitator",
+        "interaction": "Ask what the activity involves, then state a preference for a smaller material choice and explain why",
+        "outcome": "Make a successful print and leave shared supplies available for others"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "shopper-revises-a-grocery-list-after-learning-a-recipe-needs-less",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_corrects_a_grocery_list_quantity_after_clarifying_how_much_lentil_her_meal_needs",
+      "lexicalThemes": [
+        "asking about an ingredient quantity",
+        "clarifying a written list",
+        "admitting a small mistake",
+        "choosing how much to buy",
+        "continuing an errand"
+      ],
+      "targetVocabulary": [
+        "shopping list",
+        "dried lentils",
+        "amount",
+        "package",
+        "recipe",
+        "enough",
+        "wrote it down wrong",
+        "cross out"
+      ],
+      "brief": "While shopping for dinner, a shopper checks the amount of dried lentils with a produce worker, realizes her handwritten list has the wrong quantity, chooses one bag for the recipe, corrects the list, and continues shopping.",
+      "storyPattern": {
+        "goal": "Buy an appropriate quantity of an ingredient after spotting an error in a shopping list",
+        "relationship": "Shopper and produce worker",
+        "interaction": "Explain the planned dish, ask whether the quantity seems right, and acknowledge a mistaken note after a useful clarification",
+        "outcome": "Choose the amount that fits the meal, correct the list, and continue shopping"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "account-holder-and-bank-clerk-clarify-a-duplicate-pending-card-entry",
+      "domain": "banking_credit",
+      "scenario": "account_holder_clarifies_a_second_pending_display_of_one_card_purchase_without_treating_it_as_a_second_completed_charge",
+      "lexicalThemes": [
+        "describing an account entry",
+        "distinguishing pending from completed",
+        "checking a purchase record",
+        "asking what action is needed",
+        "leaving an outcome open"
+      ],
+      "targetVocabulary": [
+        "account view",
+        "card purchase",
+        "pending",
+        "completed",
+        "receipt",
+        "date",
+        "amount",
+        "check again"
+      ],
+      "brief": "Rina notices two account entries for one card purchase, one completed and one pending. She checks the date and amount with bank clerk Eyal, learns that the pending entry's later status cannot yet be confirmed, and plans to keep the receipt and review the account again rather than making a second payment.",
+      "storyPattern": {
+        "goal": "Understand an apparent duplicate card entry before deciding whether to act",
+        "relationship": "Account holder and bank clerk",
+        "interaction": "Explain that only one purchase was made, ask whether both entries are completed, and clarify what the pending display means without assuming the final result",
+        "outcome": "Keep the receipt, avoid treating the pending entry as a second completed payment, and note what to review later"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-02",
+      "storyId": "patient-and-pharmacist-clarify-a-prescription-label-after-a-dose-question",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "patient_and_pharmacist_read_a_prescription_label_together_then_patient_calls_prescribing_clinic_about_food_instruction",
+      "lexicalThemes": [
+        "explaining a mismatch in understanding",
+        "reading written prescription directions together",
+        "repeating an explanation to confirm",
+        "identifying an unanswered instruction",
+        "contacting the prescriber"
+      ],
+      "targetVocabulary": [
+        "prescription",
+        "medicine package",
+        "label",
+        "directions",
+        "line",
+        "with food",
+        "not sure",
+        "prescribing clinic"
+      ],
+      "brief": "Maya brings her prescription and medicine package to pharmacist Noam. They read the label together; Noam clarifies when it says to take the medicine, but the label does not say whether to take it with food. Maya keeps the package with the prescription and calls the prescribing clinic from outside the pharmacy for clarification before taking a dose.",
+      "storyPattern": {
+        "goal": "Understand written prescription directions without guessing about an unanswered detail",
+        "relationship": "Patient and pharmacist discussing the patient’s prescription",
+        "interaction": "Explain what was understood, ask the pharmacist to clarify the label, and distinguish what the label does and does not answer",
+        "outcome": "Keep the prescription and package together and contact the prescriber for the unresolved instruction before acting"
+      },
+      "edition": "bet"
     }
   ]
 }
