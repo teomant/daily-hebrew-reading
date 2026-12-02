@@ -156,6 +156,7 @@ Unknown or interrupted requests retain their search reservations.
 
 GitHub Actions saves `generation-state-YYYY-MM-DD` as an artifact for seven days, even when generation fails.
 To recover, start a new manual generation run on current master, enter the original date and append count, and set `resume_run_id` to the failed run's numeric ID.
+Wait for any active generation run to finish before starting recovery. The workflow skips publication when an earlier run is still active.
 The workflow downloads the checkpoint and passes `--resume`.
 Use a new manual run rather than GitHub's rerun button so the fixed code is used.
 Runs made before this recovery feature have no checkpoint to restore.

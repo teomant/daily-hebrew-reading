@@ -1,5 +1,12 @@
 # Implementation log
 
+## 2026-12-02
+
+- Scheduled generation every 90 minutes with two UTC cron expressions, preserving the 01:37 slot.
+- Added a shared overlap check for scheduled and manual starts, including append and recovery requests. An earlier active generation run causes the new run to skip publication before model access.
+- Kept a concurrency group around the reusable publication workflow through deployment. The issue check reads the latest branch revision, and generation uses the revision that was checked.
+- Offline checks verified all 16 cron slots, the overlap and issue decisions, workflow syntax, and repository content. The 149 other unit tests passed in the full run, and the updated workflow test passed separately.
+
 ## 2026-11-30
 
 - Replaced weekday topic lists for EVERYDAY, DIALOG, and SHORTS with a 28-day domain ranking. Each domain counts once per issue date across editions and formats.

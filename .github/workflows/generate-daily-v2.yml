@@ -2,7 +2,8 @@ name: Generate daily issue v2
 
 on:
   schedule:
-    - cron: "37 1 * * *"
+    - cron: "7 0-23/3 * * *"
+    - cron: "37 1-23/3 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -19,190 +20,55 @@ on:
         required: false
         type: string
 
-concurrency:
-  group: daily-content-generation
-  cancel-in-progress: false
-
 jobs:
-  inspect-trigger:
+  check-overlap:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
-    outputs:
-      should_generate: ${{ steps.decision.outputs.should_generate }}
-      target_date: ${{ steps.decision.outputs.target_date }}
-      additional_stories: ${{ steps.decision.outputs.additional_stories }}
-    steps:
-      - uses: actions/checkout@v6
-      - name: Log trigger diagnostics and decide whether generation is needed
-        id: decision
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          EVENT_SCHEDULE: ${{ github.event.schedule || '' }}
-          INPUT_TARGET_DATE: ${{ inputs.date || '' }}
-          INPUT_ADDITIONAL_STORIES: ${{ inputs.additional_stories || '0' }}
-          RESUME_RUN_ID: ${{ inputs.resume_run_id || '' }}
-          RUN_ID: ${{ github.run_id }}
-          RUN_ATTEMPT: ${{ github.run_attempt }}
-          ACTOR: ${{ github.actor }}
-          TRIGGERING_ACTOR: ${{ github.triggering_actor }}
-          REF: ${{ github.ref }}
-          HEAD_SHA: ${{ github.sha }}
-          WORKFLOW_REF: ${{ github.workflow_ref }}
-          WORKFLOW_SHA: ${{ github.workflow_sha }}
-        run: |
-          runner_utc="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
-          target_date="${INPUT_TARGET_DATE:-$(date -u +%F)}"
-          additional_stories="${INPUT_ADDITIONAL_STORIES:-0}"
-
-          echo "runner_utc=$runner_utc"
-          echo "event_name=$EVENT_NAME"
-          echo "event_schedule=${EVENT_SCHEDULE:-<none>}"
-          echo "run_id=$RUN_ID"
-          echo "run_attempt=$RUN_ATTEMPT"
-          echo "actor=$ACTOR"
-          echo "triggering_actor=$TRIGGERING_ACTOR"
-          echo "ref=$REF"
-          echo "head_sha=$HEAD_SHA"
-          echo "workflow_ref=$WORKFLOW_REF"
-          echo "workflow_sha=$WORKFLOW_SHA"
-          echo "input_target_date=${INPUT_TARGET_DATE:-<none>}"
-          echo "input_additional_stories=${INPUT_ADDITIONAL_STORIES:-<none>}"
-
-          if [[ ! "$target_date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
-            echo "Invalid target date: $target_date" >&2
-            exit 1
-          fi
-          if [[ ! "$additional_stories" =~ ^(0|[1-9]|10)$ ]]; then
-            echo "additional_stories must be between 0 and 10" >&2
-            exit 1
-          fi
-          if [[ -n "$RESUME_RUN_ID" && ! "$RESUME_RUN_ID" =~ ^[0-9]+$ ]]; then
-            echo "resume_run_id must be a numeric workflow run ID" >&2
-            exit 1
-          fi
-
-          should_generate=true
-          if [[ -n "$RESUME_RUN_ID" ]]; then
-            echo "Explicitly resuming saved generation from run $RESUME_RUN_ID."
-          elif [[ -f "content/$target_date.json" && "$additional_stories" -eq 0 ]]; then
-            should_generate=false
-            echo "Issue content/$target_date.json already exists and no append was requested; stopping before setup, secrets, or AI calls."
-          elif [[ -f "content/$target_date.json" ]]; then
-            echo "Issue content/$target_date.json exists; an explicit append of $additional_stories stories was requested."
-          else
-            echo "Issue content/$target_date.json does not exist; a fresh issue is required."
-          fi
-
-          echo "target_date=$target_date" >> "$GITHUB_OUTPUT"
-          echo "additional_stories=$additional_stories" >> "$GITHUB_OUTPUT"
-          echo "should_generate=$should_generate" >> "$GITHUB_OUTPUT"
-
-  generate-and-build:
-    needs: inspect-trigger
-    if: needs.inspect-trigger.outputs.should_generate == 'true'
-    runs-on: ubuntu-latest
-    environment: daily-hebrew-reading
-    permissions:
-      contents: write
       actions: read
+    outputs:
+      busy: ${{ steps.check.outputs.busy }}
     steps:
-      - uses: actions/checkout@v6
-        with:
-          fetch-depth: 0
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.13"
-          cache: pip
-      - name: Install generation dependency
-        run: python -m pip install -r requirements.txt
-      - name: Preflight validation and tests
-        run: |
-          python -m src.validate_content
-          python -m unittest discover -s tests -v
-      - name: Generate or append stories
-        id: generate
+      - name: Skip if an earlier generation run is active
+        id: check
+        shell: bash
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: gpt-6-luna
-          TARGET_DATE: ${{ needs.inspect-trigger.outputs.target_date }}
-          ADDITIONAL_STORIES: ${{ needs.inspect-trigger.outputs.additional_stories }}
-          RESUME_RUN_ID: ${{ inputs.resume_run_id || '' }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          resume_args=()
-          if [ -n "$RESUME_RUN_ID" ]; then
-            gh run download "$RESUME_RUN_ID" --name "generation-state-$TARGET_DATE" --dir build/generation-state
-            resume_args=(--resume)
-          fi
-          if [ "$ADDITIONAL_STORIES" -gt 0 ]; then
-            python -m src.generate_issue --date "$TARGET_DATE" --additional-stories "$ADDITIONAL_STORIES" "${resume_args[@]}"
-          else
-            python -m src.generate_issue --date "$TARGET_DATE" "${resume_args[@]}"
-          fi
-      - name: Show generation summary
-        if: ${{ always() && steps.generate.outcome != 'skipped' }}
-        env:
-          TARGET_DATE: ${{ needs.inspect-trigger.outputs.target_date }}
-        run: |
-          report="build/generation-summary/$TARGET_DATE.md"
-          if [ -f "$report" ]; then
-            cat "$report" >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo "Generation summary unavailable; generation did not reach report creation. See the job log." >> "$GITHUB_STEP_SUMMARY"
-          fi
-      - name: Save generation summary artifact
-        if: ${{ always() && steps.generate.outcome != 'skipped' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: generation-summary-${{ needs.inspect-trigger.outputs.target_date }}
-          path: build/generation-summary/${{ needs.inspect-trigger.outputs.target_date }}.*
-          if-no-files-found: ignore
-          retention-days: 90
-          overwrite: true
-      - name: Save generation recovery artifact
-        if: ${{ always() && steps.generate.outcome != 'skipped' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: generation-state-${{ needs.inspect-trigger.outputs.target_date }}
-          path: build/generation-state/${{ needs.inspect-trigger.outputs.target_date }}.json
-          if-no-files-found: ignore
-          retention-days: 7
-          overwrite: true
-      - name: Validate generated content and build
-        run: |
-          python -m src.validate_content
-          python -m src.build_site
-      - name: Commit generated content
-        env:
-          TARGET_DATE: ${{ needs.inspect-trigger.outputs.target_date }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content
-          if git diff --cached --quiet; then
-            echo "No content changes to commit."
-          else
-            git commit -m "content: update $TARGET_DATE issue"
-            git push origin HEAD:master
-          fi
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
+          actions="repos/$GITHUB_REPOSITORY/actions"
+          started_at=$(gh api "$actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT" | jq -er '.run_started_at | strings')
+          # Order simultaneous starts and include runs waiting on an environment.
+          for status in in_progress waiting; do
+            active_runs=$(gh api --paginate --method GET "$actions/workflows/generate-daily-v2.yml/runs" \
+              -f status="$status" -F per_page=100 | jq -r \
+              --arg started_at "$started_at" --argjson run_id "$GITHUB_RUN_ID" '
+                .workflow_runs[]
+                | select(.id != $run_id and [.run_started_at, .id] < [$started_at, $run_id])
+                | .id
+              ')
+            if [[ -n "$active_runs" ]]; then
+              echo "An earlier generation run is active. Skipping run $GITHUB_RUN_ID. Active run IDs: $active_runs"
+              echo "busy=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          echo "busy=false" >> "$GITHUB_OUTPUT"
 
-  deploy:
-    needs: generate-and-build
-    runs-on: ubuntu-latest
+  publish:
+    needs: check-overlap
+    if: needs.check-overlap.outputs.busy == 'false'
+    # Hold the lock through deployment if overlapping triggers pass the live check.
+    concurrency:
+      group: daily-content-generation
+      cancel-in-progress: false
     permissions:
+      actions: read
+      contents: write
       pages: write
       id-token: write
-    concurrency:
-      group: pages-deploy
-      cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+    uses: ./.github/workflows/publish-issue.yml
+    with:
+      date: ${{ inputs.date || '' }}
+      additional_stories: ${{ inputs.additional_stories || '0' }}
+      resume_run_id: ${{ inputs.resume_run_id || '' }}
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
