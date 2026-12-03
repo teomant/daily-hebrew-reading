@@ -45303,6 +45303,1368 @@
         "outcome": "Keep the prescription and package together and contact the prescriber for the unresolved instruction before acting"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "traveler-checks-name-spelling-on-booking",
+      "domain": "travel_documents",
+      "scenario": "Traveler checks a spelling difference between her booking and travel document before confirming her plans",
+      "lexicalThemes": [
+        "travel documents",
+        "names and spelling",
+        "bookings",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "booking",
+        "travel document",
+        "spelling",
+        "letter",
+        "check",
+        "confirm"
+      ],
+      "brief": "Before her trip, a traveler compares the name on her booking with the name on her travel document and finds one letter differs. She sets the papers aside and asks the travel company how to check the difference before confirming her plans.",
+      "storyPattern": {
+        "goal": "Clarify a name discrepancy between a travel booking and a document",
+        "relationship": "Traveler checking her own travel paperwork",
+        "interaction": "Compare the printed names, notice one differing letter, and ask the travel company how to verify it",
+        "outcome": "Set the papers aside and seek clarification before confirming plans"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "policyholder-reports-a-damaged-suitcase-handle",
+      "domain": "insurance_claims",
+      "scenario": "A traveler records a cracked suitcase handle and reports the visible damage to her insurer without guessing when it happened.",
+      "lexicalThemes": [
+        "insurance claims",
+        "travel belongings",
+        "damage",
+        "describing observations"
+      ],
+      "targetVocabulary": [
+        "suitcase",
+        "handle",
+        "crack",
+        "photo",
+        "describe",
+        "notes"
+      ],
+      "brief": "A traveler returns from a trip, notices a crack in her suitcase handle, describes only what she can see to her insurer without guessing when it happened, and saves a photo with a short note.",
+      "storyPattern": {
+        "goal": "Record newly noticed damage to a travel item accurately",
+        "relationship": "Policyholder documenting her own belongings",
+        "interaction": "Describe the visible damage without claiming to know when it happened",
+        "outcome": "Save a photo of the damaged handle with a brief note"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "benefits-recipient-asks-about-a-missing-attachment",
+      "domain": "social_benefits",
+      "scenario": "Resident calls a benefits office to check whether a possibly omitted page is in her file",
+      "lexicalThemes": [
+        "benefits office",
+        "documents",
+        "missing page",
+        "checking a file",
+        "copy"
+      ],
+      "targetVocabulary": [
+        "page",
+        "document",
+        "send",
+        "forget",
+        "call",
+        "check",
+        "file",
+        "copy"
+      ],
+      "brief": "A resident calls the benefits office because she may have left a page out of a document she sent. The worker checks whether the page is in the file while the resident keeps a copy ready.",
+      "storyPattern": {
+        "goal": "Find out whether a possibly omitted page is in an office file",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "The resident explains that she may have forgotten a page, and the worker checks the file",
+        "outcome": "The resident keeps a copy ready while the worker checks"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-asks-which-date-to-write-on-a-copy",
+      "domain": "government_documents",
+      "scenario": "Resident pauses before filling the date field on a signed document copy and marks it for clarification",
+      "lexicalThemes": [
+        "public documents",
+        "dates",
+        "copies",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "date",
+        "sign",
+        "blank",
+        "mark",
+        "ask"
+      ],
+      "brief": "A resident preparing a copy of a signed document for a public office is unsure which of two dates belongs in a field. She leaves the field blank, marks the question, and plans to ask before submitting the copy.",
+      "storyPattern": {
+        "goal": "Avoid entering the wrong date on a document copy",
+        "relationship": "Resident preparing paperwork independently",
+        "interaction": "Notice two possible dates and leave the field blank rather than guess",
+        "outcome": "Mark the field to clarify before submitting the copy"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "housemates-choose-how-to-split-a-shared-grocery-receipt",
+      "domain": "bills_taxes",
+      "scenario": "Housemates mark one personal grocery purchase on a shared receipt before dividing the shared items",
+      "lexicalThemes": [
+        "shared expenses",
+        "groceries",
+        "receipts",
+        "fair division"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "shared",
+        "separate",
+        "item",
+        "mark",
+        "divide"
+      ],
+      "brief": "Two housemates have one grocery receipt. They identify a coffee purchase made for one person, mark it as personal, and divide the cost of the shared groceries.",
+      "storyPattern": {
+        "goal": "Distinguish personal purchases from shared groceries before dividing costs",
+        "relationship": "Housemates sharing household expenses",
+        "interaction": "Point out which receipt lines are personal and agree how to treat them",
+        "outcome": "Mark the separate items before splitting the shared ones"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "sender-checks-a-parcel-label-before-mailing",
+      "domain": "postal_parcels",
+      "scenario": "A sender prepares her parcel and fixes a return label that leaves an old address visible",
+      "lexicalThemes": [
+        "parcels",
+        "labels",
+        "addresses",
+        "preparing mail"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "label",
+        "old address",
+        "cover",
+        "peel",
+        "press"
+      ],
+      "brief": "At home, a sender preparing her own parcel notices that an old address is still visible beneath the return label. She peels the label back, covers the old address, and presses the label down again.",
+      "storyPattern": {
+        "goal": "Make the correct destination clear on a parcel",
+        "relationship": "Sender preparing her own parcel",
+        "interaction": "Notice an old address remains visible and adjust the label",
+        "outcome": "Cover the old address and secure the label"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "dog-owner-repairs-a-loose-leash-clip",
+      "domain": "pets_veterinary",
+      "scenario": "Dog owner replaces a leash with a faulty clip with a spare and checks the connection",
+      "lexicalThemes": [
+        "pet care",
+        "walking a dog",
+        "leash",
+        "checking equipment"
+      ],
+      "targetVocabulary": [
+        "leash",
+        "clip",
+        "close",
+        "spare",
+        "collar",
+        "check"
+      ],
+      "brief": "Before a walk, Noa notices that her dog's leash clip does not close properly. She takes a spare leash from a drawer, attaches it to the dog's collar, and checks the connection.",
+      "storyPattern": {
+        "goal": "Use secure walking equipment before taking a dog outside",
+        "relationship": "Pet owner caring for her dog",
+        "interaction": "Notice a faulty clip and choose a spare leash",
+        "outcome": "Attach the spare leash and check the connection"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "neighbors-share-a-folding-step-stool",
+      "domain": "neighbors_building",
+      "scenario": "Neighbors borrow and return a shared folding step stool for a household task",
+      "lexicalThemes": [
+        "neighbors",
+        "shared storage",
+        "borrowing",
+        "returning items"
+      ],
+      "targetVocabulary": [
+        "step stool",
+        "borrow",
+        "shared",
+        "shelf",
+        "return",
+        "spot"
+      ],
+      "brief": "A neighbor borrows a folding step stool from the shared storage room to reach a high shelf, then returns it to its usual place.",
+      "storyPattern": {
+        "goal": "Use a shared item briefly for a practical task",
+        "relationship": "Neighbors who share building equipment",
+        "interaction": "Ask to borrow the step stool and receive help retrieving it",
+        "outcome": "Use the stool and put it back in its usual place"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-clarifies-a-delivery-instruction-for-a-gate",
+      "domain": "delivery_customer_service",
+      "scenario": "Resident guides a delivery worker to the open side gate",
+      "lexicalThemes": [
+        "deliveries",
+        "building entrances",
+        "directions",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "entrance",
+        "side gate",
+        "open",
+        "path",
+        "turn",
+        "find"
+      ],
+      "brief": "A resident tells a delivery worker that the main entrance is closed, explains how to reach the open side gate, and hears that he has found it.",
+      "storyPattern": {
+        "goal": "Help a delivery worker reach the correct building entrance",
+        "relationship": "Resident and delivery worker",
+        "interaction": "Explain that the main entrance is closed and describe the alternate route",
+        "outcome": "The worker confirms that he has found the side entrance"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "shopper-corrects-a-mistaken-item-at-self-checkout",
+      "domain": "supermarket_queues",
+      "scenario": "Shopper corrects a wrongly identified produce item on the self-checkout screen",
+      "lexicalThemes": [
+        "supermarket",
+        "self-checkout",
+        "produce",
+        "correcting a mistake"
+      ],
+      "targetVocabulary": [
+        "scan",
+        "screen",
+        "parsley",
+        "cancel",
+        "choose",
+        "correct"
+      ],
+      "brief": "At self-checkout, a shopper scans parsley, sees that the screen shows a different herb, cancels that entry, selects parsley, and checks that the screen shows the correct item.",
+      "storyPattern": {
+        "goal": "Make sure a produce item is entered correctly at checkout",
+        "relationship": "Shopper using a self-checkout independently",
+        "interaction": "Notice that the screen names a different herb, cancel the entry, and select the right item",
+        "outcome": "Verify that the displayed item matches the parsley"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "driver-folds-a-side-mirror-before-parking",
+      "domain": "driving_parking",
+      "scenario": "A driver folds in her car's side mirror before parking beside a narrow garage opening",
+      "lexicalThemes": [
+        "parking",
+        "car parts",
+        "narrow spaces",
+        "checking clearance"
+      ],
+      "targetVocabulary": [
+        "park",
+        "side mirror",
+        "fold",
+        "narrow",
+        "space",
+        "clear"
+      ],
+      "brief": "A driver notices that her car is close to a narrow garage opening, folds in the side mirror before parking, and checks that the doorway remains clear.",
+      "storyPattern": {
+        "goal": "Park without the side mirror protruding into a narrow opening",
+        "relationship": "Driver parking her own car",
+        "interaction": "Notice the limited clearance and fold the mirror in before parking",
+        "outcome": "Park and check that the doorway remains clear"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-asks-municipal-worker-to-reopen-a-community-room",
+      "domain": "municipal_services",
+      "scenario": "residents_move_a_meeting_from_a_scheduled_community_room_to_the_courtyard",
+      "lexicalThemes": [
+        "community spaces",
+        "time limits",
+        "polite requests",
+        "alternative arrangements"
+      ],
+      "targetVocabulary": [
+        "community room",
+        "still inside",
+        "a few more minutes",
+        "scheduled",
+        "courtyard",
+        "move the chairs"
+      ],
+      "brief": "After a neighborhood meeting, Lior asks the municipal worker for a little more time because people are still inside collecting their things. The worker explains that another group needs the room soon and offers the covered courtyard. Lior checks that the chairs can be moved there, helps carry them out, and the group continues talking in the courtyard while the room is cleared.",
+      "storyPattern": {
+        "goal": "Continue a neighborhood gathering when its reserved room is needed by another group",
+        "relationship": "Resident coordinating with a municipal facility worker",
+        "interaction": "Explain why the group needs more time and respond to a practical alternative",
+        "outcome": "Move the conversation and chairs to an available outdoor space so the room can be cleared"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "friends-rearrange-a-family-visit-around-a-quiet-afternoon",
+      "domain": "family_friends",
+      "scenario": "sisters_adjust_a_family_visit_to_suit_their_fathers_preference_for_quiet",
+      "lexicalThemes": [
+        "family visits",
+        "preferences",
+        "gentle disagreement",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "quiet afternoon",
+        "tiring morning",
+        "go out",
+        "another day",
+        "short visit",
+        "suit you"
+      ],
+      "brief": "Dana visits her sister Rina with snacks. When they learn their father wants a quiet afternoon, they ask what he would enjoy. He wants to hear about Dana’s trip but prefers a short visit, so they stay at home and postpone their outing.",
+      "storyPattern": {
+        "goal": "Adapt a shared family plan to respect a relative’s preference for a quieter visit",
+        "relationship": "Two adult sisters visiting their father",
+        "interaction": "Explain the original plan, ask what the father prefers, and agree on a considerate compromise",
+        "outcome": "Have a short, calm visit at home and postpone the outing"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-joins-a-neighborhood-pottery-session",
+      "domain": "creative_hobbies",
+      "scenario": "Miriam_changes_from_altering_a_fired_bowl_to_making_a_practice_cup",
+      "lexicalThemes": [
+        "creative activities",
+        "clay and pottery",
+        "explaining experience",
+        "choosing a different project"
+      ],
+      "targetVocabulary": [
+        "pottery studio",
+        "clay",
+        "fired",
+        "handle",
+        "attach",
+        "practice cup"
+      ],
+      "brief": "Miriam brings a small bowl she made at home to a neighborhood pottery studio and asks about adding a handle. After learning the bowl has already been fired, she chooses to make a new clay cup and attach a handle before it goes into the kiln. With the facilitator's help, she leaves the cup on the shelf for unfired pieces.",
+      "storyPattern": {
+        "goal": "Choose a workable creative project after learning a material has a limitation",
+        "relationship": "Hobbyist and studio facilitator",
+        "interaction": "Explain the intended alteration and experience level, then consider a suitable alternative project",
+        "outcome": "Make a practice cup with a handle and leave it for the next stage"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-clarifies-correspondence-address-on-a-government-form",
+      "domain": "government_documents",
+      "scenario": "resident_clarifies_correspondence_address_before_submitting_a_service_form",
+      "lexicalThemes": [
+        "forms and fields",
+        "addresses",
+        "explaining a temporary arrangement",
+        "checking an entry"
+      ],
+      "targetVocabulary": [
+        "correspondence address",
+        "current address",
+        "receive mail",
+        "field",
+        "submit",
+        "confirm"
+      ],
+      "brief": "At a public-service counter, Yael asks Amit which address to write on a service form. Amit explains that the field is for the address where she wants to receive mail. Yael says she can receive mail at her home again, writes that address, gets Amit's confirmation, and submits the form.",
+      "storyPattern": {
+        "goal": "Enter the intended address on a form before submitting it",
+        "relationship": "Resident completing a form with help from a service clerk",
+        "interaction": "Explain the difference between a current home and a temporary mailing arrangement, then clarify what the address field means",
+        "outcome": "Write the address where correspondence should go, confirm the entry, and submit the form"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-recovers-access-to-an-online-account",
+      "domain": "digital_accounts",
+      "scenario": "account_owner_recovers_access_with_a_phone_code_and_updates_contact_email",
+      "lexicalThemes": [
+        "signing in",
+        "account recovery",
+        "passwords",
+        "phone codes",
+        "contact details",
+        "account settings"
+      ],
+      "targetVocabulary": [
+        "sign in",
+        "password",
+        "recovery message",
+        "old email address",
+        "phone number",
+        "code",
+        "account settings",
+        "update"
+      ],
+      "brief": "Yael contacts support agent Eitan because she cannot sign in after changing her email. He confirms that the account is active but its recovery message goes to the old address. She uses a code sent to the phone number on the account to set a new password, signs in, and updates her contact email in account settings.",
+      "storyPattern": {
+        "goal": "Regain access to a personal online account after its recovery message goes to an outdated email address",
+        "relationship": "Account owner and customer-support agent",
+        "interaction": "Explain the sign-in problem, clarify which recovery contact is outdated, and confirm an available alternative",
+        "outcome": "Use a code sent to the account owner's phone to reset the password, sign in, and update the contact email"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "traveler-checks-name-spelling-on-booking",
+      "domain": "travel_documents",
+      "scenario": "A traveler spots one different letter in the name on her booking and travel document and asks how to verify it before confirming her plans",
+      "lexicalThemes": [
+        "travel documents",
+        "names and spelling",
+        "bookings",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "booking",
+        "travel document",
+        "spelling",
+        "letter",
+        "check",
+        "confirm"
+      ],
+      "brief": "Before her trip, Noa compares the name on her booking with the name on her travel document, notices one different letter, sets the papers aside, and asks the travel provider how to check the discrepancy before confirming her plans.",
+      "storyPattern": {
+        "goal": "Clarify a name discrepancy between a travel booking and a document",
+        "relationship": "Traveler checking her own travel paperwork",
+        "interaction": "Compare the printed names, identify one differing letter, and ask how to verify it",
+        "outcome": "Set the papers aside and seek clarification before confirming plans"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "policyholder-reports-a-damaged-suitcase-handle",
+      "domain": "insurance_claims",
+      "scenario": "Traveler documents a cracked suitcase handle and reports the observation to her insurer",
+      "lexicalThemes": [
+        "insurance claims",
+        "travel belongings",
+        "damage",
+        "describing observations"
+      ],
+      "targetVocabulary": [
+        "suitcase",
+        "handle",
+        "crack",
+        "photo",
+        "describe",
+        "notes"
+      ],
+      "brief": "After returning from a trip, a traveler notices a crack in her suitcase handle, describes only what she observed to her insurer without guessing when the damage happened, and saves a photo with brief notes.",
+      "storyPattern": {
+        "goal": "Record newly noticed damage to a travel item accurately",
+        "relationship": "Policyholder documenting her own belongings",
+        "interaction": "Describe the visible damage to the insurer without claiming to know when it happened",
+        "outcome": "Save a photo of the damaged handle with brief notes"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "benefits-recipient-asks-about-a-missing-attachment",
+      "domain": "social_benefits",
+      "scenario": "Resident calls to check whether a possibly omitted page is in her benefits-office record",
+      "lexicalThemes": [
+        "benefits office",
+        "documents",
+        "missing page",
+        "checking a record"
+      ],
+      "targetVocabulary": [
+        "page",
+        "document",
+        "send",
+        "record",
+        "check",
+        "copy"
+      ],
+      "brief": "A resident calls a benefits office after sending a document, worried that she may have left out a page. She asks a worker to check the record and keeps a copy ready while the worker checks.",
+      "storyPattern": {
+        "goal": "Find out whether a possibly omitted page is in an office record",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Explain the uncertainty and ask the worker to check for the page",
+        "outcome": "Keep a copy ready while the record is checked"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-asks-which-date-to-write-on-a-copy",
+      "domain": "government_documents",
+      "scenario": "Resident leaves the date field on a document copy blank and marks it for clarification",
+      "lexicalThemes": [
+        "public documents",
+        "dates",
+        "copies",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "date",
+        "sign",
+        "blank",
+        "mark",
+        "ask"
+      ],
+      "brief": "A resident preparing a copy of a signed document is unsure whether to write the signing date or the date she made the copy. She leaves the field blank and marks it so she can ask before submitting the copy.",
+      "storyPattern": {
+        "goal": "Avoid entering the wrong date on a document copy",
+        "relationship": "Resident preparing paperwork independently",
+        "interaction": "Notice two possible dates and leave the field blank rather than guess",
+        "outcome": "Mark the field to clarify before submitting the copy"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "housemates-choose-how-to-split-a-shared-grocery-receipt",
+      "domain": "bills_taxes",
+      "scenario": "Housemates mark one personal grocery item separately before dividing shared groceries on a receipt",
+      "lexicalThemes": [
+        "shared expenses",
+        "groceries",
+        "receipts",
+        "fair division"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "shared",
+        "separate",
+        "item",
+        "mark",
+        "divide"
+      ],
+      "brief": "Two housemates return from the supermarket with one receipt. They notice that milk and bread are for both of them, while the chocolate was bought by only one. They mark the chocolate separately and divide the shared groceries.",
+      "storyPattern": {
+        "goal": "Distinguish personal purchases from shared groceries before dividing costs",
+        "relationship": "Housemates sharing household expenses",
+        "interaction": "Point out which receipt lines are personal and agree how to treat them",
+        "outcome": "Mark the separate items before splitting the shared ones"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "sender-checks-a-parcel-label-before-mailing",
+      "domain": "postal_parcels",
+      "scenario": "Sender checks and fixes the label on her parcel before mailing it",
+      "lexicalThemes": [
+        "parcels",
+        "labels",
+        "addresses",
+        "preparing mail"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "label",
+        "old address",
+        "cover",
+        "peel",
+        "press"
+      ],
+      "brief": "At home, a sender sees an old address beneath the return label on her parcel, covers it completely, and presses the label down again before mailing the parcel.",
+      "storyPattern": {
+        "goal": "Make the correct destination clear on a parcel",
+        "relationship": "Sender preparing her own parcel",
+        "interaction": "Notice an old address remains visible and adjust the label",
+        "outcome": "Cover the old address and secure the label"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "dog-owner-repairs-a-loose-leash-clip",
+      "domain": "pets_veterinary",
+      "scenario": "Dog owner replaces a leash with a faulty clip with a spare and checks the connection",
+      "lexicalThemes": [
+        "pet care",
+        "walking a dog",
+        "leash",
+        "checking equipment"
+      ],
+      "targetVocabulary": [
+        "leash",
+        "clip",
+        "close",
+        "spare",
+        "collar",
+        "check"
+      ],
+      "brief": "Before the walk, Noa noticed that the leash clip would not close. She took a spare leash from the drawer, attached it to her dog's collar, and checked the connection.",
+      "storyPattern": {
+        "goal": "Use secure walking equipment before taking a dog outside",
+        "relationship": "Pet owner caring for her dog",
+        "interaction": "Notice a faulty clip and choose a spare leash",
+        "outcome": "Attach the spare leash and check the connection"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "neighbors-share-a-folding-step-stool",
+      "domain": "neighbors_building",
+      "scenario": "A neighbor borrows and returns the shared folding step stool",
+      "lexicalThemes": [
+        "neighbors",
+        "shared storage",
+        "borrowing",
+        "returning items"
+      ],
+      "targetVocabulary": [
+        "step stool",
+        "borrow",
+        "shared",
+        "shelf",
+        "return",
+        "spot"
+      ],
+      "brief": "A neighbor borrowed a folding step stool from the shared building storage room to take a box down from a high shelf, then returned it to its usual spot.",
+      "storyPattern": {
+        "goal": "Use a shared item briefly for a practical task",
+        "relationship": "Neighbors who share building equipment",
+        "interaction": "Ask to borrow the step stool and receive help retrieving it",
+        "outcome": "Use the stool and put it back in its usual place"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-clarifies-a-delivery-instruction-for-a-gate",
+      "domain": "delivery_customer_service",
+      "scenario": "Resident guides a delivery worker from the closed main entrance to her open side gate",
+      "lexicalThemes": [
+        "deliveries",
+        "building entrances",
+        "directions",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "entrance",
+        "side gate",
+        "open",
+        "path",
+        "turn",
+        "find"
+      ],
+      "brief": "A resident helps a delivery worker reach her building entrance by explaining that the main entrance is closed and giving directions to the open side gate. The worker confirms that he found the entrance.",
+      "storyPattern": {
+        "goal": "Help a delivery worker reach the correct building entrance",
+        "relationship": "Resident and delivery worker",
+        "interaction": "Explain that the main entrance is closed and describe the alternate route",
+        "outcome": "Worker confirms that he has found the side entrance"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "shopper-corrects-a-mistaken-item-at-self-checkout",
+      "domain": "supermarket_queues",
+      "scenario": "A shopper corrects a wrongly identified herb at self-checkout",
+      "lexicalThemes": [
+        "supermarket",
+        "self-checkout",
+        "produce",
+        "correcting a mistake"
+      ],
+      "targetVocabulary": [
+        "scan",
+        "screen",
+        "parsley",
+        "cilantro",
+        "cancel",
+        "choose",
+        "check"
+      ],
+      "brief": "A shopper scans parsley at self-checkout, notices that the screen shows cilantro instead, cancels the entry, selects parsley, and checks that the screen matches the item.",
+      "storyPattern": {
+        "goal": "Make sure a produce item is entered correctly at checkout",
+        "relationship": "A shopper using a self-checkout independently",
+        "interaction": "Notice that the screen names a different herb, cancel the entry, and select parsley",
+        "outcome": "Check that the displayed item matches the parsley"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "driver-folds-a-side-mirror-before-parking",
+      "domain": "driving_parking",
+      "scenario": "Driver folds in her car's side mirror before parking beside a narrow garage opening",
+      "lexicalThemes": [
+        "parking",
+        "car parts",
+        "narrow spaces",
+        "checking clearance"
+      ],
+      "targetVocabulary": [
+        "park",
+        "side mirror",
+        "fold",
+        "narrow",
+        "space",
+        "clear"
+      ],
+      "brief": "A driver saw that the garage opening was narrow and her car's side mirror stuck out beside it. She folded the mirror in before pulling into the parking space, then checked that the opening remained clear.",
+      "storyPattern": {
+        "goal": "Park without the side mirror protruding into a narrow opening",
+        "relationship": "Driver parking her own car",
+        "interaction": "Notice the limited clearance and fold the mirror in before parking",
+        "outcome": "Park and check that the doorway remains clear"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-asks-municipal-worker-to-reopen-a-community-room",
+      "domain": "municipal_services",
+      "scenario": "residents_move_a_neighborhood_conversation_to_the_covered_courtyard",
+      "lexicalThemes": [
+        "community spaces",
+        "time limits",
+        "polite requests",
+        "alternative arrangements"
+      ],
+      "targetVocabulary": [
+        "חדר קהילתי",
+        "בפנים",
+        "עוד כמה דקות",
+        "מיועד",
+        "חצר מקורה",
+        "להעביר כיסאות"
+      ],
+      "brief": "After a neighborhood meeting, Lior finds the community room locked while people are still inside. A municipal worker explains that another group needs the room soon and offers the covered courtyard. Lior checks that the group can move the chairs there, helps carry them outside, and the group finishes its conversation in the courtyard.",
+      "storyPattern": {
+        "goal": "Continue a neighborhood gathering when its reserved room is needed by another group",
+        "relationship": "Resident coordinating with a municipal facility worker",
+        "interaction": "Explain why the group needs more time and respond to a practical alternative",
+        "outcome": "Move the conversation and chairs to an available outdoor space so the room can be cleared"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "friends-rearrange-a-family-visit-around-a-quiet-afternoon",
+      "domain": "family_friends",
+      "scenario": "sisters_adjust_a_family_visit_to_suit_their_fathers_preference_for_quiet",
+      "lexicalThemes": [
+        "family visits",
+        "preferences",
+        "gentle disagreement",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "quiet afternoon",
+        "tiring morning",
+        "go out",
+        "another day",
+        "short visit",
+        "suit you"
+      ],
+      "brief": "Dana visits her sister Rina, learns that their father prefers a quiet afternoon after a tiring morning, and joins Rina in asking what he would like. They bring snacks to the living room, have a short visit while he hears about Dana’s trip, and postpone their outing.",
+      "storyPattern": {
+        "goal": "Adapt a shared family plan to respect a relative’s preference for a quieter visit",
+        "relationship": "Two adult sisters visiting their father",
+        "interaction": "Explain the original plan, ask what the father prefers, and agree on a considerate compromise",
+        "outcome": "Have a short, calm visit at home and postpone the outing"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-joins-a-neighborhood-pottery-session",
+      "domain": "creative_hobbies",
+      "scenario": "pottery_hobbyist_changes_from_altering_a_fired_bowl_to_making_a_practice_cup",
+      "lexicalThemes": [
+        "creative activities",
+        "clay and pottery techniques",
+        "explaining experience",
+        "changing course"
+      ],
+      "targetVocabulary": [
+        "pottery session",
+        "clay",
+        "fired",
+        "handle",
+        "attach",
+        "practice cup"
+      ],
+      "brief": "At a neighborhood pottery session, Miriam brings a home-made bowl and wants to add a handle. After the facilitator explains that the bowl has already been fired, Miriam chooses to make a practice cup, attaches its handle with guidance, and leaves it on the shelf for unfired work.",
+      "storyPattern": {
+        "goal": "Choose a workable creative project after learning a material has a limitation",
+        "relationship": "Hobbyist and studio facilitator",
+        "interaction": "Explain the intended alteration and experience level, then consider a safer alternative project",
+        "outcome": "Make a practice piece that suits the material and leave it for the next stage"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-clarifies-correspondence-address-on-a-government-form",
+      "domain": "government_documents",
+      "scenario": "resident_clarifies_correspondence_address_before_submitting_a_service_form",
+      "lexicalThemes": [
+        "forms and fields",
+        "addresses",
+        "explaining a temporary living arrangement",
+        "receiving mail",
+        "checking and submitting a form"
+      ],
+      "targetVocabulary": [
+        "טופס",
+        "שדה",
+        "כתובת",
+        "דואר",
+        "לקבל",
+        "לכתוב",
+        "להגיש",
+        "לאשר"
+      ],
+      "brief": "Yael fills out a service form at a public-service counter, clarifies that the address field is where she wants correspondence sent, writes her home address now that she can receive mail there again, checks the entry with Amit, and submits the form.",
+      "storyPattern": {
+        "goal": "Enter the intended address on a form before submitting it",
+        "relationship": "Resident completing a form with help from a service clerk",
+        "interaction": "Explain the difference between a temporary stay with family and the address where correspondence should be sent, then clarify the meaning of the address field",
+        "outcome": "Write the address where correspondence should go, confirm the entry, and submit the form"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-recovers-access-to-an-online-account",
+      "domain": "digital_accounts",
+      "scenario": "account_owner_recovers_access_with_phone_code_and_updates_email",
+      "lexicalThemes": [
+        "signing in",
+        "account recovery",
+        "contact details",
+        "clarifying a message",
+        "updating settings"
+      ],
+      "targetVocabulary": [
+        "sign in",
+        "password",
+        "recovery message",
+        "old email address",
+        "phone number",
+        "code",
+        "account settings",
+        "update"
+      ],
+      "brief": "Yael contacts support agent Eitan after she cannot sign in to her online account because its recovery message goes to her old email. She uses a code sent to her phone to reset her password, signs in, and updates her contact email in the account settings.",
+      "storyPattern": {
+        "goal": "Regain access to a personal online account after its recovery message goes to an outdated email address",
+        "relationship": "Account owner and customer-support agent",
+        "interaction": "Explain the sign-in problem, clarify which recovery contact is outdated, and confirm an available alternative",
+        "outcome": "Use a code sent to the account owner's phone to reset the password, sign in, and update the contact email"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "traveler-checks-name-spelling-on-booking",
+      "domain": "travel_documents",
+      "scenario": "Traveler finds a one-letter difference between her booking and travel document and plans to ask the travel provider how to verify it",
+      "lexicalThemes": [
+        "travel documents",
+        "names and spelling",
+        "bookings",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "booking",
+        "travel document",
+        "spelling",
+        "letter",
+        "check",
+        "confirm"
+      ],
+      "brief": "Before her trip, the traveler compares the name on her booking with the name on her travel document and finds one different letter. She sets the papers aside and will contact the travel provider to ask how to verify the difference before confirming her plans.",
+      "storyPattern": {
+        "goal": "Clarify a name discrepancy between a travel booking and a document",
+        "relationship": "Traveler checking her own travel paperwork",
+        "interaction": "Compare the printed names, identify one differing letter, and ask how to verify it",
+        "outcome": "Set the papers aside and seek clarification before confirming plans"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "policyholder-reports-a-damaged-suitcase-handle",
+      "domain": "insurance_claims",
+      "scenario": "Traveler documents and reports a cracked suitcase handle after a trip",
+      "lexicalThemes": [
+        "insurance claims",
+        "travel belongings",
+        "damage",
+        "describing observations"
+      ],
+      "targetVocabulary": [
+        "מזוודה",
+        "ידית",
+        "נסדקה",
+        "לדווח",
+        "תמונה",
+        "הערות"
+      ],
+      "brief": "After returning from a trip, a traveler noticed a crack in her suitcase handle, described the visible damage to her insurer without guessing when it happened, and saved a photo with brief notes.",
+      "storyPattern": {
+        "goal": "Record newly noticed damage to a travel item accurately",
+        "relationship": "Policyholder documenting her own belongings",
+        "interaction": "Describe the visible damage to the insurer without claiming to know when it happened",
+        "outcome": "Save a photo of the damaged handle with brief notes"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "benefits-recipient-asks-about-a-missing-attachment",
+      "domain": "social_benefits",
+      "scenario": "Resident calls to confirm that a page she sent is in her benefits-office file",
+      "lexicalThemes": [
+        "benefits office",
+        "documents",
+        "missing page",
+        "checking a record"
+      ],
+      "targetVocabulary": [
+        "page",
+        "document",
+        "send",
+        "record",
+        "check",
+        "copy"
+      ],
+      "brief": "A resident calls a benefits office to ask whether a page she sent is in her record. The worker checks the file while the resident keeps her copy nearby, then finds the page.",
+      "storyPattern": {
+        "goal": "Find out whether a possibly omitted page is in an office record",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Explain the uncertainty and ask the worker to check for the page",
+        "outcome": "The worker finds the page in the file while the resident keeps her copy nearby"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-asks-which-date-to-write-on-a-copy",
+      "domain": "government_documents",
+      "scenario": "Resident marks an unclear date field on a copy of a signed document for clarification",
+      "lexicalThemes": [
+        "public documents",
+        "dates",
+        "copies",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "date",
+        "sign",
+        "blank",
+        "mark",
+        "ask"
+      ],
+      "brief": "A resident preparing a copy of a signed document is unsure whether a date field should show the signing date or the date she made the copy. She leaves it blank and marks it so she can ask at the public office before submitting the document.",
+      "storyPattern": {
+        "goal": "Avoid entering the wrong date on a document copy",
+        "relationship": "Resident preparing paperwork independently",
+        "interaction": "Notice that two possible dates could fit and leave the field blank rather than guess",
+        "outcome": "Mark the field to clarify before submitting the copy"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "housemates-choose-how-to-split-a-shared-grocery-receipt",
+      "domain": "bills_taxes",
+      "scenario": "Housemates mark personal purchases on a shared grocery receipt before splitting shared groceries",
+      "lexicalThemes": [
+        "shared expenses",
+        "groceries",
+        "receipts",
+        "fair division"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "shared",
+        "separate",
+        "item",
+        "mark",
+        "divide"
+      ],
+      "brief": "Two housemates review a shared grocery receipt, identify items bought for personal use, and mark them before dividing the cost of the shared groceries.",
+      "storyPattern": {
+        "goal": "Distinguish personal purchases from shared groceries before dividing costs",
+        "relationship": "Housemates sharing household expenses",
+        "interaction": "One housemate points out personal items on the receipt and they agree to mark those lines",
+        "outcome": "They mark the separate items before splitting the shared ones"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "sender-checks-a-parcel-label-before-mailing",
+      "domain": "postal_parcels",
+      "scenario": "Sender notices and covers an old address beneath a return label before mailing her parcel",
+      "lexicalThemes": [
+        "parcels",
+        "labels",
+        "addresses",
+        "preparing mail"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "return label",
+        "old address",
+        "peel back",
+        "cover",
+        "press down"
+      ],
+      "brief": "At home, a sender notices that an old address is still visible beneath the return label on her parcel. She peels the label back, completely covers the old address, and presses the label down again.",
+      "storyPattern": {
+        "goal": "Make the correct destination clear on a parcel",
+        "relationship": "Sender preparing her own parcel",
+        "interaction": "Notice an old address remains visible and adjust the label",
+        "outcome": "Cover the old address and secure the label"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "dog-owner-repairs-a-loose-leash-clip",
+      "domain": "pets_veterinary",
+      "scenario": "Dog owner replaces a leash with a faulty clasp with a spare and checks the connection before a walk",
+      "lexicalThemes": [
+        "pet care",
+        "walking a dog",
+        "leashes and collars",
+        "checking equipment"
+      ],
+      "targetVocabulary": [
+        "רצועה",
+        "סוגר",
+        "נסגר",
+        "נוספת",
+        "קולר",
+        "בודקת"
+      ],
+      "brief": "Before taking her dog for a walk, the owner notices that the leash clasp will not close properly. She takes a spare leash from a drawer, attaches it to the dog's collar, and checks the clasp before they leave.",
+      "storyPattern": {
+        "goal": "Use secure walking equipment before taking a dog outside",
+        "relationship": "Pet owner caring for her dog",
+        "interaction": "Notice a faulty clasp and choose a spare leash",
+        "outcome": "Attach the spare leash and check the connection before leaving"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "neighbors-share-a-folding-step-stool",
+      "domain": "neighbors_building",
+      "scenario": "Neighbors borrow and return a shared step stool for a brief household task",
+      "lexicalThemes": [
+        "neighbors",
+        "shared storage",
+        "borrowing",
+        "returning items"
+      ],
+      "targetVocabulary": [
+        "step stool",
+        "borrow",
+        "shared",
+        "shelf",
+        "return",
+        "spot"
+      ],
+      "brief": "Yael borrows the shared folding step stool from neighbor Dani to reach a high shelf, takes down a box, and returns the stool to its usual place after finishing.",
+      "storyPattern": {
+        "goal": "Use a shared item briefly for a practical task",
+        "relationship": "Neighbors who share building equipment",
+        "interaction": "Ask to borrow the step stool and receive help retrieving it",
+        "outcome": "Use the stool and put it back in its usual place"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-clarifies-a-delivery-instruction-for-a-gate",
+      "domain": "delivery_customer_service",
+      "scenario": "Resident guides a delivery worker from the closed main entrance to the open side gate",
+      "lexicalThemes": [
+        "deliveries",
+        "building entrances",
+        "directions",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "entrance",
+        "side gate",
+        "open",
+        "path",
+        "turn",
+        "find"
+      ],
+      "brief": "A delivery worker calls because the building's main entrance is closed. The resident explains that the side gate is open and describes the path to her entrance; the worker confirms he has found it.",
+      "storyPattern": {
+        "goal": "Help a delivery worker reach the correct building entrance",
+        "relationship": "Resident and delivery worker",
+        "interaction": "Explain that the main entrance is closed and describe the alternate route",
+        "outcome": "Worker confirms that he has found the side entrance"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "shopper-corrects-a-mistaken-item-at-self-checkout",
+      "domain": "supermarket_queues",
+      "scenario": "Correcting a parsley selection at self-checkout",
+      "lexicalThemes": [
+        "supermarket",
+        "self-checkout",
+        "produce",
+        "correcting a mistake"
+      ],
+      "targetVocabulary": [
+        "scan",
+        "screen",
+        "parsley",
+        "cancel",
+        "choose",
+        "correct"
+      ],
+      "brief": "A shopper scans parsley at a self-checkout, notices that the screen identifies a different herb, cancels the selection, chooses parsley, and checks the display.",
+      "storyPattern": {
+        "goal": "Make sure a produce item is entered correctly at checkout",
+        "relationship": "Shopper using a self-checkout independently",
+        "interaction": "Notice that the screen names a different herb, cancel the entry, and select the right item",
+        "outcome": "Verify that the displayed item matches the parsley"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "driver-folds-a-side-mirror-before-parking",
+      "domain": "driving_parking",
+      "scenario": "A driver folds in her side mirror before parking beside a narrow garage opening",
+      "lexicalThemes": [
+        "parking",
+        "car parts",
+        "narrow spaces",
+        "checking clearance"
+      ],
+      "targetVocabulary": [
+        "park",
+        "side mirror",
+        "fold",
+        "narrow",
+        "space",
+        "clear"
+      ],
+      "brief": "A driver notices that her car is close to a narrow garage opening. She folds in the side mirror before parking, then checks that the doorway is clear.",
+      "storyPattern": {
+        "goal": "Park without the side mirror protruding into a narrow opening",
+        "relationship": "Driver parking her own car",
+        "interaction": "Notice the limited clearance and fold the mirror in before parking",
+        "outcome": "Park and check that the doorway remains clear"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-asks-municipal-worker-to-reopen-a-community-room",
+      "domain": "municipal_services",
+      "scenario": "residents_move_a_meeting_from_a_scheduled_community_room_to_the_courtyard",
+      "lexicalThemes": [
+        "community spaces",
+        "time limits",
+        "polite requests",
+        "alternative arrangements"
+      ],
+      "targetVocabulary": [
+        "community room",
+        "still inside",
+        "a few more minutes",
+        "scheduled",
+        "covered courtyard",
+        "move the chairs"
+      ],
+      "brief": "After a neighborhood meeting, Lior finds the community-room door locked while several people are still inside collecting their things. She asks the municipal worker for a few more minutes. The worker explains that another group is expected soon and offers the covered courtyard instead. Lior checks that the group can move its chairs there, thanks the worker, and helps carry them outside. The room is cleared for the next group, and the residents finish their conversation in the courtyard.",
+      "storyPattern": {
+        "goal": "Continue a neighborhood gathering when its reserved room is needed by another group",
+        "relationship": "Resident coordinating with a municipal facility worker",
+        "interaction": "Explain why the group needs more time and respond to a practical alternative",
+        "outcome": "Move the conversation and chairs to an available covered courtyard so the room can be cleared"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "friends-rearrange-a-family-visit-around-a-quiet-afternoon",
+      "domain": "family_friends",
+      "scenario": "sisters_adjust_a_family_visit_to_suit_their_fathers_preference_for_quiet",
+      "lexicalThemes": [
+        "family visits",
+        "preferences",
+        "gentle disagreement",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "quiet afternoon",
+        "tiring morning",
+        "go out",
+        "another day",
+        "short visit",
+        "suit you"
+      ],
+      "brief": "Dana visits her sister Rina, learns that their father would prefer a quiet afternoon after a tiring morning, and agrees with Rina and their father to have a short visit at home and postpone their outing.",
+      "storyPattern": {
+        "goal": "Adapt a shared family plan to respect a relative’s preference for a quieter visit",
+        "relationship": "Two adult sisters visiting their father",
+        "interaction": "Explain the original plan, ask what the father prefers, and agree on a considerate compromise",
+        "outcome": "Have a short, calm visit at home and postpone the outing"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-joins-a-neighborhood-pottery-session",
+      "domain": "creative_hobbies",
+      "scenario": "pottery_hobbyist_makes_a_practice_cup_instead_of_altering_a_fired_bowl",
+      "lexicalThemes": [
+        "creative activities",
+        "clay and pottery techniques",
+        "explaining experience",
+        "choosing an alternative"
+      ],
+      "targetVocabulary": [
+        "pottery session",
+        "clay",
+        "fired",
+        "handle",
+        "attach",
+        "practice cup"
+      ],
+      "brief": "At a neighborhood pottery studio, Miriam brings a small bowl she made at home and hopes to add a handle. After learning that attaching a handle to an already fired piece is not a good option, she chooses to make a practice cup instead, attaches its handle with the facilitator’s guidance, and leaves it on the shelf for unfired work.",
+      "storyPattern": {
+        "goal": "Choose a workable creative project after learning a material has a limitation",
+        "relationship": "Hobbyist and studio facilitator",
+        "interaction": "Explain the intended alteration and experience level, then consider a practical alternative project",
+        "outcome": "Make a practice cup, attach its handle with guidance, and leave it for the next stage"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-clarifies-correspondence-address-on-a-government-form",
+      "domain": "government_documents",
+      "scenario": "resident_confirms_correspondence_address_and_submits_service_form",
+      "lexicalThemes": [
+        "forms and fields",
+        "addresses",
+        "temporary mail arrangements",
+        "checking an entry and submitting a form"
+      ],
+      "targetVocabulary": [
+        "טופס",
+        "שדה",
+        "כתובת נוכחית",
+        "כתובת להתכתבות",
+        "לקבל דואר",
+        "לוודא",
+        "להגיש"
+      ],
+      "brief": "At a public-service counter, Yael is completing a service form and asks Amit which address belongs in the correspondence-address field. She explains that she had been receiving mail at a family member's home, but can now receive it at her current home again. Amit explains that the field is for the address where she wants mail sent, confirms that she entered her current address in the correct field, and Yael submits the form.",
+      "storyPattern": {
+        "goal": "Enter the intended address on a form before submitting it",
+        "relationship": "Resident completing a form with help from a service clerk",
+        "interaction": "Explain the difference between a current home and a temporary mailing arrangement, then clarify what the address field means",
+        "outcome": "Write the address where correspondence should go, confirm the entry, and submit the form"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-03",
+      "storyId": "resident-recovers-access-to-an-online-account",
+      "domain": "digital_accounts",
+      "scenario": "account_owner_recovers_access_with_phone_code_and_updates_contact_email",
+      "lexicalThemes": [
+        "signing in",
+        "account recovery",
+        "contact details",
+        "clarifying a message",
+        "updating settings"
+      ],
+      "targetVocabulary": [
+        "להיכנס לחשבון",
+        "סיסמה",
+        "הודעת שחזור",
+        "כתובת ישנה",
+        "מספר טלפון",
+        "קוד חד-פעמי",
+        "הגדרות החשבון",
+        "לעדכן"
+      ],
+      "brief": "Yael contacts support after changing her email address and losing access to her online account. Eitan confirms the account is active, explains that recovery messages go to the old address, and sends a one-time code to her account phone number. Yael enters it herself, chooses a new password, signs in, then updates and saves her contact email in account settings.",
+      "storyPattern": {
+        "goal": "Regain access to a personal online account after its recovery message goes to an outdated email address",
+        "relationship": "Account owner and customer-support agent",
+        "interaction": "Explain the sign-in problem, clarify which recovery contact is outdated, and confirm an available alternative",
+        "outcome": "Use a code sent to the account owner's phone to reset the password, sign in, and update the contact email"
+      },
+      "edition": "bet"
     }
   ]
 }
