@@ -46665,6 +46665,1428 @@
         "outcome": "Use a code sent to the account owner's phone to reset the password, sign in, and update the contact email"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "bank-clerk-explains-a-cash-deposit-receipt",
+      "domain": "banking_credit",
+      "scenario": "customer_asks_bank_clerk_to_identify_transaction_number_on_cash_deposit_receipt",
+      "lexicalThemes": [
+        "bank receipt",
+        "cash deposit",
+        "transaction number",
+        "identifying details"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "deposit",
+        "number",
+        "circle",
+        "copy"
+      ],
+      "brief": "A customer asks a bank clerk to point out the transaction number on her cash-deposit receipt, then circles it on her copy.",
+      "storyPattern": {
+        "goal": "Identify the transaction number on a cash-deposit receipt",
+        "relationship": "Bank customer and clerk",
+        "interaction": "Explain what is unclear and ask the clerk to point out the relevant number",
+        "outcome": "Circle the transaction number on the receipt"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "tenant-secures-a-wobbly-shelf-bracket",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_takes_books_down_and_shows_landlord_a_loose_shelf_bracket",
+      "lexicalThemes": [
+        "shelf",
+        "bracket",
+        "books",
+        "loose",
+        "table"
+      ],
+      "targetVocabulary": [
+        "מדף",
+        "תומך",
+        "רופף",
+        "להוריד",
+        "שולחן"
+      ],
+      "brief": "A tenant notices that one shelf bracket is loose, takes the books down, shows the landlord, and puts the books on a table until he fixes the bracket.",
+      "storyPattern": {
+        "goal": "Keep books off a shelf with a loose bracket",
+        "relationship": "Tenant and landlord",
+        "interaction": "Show the loose bracket and explain why the shelf should not be used for now",
+        "outcome": "Move the books to a table until the bracket is secured"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "employee-corrects-a-shift-entry",
+      "domain": "work_pay",
+      "scenario": "employee_adds_forgotten_tuesday_shift_to_work_hours_list",
+      "lexicalThemes": [
+        "work hours",
+        "shift",
+        "list",
+        "mistake",
+        "correction"
+      ],
+      "targetVocabulary": [
+        "shift",
+        "hours",
+        "forgot",
+        "add",
+        "check"
+      ],
+      "brief": "An employee prepares a list of work hours, notices she forgot to include her Tuesday shift, tells her supervisor, adds it, and checks the list with her.",
+      "storyPattern": {
+        "goal": "Make a personal work-hours note accurate before sharing it",
+        "relationship": "Employee and supervisor",
+        "interaction": "Admit that a shift was left off and add the missing entry",
+        "outcome": "Review the corrected note together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "resident-asks-which-bin-takes-a-broken-small-appliance",
+      "domain": "municipal_services",
+      "scenario": "resident_asks_where_to_leave_broken_desk_fan",
+      "lexicalThemes": [
+        "small appliance",
+        "broken fan",
+        "collection point",
+        "sign",
+        "disposal"
+      ],
+      "targetVocabulary": [
+        "fan",
+        "broken",
+        "where",
+        "sign",
+        "leave"
+      ],
+      "brief": "A resident's small fan stops working. She asks a nearby municipal worker where to leave it, then puts it at the marked collection point for small appliances.",
+      "storyPattern": {
+        "goal": "Leave a broken small appliance at the appropriate collection point",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Explain what the item is and ask where it belongs",
+        "outcome": "Use the marked collection spot indicated by the worker"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "worker-asks-about-a-missing-break-entry",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_how_to_handle_missing_break_entry_on_time_record",
+      "lexicalThemes": [
+        "time record",
+        "break",
+        "missing entry",
+        "payroll",
+        "clarify"
+      ],
+      "targetVocabulary": [
+        "record",
+        "break",
+        "missing",
+        "add",
+        "check"
+      ],
+      "brief": "An employee filling in a simple work time record notices that her break is missing. She asks the payroll assistant whether to add it herself, and he says they will check the entry together before she submits the record.",
+      "storyPattern": {
+        "goal": "Handle an omitted break entry accurately on a work time record",
+        "relationship": "Employee and payroll assistant",
+        "interaction": "Point out the missing entry and ask before changing the record",
+        "outcome": "Pause submission while the assistant checks the entry with her"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friend-apologizes-for-mixing-up-two-books",
+      "domain": "family_friends",
+      "scenario": "friends_exchange_books_after_one_brought_the_wrong_book",
+      "lexicalThemes": [
+        "borrowed books",
+        "a mix-up",
+        "apologizing",
+        "bringing the right book next time",
+        "agreeing to exchange books"
+      ],
+      "targetVocabulary": [
+        "book",
+        "wrong",
+        "sorry",
+        "bring",
+        "next time"
+      ],
+      "brief": "Two friends are returning books to each other. Michal realizes she brought the wrong book, apologizes, offers to bring the right one next time, and her friend agrees to exchange books then.",
+      "storyPattern": {
+        "goal": "Own a simple mix-up while returning a borrowed item",
+        "relationship": "Two friends",
+        "interaction": "Admit the mistake and offer a clear way to correct it",
+        "outcome": "Agree to exchange the correct book next time"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "shopper-chooses-a-quiet-color-for-a-backpack",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_and_chooses_a_plain_dark_backpack",
+      "lexicalThemes": [
+        "backpack",
+        "color",
+        "preference",
+        "work",
+        "weekend"
+      ],
+      "targetVocabulary": [
+        "compare",
+        "dark",
+        "plain",
+        "suit",
+        "choose"
+      ],
+      "brief": "A shopper compares two backpacks, chooses the plain dark one because it suits work and weekends, and leaves the brighter one on display.",
+      "storyPattern": {
+        "goal": "Choose a versatile everyday bag that suits a personal style preference",
+        "relationship": "Shopper making an independent choice",
+        "interaction": "State a preference and give a practical reason for it",
+        "outcome": "Choose the plain backpack for use on different occasions"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "child-and-parent-label-leftover-lunch",
+      "domain": "school_childcare",
+      "scenario": "child_places_leftover_pasta_container_in_school_bag_side_pocket",
+      "lexicalThemes": [
+        "school lunch",
+        "leftover pasta",
+        "container",
+        "school bag",
+        "side pocket",
+        "books"
+      ],
+      "targetVocabulary": [
+        "lunch",
+        "container",
+        "bag",
+        "pocket",
+        "books"
+      ],
+      "brief": "A girl asks her father how to pack leftover pasta for school without pressing the container against her books. He suggests the side pocket, and she puts the container there before closing her bag.",
+      "storyPattern": {
+        "goal": "Pack lunch without pressing the container against school books",
+        "relationship": "Child and parent getting a school bag ready",
+        "interaction": "The child explains her concern and asks where to put the lunch container; her father suggests a simple place",
+        "outcome": "The child puts the container in the side pocket before closing the bag"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "caller-asks-a-friend-to-repeat-a-street-name",
+      "domain": "phone_internet",
+      "scenario": "caller_politely_asks_friend_to_repeat_a_missed_street_name_and_writes_it_down",
+      "lexicalThemes": [
+        "phone call",
+        "street name",
+        "repeat",
+        "slowly",
+        "write down"
+      ],
+      "targetVocabulary": [
+        "sorry",
+        "repeat",
+        "slowly",
+        "street",
+        "write"
+      ],
+      "brief": "On a phone call, a woman misses the street name her friend says, asks her to repeat it slowly, and writes it down.",
+      "storyPattern": {
+        "goal": "Catch a street name that was missed during a call",
+        "relationship": "Friends speaking by phone",
+        "interaction": "Say that the name was missed and ask for a slower repetition",
+        "outcome": "Hear the name again and write it down"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "walker-pauses-to-read-a-plant-label",
+      "domain": "nature_outdoors",
+      "scenario": "two_companions_read_a_hard_to_see_plant_label_in_a_public_garden",
+      "lexicalThemes": [
+        "public garden",
+        "plant label",
+        "reading",
+        "moving closer",
+        "sharing"
+      ],
+      "targetVocabulary": [
+        "plant",
+        "sign",
+        "read",
+        "name",
+        "look"
+      ],
+      "brief": "Two companions walking in a public garden move closer to a plant label that is hard to read from the path. One reads the plant's name and points it out to her companion.",
+      "storyPattern": {
+        "goal": "Read a plant name on a garden label and share it with a companion",
+        "relationship": "Two companions walking in a public garden",
+        "interaction": "Move closer to the label when its text is hard to read",
+        "outcome": "Read the name and point it out to the companion"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friends-set-a-fair-turn-at-the-ping-pong-table",
+      "domain": "sports_recreation",
+      "scenario": "friends_propose_one_short_ping_pong_game_before_yielding_a_busy_table",
+      "lexicalThemes": [
+        "ping-pong",
+        "shared space",
+        "turn",
+        "short game",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "table",
+        "turn",
+        "game",
+        "short",
+        "next"
+      ],
+      "brief": "Two friends see another pair waiting at a busy ping-pong table. They suggest playing one short game and then giving the next pair a turn. The pair agrees, and the friends start playing.",
+      "storyPattern": {
+        "goal": "Use a busy recreation table while making room for others",
+        "relationship": "Friends and other visitors sharing a ping-pong table",
+        "interaction": "Suggest a limited turn and check that the waiting pair agrees",
+        "outcome": "Play one short game before giving the table to the next pair"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "tenant-asks-landlord-to-adjust-a-balcony-drain-cover",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_landlord_clear_leaves_from_balcony_drain_and_plan_a_fitting_cover_replacement",
+      "lexicalThemes": [
+        "rental home",
+        "balcony drainage",
+        "describing a small problem",
+        "asking how a fixture works",
+        "agreeing on a practical next step"
+      ],
+      "targetVocabulary": [
+        "balcony",
+        "drain",
+        "cover",
+        "leaves",
+        "pool",
+        "crack",
+        "lift",
+        "fit",
+        "replace",
+        "meanwhile"
+      ],
+      "brief": "After a windy evening, a tenant finds leaves around the balcony drain and water pooling by the door. She asks her landlord how to lift the cover. They clear the leaves, notice a crack, and set the damaged cover aside; he will bring a suitable replacement, and she will keep the balcony clear and check the water flow meanwhile.",
+      "storyPattern": {
+        "goal": "Keep rainwater moving off a balcony without forcing a damaged drain cover back into place",
+        "relationship": "Tenant and landlord discussing a small home-maintenance issue",
+        "interaction": "Describe the pooling water, ask how to lift the cover, and point out the crack discovered during cleaning",
+        "outcome": "Clear the leaves, set aside the cracked cover, and agree that the landlord will bring a suitable replacement"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "reader-joins-a-library-storytelling-evening",
+      "domain": "arts_events",
+      "scenario": "visitor_finds_a_listening_seat_at_a_full_library_reading_and_borrows_the_featured_collection",
+      "lexicalThemes": [
+        "local cultural events",
+        "finding an accessible place to listen",
+        "expressing a preference",
+        "asking where a book is",
+        "borrowing a book"
+      ],
+      "targetVocabulary": [
+        "library",
+        "reading",
+        "full",
+        "seat",
+        "adjoining room",
+        "speaker",
+        "break",
+        "collection",
+        "shelf",
+        "borrow"
+      ],
+      "brief": "A woman visits a neighborhood library's evening reading. The room is full, so she asks the organizer about listening from the side. She learns that an adjoining room has chairs and a speaker, chooses a seat there, and borrows the collection after asking the organizer where it is.",
+      "storyPattern": {
+        "goal": "Join a crowded local reading event and find a comfortable way to listen",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain a preference to stay near the readers, ask about seating, and clarify whether the adjoining room can be heard from",
+        "outcome": "Choose a seat in the adjoining room and borrow the collection after the reading"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "siblings-decide-how-to-use-leftover-herbs",
+      "domain": "food_cooking",
+      "scenario": "siblings_taste_and_adjust_leftover_herbs_while_finishing_a_shared_dinner",
+      "lexicalThemes": [
+        "cooking together",
+        "leftover ingredients",
+        "stating a preference with a reason",
+        "tasting and adjusting",
+        "dividing kitchen tasks"
+      ],
+      "targetVocabulary": [
+        "leftover",
+        "herbs",
+        "chop",
+        "pot",
+        "taste",
+        "strong",
+        "gradually",
+        "stir",
+        "save",
+        "scatter"
+      ],
+      "brief": "Adult siblings Noa and Uri prepare dinner at home with a small bunch of herbs left from the previous day. They disagree gently about how much to add, taste a little first, then add more gradually and save a few leaves for the top of the dish before eating.",
+      "storyPattern": {
+        "goal": "Use leftover herbs in dinner while keeping their flavor balanced",
+        "relationship": "Adult siblings sharing dinner preparation",
+        "interaction": "Disagree gently about how much to add and suggest tasting a small amount before deciding",
+        "outcome": "Add herbs gradually, reserve a few leaves for garnish, and finish the meal"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friends-compare-two-local-bus-routes-to-a-market",
+      "domain": "transport_fares_routes",
+      "scenario": "friends_compare_bus_stops_and_choose_the_route_with_a_shorter_walk_to_a_market",
+      "lexicalThemes": [
+        "public transport",
+        "comparing routes",
+        "asking for clarification",
+        "landmarks and stops",
+        "changing a plan"
+      ],
+      "targetVocabulary": [
+        "bus",
+        "route",
+        "stop",
+        "map",
+        "closer",
+        "entrance",
+        "opposite side",
+        "crossing",
+        "walk",
+        "instead"
+      ],
+      "brief": "Yael and Amir compare the stops on two bus routes to an open-air market, choose the route with the closer stop, and cross the busy street together to reach the entrance.",
+      "storyPattern": {
+        "goal": "Choose a bus route that leaves less walking to a shared destination",
+        "relationship": "Two friends traveling together",
+        "interaction": "Compare the stops on a route map and clarify which one is closer to the destination",
+        "outcome": "Take the route with the nearer stop and walk together from the stop using a crossing"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "coworkers-negotiate-a-change-to-a-shift-handover",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_replace_a_long_written_shift_note_with_a_brief_joint_check_and_handover",
+      "lexicalThemes": [
+        "shift handover",
+        "passing on information",
+        "polite disagreement",
+        "checking task status",
+        "confirming shared understanding"
+      ],
+      "targetVocabulary": [
+        "shift",
+        "handover",
+        "note",
+        "customer request",
+        "already",
+        "remaining",
+        "check together",
+        "cross off",
+        "repeat back",
+        "clear"
+      ],
+      "brief": "Outgoing coworker Dana shares a brief shift handover with Noa, who is setting up. They check a customer request together, find it completed, and confirm the remaining shelf task.",
+      "storyPattern": {
+        "goal": "Pass on essential shift information without creating an unnecessary long note",
+        "relationship": "Outgoing and incoming coworkers",
+        "interaction": "Explain why an update matters, acknowledge the incoming coworker's preference, and propose checking the status together",
+        "outcome": "Find that one item is complete, identify the remaining task, and confirm the handover clearly"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "bank-clerk-explains-a-cash-deposit-receipt",
+      "domain": "banking_credit",
+      "scenario": "customer_asks_bank_clerk_to_identify_transaction_number_on_cash_deposit_receipt",
+      "lexicalThemes": [
+        "bank receipt",
+        "cash deposit",
+        "transaction number",
+        "identifying details"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "deposit",
+        "number",
+        "circle",
+        "copy"
+      ],
+      "brief": "A customer asks a bank clerk to identify the transaction number on her cash-deposit receipt, then circles it on her copy.",
+      "storyPattern": {
+        "goal": "Identify the transaction number on a cash-deposit receipt",
+        "relationship": "Bank customer and clerk",
+        "interaction": "Explain what is unclear and ask the clerk to point out the relevant number",
+        "outcome": "Circle the transaction number on the receipt"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "tenant-secures-a-wobbly-shelf-bracket",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_moves_books_from_shelf_after_showing_landlord_a_loose_support",
+      "lexicalThemes": [
+        "shelf",
+        "shelf support",
+        "books",
+        "loose",
+        "table"
+      ],
+      "targetVocabulary": [
+        "מדף",
+        "חלק שמחזיק",
+        "השתחרר",
+        "הוריד",
+        "שולחן"
+      ],
+      "brief": "A tenant notices that one part holding up a wall shelf has come loose. She removes the books, shows the landlord, and they put the books on a table until he secures the shelf.",
+      "storyPattern": {
+        "goal": "Keep books off a shelf with a loose bracket",
+        "relationship": "Tenant and landlord",
+        "interaction": "Show the loose bracket and explain why the shelf should not be used for now",
+        "outcome": "Move the books to a table until the bracket is secured"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "employee-corrects-a-shift-entry",
+      "domain": "work_pay",
+      "scenario": "employee_corrects_missing_tuesday_shift_in_work_hours_note",
+      "lexicalThemes": [
+        "work hours",
+        "shift",
+        "note",
+        "mistake",
+        "correction"
+      ],
+      "targetVocabulary": [
+        "shift",
+        "hours",
+        "forgot",
+        "add",
+        "check"
+      ],
+      "brief": "An employee notices that she left a Tuesday shift off her personal work-hours note. She tells her supervisor, adds the missing hours, and checks the corrected note with her.",
+      "storyPattern": {
+        "goal": "Make a personal work-hours note accurate before sharing it",
+        "relationship": "Employee and supervisor",
+        "interaction": "The employee admits that she left a shift off and adds the missing hours with her supervisor",
+        "outcome": "They review the corrected note together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "resident-asks-which-bin-takes-a-broken-small-appliance",
+      "domain": "municipal_services",
+      "scenario": "resident_asks_municipal_worker_where_to_leave_a_broken_small_appliance",
+      "lexicalThemes": [
+        "small appliance",
+        "broken fan",
+        "collection point",
+        "sign",
+        "disposal"
+      ],
+      "targetVocabulary": [
+        "fan",
+        "broken",
+        "where",
+        "sign",
+        "leave"
+      ],
+      "brief": "A resident's small desk fan stops working. She asks a nearby municipal worker where to leave it, and he points out the marked collection spot for small appliances. She leaves the fan there.",
+      "storyPattern": {
+        "goal": "Leave a broken small appliance at the appropriate collection point",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Explain what the item is and ask where it belongs",
+        "outcome": "Use the marked collection spot indicated by the worker"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "worker-asks-about-a-missing-break-entry",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_missing_break_entry_before_submitting_time_record",
+      "lexicalThemes": [
+        "work time record",
+        "break",
+        "missing entry",
+        "payroll",
+        "checking before submission"
+      ],
+      "targetVocabulary": [
+        "דוח שעות",
+        "הפסקה",
+        "חסר",
+        "להוסיף",
+        "לבדוק",
+        "לשלוח"
+      ],
+      "brief": "An employee filling in a work time record notices that her break is missing. She asks the payroll assistant whether she should add it herself; he says they will check the entry together before she submits the record, so she pauses submission.",
+      "storyPattern": {
+        "goal": "Handle an omitted break entry accurately on a work time record",
+        "relationship": "Employee and payroll assistant",
+        "interaction": "The employee points out the missing entry and asks before changing the record",
+        "outcome": "She pauses submission while the assistant checks the entry with her"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friend-apologizes-for-mixing-up-two-books",
+      "domain": "family_friends",
+      "scenario": "A friend brings the wrong novel while returning a borrowed book",
+      "lexicalThemes": [
+        "borrowed book",
+        "wrong item",
+        "apology",
+        "next time",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "book",
+        "wrong",
+        "sorry",
+        "bring",
+        "next time"
+      ],
+      "brief": "Two friends meet to return books to each other. One realizes she brought the wrong novel, apologizes, and offers to bring the right book next time. Her friend agrees.",
+      "storyPattern": {
+        "goal": "Own a simple mix-up while returning a borrowed item",
+        "relationship": "Two friends",
+        "interaction": "Admit the mistake and offer a clear way to correct it",
+        "outcome": "Agree to exchange the correct book next time"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "shopper-chooses-a-quiet-color-for-a-backpack",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_and_chooses_a_plain_dark_backpack",
+      "lexicalThemes": [
+        "backpacks",
+        "color",
+        "preference",
+        "work",
+        "weekend"
+      ],
+      "targetVocabulary": [
+        "prefer",
+        "plain",
+        "dark",
+        "work",
+        "choose"
+      ],
+      "brief": "A shopper compares two backpacks in a store, prefers the plain dark one because it suits both work and weekends, chooses it, and leaves the brighter backpack on display.",
+      "storyPattern": {
+        "goal": "Choose a versatile everyday bag that suits a personal style preference",
+        "relationship": "Shopper making an independent choice",
+        "interaction": "State a preference and give a practical reason for it",
+        "outcome": "Choose the plain dark backpack for work and weekends, leaving the brighter one on display"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "child-and-parent-label-leftover-lunch",
+      "domain": "school_childcare",
+      "scenario": "daughter_packs_leftover_pasta_in_school_bag_side_pocket",
+      "lexicalThemes": [
+        "school lunch",
+        "leftover pasta",
+        "food container",
+        "school bag",
+        "side pocket",
+        "books"
+      ],
+      "targetVocabulary": [
+        "ארוחת צהריים",
+        "פסטה",
+        "קופסה",
+        "תיק",
+        "כיס",
+        "ספרים"
+      ],
+      "brief": "A girl packs leftover pasta for school lunch, asks her father how to keep the container from pressing against her books, and puts it in the bag's side pocket before closing the bag.",
+      "storyPattern": {
+        "goal": "Pack lunch without pressing the container against school books",
+        "relationship": "Child and parent getting a school bag ready",
+        "interaction": "The child explains her concern and asks her father where to put the lunch container; he suggests the side pocket",
+        "outcome": "She puts the container in the side pocket before closing the bag"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "caller-asks-a-friend-to-repeat-a-street-name",
+      "domain": "phone_internet",
+      "scenario": "caller_politely_asks_friend_to_repeat_a_missed_street_name_and_writes_it_down",
+      "lexicalThemes": [
+        "phone call",
+        "street name",
+        "repeat",
+        "slowly",
+        "write down"
+      ],
+      "targetVocabulary": [
+        "sorry",
+        "repeat",
+        "slowly",
+        "street",
+        "write"
+      ],
+      "brief": "Dana speaks with a friend by phone, misses a street name, asks her friend to repeat it slowly, and writes it down.",
+      "storyPattern": {
+        "goal": "Catch a street name that was missed during a call",
+        "relationship": "Friends speaking by phone",
+        "interaction": "Say that the name was missed and ask for a slower repetition",
+        "outcome": "Hear the name again and write it down"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "walker-pauses-to-read-a-plant-label",
+      "domain": "nature_outdoors",
+      "scenario": "visitor_moves_closer_to_a_public_garden_label_and_shares_the_plant_name",
+      "lexicalThemes": [
+        "public garden",
+        "plant label",
+        "reading",
+        "moving closer",
+        "sharing a discovery"
+      ],
+      "targetVocabulary": [
+        "צמח",
+        "שלט",
+        "לקרוא",
+        "שם",
+        "להסתכל"
+      ],
+      "brief": "During a walk in a public garden, a woman could not read a plant label from the path. She stepped closer, read the plant's name, and showed it to her companion.",
+      "storyPattern": {
+        "goal": "Read a plant name on a garden label and share it with a companion",
+        "relationship": "Two companions walking in a public garden",
+        "interaction": "Move closer to the label when its text is hard to read",
+        "outcome": "Read the name and point it out to the companion"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friends-set-a-fair-turn-at-the-ping-pong-table",
+      "domain": "sports_recreation",
+      "scenario": "friends_propose_one_short_ping_pong_game_before_yielding_a_busy_table",
+      "lexicalThemes": [
+        "ping-pong",
+        "shared space",
+        "turn",
+        "short game",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "table",
+        "turn",
+        "game",
+        "short",
+        "next"
+      ],
+      "brief": "Two friends arrive at a busy ping-pong table and agree with the waiting pair to play one short game before giving them the table.",
+      "storyPattern": {
+        "goal": "Use a busy recreation table while making room for others",
+        "relationship": "Friends and other visitors sharing a ping-pong table",
+        "interaction": "Suggest a limited turn and check that the waiting pair agrees",
+        "outcome": "Play one short game before giving the table to the next pair"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "tenant-asks-landlord-to-adjust-a-balcony-drain-cover",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_landlord_clear_leaves_from_balcony_drain_and_plan_a_fitting_cover_replacement",
+      "lexicalThemes": [
+        "rental home",
+        "balcony drainage",
+        "describing a small problem",
+        "asking how a fixture works",
+        "agreeing on a practical next step"
+      ],
+      "targetVocabulary": [
+        "balcony",
+        "drain",
+        "cover",
+        "leaves",
+        "pool",
+        "crack",
+        "lift",
+        "fit",
+        "replace",
+        "meanwhile"
+      ],
+      "brief": "After a windy evening, Dana notices water pooling near the balcony door and leaves covering the drain. She asks her landlord how to lift the cover. They clear the leaves, find a crack in the cover, and agree that he will bring a suitable replacement while she keeps the balcony clear and checks that water drains away.",
+      "storyPattern": {
+        "goal": "Keep rainwater moving off a balcony without forcing a damaged drain cover back into place",
+        "relationship": "Tenant and landlord discussing a small home-maintenance issue",
+        "interaction": "Describe the pooling water, ask how to lift the cover, and point out the crack discovered during cleaning",
+        "outcome": "Clear the leaves, set aside the cracked cover, and agree that the landlord will bring a suitable replacement"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "reader-joins-a-library-storytelling-evening",
+      "domain": "arts_events",
+      "scenario": "visitor_chooses_a_seat_in_the_adjoining_room_at_a_full_library_reading_and_borrows_the_collection",
+      "lexicalThemes": [
+        "local cultural events",
+        "finding a comfortable place to listen",
+        "expressing a preference",
+        "asking where a book is",
+        "borrowing a book"
+      ],
+      "targetVocabulary": [
+        "library",
+        "reading",
+        "full",
+        "seat",
+        "adjoining room",
+        "speaker",
+        "break",
+        "collection",
+        "shelf",
+        "borrow"
+      ],
+      "brief": "An adult arrives at a crowded neighborhood library reading, asks the organizer about listening from the side, then chooses a seat in an adjoining room after learning that a speaker carries the reading there. During the break, she asks where the collection is, finds it on the shelf with the organizer's help, and borrows it before going home.",
+      "storyPattern": {
+        "goal": "Join a crowded local reading event and find a comfortable way to listen",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain a preference to stay near the readers, ask about seating, and clarify whether the adjoining room can be heard from",
+        "outcome": "Choose a seat in the adjoining room and borrow the collection after the reading"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "siblings-decide-how-to-use-leftover-herbs",
+      "domain": "food_cooking",
+      "scenario": "siblings_taste_and_adjust_leftover_herbs_while_finishing_a_shared_dinner",
+      "lexicalThemes": [
+        "cooking together",
+        "leftover ingredients",
+        "stating a preference with a reason",
+        "tasting and adjusting",
+        "dividing kitchen tasks"
+      ],
+      "targetVocabulary": [
+        "leftover",
+        "herbs",
+        "chop",
+        "pot",
+        "taste",
+        "strong",
+        "gradually",
+        "stir",
+        "save",
+        "scatter"
+      ],
+      "brief": "Two adult siblings preparing dinner find leftover herbs, taste a small amount in the food, then add more gradually and save a few leaves for the top.",
+      "storyPattern": {
+        "goal": "Use leftover herbs in dinner while keeping their flavor balanced",
+        "relationship": "Adult siblings sharing dinner preparation",
+        "interaction": "Disagree gently about how much to add and suggest tasting a small amount before deciding",
+        "outcome": "Add herbs gradually, reserve a few leaves for garnish, and finish the meal"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friends-compare-two-local-bus-routes-to-a-market",
+      "domain": "transport_fares_routes",
+      "scenario": "friends_compare_bus_stops_and_choose_the_route_with_a_shorter_walk_to_a_market",
+      "lexicalThemes": [
+        "public transport",
+        "comparing routes",
+        "asking for clarification",
+        "landmarks and stops",
+        "changing a plan"
+      ],
+      "targetVocabulary": [
+        "bus",
+        "route",
+        "stop",
+        "map",
+        "closer",
+        "entrance",
+        "opposite side",
+        "crossing",
+        "walk",
+        "instead"
+      ],
+      "brief": "Yael and Amir compare two bus routes on a map, choose the route with a stop closer to the market entrance, then cross the busy street at the pedestrian crossing and walk together to the entrance.",
+      "storyPattern": {
+        "goal": "Choose a bus route that leaves less walking to a shared destination",
+        "relationship": "Two friends traveling together",
+        "interaction": "Compare the stops on a route map and clarify which one is closer to the destination",
+        "outcome": "Take the route with the nearer stop and walk together from the stop using a crossing"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "coworkers-negotiate-a-change-to-a-shift-handover",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_check_a_customer_request_and_pass_on_one_remaining_shift_task",
+      "lexicalThemes": [
+        "shift handover",
+        "passing on information",
+        "polite disagreement",
+        "checking task status",
+        "confirming shared understanding"
+      ],
+      "targetVocabulary": [
+        "shift",
+        "handover",
+        "note",
+        "customer request",
+        "already",
+        "remaining",
+        "check together",
+        "cross off",
+        "repeat back",
+        "clear"
+      ],
+      "brief": "Dana and Noa replace a long written shift note with a brief joint check. They confirm that a customer's request has already been completed, cross it off the note, and clearly pass on one remaining routine task.",
+      "storyPattern": {
+        "goal": "Pass on essential shift information without creating an unnecessary long note",
+        "relationship": "Outgoing and incoming coworkers",
+        "interaction": "Explain why an update matters, acknowledge the incoming coworker's preference, and check the request status together",
+        "outcome": "Discover that the customer request is complete, cross it off the note, and confirm the remaining task clearly"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "bank-clerk-explains-a-cash-deposit-receipt",
+      "domain": "banking_credit",
+      "scenario": "customer_asks_bank_clerk_to_identify_transaction_number_on_cash_deposit_receipt",
+      "lexicalThemes": [
+        "bank receipt",
+        "cash deposit",
+        "transaction number",
+        "identifying details"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "deposit",
+        "number",
+        "circle",
+        "copy"
+      ],
+      "brief": "A customer deposits cash at a bank, asks the clerk to identify the transaction number on her receipt, and circles it on her copy.",
+      "storyPattern": {
+        "goal": "Identify the transaction number on a cash-deposit receipt",
+        "relationship": "Bank customer and clerk",
+        "interaction": "Explain what is unclear and ask the clerk to point out the relevant number",
+        "outcome": "Circle the transaction number on the receipt"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "tenant-secures-a-wobbly-shelf-bracket",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_moves_books_from_shelf_after_bracket_comes_loose",
+      "lexicalThemes": [
+        "shelf",
+        "bracket",
+        "books",
+        "loose",
+        "table"
+      ],
+      "targetVocabulary": [
+        "shelf",
+        "bracket",
+        "loose",
+        "remove",
+        "table"
+      ],
+      "brief": "A tenant notices that one shelf bracket has come loose, takes the books off the shelf, shows the landlord the bracket, and puts the books on a table until they can secure it.",
+      "storyPattern": {
+        "goal": "Keep books off a shelf with a loose bracket",
+        "relationship": "Tenant and landlord",
+        "interaction": "Show the loose bracket and explain why the shelf should not be used for now",
+        "outcome": "Move the books to a table until the bracket is secured"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "employee-corrects-a-shift-entry",
+      "domain": "work_pay",
+      "scenario": "employee_corrects_missing_tuesday_shift_in_work_hours_note",
+      "lexicalThemes": [
+        "work hours",
+        "shift",
+        "note",
+        "mistake",
+        "correction"
+      ],
+      "targetVocabulary": [
+        "shift",
+        "hours",
+        "forgot",
+        "add",
+        "check"
+      ],
+      "brief": "An employee prepares a personal work-hours note, realizes she left out Tuesday's shift, tells her supervisor, adds the missing hours, and reviews the corrected note with her.",
+      "storyPattern": {
+        "goal": "Make a personal work-hours note accurate before sharing it",
+        "relationship": "Employee and supervisor",
+        "interaction": "Admit that a shift was left off and add the missing entry",
+        "outcome": "Review the corrected note together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "resident-asks-which-bin-takes-a-broken-small-appliance",
+      "domain": "municipal_services",
+      "scenario": "resident_asks_worker_where_to_leave_broken_desk_fan",
+      "lexicalThemes": [
+        "broken small appliance",
+        "desk fan",
+        "municipal worker",
+        "sign",
+        "collection point"
+      ],
+      "targetVocabulary": [
+        "מאוורר",
+        "מקולקל",
+        "איפה",
+        "שלט",
+        "להשאיר"
+      ],
+      "brief": "A resident's small desk fan stops working. She asks a nearby municipal worker where to leave it, follows his indication to the marked collection spot for small appliances, and leaves it there.",
+      "storyPattern": {
+        "goal": "Leave a broken small appliance at the appropriate collection point",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Explain what the item is and ask where it belongs",
+        "outcome": "Use the marked collection spot indicated by the worker"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "worker-asks-about-a-missing-break-entry",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_missing_break_entry_on_time_record",
+      "lexicalThemes": [
+        "time record",
+        "break",
+        "missing entry",
+        "payroll",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "רישום",
+        "הפסקה",
+        "חסר",
+        "להוסיף",
+        "לבדוק"
+      ],
+      "brief": "An employee filling in a simple time record sees that her break is not listed. She asks the payroll assistant whether she should add the time herself, and he says they will check the record together before she submits it.",
+      "storyPattern": {
+        "goal": "Handle an omitted break entry accurately on a work time record",
+        "relationship": "Employee and payroll assistant",
+        "interaction": "The employee points out the missing entry and asks before changing the record",
+        "outcome": "She pauses submission while the assistant checks the entry with her"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friend-apologizes-for-mixing-up-two-books",
+      "domain": "family_friends",
+      "scenario": "friend_returns_the_wrong_borrowed_novel_and_offers_to_exchange_it_next_time",
+      "lexicalThemes": [
+        "borrowed book",
+        "wrong item",
+        "apology",
+        "next time",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "book",
+        "wrong",
+        "sorry",
+        "bring",
+        "next time"
+      ],
+      "brief": "Two friends return borrowed books to each other. One realizes she brought the wrong novel, apologizes, offers to bring the correct book next time, and her friend agrees.",
+      "storyPattern": {
+        "goal": "Own a simple mix-up while returning a borrowed item",
+        "relationship": "Two friends",
+        "interaction": "Admit the mistake and offer a clear way to correct it",
+        "outcome": "Agree to exchange the correct book next time"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "shopper-chooses-a-quiet-color-for-a-backpack",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_and_chooses_a_versatile_plain_dark_backpack",
+      "lexicalThemes": [
+        "backpack",
+        "color",
+        "preference",
+        "work",
+        "weekend"
+      ],
+      "targetVocabulary": [
+        "prefer",
+        "plain",
+        "dark",
+        "work",
+        "choose"
+      ],
+      "brief": "A shopper compares two backpacks, prefers the plain dark one because she can use it for work and weekends, chooses it, and leaves the brighter one on display.",
+      "storyPattern": {
+        "goal": "Choose a versatile everyday bag that suits a personal style preference",
+        "relationship": "Shopper making an independent choice",
+        "interaction": "State a preference and give a practical reason for it",
+        "outcome": "Choose the plain backpack for use on different occasions"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "child-and-parent-label-leftover-lunch",
+      "domain": "school_childcare",
+      "scenario": "Girl places leftover pasta container in the side pocket of her school bag",
+      "lexicalThemes": [
+        "school lunch",
+        "leftover pasta",
+        "food container",
+        "school bag",
+        "side pocket",
+        "books"
+      ],
+      "targetVocabulary": [
+        "lunch",
+        "pasta",
+        "container",
+        "bag",
+        "pocket",
+        "books"
+      ],
+      "brief": "A girl packs leftover pasta for school and asks her father how to keep the lunch container from pressing against her books. He suggests the side pocket, and she puts it there before closing her bag.",
+      "storyPattern": {
+        "goal": "Pack lunch without pressing the container against school books",
+        "relationship": "Child and parent getting a school bag ready",
+        "interaction": "The child explains her concern and asks her father where to put the lunch container; he suggests the side pocket",
+        "outcome": "She puts the container in the side pocket before closing the bag"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "caller-asks-a-friend-to-repeat-a-street-name",
+      "domain": "phone_internet",
+      "scenario": "friend_repeats_street_name_slowly_during_phone_call",
+      "lexicalThemes": [
+        "phone call",
+        "street name",
+        "asking for repetition",
+        "speaking slowly",
+        "writing something down"
+      ],
+      "targetVocabulary": [
+        "סליחה",
+        "לחזור",
+        "לאט",
+        "שם הרחוב",
+        "לכתוב"
+      ],
+      "brief": "During a phone call, Maya misses the street name her friend gives her, politely asks her to repeat it more slowly, and writes it down.",
+      "storyPattern": {
+        "goal": "Catch a street name that was missed during a call",
+        "relationship": "Friends speaking by phone",
+        "interaction": "Say that the name was missed and ask for a slower repetition",
+        "outcome": "Hear the name again and write it down"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "walker-pauses-to-read-a-plant-label",
+      "domain": "nature_outdoors",
+      "scenario": "visitor_moves_closer_to_a_public_garden_label_and_shares_the_plant_name",
+      "lexicalThemes": [
+        "public garden",
+        "plant label",
+        "reading",
+        "moving closer",
+        "sharing a discovery"
+      ],
+      "targetVocabulary": [
+        "plant",
+        "sign",
+        "read",
+        "name",
+        "look"
+      ],
+      "brief": "During a walk in a public garden, Dana cannot read the plant's name on a label from the path. She moves closer, reads that it says lavender, and points the plant out to Yoav.",
+      "storyPattern": {
+        "goal": "Read a plant name on a garden label and share it with a companion",
+        "relationship": "Two companions walking in a public garden",
+        "interaction": "Dana moves closer to the label when its text is hard to read",
+        "outcome": "Dana reads the name and points the plant out to Yoav"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friends-set-a-fair-turn-at-the-ping-pong-table",
+      "domain": "sports_recreation",
+      "scenario": "friends_propose_one_short_ping_pong_game_before_yielding_a_busy_table",
+      "lexicalThemes": [
+        "ping-pong",
+        "shared space",
+        "turn",
+        "short game",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "table",
+        "turn",
+        "game",
+        "short",
+        "next"
+      ],
+      "brief": "Two friends arrive at a busy ping-pong table, suggest playing one short game, check that the waiting pair agrees, and then start their game.",
+      "storyPattern": {
+        "goal": "Use a busy recreation table while making room for others",
+        "relationship": "Friends and other visitors sharing a ping-pong table",
+        "interaction": "Suggest a limited turn and check that the waiting pair agrees",
+        "outcome": "Play one short game before giving the table to the next pair"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "tenant-asks-landlord-to-adjust-a-balcony-drain-cover",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_landlord_clear_leaves_from_balcony_drain_and_plan_a_fitting_cover_replacement",
+      "lexicalThemes": [
+        "rental home",
+        "balcony drainage",
+        "describing a small problem",
+        "asking how a fixture works",
+        "agreeing on a practical next step"
+      ],
+      "targetVocabulary": [
+        "balcony",
+        "drain",
+        "cover",
+        "leaves",
+        "pool",
+        "crack",
+        "lift",
+        "fit",
+        "replace",
+        "meanwhile"
+      ],
+      "brief": "After a windy evening, a tenant notices leaves around the balcony drain and water pooling by the door. She asks her landlord how to lift the cover; they clear the leaves, find a crack, and agree he will bring a suitable replacement. She keeps the balcony clear and checks the drainage meanwhile.",
+      "storyPattern": {
+        "goal": "Keep rainwater moving off a balcony without forcing a damaged drain cover back into place",
+        "relationship": "Tenant and landlord discussing a small home-maintenance issue",
+        "interaction": "Describe the pooling water, ask how to lift the cover, and point out the crack discovered during cleaning",
+        "outcome": "Clear the leaves, set aside the cracked cover, and agree that the landlord will bring a suitable replacement"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "reader-joins-a-library-storytelling-evening",
+      "domain": "arts_events",
+      "scenario": "visitor_chooses_an_adjacent_listening_seat_and_borrows_the_reading_collection",
+      "lexicalThemes": [
+        "local cultural events",
+        "finding a comfortable place to listen",
+        "expressing a preference",
+        "asking where a book is",
+        "borrowing a book"
+      ],
+      "targetVocabulary": [
+        "library",
+        "story reading",
+        "crowded room",
+        "seat",
+        "adjoining room",
+        "speaker",
+        "break",
+        "collection",
+        "shelf",
+        "borrow"
+      ],
+      "brief": "A visitor joins a crowded neighborhood-library reading by choosing a seat in an adjoining room where a speaker carries the reading, then borrows the collection during the break.",
+      "storyPattern": {
+        "goal": "Join a crowded local reading and find a comfortable way to listen",
+        "relationship": "Visitor and event organizer",
+        "interaction": "The visitor explains that she would prefer to sit near the readers, asks whether the adjoining room can be heard from, and receives information about its speaker and available chairs",
+        "outcome": "She chooses a chair in the adjoining room and borrows the collection after asking where it is"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "siblings-decide-how-to-use-leftover-herbs",
+      "domain": "food_cooking",
+      "scenario": "siblings_taste_and_adjust_leftover_herbs_while_finishing_a_shared_dinner",
+      "lexicalThemes": [
+        "cooking together",
+        "leftover ingredients",
+        "stating a preference with a reason",
+        "tasting and adjusting",
+        "dividing kitchen tasks"
+      ],
+      "targetVocabulary": [
+        "leftover",
+        "herbs",
+        "chop",
+        "pot",
+        "taste",
+        "strong",
+        "gradually",
+        "stir",
+        "save",
+        "scatter"
+      ],
+      "brief": "Two adult siblings prepare dinner together, disagree gently about adding a small bunch of leftover herbs, taste a little first, then add the rest gradually and save a few leaves for the top.",
+      "storyPattern": {
+        "goal": "Use leftover herbs in dinner while keeping their flavor balanced",
+        "relationship": "Adult siblings sharing dinner preparation",
+        "interaction": "Disagree gently about how much to add and suggest tasting a small amount before deciding",
+        "outcome": "Add herbs gradually, reserve a few leaves for garnish, and finish the meal"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "friends-compare-two-local-bus-routes-to-a-market",
+      "domain": "transport_fares_routes",
+      "scenario": "friends_compare_bus_stops_and_choose_the_route_with_a_shorter_walk_to_a_market",
+      "lexicalThemes": [
+        "public transport",
+        "comparing routes",
+        "asking for clarification",
+        "landmarks and stops",
+        "changing a plan"
+      ],
+      "targetVocabulary": [
+        "bus",
+        "route",
+        "stop",
+        "map",
+        "closer",
+        "entrance",
+        "opposite side",
+        "crossing",
+        "walk",
+        "instead"
+      ],
+      "brief": "Yael and Amir compare the stops on two bus routes on a map, choose the route whose stop is closer to the market entrance, then cross the busy street at a pedestrian crossing and walk together to the entrance.",
+      "storyPattern": {
+        "goal": "Choose a bus route that leaves less walking to a shared destination",
+        "relationship": "Two friends traveling together",
+        "interaction": "Compare the stops on a route map and clarify which one is closer to the destination",
+        "outcome": "Take the route with the nearer stop and walk together from the stop using a crossing"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-04",
+      "storyId": "coworkers-negotiate-a-change-to-a-shift-handover",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_check_customer_order_and_confirm_remaining_shift_task",
+      "lexicalThemes": [
+        "shift handover",
+        "customer request",
+        "checking task status",
+        "crossing off a completed item",
+        "confirming a routine task"
+      ],
+      "targetVocabulary": [
+        "משמרת",
+        "העברת מידע",
+        "פתק",
+        "בקשה",
+        "לקוח",
+        "כבר",
+        "לבדוק יחד",
+        "למחוק שורה",
+        "משימה",
+        "ברור"
+      ],
+      "brief": "At a small workplace, outgoing coworker Dana gives incoming coworker Noa a concise spoken shift handover. They check a customer order together, find it already prepared, cross it off Dana's note, and confirm the remaining routine task of organizing forms by the printer.",
+      "storyPattern": {
+        "goal": "Pass on essential shift information without creating an unnecessary long note",
+        "relationship": "Outgoing and incoming coworkers",
+        "interaction": "Dana explains why the customer update matters, Noa says a short spoken update is easier, and they check the order together before confirming the remaining task",
+        "outcome": "They find the order is already prepared, Dana crosses it off her note, and Noa repeats the remaining task of organizing forms by the printer"
+      },
+      "edition": "bet"
     }
   ]
 }
