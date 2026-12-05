@@ -48087,6 +48087,1313 @@
         "outcome": "They find the order is already prepared, Dana crosses it off her note, and Noa repeats the remaining task of organizing forms by the printer"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-sorts-benefit-letters-by-topic",
+      "domain": "social_benefits",
+      "scenario": "resident_and_sister_sort_two_different_benefit_letters_into_labeled_sleeves",
+      "lexicalThemes": [
+        "letters",
+        "headings",
+        "sorting",
+        "paperwork"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "heading",
+        "separate",
+        "sleeve"
+      ],
+      "brief": "A resident and her sister read the headings on two letters about different benefit matters, then put each letter in its own labeled sleeve.",
+      "storyPattern": {
+        "goal": "Separate correspondence about different benefit matters so each letter is easy to find",
+        "relationship": "Resident and sister sorting household paperwork together",
+        "interaction": "Read the headings and decide which letters belong together",
+        "outcome": "Place the letters in separately labeled sleeves"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-checks-document-copy-pages-are-in-order",
+      "domain": "government_documents",
+      "scenario": "resident_reorders_pages_of_a_document_copy_before_handing_it_over",
+      "lexicalThemes": [
+        "documents",
+        "copies",
+        "page order",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "page",
+        "number",
+        "in order"
+      ],
+      "brief": "A resident checks a copy of a signed agreement, puts its pages in order using their printed numbers, and clips them together.",
+      "storyPattern": {
+        "goal": "Put the pages of a document copy in the correct sequence",
+        "relationship": "Resident preparing her own paperwork",
+        "interaction": "Notice the pages are mixed up and use their printed numbers to reorder them",
+        "outcome": "Clip the pages together in sequence"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "shopper-checks-an-unfamiliar-card-entry-with-a-bank-clerk",
+      "domain": "banking_credit",
+      "scenario": "customer_reviews_displayed_details_of_unfamiliar_card_entry_with_bank_clerk",
+      "lexicalThemes": [
+        "banking",
+        "card entries",
+        "dates",
+        "receipts"
+      ],
+      "targetVocabulary": [
+        "חיוב בכרטיס",
+        "תיאור",
+        "תאריך",
+        "להשוות"
+      ],
+      "brief": "A customer sees a card charge with a shop name she does not recognize, reviews the displayed date and description with a bank clerk, and writes them down to compare with her receipt at home.",
+      "storyPattern": {
+        "goal": "Understand the details displayed for an unfamiliar card entry before drawing a conclusion",
+        "relationship": "Bank customer and clerk",
+        "interaction": "Explain the uncertainty and review the entry's displayed date and description",
+        "outcome": "Write down the details to compare with a receipt later"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-asks-a-city-worker-to-repeat-a-spoken-name",
+      "domain": "municipal_services",
+      "scenario": "resident_asks_municipal_information_worker_to_repeat_a_place_name",
+      "lexicalThemes": [
+        "municipal information",
+        "names",
+        "repetition",
+        "notes"
+      ],
+      "targetVocabulary": [
+        "name",
+        "repeat",
+        "slowly",
+        "write down"
+      ],
+      "brief": "At a municipal information counter, a resident misses the name of a public place the worker mentions, asks her to say it again slowly, and writes the repeated name on a note.",
+      "storyPattern": {
+        "goal": "Catch the name of a public place mentioned during a brief exchange",
+        "relationship": "Resident and municipal information worker",
+        "interaction": "Admit that the name was missed and ask for a slower repetition",
+        "outcome": "Hear the name again and write it down"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "employee-explains-a-small-error-in-a-work-note",
+      "domain": "employment_jobs",
+      "scenario": "employee_corrects_a_wrong_room_number_in_a_note_given_to_manager",
+      "lexicalThemes": [
+        "workplace",
+        "mistakes",
+        "corrections",
+        "meeting details"
+      ],
+      "targetVocabulary": [
+        "mistake",
+        "room",
+        "correct",
+        "replace"
+      ],
+      "brief": "An employee gives her manager a note with the wrong meeting room, tells him the correct room, and replaces the note.",
+      "storyPattern": {
+        "goal": "Correct a wrong meeting-room detail before it causes confusion",
+        "relationship": "Employee and manager sharing a work note",
+        "interaction": "Admit the error and state the correct room",
+        "outcome": "Replace the inaccurate note"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "shopper-chooses-a-riper-piece-of-fruit",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_a_softer_peach_to_eat_today",
+      "lexicalThemes": [
+        "supermarket",
+        "fruit",
+        "ripeness",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "peach",
+        "soft",
+        "today",
+        "choose"
+      ],
+      "brief": "At a supermarket, a shopper gently checks two peaches and chooses the softer one to eat today.",
+      "storyPattern": {
+        "goal": "Choose fruit that suits when the shopper plans to eat it",
+        "relationship": "Shopper making an independent choice",
+        "interaction": "Express a preference for fruit ready to eat today and compare two pieces by touch",
+        "outcome": "Choose the softer peach for today"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "neighbors-agree-on-a-short-doorway-wait",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_offers_to_hold_building_door_while_another_resident_moves_a_folded_stroller_through",
+      "lexicalThemes": [
+        "neighbors",
+        "building entrance",
+        "offers",
+        "help"
+      ],
+      "targetVocabulary": [
+        "door",
+        "hold",
+        "stroller",
+        "pass through"
+      ],
+      "brief": "A neighbor carrying a laundry basket offers to hold the building door while another neighbor passes through with a folded stroller. He accepts, and she holds the door as he passes.",
+      "storyPattern": {
+        "goal": "Make it easier for a neighbor to pass through a doorway with a bulky item",
+        "relationship": "Neighbors sharing a building entrance",
+        "interaction": "Offer to hold the door and let the neighbor accept or decline",
+        "outcome": "Hold the door while the neighbor passes through"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "user-turns-off-a-music-app-notification",
+      "domain": "digital_accounts",
+      "scenario": "turning_off_notifications_from_an_unused_music_app",
+      "lexicalThemes": [
+        "phone settings",
+        "notifications",
+        "music apps",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "התראות",
+        "הגדרות",
+        "מכבה",
+        "כבויות"
+      ],
+      "brief": "A woman no longer listens to music in an app, so she turns off that app's notifications and sees that they are off.",
+      "storyPattern": {
+        "goal": "Stop unneeded alerts from one app without changing other phone settings",
+        "relationship": "A friend shares a small digital annoyance with another friend",
+        "interaction": "She says she no longer uses the music app and turns off its notifications",
+        "outcome": "She sees that notifications for the selected app are off"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "diner-asks-for-sauce-on-the-side",
+      "domain": "food_service_orders",
+      "scenario": "Diner asks for salad sauce separately so she can add it gradually",
+      "lexicalThemes": [
+        "restaurant",
+        "food preferences",
+        "polite requests",
+        "serving"
+      ],
+      "targetVocabulary": [
+        "רוטב",
+        "בצד",
+        "סלט",
+        "קצת"
+      ],
+      "brief": "A diner orders a salad and asks the server to bring the sauce separately so she can add a little herself. The server brings it in a small dish, and she adds some to her salad.",
+      "storyPattern": {
+        "goal": "Control how much sauce goes onto a meal",
+        "relationship": "Diner and server",
+        "interaction": "Express a preference and ask for the sauce separately, giving a brief reason",
+        "outcome": "Receive the sauce in a small dish and add a little herself"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "sender-adds-a-return-phone-number-to-a-parcel-note",
+      "domain": "postal_parcels",
+      "scenario": "sender_adds_a_contact_number_beneath_the_return_address_on_a_parcel_note",
+      "lexicalThemes": [
+        "parcels",
+        "contact details",
+        "writing",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "return address",
+        "phone number",
+        "add",
+        "parcel"
+      ],
+      "brief": "A sender preparing her own parcel notices that the handwritten note has a return address but no phone number. She writes her number beneath the address and attaches the completed note to the parcel.",
+      "storyPattern": {
+        "goal": "Complete a parcel note with a useful contact detail",
+        "relationship": "Sender preparing her own parcel",
+        "interaction": "Notice the missing phone number and add it beneath the return address",
+        "outcome": "Finish the note before attaching it to the parcel"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "two-friends-choose-a-quieter-table-at-a-cafe",
+      "domain": "family_friends",
+      "scenario": "friends_move_to_a_quieter_cafe_table_after_one_expresses_a_preference",
+      "lexicalThemes": [
+        "friends",
+        "café",
+        "preferences",
+        "conversation"
+      ],
+      "targetVocabulary": [
+        "quieter",
+        "table",
+        "prefer",
+        "move"
+      ],
+      "brief": "Two friends sit near the café counter. One prefers a quieter place so they can talk, so they move to an empty table farther from the counter and continue their conversation.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to talk together",
+        "relationship": "Two friends spending time at a café",
+        "interaction": "Express a preference for a quieter spot and suggest moving",
+        "outcome": "Move to an empty table farther from the counter"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "friends-adjust-a-coastal-day-trip-plan",
+      "domain": "travel_day_trips",
+      "scenario": "friends_choose_a_direct_bus_to_a_coastal_promenade_and_enjoy_a_picnic",
+      "lexicalThemes": [
+        "day trips",
+        "asking for directions",
+        "direct bus routes",
+        "waterfront",
+        "picnic"
+      ],
+      "targetVocabulary": [
+        "day trip",
+        "bus stop",
+        "bus transfer",
+        "promenade",
+        "shaded table",
+        "water bottle"
+      ],
+      "brief": "Two friends take a day trip to a coastal town. When their expected bus does not go near the old harbor, they ask a shopkeeper for a direct route and choose the bus to the central promenade instead. They refill their water bottles at a café, eat their picnic at a shaded table, and take a short walk by the water.",
+      "storyPattern": {
+        "goal": "Enjoy a coastal day trip without adding an inconvenient bus transfer",
+        "relationship": "Two adult friends traveling together",
+        "interaction": "Ask a local shopkeeper for a practical route and choose the direct option rather than transferring buses",
+        "outcome": "Reach the promenade, refill their water bottles, eat their picnic at a shaded table, and take a short walk by the water"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "dog-owner-asks-about-a-dog-wash",
+      "domain": "pets_veterinary",
+      "scenario": "Noa washes her muddy dog at a self-service station and skips the dryer",
+      "lexicalThemes": [
+        "pet care",
+        "self-service wash",
+        "asking how equipment works",
+        "using familiar shampoo",
+        "cleaning up"
+      ],
+      "targetVocabulary": [
+        "muddy",
+        "wash station",
+        "hose",
+        "shampoo",
+        "lead",
+        "towel",
+        "dryer"
+      ],
+      "brief": "After a rainy walk, Noa brings her muddy dog to a neighborhood self-service wash. She asks the attendant how to attach the lead and whether she can use her own gentle shampoo. The attendant explains that the rinse hose reaches the far side of the tub. When the dog gets restless, Noa pauses, speaks calmly to it, and finishes with a towel instead of the dryer. She wipes down the station and leaves with a clean, calm dog.",
+      "storyPattern": {
+        "goal": "Clean a muddy dog while keeping the experience manageable for the animal",
+        "relationship": "Dog owner and self-service wash attendant",
+        "interaction": "Ask how the equipment works and explain a preference to use familiar shampoo",
+        "outcome": "Rinse the dog, skip the dryer when it becomes restless, and leave the station tidy"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "driver-clarifies-a-shared-parking-space",
+      "domain": "driving_parking",
+      "scenario": "noa_checks_a_faded_parking_number_with_a_neighbor_and_moves_to_the_visitor_space",
+      "lexicalThemes": [
+        "parking",
+        "shared spaces",
+        "asking a neighbor",
+        "uncertainty",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "parking space",
+        "marked number",
+        "faded",
+        "visitor space",
+        "move the car",
+        "parking sketch"
+      ],
+      "brief": "Noa returns to her apartment building and is unsure whether a faded parking-space number belongs to the building or a nearby shop. A neighbor carrying groceries points out the parking sketch by the entrance. They check it, identify the spot as the neighbor’s usual place, and Noa moves her car to the marked visitor space.",
+      "storyPattern": {
+        "goal": "Avoid using a shared parking space that may belong to someone else",
+        "relationship": "Driver and neighbor in the same apartment building",
+        "interaction": "Explain uncertainty about the faded marking and compare it with a posted building sketch",
+        "outcome": "Identify the space as the neighbor’s usual spot and move the car to a clearly marked visitor space"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "siblings-compare-luggage-options-for-a-short-flight",
+      "domain": "travel_documents",
+      "scenario": "siblings_test_two_bags_for_a_short_flight",
+      "lexicalThemes": [
+        "travel preparation",
+        "luggage",
+        "sharing experience",
+        "checking booking details"
+      ],
+      "targetVocabulary": [
+        "small bag",
+        "suitcase",
+        "shoes",
+        "book",
+        "zipper",
+        "booking confirmation"
+      ],
+      "brief": "Yael and Amir compare a small cabin bag and a larger suitcase by trying to fit her shoes and book. The small bag closes only when Yael wears the shoes, so she packs the larger suitcase and sets her booking confirmation beside it to check the details herself.",
+      "storyPattern": {
+        "goal": "Choose luggage that fits Yael's belongings without assuming airline requirements",
+        "relationship": "Adult siblings; Yael is traveling and Amir is her brother",
+        "interaction": "Yael shares her preference and concern; Amir shares his experience, and they test what fits",
+        "outcome": "Yael packs the larger suitcase and leaves her booking confirmation beside it to check herself"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "neighbors-plan-a-community-repair-cafe",
+      "domain": "community_activities",
+      "scenario": "neighbors_sort_and_test_tools_and_small_parts_for_a_community_repair_afternoon",
+      "lexicalThemes": [
+        "community activity",
+        "tools and small parts",
+        "sorting and labels",
+        "setting up a shared room",
+        "welcoming visitors"
+      ],
+      "targetVocabulary": [
+        "repair afternoon",
+        "shared room",
+        "tools",
+        "screws",
+        "buttons",
+        "trays",
+        "labels",
+        "walkway"
+      ],
+      "brief": "Liat and Oren, neighbors preparing a community repair afternoon in their shared room, sort tools and small parts into a clear layout, test the trays, and divide visitor-helping roles.",
+      "storyPattern": {
+        "goal": "Prepare a community repair space where visitors can find tools and return them easily",
+        "relationship": "Two neighbors organizing a community activity together",
+        "interaction": "Liat proposes placing the tools together; Oren points out that similar small parts could mix, and they agree to label only trays holding similar parts",
+        "outcome": "They arrange and test the trays, keep the walkway clear, and divide greeting and tool-guidance responsibilities"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-sorts-benefit-letters-by-topic",
+      "domain": "social_benefits",
+      "scenario": "resident_and_sister_sort_letters_by_benefit_topic",
+      "lexicalThemes": [
+        "letters",
+        "headings",
+        "sorting",
+        "paperwork"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "heading",
+        "separate",
+        "sleeve"
+      ],
+      "brief": "A resident found two envelopes containing letters about different benefit matters. She asked her sister to help sort them by reading their headings, then placed each letter in a separate sleeve and labeled the sleeves.",
+      "storyPattern": {
+        "goal": "Separate correspondence about different benefit matters so each letter is easy to find",
+        "relationship": "A resident and her sister sort household paperwork together",
+        "interaction": "They read the headings and decide which letter belongs to each matter",
+        "outcome": "They put each letter in a separate sleeve and write the topic on the sleeves"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-checks-document-copy-pages-are-in-order",
+      "domain": "government_documents",
+      "scenario": "Resident checks and reorders the pages of a copy of a signed agreement before handing it over",
+      "lexicalThemes": [
+        "documents",
+        "copies",
+        "page order",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "page",
+        "number",
+        "in order"
+      ],
+      "brief": "A resident notices that the pages in a copy of a signed agreement are out of order before handing it over. She uses the printed page numbers to put them in sequence and clips them together.",
+      "storyPattern": {
+        "goal": "Put the pages of a document copy in the correct sequence",
+        "relationship": "Resident preparing her own paperwork",
+        "interaction": "Notice the pages are mixed up and use their printed numbers to reorder them",
+        "outcome": "Clip the pages together in sequence"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "shopper-checks-an-unfamiliar-card-entry-with-a-bank-clerk",
+      "domain": "banking_credit",
+      "scenario": "customer_reviews_the_displayed_details_of_an_unfamiliar_card_entry_without_assuming_what_it_is",
+      "lexicalThemes": [
+        "banking",
+        "card entries",
+        "dates",
+        "receipts"
+      ],
+      "targetVocabulary": [
+        "card entry",
+        "description",
+        "date",
+        "compare"
+      ],
+      "brief": "A customer sees a card charge with an unfamiliar shop name, reviews the displayed date and description with a bank clerk, and writes them down to compare with her receipt at home.",
+      "storyPattern": {
+        "goal": "Understand the details displayed for an unfamiliar card entry before drawing a conclusion",
+        "relationship": "Bank customer and clerk",
+        "interaction": "Explain the uncertainty and review the entry's displayed date and description",
+        "outcome": "Write down the details to compare with a receipt later"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-asks-a-city-worker-to-repeat-a-spoken-name",
+      "domain": "municipal_services",
+      "scenario": "resident_asks_municipal_information_worker_to_repeat_a_place_name",
+      "lexicalThemes": [
+        "municipal information",
+        "names",
+        "repetition",
+        "notes"
+      ],
+      "targetVocabulary": [
+        "name",
+        "repeat",
+        "slowly",
+        "write down"
+      ],
+      "brief": "At the municipal information counter, I missed the name of a public place the worker mentioned. I asked her to repeat it slowly, then wrote it on a note.",
+      "storyPattern": {
+        "goal": "Catch the name of a public place mentioned during a brief exchange",
+        "relationship": "Resident and municipal information worker",
+        "interaction": "Admit that the name was missed and ask for a slower repetition",
+        "outcome": "Hear the name again and write it down"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "employee-explains-a-small-error-in-a-work-note",
+      "domain": "employment_jobs",
+      "scenario": "employee_corrects_a_wrong_room_number_in_a_note_given_to_manager",
+      "lexicalThemes": [
+        "workplace",
+        "mistakes",
+        "corrections",
+        "meeting details"
+      ],
+      "targetVocabulary": [
+        "mistake",
+        "room",
+        "correct",
+        "replace"
+      ],
+      "brief": "A worker gives her manager a note with the wrong meeting room, admits the mistake, tells her the correct room, and replaces the note.",
+      "storyPattern": {
+        "goal": "Correct a wrong meeting-room detail before it causes confusion",
+        "relationship": "Employee and manager sharing a work note",
+        "interaction": "Admit the error and state the correct room",
+        "outcome": "Replace the inaccurate note"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "shopper-chooses-a-riper-piece-of-fruit",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_a_softer_peach_to_eat_today",
+      "lexicalThemes": [
+        "supermarket",
+        "fruit",
+        "ripeness",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "peach",
+        "soft",
+        "today",
+        "choose"
+      ],
+      "brief": "At a supermarket, a shopper wants a peach to eat today. She gently touches two peaches and chooses the softer one.",
+      "storyPattern": {
+        "goal": "Choose fruit that suits when the shopper plans to eat it",
+        "relationship": "Shopper making an independent choice",
+        "interaction": "Express a preference for fruit ready to eat today and compare two pieces by touch",
+        "outcome": "Choose the softer peach for today"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "neighbors-agree-on-a-short-doorway-wait",
+      "domain": "neighbors_building",
+      "scenario": "Neighbor holds the building door while another resident passes through with a folded stroller",
+      "lexicalThemes": [
+        "neighbors",
+        "building entrance",
+        "offers",
+        "help",
+        "laundry"
+      ],
+      "targetVocabulary": [
+        "door",
+        "hold",
+        "stroller",
+        "pass through",
+        "laundry basket"
+      ],
+      "brief": "A neighbor carrying a laundry basket offers to hold the building door while another resident passes through with a folded stroller. He accepts, and she holds the door as he goes through.",
+      "storyPattern": {
+        "goal": "Make it easier for a neighbor to pass through a doorway with a bulky item",
+        "relationship": "Neighbors sharing a building entrance",
+        "interaction": "Offer to hold the door and let the neighbor accept or decline",
+        "outcome": "Hold the door while the neighbor passes through"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "user-turns-off-a-music-app-notification",
+      "domain": "digital_accounts",
+      "scenario": "Noa turns off notifications from a music app she no longer uses",
+      "lexicalThemes": [
+        "phone settings",
+        "notifications",
+        "preferences",
+        "apps"
+      ],
+      "targetVocabulary": [
+        "התראה",
+        "הגדרות",
+        "לכבות",
+        "כבוי"
+      ],
+      "brief": "Yesterday, Noa got another notification from a music app she no longer uses. She told her friend she did not want the alerts, turned off notifications for that app in settings, and checked that they were off.",
+      "storyPattern": {
+        "goal": "Stop unneeded alerts from an app without changing other phone settings",
+        "relationship": "Two friends sharing a small digital annoyance",
+        "interaction": "Noa tells her friend she does not want the app's alerts, then changes that app's notification setting",
+        "outcome": "They see that notifications for the selected app are off"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "diner-asks-for-sauce-on-the-side",
+      "domain": "food_service_orders",
+      "scenario": "diner_orders_salad_and_requests_sauce_on_the_side",
+      "lexicalThemes": [
+        "restaurant",
+        "food preferences",
+        "polite requests",
+        "serving"
+      ],
+      "targetVocabulary": [
+        "salad",
+        "sauce",
+        "on the side",
+        "a little"
+      ],
+      "brief": "A diner orders a salad and asks the server to bring the sauce separately so she can add only a little. The server brings a small dish, and the diner adds a little sauce to her salad.",
+      "storyPattern": {
+        "goal": "Control how much sauce goes onto a meal",
+        "relationship": "Diner and server",
+        "interaction": "The diner asks for the sauce separately and briefly explains that she wants to add only a little",
+        "outcome": "The server brings a small dish, and the diner adds a little sauce herself"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "sender-adds-a-return-phone-number-to-a-parcel-note",
+      "domain": "postal_parcels",
+      "scenario": "Sender adds her phone number beneath the return address before attaching the parcel note",
+      "lexicalThemes": [
+        "parcels",
+        "contact details",
+        "writing",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "return address",
+        "phone number",
+        "add",
+        "parcel"
+      ],
+      "brief": "A woman writes the return address on a parcel note, notices that she left off her phone number, adds it beneath the address, and attaches the finished note to the parcel.",
+      "storyPattern": {
+        "goal": "Complete a parcel note with a useful contact detail",
+        "relationship": "Sender preparing her own parcel",
+        "interaction": "Notice the missing phone number and add it beneath the return address",
+        "outcome": "Finish the note before attaching it to the parcel"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "two-friends-choose-a-quieter-table-at-a-cafe",
+      "domain": "family_friends",
+      "scenario": "friends_move_to_a_quieter_cafe_table_after_one_expresses_a_preference",
+      "lexicalThemes": [
+        "friends",
+        "café",
+        "preferences",
+        "conversation"
+      ],
+      "targetVocabulary": [
+        "quieter",
+        "table",
+        "prefer",
+        "move"
+      ],
+      "brief": "Two friends sat near the café counter, where it was noisy. One said she preferred a quieter table, so they moved to an empty table farther from the counter and talked there.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to talk together",
+        "relationship": "Two friends spending time at a café",
+        "interaction": "Express a preference for a quieter spot and suggest moving",
+        "outcome": "Move to an empty table farther from the counter"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "friends-adjust-a-coastal-day-trip-plan",
+      "domain": "travel_day_trips",
+      "scenario": "friends_choose_a_direct_bus_to_a_coastal_promenade_and_have_a_picnic",
+      "lexicalThemes": [
+        "day trips",
+        "asking for directions",
+        "comparing routes",
+        "waterfront",
+        "picnic"
+      ],
+      "targetVocabulary": [
+        "day trip",
+        "bus stop",
+        "transfer",
+        "promenade",
+        "shaded table",
+        "water bottle"
+      ],
+      "brief": "Two friends discover that their expected bus does not pass near the old harbor. They ask a shopkeeper for directions, choose a direct bus to the central promenade rather than making a transfer, refill their water bottles at a café, eat their picnic at a shaded table, and take a short walk by the water.",
+      "storyPattern": {
+        "goal": "Enjoy a coastal day trip without adding an inconvenient transfer",
+        "relationship": "Two adult friends traveling together",
+        "interaction": "Ask a local shopkeeper for a practical route and explain a preference for a direct option",
+        "outcome": "Reach the promenade, refill their water bottles, have a picnic in the shade, and take a short waterfront walk"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "dog-owner-asks-about-a-dog-wash",
+      "domain": "pets_veterinary",
+      "scenario": "mia_washes_her_muddy_dog_at_a_self_service_station_and_uses_a_towel_instead_of_the_dryer",
+      "lexicalThemes": [
+        "pet care",
+        "self-service dog wash",
+        "asking how equipment works",
+        "using familiar shampoo",
+        "calming a restless dog",
+        "cleaning up"
+      ],
+      "targetVocabulary": [
+        "muddy",
+        "wash station",
+        "hose",
+        "shampoo",
+        "lead",
+        "towel",
+        "dryer",
+        "rinse"
+      ],
+      "brief": "After a rainy walk, Mia brings her muddy dog to a neighborhood self-service wash. She asks the attendant how to operate it and whether she can use her own gentle shampoo. The attendant shows her where to attach the lead and explains that the hose reaches the far side of the tub. When the dog gets restless, Mia pauses, speaks calmly, rinses him, and dries him with a towel instead of using the dryer. She wipes down the station before leaving.",
+      "storyPattern": {
+        "goal": "Clean a muddy dog while keeping the experience manageable for the animal",
+        "relationship": "Dog owner and self-service wash attendant",
+        "interaction": "Ask how the equipment works and explain a preference to use familiar shampoo",
+        "outcome": "Rinse the dog, skip the dryer when it becomes restless, and leave the station tidy"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "driver-clarifies-a-shared-parking-space",
+      "domain": "driving_parking",
+      "scenario": "driver_checks_faded_parking_number_with_neighbor_and_moves_car_to_visitor_space",
+      "lexicalThemes": [
+        "parking",
+        "shared spaces",
+        "asking a neighbor",
+        "uncertainty",
+        "checking a posted sketch",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "parking space",
+        "faded number",
+        "parking sketch",
+        "visitor space",
+        "move the car",
+        "usual spot"
+      ],
+      "brief": "Noa returned to her apartment building, checked an unclear parking marking with a neighbor, compared it with the posted parking sketch, and moved her car to the marked visitor space so he could use his usual spot.",
+      "storyPattern": {
+        "goal": "Avoid using a shared parking space that may belong to someone else",
+        "relationship": "A driver and her neighbor in the same apartment building",
+        "interaction": "The neighbor explains that the marking has faded, and they compare it with the parking sketch posted by the entrance",
+        "outcome": "They identify the spot as the neighbor’s usual space, and the driver moves her car to the marked visitor space"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "siblings-compare-luggage-options-for-a-short-flight",
+      "domain": "travel_documents",
+      "scenario": "siblings_test_which_of_two_bags_fits_a_travelers_packing_needs_before_she_checks_booking_details",
+      "lexicalThemes": [
+        "travel preparation",
+        "luggage",
+        "expressing preferences",
+        "sharing experience",
+        "checking a booking"
+      ],
+      "targetVocabulary": [
+        "cabin bag",
+        "suitcase",
+        "pack",
+        "zipper",
+        "fit",
+        "booking confirmation"
+      ],
+      "brief": "Yael asks her brother Amir to help compare her small bag and larger suitcase for a short trip. They try packing her shoes and a book into the small bag, but its zipper closes only when she wears the shoes. Yael chooses the larger suitcase and sets her booking confirmation beside it so she can check the travel details herself before leaving.",
+      "storyPattern": {
+        "goal": "Choose luggage that fits the traveler's belongings without assuming travel requirements",
+        "relationship": "Adult siblings; Yael is the traveler and Amir is her brother offering practical help",
+        "interaction": "Yael explains her preference and concern; Amir shares his experience, and they test what fits before clarifying that airline requirements need checking separately",
+        "outcome": "Yael chooses the larger suitcase based on what she needs to pack and sets the booking confirmation aside to check herself"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "neighbors-plan-a-community-repair-cafe",
+      "domain": "community_activities",
+      "scenario": "neighbors_set_up_a_shared_room_for_a_community_repair_afternoon",
+      "lexicalThemes": [
+        "community activity",
+        "tools and small parts",
+        "expressing a concern",
+        "finding a compromise",
+        "setting up a room"
+      ],
+      "targetVocabulary": [
+        "כלים",
+        "ברגים",
+        "כפתורים",
+        "מגשים",
+        "שלטים",
+        "מעבר",
+        "מבקרים"
+      ],
+      "brief": "Two neighbors set up a shared room for a community repair afternoon. They sort small parts into trays, use only a few labels, test the layout, and divide visitor-greeting and tool-return responsibilities.",
+      "storyPattern": {
+        "goal": "Prepare a community repair space where visitors can find tools and return them easily",
+        "relationship": "Two neighbors organizing a community activity together",
+        "interaction": "Liat proposes a simple layout, Oren raises a sorting concern, and they agree to label only trays with similar-looking parts",
+        "outcome": "They arrange the tables, test the layout with mixed screws, and divide greeting visitors and showing them where to return tools"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-sorts-benefit-letters-by-topic",
+      "domain": "social_benefits",
+      "scenario": "resident_and_sister_sort_letters_about_different_benefit_matters",
+      "lexicalThemes": [
+        "letters",
+        "headings",
+        "sorting",
+        "paperwork",
+        "labeled sleeves"
+      ],
+      "targetVocabulary": [
+        "מכתב",
+        "כותרת",
+        "למיין",
+        "נפרד",
+        "נרתיק"
+      ],
+      "brief": "A resident and her sister read the headings on letters about different benefit matters, then place each letter in its own labeled sleeve so it is easy to find.",
+      "storyPattern": {
+        "goal": "Separate correspondence about different benefit matters so each letter is easy to find",
+        "relationship": "A resident and her sister sort household paperwork together",
+        "interaction": "They read the headings and decide which matter each letter concerns",
+        "outcome": "They put each letter in a separate labeled sleeve"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-checks-document-copy-pages-are-in-order",
+      "domain": "government_documents",
+      "scenario": "resident_reorders_pages_of_a_document_copy_before_handing_it_over",
+      "lexicalThemes": [
+        "documents",
+        "copies",
+        "page order",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "page",
+        "number",
+        "in order"
+      ],
+      "brief": "A resident notices that the pages in a copy of her signed agreement are out of order. She checks the printed page numbers, arranges the pages in sequence, and clips them together before handing over the copy.",
+      "storyPattern": {
+        "goal": "Put the pages of a document copy in the correct sequence",
+        "relationship": "Resident preparing her own paperwork",
+        "interaction": "Notice the pages are mixed up and use their printed numbers to reorder them",
+        "outcome": "Clip the pages together in sequence before handing over the copy"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-asks-a-city-worker-to-repeat-a-spoken-name",
+      "domain": "municipal_services",
+      "scenario": "resident_asks_municipal_information_worker_to_repeat_a_place_name",
+      "lexicalThemes": [
+        "municipal information",
+        "place names",
+        "repetition",
+        "notes"
+      ],
+      "targetVocabulary": [
+        "name",
+        "repeat",
+        "slowly",
+        "write down"
+      ],
+      "brief": "At a municipal information counter, a resident asks a worker to repeat the name of a public place more slowly, then writes it on a note.",
+      "storyPattern": {
+        "goal": "Catch the name of a public place mentioned during a brief exchange",
+        "relationship": "Resident and municipal information worker",
+        "interaction": "The resident admits she missed the name and asks the worker to repeat it slowly",
+        "outcome": "The worker repeats the name, and the resident writes it on a note"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "employee-explains-a-small-error-in-a-work-note",
+      "domain": "employment_jobs",
+      "scenario": "employee_corrects_wrong_meeting_room_number_in_work_note",
+      "lexicalThemes": [
+        "workplace",
+        "mistakes",
+        "corrections",
+        "meeting details"
+      ],
+      "targetVocabulary": [
+        "mistake",
+        "room",
+        "correct",
+        "replace"
+      ],
+      "brief": "An employee gives her manager a note with the wrong meeting-room number, admits the mistake, tells her the meeting is in room six, and replaces the note.",
+      "storyPattern": {
+        "goal": "Correct a wrong meeting-room detail before it causes confusion",
+        "relationship": "Employee and manager sharing a work note",
+        "interaction": "Admit the error and state the correct room",
+        "outcome": "Replace the inaccurate note"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "shopper-chooses-a-riper-piece-of-fruit",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_a_softer_peach_to_eat_today",
+      "lexicalThemes": [
+        "supermarket",
+        "fruit",
+        "ripeness",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "peach",
+        "soft",
+        "today",
+        "choose"
+      ],
+      "brief": "At a supermarket, a shopper wants fruit she can eat today. She gently checks two peaches and chooses the softer one.",
+      "storyPattern": {
+        "goal": "Choose fruit that suits when the shopper plans to eat it",
+        "relationship": "Shopper making an independent choice",
+        "interaction": "Express a preference for fruit ready to eat today and compare two pieces by touch",
+        "outcome": "Choose the softer peach for today"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "neighbors-agree-on-a-short-doorway-wait",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_holds_building_door_while_resident_passes_with_folded_stroller",
+      "lexicalThemes": [
+        "neighbors",
+        "building entrance",
+        "offers",
+        "help",
+        "stroller"
+      ],
+      "targetVocabulary": [
+        "door",
+        "hold",
+        "stroller",
+        "pass through"
+      ],
+      "brief": "At the building entrance, a neighbor carrying a laundry basket offers to hold the door for a resident moving a folded stroller through. He accepts, and she holds the door while he passes.",
+      "storyPattern": {
+        "goal": "Make it easier for a neighbor to pass through a doorway with a bulky item",
+        "relationship": "Neighbors sharing a building entrance",
+        "interaction": "Offer to hold the door and let the neighbor accept or decline",
+        "outcome": "Hold the door while the neighbor passes through"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "user-turns-off-a-music-app-notification",
+      "domain": "digital_accounts",
+      "scenario": "turning_off_notifications_from_an_unused_music_app",
+      "lexicalThemes": [
+        "phone settings",
+        "notifications",
+        "preferences",
+        "apps"
+      ],
+      "targetVocabulary": [
+        "notification",
+        "settings",
+        "turn off",
+        "disabled"
+      ],
+      "brief": "A woman tells her friend that she no longer uses a music app and does not want its alerts. She turns off notifications for that app and sees that they are disabled.",
+      "storyPattern": {
+        "goal": "Stop unneeded alerts from an app without changing other phone settings",
+        "relationship": "Friend sharing a small digital annoyance with another friend",
+        "interaction": "State a preference to stop one kind of alert and change that app's notification setting",
+        "outcome": "See that notifications for the selected app are off"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "sender-adds-a-return-phone-number-to-a-parcel-note",
+      "domain": "postal_parcels",
+      "scenario": "sender_adds_her_phone_number_beneath_the_return_address_on_a_parcel_note_before_attaching_it",
+      "lexicalThemes": [
+        "parcels",
+        "contact details",
+        "writing",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "return address",
+        "phone number",
+        "add",
+        "parcel"
+      ],
+      "brief": "A sender writes her return address on a parcel note, notices that she has left out her phone number, adds it beneath the address, and attaches the completed note to the parcel.",
+      "storyPattern": {
+        "goal": "Complete a parcel note with a useful contact detail",
+        "relationship": "Sender preparing her own parcel",
+        "interaction": "Notice the missing phone number and add it beneath the return address",
+        "outcome": "Finish the note and attach it to the parcel"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "two-friends-choose-a-quieter-table-at-a-cafe",
+      "domain": "family_friends",
+      "scenario": "two_friends_move_to_a_quieter_cafe_table",
+      "lexicalThemes": [
+        "friends",
+        "café",
+        "preferences",
+        "conversation",
+        "noise"
+      ],
+      "targetVocabulary": [
+        "שקט יותר",
+        "שולחן",
+        "מעדיפה",
+        "לעבור"
+      ],
+      "brief": "Two friends sit near the café counter, but one prefers a quieter place to talk. They move to an empty table farther from the counter and continue their conversation there.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to talk together",
+        "relationship": "Two friends spending time at a café",
+        "interaction": "One friend expresses a preference for a quieter spot and asks to move",
+        "outcome": "They move to an empty table farther from the counter and continue talking"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "resident-asks-insurer-how-to-describe-a-leaking-window",
+      "domain": "insurance_claims",
+      "scenario": "resident_reports_visible_damp_patch_near_window_without_assuming_cause",
+      "lexicalThemes": [
+        "water damage",
+        "home interior",
+        "describing observations"
+      ],
+      "targetVocabulary": [
+        "damp patch",
+        "window frame",
+        "visible",
+        "describe",
+        "photo"
+      ],
+      "brief": "After rain, a resident sees a damp patch beside her window, calls her insurance representative to report what is visible without guessing the cause, and takes a photo.",
+      "storyPattern": {
+        "goal": "Report a visible household problem without guessing its cause",
+        "relationship": "Policyholder speaking with an insurance representative",
+        "interaction": "Describe what is visible and distinguish the observation from an unconfirmed cause",
+        "outcome": "Have the visible dampness noted and take a photo of it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "shopper-lets-one-item-customer-go-ahead",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_offers_to_let_customer_with_one_item_go_ahead_in_checkout_line",
+      "lexicalThemes": [
+        "supermarket checkout",
+        "waiting in line",
+        "polite offers"
+      ],
+      "targetVocabulary": [
+        "line",
+        "one item",
+        "go ahead",
+        "accept"
+      ],
+      "brief": "At a supermarket checkout, a shopper sees that the woman behind her has only one item, offers to let her go first, and they switch places after she accepts.",
+      "storyPattern": {
+        "goal": "Help another shopper with a much smaller purchase finish sooner",
+        "relationship": "Two shoppers waiting in the same checkout line",
+        "interaction": "Notice the other shopper has only one item and offer them a place ahead",
+        "outcome": "The other shopper accepts, and they switch places"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "friends-adjust-a-coastal-day-trip-plan",
+      "domain": "travel_day_trips",
+      "scenario": "friends_choose_a_direct_route_to_a_coastal_promenade_and_adapt_their_day_trip",
+      "lexicalThemes": [
+        "day trips",
+        "asking for directions",
+        "comparing routes",
+        "waterfront",
+        "picnic"
+      ],
+      "targetVocabulary": [
+        "טיול יום",
+        "תחנת אוטובוס",
+        "להחליף אוטובוס",
+        "טיילת",
+        "שולחן בצל",
+        "בקבוק מים"
+      ],
+      "brief": "Two adult friends travel to a coastal town for a day trip. When their expected bus does not pass near the old harbor, they ask a local shopkeeper about an easy nearby stop and choose a direct route to the central promenade rather than making a transfer. They refill their water bottles at a café, eat their picnic at a shaded public table, take a short walk by the water, and head home.",
+      "storyPattern": {
+        "goal": "Enjoy a coastal day trip without adding an inconvenient transfer",
+        "relationship": "Two adult friends traveling together",
+        "interaction": "Ask a local for a practical route and politely express a preference for the direct option",
+        "outcome": "Reach the promenade, find a shaded place for their picnic, and take a short waterfront walk"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "dog-owner-asks-about-a-dog-wash",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_washes_a_muddy_dog_at_a_self_service_station_and_skips_the_dryer",
+      "lexicalThemes": [
+        "pet care",
+        "self-service wash",
+        "asking how equipment works",
+        "preferences",
+        "cleaning up"
+      ],
+      "targetVocabulary": [
+        "muddy",
+        "wash station",
+        "hose",
+        "shampoo",
+        "lead",
+        "towel",
+        "dryer"
+      ],
+      "brief": "After a rainy walk, a dog owner takes her muddy dog to a neighborhood self-service wash. She asks the attendant how to use the station and whether she can use her own gentle shampoo. The attendant explains how to secure the lead and shows that the hose reaches across the tub. When the dog becomes restless, she pauses, speaks calmly to him, and finishes with a towel instead of the dryer. She wipes down the station before leaving with a clean, calmer dog.",
+      "storyPattern": {
+        "goal": "Clean a muddy dog while keeping the experience manageable for the animal",
+        "relationship": "Dog owner and self-service wash attendant",
+        "interaction": "Ask how the equipment works and explain a preference to use familiar shampoo",
+        "outcome": "Rinse the dog, skip the dryer when it becomes restless, and leave the station tidy"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "driver-clarifies-a-shared-parking-space",
+      "domain": "driving_parking",
+      "scenario": "driver_checks_a_faded_parking_space_number_with_a_neighbor_and_moves_to_a_visitor_space",
+      "lexicalThemes": [
+        "parking",
+        "shared spaces",
+        "asking a neighbor",
+        "uncertainty",
+        "changing plans"
+      ],
+      "targetVocabulary": [
+        "parking space",
+        "marked number",
+        "faded",
+        "visitor space",
+        "move the car",
+        "parking sketch"
+      ],
+      "brief": "A driver returning to her apartment building is unsure whether a faded parking marking belongs to the building or a nearby shop. She checks the building's posted parking sketch with a neighbor, realizes she has parked in the neighbor's usual space, and moves her car to a clearly marked visitor space.",
+      "storyPattern": {
+        "goal": "Avoid using a shared parking space that may belong to someone else",
+        "relationship": "Driver and neighbor in the same apartment building",
+        "interaction": "Explain the uncertainty about a faded marking and compare it with a posted building sketch",
+        "outcome": "Identify the space as the neighbor’s usual spot and move the car to a clearly marked visitor space"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "siblings-compare-luggage-options-for-a-short-flight",
+      "domain": "travel_documents",
+      "scenario": "siblings_test_two_bags_for_a_short_flight",
+      "lexicalThemes": [
+        "travel preparation",
+        "luggage",
+        "expressing preferences",
+        "sharing experience",
+        "checking a booking"
+      ],
+      "targetVocabulary": [
+        "cabin bag",
+        "suitcase",
+        "pack",
+        "zipper",
+        "fit",
+        "booking confirmation"
+      ],
+      "brief": "Yael and her brother Amir compare her small cabin bag with her larger suitcase for a short flight. They test whether her shoes and book fit; the small bag closes only when she wears the shoes, so Yael packs the larger suitcase and sets her booking confirmation beside it to check the airline details herself.",
+      "storyPattern": {
+        "goal": "Choose luggage that fits Yael's belongings without assuming airline requirements",
+        "relationship": "Adult siblings; Yael is the traveler and Amir is her brother offering practical help",
+        "interaction": "Yael explains her preference and concern; Amir shares his experience, and they test what fits before agreeing that airline requirements need to be checked separately",
+        "outcome": "Yael chooses the larger suitcase based on what she needs to pack and sets the booking confirmation beside it to check herself"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-05",
+      "storyId": "neighbors-plan-a-community-repair-cafe",
+      "domain": "community_activities",
+      "scenario": "neighbors_sort_shared_repair_cafe_tools_and_small_parts_into_a_clear_visitor_layout",
+      "lexicalThemes": [
+        "community event",
+        "sharing tools",
+        "expressing concerns",
+        "compromise",
+        "setting up a room"
+      ],
+      "targetVocabulary": [
+        "repair afternoon",
+        "shared room",
+        "tools",
+        "small parts",
+        "tray",
+        "label",
+        "walkway"
+      ],
+      "brief": "Liat and Oren, neighbors organizing a community repair afternoon in their building’s shared room, arrange tools and small parts so visitors can find and return them easily. They sort screws into trays, use limited labels, test the layout, keep the walkway clear, and divide greeting and tool-guidance responsibilities.",
+      "storyPattern": {
+        "goal": "Prepare a community repair space where visitors can find tools and return them easily",
+        "relationship": "Two neighbors organizing a community activity together",
+        "interaction": "One proposes a simple layout, the other raises a sorting concern, and they negotiate a limited-label compromise",
+        "outcome": "Set out tools and labeled trays for small parts, test the arrangement, keep the walkway clear, and divide greeting and tool-guidance responsibilities"
+      },
+      "edition": "bet"
     }
   ]
 }
