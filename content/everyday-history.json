@@ -49394,6 +49394,63 @@
         "outcome": "Set out tools and labeled trays for small parts, test the arrangement, keep the walkway clear, and divide greeting and tool-guidance responsibilities"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-06",
+      "storyId": "housemates-clarify-a-shared-electricity-bill",
+      "domain": "bills_taxes",
+      "scenario": "housemates_agree_on_a_temporary_even_split_of_an_electricity_bill",
+      "lexicalThemes": [
+        "housemates",
+        "electricity bill",
+        "dividing a bill",
+        "being away",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "bill",
+        "divide",
+        "evenly",
+        "away",
+        "for now"
+      ],
+      "brief": "Two housemates disagree about how to divide an electricity bill because one was away for several days. They agree to split it evenly for now and write a note to discuss the arrangement next time.",
+      "storyPattern": {
+        "goal": "Settle a minor disagreement about dividing a shared household bill",
+        "relationship": "Housemates sharing household expenses",
+        "interaction": "Explain different views and propose a temporary compromise",
+        "outcome": "Split the bill evenly for now and leave a note to revisit the arrangement"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-06",
+      "storyId": "tenant-adjusts-a-sticking-window-latch",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_gently_lubricates_a_stiff_window_latch_after_checking_with_landlord",
+      "lexicalThemes": [
+        "window",
+        "latch",
+        "stiffness",
+        "lubricant",
+        "gentle adjustment"
+      ],
+      "targetVocabulary": [
+        "בריח",
+        "קשה להזזה",
+        "לנסות",
+        "מעט שמן",
+        "בעדינות",
+        "נפתח בלי קושי"
+      ],
+      "brief": "A tenant finds the window latch stiff, asks her landlord if she can try a little lubricant gently before he visits, and the window opens smoothly afterward.",
+      "storyPattern": {
+        "goal": "Open a stiff window without forcing its latch",
+        "relationship": "Tenant and landlord discussing a small home issue",
+        "interaction": "Explain what is stiff and ask whether a gentle adjustment is reasonable",
+        "outcome": "Try a gentle adjustment and find that the window opens smoothly"
+      },
+      "edition": "alefPlus"
     }
   ]
 }

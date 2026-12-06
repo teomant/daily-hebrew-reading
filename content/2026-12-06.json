@@ -1,0 +1,5675 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T02:31:20+00:00",
+  "availableLevels": [
+    "alef",
+    "alefPlus",
+    "bet"
+  ],
+  "translationLocales": [
+    "ru",
+    "en"
+  ],
+  "editions": {
+    "alef": {
+      "stories": [
+        {
+          "id": "small-everyday-moments-2026-12-06",
+          "slug": "small-everyday-moments-2026-12-06",
+          "type": "shorts",
+          "category": "everyday",
+          "brief": "A collection of independent short practical situations from ordinary daily life.",
+          "everydayMeta": null,
+          "shortItems": [
+            {
+              "id": "housemates-clarify-a-shared-electricity-bill",
+              "brief": "Two housemates disagree about how to divide an electricity bill because one was away for several days. They agree to split it evenly for now and write a note to discuss the arrangement next time.",
+              "everydayMeta": {
+                "domain": "bills_taxes",
+                "scenario": "housemates_agree_on_a_temporary_even_split_of_an_electricity_bill",
+                "lexicalThemes": [
+                  "housemates",
+                  "electricity bill",
+                  "dividing a bill",
+                  "being away",
+                  "agreement"
+                ],
+                "targetVocabulary": [
+                  "bill",
+                  "divide",
+                  "evenly",
+                  "away",
+                  "for now"
+                ],
+                "storyPattern": {
+                  "goal": "Settle a minor disagreement about dividing a shared household bill",
+                  "relationship": "Housemates sharing household expenses",
+                  "interaction": "Explain different views and propose a temporary compromise",
+                  "outcome": "Split the bill evenly for now and leave a note to revisit the arrangement"
+                },
+                "dialogSpeakers": []
+              }
+            }
+          ],
+          "sources": [],
+          "image": null,
+          "topicId": "small-everyday-moments-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "רגעים",
+                "type": "word",
+                "translations": {
+                  "ru": "моменты",
+                  "en": "moments"
+                }
+              },
+              {
+                "text": "קטנים",
+                "type": "word",
+                "translations": {
+                  "ru": "маленькие",
+                  "en": "small"
+                }
+              },
+              {
+                "text": "ביום־יום",
+                "type": "expression",
+                "translations": {
+                  "ru": "в повседневной жизни",
+                  "en": "in everyday life"
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "מצבים",
+                "type": "word",
+                "translations": {
+                  "ru": "ситуации",
+                  "en": "situations"
+                }
+              },
+              {
+                "text": "קצרים",
+                "type": "word",
+                "translations": {
+                  "ru": "короткие",
+                  "en": "short"
+                }
+              },
+              {
+                "text": "ושימושיים",
+                "type": "word",
+                "translations": {
+                  "ru": "и полезные",
+                  "en": "and useful"
+                }
+              },
+              {
+                "text": "מהחיים",
+                "type": "word",
+                "translations": {
+                  "ru": "из жизни",
+                  "en": "from life"
+                }
+              },
+              {
+                "text": "הרגילים",
+                "type": "word",
+                "translations": {
+                  "ru": "обычной",
+                  "en": "ordinary"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "חשבון",
+                  "type": "word",
+                  "translations": {
+                    "ru": "счёт",
+                    "en": "bill"
+                  }
+                },
+                {
+                  "text": "החשמל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "за электричество",
+                    "en": "the electricity"
+                  }
+                },
+                {
+                  "text": "הגיע",
+                  "type": "word",
+                  "translations": {
+                    "ru": "пришёл",
+                    "en": "arrived"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "רון",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Рон",
+                    "en": "Ron"
+                  }
+                },
+                {
+                  "text": "היה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "был",
+                    "en": "was"
+                  }
+                },
+                {
+                  "text": "מחוץ",
+                  "type": "word",
+                  "translations": {
+                    "ru": "вне",
+                    "en": "away from"
+                  }
+                },
+                {
+                  "text": "לבית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "дома",
+                    "en": "home"
+                  }
+                },
+                {
+                  "text": "כמה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "несколько",
+                    "en": "a few"
+                  }
+                },
+                {
+                  "text": "ימים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "дней",
+                    "en": "days"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "והוא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и он",
+                    "en": "and he"
+                  }
+                },
+                {
+                  "text": "חושב",
+                  "type": "word",
+                  "translations": {
+                    "ru": "считает",
+                    "en": "thinks"
+                  }
+                },
+                {
+                  "text": "שלא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "что не",
+                    "en": "that he shouldn't"
+                  }
+                },
+                {
+                  "text": "צריך",
+                  "type": "word",
+                  "translations": {
+                    "ru": "нужно",
+                    "en": "needs to"
+                  }
+                },
+                {
+                  "text": "לשלם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "платить",
+                    "en": "pay"
+                  }
+                },
+                {
+                  "text": "חצי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "половину",
+                    "en": "half"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "אני",
+                  "type": "word",
+                  "translations": {
+                    "ru": "я",
+                    "en": "I"
+                  }
+                },
+                {
+                  "text": "מציעה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "предлагаю",
+                    "en": "suggest"
+                  }
+                },
+                {
+                  "text": "שנחלק",
+                  "type": "word",
+                  "translations": {
+                    "ru": "разделить",
+                    "en": "that we split"
+                  }
+                },
+                {
+                  "text": "את",
+                  "type": "word",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "החשבון",
+                  "type": "word",
+                  "translations": {
+                    "ru": "счёт",
+                    "en": "the bill"
+                  }
+                },
+                {
+                  "text": "שווה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "поровну",
+                    "en": "equally"
+                  }
+                },
+                {
+                  "text": "בשווה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "поровну",
+                    "en": "evenly"
+                  }
+                },
+                {
+                  "text": "עכשיו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "сейчас",
+                    "en": "for now"
+                  }
+                },
+                {
+                  "text": "ונכתוב",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и напишем",
+                    "en": "and write"
+                  }
+                },
+                {
+                  "text": "פתק",
+                  "type": "word",
+                  "translations": {
+                    "ru": "записку",
+                    "en": "a note"
+                  }
+                },
+                {
+                  "text": "לדבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "поговорить",
+                    "en": "to talk"
+                  }
+                },
+                {
+                  "text": "על",
+                  "type": "word",
+                  "translations": {
+                    "ru": "об",
+                    "en": "about"
+                  }
+                },
+                {
+                  "text": "זה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "этом",
+                    "en": "it"
+                  }
+                },
+                {
+                  "text": "בפעם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в следующий",
+                    "en": "next time"
+                  }
+                },
+                {
+                  "text": "הבאה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "раз",
+                    "en": "time"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "slug": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "type": "current",
+          "category": "everyday",
+          "brief": "On December 1, about 150 parents and students from Haifa’s Aliya School in Bat Galim protested outside city hall, saying the school still had no confirmed replacement location ahead of its planned move in 2027.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "Hai Pa",
+              "title": "Parents of Aliya School protested outside city hall: “We will not study inside a construction site”",
+              "url": "https://haipo.co.il/item/663354"
+            }
+          ],
+          "image": null,
+          "topicId": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "הפגנה",
+                "type": "word",
+                "translations": {
+                  "ru": "демонстрация",
+                  "en": "protest"
+                }
+              },
+              {
+                "text": "של",
+                "type": "word",
+                "translations": {
+                  "ru": "учеников и родителей",
+                  "en": "by"
+                }
+              },
+              {
+                "text": "הורים",
+                "type": "word",
+                "translations": {
+                  "ru": "родителей",
+                  "en": "parents"
+                }
+              },
+              {
+                "text": "ותלמידים",
+                "type": "word",
+                "translations": {
+                  "ru": "и учеников",
+                  "en": "and students"
+                }
+              },
+              {
+                "text": "בחיפה",
+                "type": "word",
+                "translations": {
+                  "ru": "в Хайфе",
+                  "en": "in Haifa"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "הורים ותלמידים הפגינו כי עדיין אין לבית הספר מקום חדש.",
+                "type": "word",
+                "translations": {
+                  "ru": "Родители и ученики протестовали, потому что у школы всё ещё нет нового места.",
+                  "en": "Parents and students protested because the school still has no new location."
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "ב־1",
+                  "type": "word",
+                  "translations": {
+                    "ru": "1 декабря",
+                    "en": "On December 1"
+                  }
+                },
+                {
+                  "text": "בדצמבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "כמאה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "около ста",
+                    "en": "about a hundred"
+                  }
+                },
+                {
+                  "text": "וחמישים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и пятидесяти",
+                    "en": "and fifty"
+                  }
+                },
+                {
+                  "text": "הורים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "родителей",
+                    "en": "parents"
+                  }
+                },
+                {
+                  "text": "ותלמידים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и учеников",
+                    "en": "and students"
+                  }
+                },
+                {
+                  "text": "מבית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "из школы",
+                    "en": "from the school"
+                  }
+                },
+                {
+                  "text": "ספר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "школы",
+                    "en": "school"
+                  }
+                },
+                {
+                  "text": "עלייה",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "«Алия»",
+                    "en": "Aliya"
+                  }
+                },
+                {
+                  "text": "בחיפה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Хайфе",
+                    "en": "in Haifa"
+                  }
+                },
+                {
+                  "text": "הפגינו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "протестовали",
+                    "en": "protested"
+                  }
+                },
+                {
+                  "text": "ליד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "возле",
+                    "en": "outside"
+                  }
+                },
+                {
+                  "text": "בניין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "здания",
+                    "en": "the building"
+                  }
+                },
+                {
+                  "text": "העירייה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "мэрии",
+                    "en": "of city hall"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "הם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Они",
+                    "en": "They"
+                  }
+                },
+                {
+                  "text": "אמרו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "сказали",
+                    "en": "said"
+                  }
+                },
+                {
+                  "text": "שעדיין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "что всё ещё",
+                    "en": "that still"
+                  }
+                },
+                {
+                  "text": "לא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "не",
+                    "en": "has not"
+                  }
+                },
+                {
+                  "text": "נקבע",
+                  "type": "word",
+                  "translations": {
+                    "ru": "назначено",
+                    "en": "been decided"
+                  }
+                },
+                {
+                  "text": "מקום",
+                  "type": "word",
+                  "translations": {
+                    "ru": "место",
+                    "en": "a location"
+                  }
+                },
+                {
+                  "text": "חדש",
+                  "type": "word",
+                  "translations": {
+                    "ru": "новое",
+                    "en": "new"
+                  }
+                },
+                {
+                  "text": "לבית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "для школы",
+                    "en": "for the school"
+                  }
+                },
+                {
+                  "text": "הספר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "школы",
+                    "en": "the school"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "בית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Школа",
+                    "en": "The school"
+                  }
+                },
+                {
+                  "text": "הספר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "школа",
+                    "en": "school"
+                  }
+                },
+                {
+                  "text": "אמור",
+                  "type": "word",
+                  "translations": {
+                    "ru": "должна",
+                    "en": "is supposed"
+                  }
+                },
+                {
+                  "text": "לעבור",
+                  "type": "word",
+                  "translations": {
+                    "ru": "переехать",
+                    "en": "to move"
+                  }
+                },
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в году",
+                    "en": "in the year"
+                  }
+                },
+                {
+                  "text": "2027",
+                  "type": "word",
+                  "translations": {
+                    "ru": "2027",
+                    "en": "2027"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "early-israeli-popular-singing-culture-2026-12-06",
+          "slug": "early-israeli-popular-singing-culture-2026-12-06",
+          "type": "history",
+          "category": "culture",
+          "brief": "In the early decades of the State of Israel, songs in Hebrew helped bring veteran residents and new immigrants together; army song troupes and widespread public singing contributed to the popular Songs of the Land of Israel tradition.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "Oxford University Press",
+              "title": "Media in the Dissemination of Land of Israel Songs",
+              "url": "https://academic.oup.com/book/39941/chapter-abstract/340221714"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "Songs of Zahal's Troupes, 1972",
+              "url": "https://www.nli.org.il/en/education/teaching-resources/primary-sources/nnl_edu997013134808605171"
+            },
+            {
+              "publisher": "Institut Européen des Musiques Juives",
+              "title": "Music in Israel",
+              "url": "https://www.iemj.org/en/les-musiques-en-israel/"
+            },
+            {
+              "publisher": "Posen Library",
+              "title": "Arik Einstein",
+              "url": "https://www.posenlibrary.com/author/arik-einstein"
+            },
+            {
+              "publisher": "Posen Library",
+              "title": "Naomi Shemer",
+              "url": "https://www.posenlibrary.com/author/naomi-shemer"
+            }
+          ],
+          "image": null,
+          "storyBeats": [
+            "Communal singing was already a feature of Jewish life in pre-state Palestine: a 1935 film depicted people singing together in a kibbutz setting.",
+            "In the film sequence described by the researcher, kibbutz members sing while doing everyday work, including peeling potatoes, milking cows, and gathering the harvest.",
+            "Songbooks helped circulate Hebrew songs and made a shared repertoire available to a community with few entertainment venues.",
+            "After the 1948 founding of Israel, army entertainment troupes became a source of new popular songs and performed for soldiers.",
+            "The Nahal troupe was among the popular military singing groups of the 1950s and 1960s; the National Library notes that it introduced a fresh style to Israeli music.",
+            "Army-troupe songs and programs reached audiences beyond military camps: the troupes’ work was also issued commercially and could be heard on radio.",
+            "Some troupe performers went on to civilian music careers; the National Library lists Arik Einstein and Yehoram Gaon among examples.",
+            "Arik Einstein began his career in the 1950s as a singer in the Nahal Brigade band.",
+            "Naomi Shemer began leading communal song as a child in her kibbutz, before later writing songs for Israeli performers.",
+            "As popular music changed, including with the arrival of rock and pop styles, communal singing moved toward the margins of the entertainment industry."
+          ],
+          "topicId": "early-israeli-popular-singing-culture-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "שירים",
+                "type": "word",
+                "translations": {
+                  "ru": "Песни",
+                  "en": "Songs"
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "אנשים שרו יחד, והשירים עברו מאדם לאדם.",
+                "type": "word",
+                "translations": {
+                  "ru": "Люди пели вместе, и песни переходили от человека к человеку.",
+                  "en": "People sang together, and the songs passed from person to person."
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "עוד לפני שקמה מדינת ישראל, אנשים שרו יחד בקיבוצים.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Еще до создания Государства Израиль люди пели вместе в кибуцах.",
+                    "en": "Even before the State of Israel was founded, people sang together in kibbutzim."
+                  }
+                },
+                {
+                  "text": "בשנת 1935",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "В 1935 году",
+                    "en": "In 1935"
+                  }
+                },
+                {
+                  "text": "היה סרט על אנשים שרים בקיבוץ.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "был фильм о людях, поющих в кибуце.",
+                    "en": "there was a film about people singing in a kibbutz."
+                  }
+                },
+                {
+                  "text": "בסרט הם שרו בזמן שעבדו.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "В фильме они пели во время работы.",
+                    "en": "In the film, they sang while they worked."
+                  }
+                },
+                {
+                  "text": "הם גם קילפו תפוחי אדמה וחלבו פרות.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Они также чистили картошку и доили коров.",
+                    "en": "They also peeled potatoes and milked cows."
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "אחרי שקמה מדינת ישראל בשנת 1948,",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "После создания Государства Израиль в 1948 году,",
+                    "en": "After the State of Israel was founded in 1948,"
+                  }
+                },
+                {
+                  "text": "להקות צבאיות שרו לחיילים.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "армейские ансамбли пели для солдат.",
+                    "en": "army troupes sang for soldiers."
+                  }
+                },
+                {
+                  "text": "הן גם שרו שירים חדשים.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Они также исполняли новые песни.",
+                    "en": "They also sang new songs."
+                  }
+                },
+                {
+                  "text": "להקת הנח״ל הייתה להקה אהובה.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Ансамбль Нахаль был популярным ансамблем.",
+                    "en": "The Nahal troupe was a popular group."
+                  }
+                },
+                {
+                  "text": "השירים שלה הגיעו גם לרדיו.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Ее песни также попадали на радио.",
+                    "en": "Its songs also reached the radio."
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "הספרים עם מילות השירים עזרו לאנשים ללמוד אותם.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Книги с текстами песен помогали людям выучить их.",
+                    "en": "Books with song lyrics helped people learn them."
+                  }
+                },
+                {
+                  "text": "אנשים שרו את אותם השירים יחד.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Люди пели одни и те же песни вместе.",
+                    "en": "People sang the same songs together."
+                  }
+                },
+                {
+                  "text": "אחר כך באו סגנונות חדשים, כמו רוק ופופ.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Позже появились новые стили, например рок и поп.",
+                    "en": "Later came new styles, such as rock and pop."
+                  }
+                },
+                {
+                  "text": "אנשים שרו יחד פחות.",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "Люди стали меньше петь вместе.",
+                    "en": "People sang together less often."
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "national-library-israel-founding-and-growth-2026-12-06",
+          "slug": "national-library-israel-founding-and-growth-2026-12-06",
+          "type": "history",
+          "category": "culture",
+          "brief": "Founded in Jerusalem in 1892, the library that became the National Library of Israel grew into a national collection documenting Jewish life and the Land and State of Israel through books, newspapers, music, photographs, maps, and archives.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "National Library of Israel",
+              "title": "Our Story",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/library-history"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "The Library Collections",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/collections"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "About the Newspaper Collection",
+              "url": "https://www.nli.org.il/en/discover/newspapers/about"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "The Music Collection and Sound Archive",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/collections/music-collection"
+            }
+          ],
+          "image": null,
+          "storyBeats": [
+            "The institution that became the National Library of Israel began in Jerusalem in 1892 as the Midrash Abarbanel Library, opened by B’nai B’rith to collect Jewish literature.",
+            "It was Jerusalem’s first free public library and soon became a cultural center of the Jewish community in Palestine.",
+            "In 1895, physician Joseph Chasanowich transferred 10,000 volumes from Bialystok to Jerusalem, substantially enlarging the library.",
+            "When the Hebrew University opened in 1925, the library moved to Mount Scopus and took the name Jewish National and University Library.",
+            "During the 1947–48 War of Independence, access to Mount Scopus from West Jerusalem was cut off; the collection was moved out and dispersed among several city buildings while retaining its role as the central national collection.",
+            "A 1953 legal-deposit law required two copies of every publication in Israel to be deposited in the library for preservation.",
+            "In 1960 the library moved to the Lady Davis Building on the Hebrew University’s Givat Ram campus, where it remained for more than six decades.",
+            "The Knesset’s 2007 National Library Law formally established the National Library of Israel and defined its collecting and preservation mission around the Land of Israel, the State of Israel, and the Jewish people.",
+            "Its holdings extend beyond books to newspapers, manuscripts, maps, photographs, personal and communal archives, and music recordings; the library describes four core collections: Israel, Judaica, Islam and Middle East, and Humanities.",
+            "Its newspaper holdings include Israeli, Jewish, and Arabic press, including newspapers from Ottoman and Mandatory Palestine, as well as children’s and daily newspapers.",
+            "The National Sound Archives collects ethnographic and commercial recordings of Israeli and Jewish music, alongside printed scores, recordings, and archival material such as drafts and correspondence.",
+            "In 2023, the library moved into its new Jerusalem building, located between the Knesset and the Israel Museum."
+          ],
+          "topicId": "national-library-israel-founding-and-growth-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "הספרייה",
+                "type": "word",
+                "translations": {
+                  "ru": "библиотека",
+                  "en": "the library"
+                }
+              },
+              {
+                "text": "הלאומית",
+                "type": "word",
+                "translations": {
+                  "ru": "национальная",
+                  "en": "national"
+                }
+              },
+              {
+                "text": "בישראל",
+                "type": "word",
+                "translations": {
+                  "ru": "в Израиле",
+                  "en": "in Israel"
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "הספרייה",
+                "type": "word",
+                "translations": {
+                  "ru": "библиотека",
+                  "en": "the library"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "הלאומית",
+                "type": "word",
+                "translations": {
+                  "ru": "национальная",
+                  "en": "national"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "בישראל",
+                "type": "word",
+                "translations": {
+                  "ru": "в Израиле",
+                  "en": "in Israel"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "התחילה",
+                "type": "word",
+                "translations": {
+                  "ru": "началась",
+                  "en": "began"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "בירושלים",
+                "type": "word",
+                "translations": {
+                  "ru": "в Иерусалиме",
+                  "en": "in Jerusalem"
+                }
+              },
+              {
+                "text": ",",
+                "type": "separator",
+                "translations": {
+                  "ru": ",",
+                  "en": ","
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "וכיום",
+                "type": "word",
+                "translations": {
+                  "ru": "а сегодня",
+                  "en": "and today"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "יש",
+                "type": "word",
+                "translations": {
+                  "ru": "есть",
+                  "en": "there are"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "בה",
+                "type": "word",
+                "translations": {
+                  "ru": "в ней",
+                  "en": "in it"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "ספרים",
+                "type": "word",
+                "translations": {
+                  "ru": "книги",
+                  "en": "books"
+                }
+              },
+              {
+                "text": ",",
+                "type": "separator",
+                "translations": {
+                  "ru": ",",
+                  "en": ","
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "עיתונים",
+                "type": "word",
+                "translations": {
+                  "ru": "газеты",
+                  "en": "newspapers"
+                }
+              },
+              {
+                "text": ",",
+                "type": "separator",
+                "translations": {
+                  "ru": ",",
+                  "en": ","
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "תמונות",
+                "type": "word",
+                "translations": {
+                  "ru": "фотографии",
+                  "en": "pictures"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": " ",
+                  "en": " "
+                }
+              },
+              {
+                "text": "ומוזיקה",
+                "type": "word",
+                "translations": {
+                  "ru": "и музыка",
+                  "en": "and music"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": ".",
+                  "en": "."
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в году",
+                    "en": "in the year"
+                  }
+                },
+                {
+                  "text": "1892",
+                  "type": "word",
+                  "translations": {
+                    "ru": "1892",
+                    "en": "1892"
+                  }
+                },
+                {
+                  "text": "נפתחה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "открылась",
+                    "en": "opened"
+                  }
+                },
+                {
+                  "text": "בירושלים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Иерусалиме",
+                    "en": "in Jerusalem"
+                  }
+                },
+                {
+                  "text": "ספריית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "библиотека",
+                    "en": "library"
+                  }
+                },
+                {
+                  "text": "מדרש",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Мидраш",
+                    "en": "Midrash"
+                  }
+                },
+                {
+                  "text": "אברבנאל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Абарбанель",
+                    "en": "Abarbanel"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "אנשי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "люди",
+                    "en": "members"
+                  }
+                },
+                {
+                  "text": "בני ברית",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Бней-Брит",
+                    "en": "B'nai B'rith"
+                  }
+                },
+                {
+                  "text": "פתחו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "открыли",
+                    "en": "opened"
+                  }
+                },
+                {
+                  "text": "אותה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "её",
+                    "en": "it"
+                  }
+                },
+                {
+                  "text": "כדי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "чтобы",
+                    "en": "in order to"
+                  }
+                },
+                {
+                  "text": "לאסוף",
+                  "type": "word",
+                  "translations": {
+                    "ru": "собирать",
+                    "en": "collect"
+                  }
+                },
+                {
+                  "text": "ספרים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "книги",
+                    "en": "books"
+                  }
+                },
+                {
+                  "text": "על",
+                  "type": "word",
+                  "translations": {
+                    "ru": "о",
+                    "en": "about"
+                  }
+                },
+                {
+                  "text": "יהודים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "евреях",
+                    "en": "Jews"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в году",
+                    "en": "in the year"
+                  }
+                },
+                {
+                  "text": "2007",
+                  "type": "word",
+                  "translations": {
+                    "ru": "2007",
+                    "en": "2007"
+                  }
+                },
+                {
+                  "text": "חוק",
+                  "type": "word",
+                  "translations": {
+                    "ru": "закон",
+                    "en": "law"
+                  }
+                },
+                {
+                  "text": "של",
+                  "type": "word",
+                  "translations": {
+                    "ru": "о",
+                    "en": "of"
+                  }
+                },
+                {
+                  "text": "הכנסת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Кнессета",
+                    "en": "the Knesset"
+                  }
+                },
+                {
+                  "text": "קבע",
+                  "type": "word",
+                  "translations": {
+                    "ru": "определил",
+                    "en": "established"
+                  }
+                },
+                {
+                  "text": "את",
+                  "type": "word",
+                  "translations": {
+                    "ru": "(определённый артикль)",
+                    "en": "the"
+                  }
+                },
+                {
+                  "text": "השם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "название",
+                    "en": "name"
+                  }
+                },
+                {
+                  "text": "הספרייה הלאומית של ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Национальная библиотека Израиля",
+                    "en": "the National Library of Israel"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "הספרייה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "библиотека",
+                    "en": "the library"
+                  }
+                },
+                {
+                  "text": "שומרת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "сохраняет",
+                    "en": "preserves"
+                  }
+                },
+                {
+                  "text": "דברים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "вещи",
+                    "en": "things"
+                  }
+                },
+                {
+                  "text": "שקשורים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "связанные",
+                    "en": "related"
+                  }
+                },
+                {
+                  "text": "לארץ",
+                  "type": "word",
+                  "translations": {
+                    "ru": "к стране",
+                    "en": "to the land"
+                  }
+                },
+                {
+                  "text": "ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Израилю",
+                    "en": "Israel"
+                  }
+                },
+                {
+                  "text": "ולעם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и народу",
+                    "en": "and the people"
+                  }
+                },
+                {
+                  "text": "היהודי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "еврейскому",
+                    "en": "Jewish"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "יש",
+                  "type": "word",
+                  "translations": {
+                    "ru": "есть",
+                    "en": "there are"
+                  }
+                },
+                {
+                  "text": "בה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в ней",
+                    "en": "in it"
+                  }
+                },
+                {
+                  "text": "ספרים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "книги",
+                    "en": "books"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "עיתונים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "газеты",
+                    "en": "newspapers"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "מפות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "карты",
+                    "en": "maps"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "תמונות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "фотографии",
+                    "en": "photographs"
+                  }
+                },
+                {
+                  "text": "והקלטות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и записи",
+                    "en": "and recordings"
+                  }
+                },
+                {
+                  "text": "של",
+                  "type": "word",
+                  "translations": {
+                    "ru": "(чего-либо)",
+                    "en": "of"
+                  }
+                },
+                {
+                  "text": "מוזיקה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "музыки",
+                    "en": "music"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в году",
+                    "en": "in the year"
+                  }
+                },
+                {
+                  "text": "2023",
+                  "type": "word",
+                  "translations": {
+                    "ru": "2023",
+                    "en": "2023"
+                  }
+                },
+                {
+                  "text": "היא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "она",
+                    "en": "it"
+                  }
+                },
+                {
+                  "text": "עברה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "переехала",
+                    "en": "moved"
+                  }
+                },
+                {
+                  "text": "לבניין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в здание",
+                    "en": "to a building"
+                  }
+                },
+                {
+                  "text": "חדש",
+                  "type": "word",
+                  "translations": {
+                    "ru": "новое",
+                    "en": "new"
+                  }
+                },
+                {
+                  "text": "בירושלים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Иерусалиме",
+                    "en": "in Jerusalem"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "הבניין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "здание",
+                    "en": "the building"
+                  }
+                },
+                {
+                  "text": "נמצא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "находится",
+                    "en": "is located"
+                  }
+                },
+                {
+                  "text": "בין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "между",
+                    "en": "between"
+                  }
+                },
+                {
+                  "text": "הכנסת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Кнессетом",
+                    "en": "the Knesset"
+                  }
+                },
+                {
+                  "text": "לבין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и",
+                    "en": "and"
+                  }
+                },
+                {
+                  "text": "מוזיאון ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Музеем Израиля",
+                    "en": "the Israel Museum"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "alefPlus": {
+      "stories": [
+        {
+          "id": "small-everyday-moments-2026-12-06",
+          "slug": "small-everyday-moments-2026-12-06",
+          "type": "shorts",
+          "category": "everyday",
+          "brief": "A collection of independent short practical situations from ordinary daily life.",
+          "everydayMeta": null,
+          "shortItems": [
+            {
+              "id": "tenant-adjusts-a-sticking-window-latch",
+              "brief": "A tenant finds the window latch stiff, asks her landlord if she can try a little lubricant gently before he visits, and the window opens smoothly afterward.",
+              "everydayMeta": {
+                "domain": "home_repairs_utilities",
+                "scenario": "tenant_gently_lubricates_a_stiff_window_latch_after_checking_with_landlord",
+                "lexicalThemes": [
+                  "window",
+                  "latch",
+                  "stiffness",
+                  "lubricant",
+                  "gentle adjustment"
+                ],
+                "targetVocabulary": [
+                  "בריח",
+                  "קשה להזזה",
+                  "לנסות",
+                  "מעט שמן",
+                  "בעדינות",
+                  "נפתח בלי קושי"
+                ],
+                "storyPattern": {
+                  "goal": "Open a stiff window without forcing its latch",
+                  "relationship": "Tenant and landlord discussing a small home issue",
+                  "interaction": "Explain what is stiff and ask whether a gentle adjustment is reasonable",
+                  "outcome": "Try a gentle adjustment and find that the window opens smoothly"
+                },
+                "dialogSpeakers": []
+              }
+            }
+          ],
+          "sources": [],
+          "image": null,
+          "topicId": "small-everyday-moments-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "רגעים",
+                "type": "word",
+                "translations": {
+                  "ru": "моменты",
+                  "en": "moments"
+                }
+              },
+              {
+                "text": "קטנים",
+                "type": "word",
+                "translations": {
+                  "ru": "маленькие",
+                  "en": "small"
+                }
+              },
+              {
+                "text": "ביום־יום",
+                "type": "expression",
+                "translations": {
+                  "ru": "в повседневной жизни",
+                  "en": "in everyday life"
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "מצבים",
+                "type": "word",
+                "translations": {
+                  "ru": "ситуации",
+                  "en": "situations"
+                }
+              },
+              {
+                "text": "קצרים",
+                "type": "word",
+                "translations": {
+                  "ru": "короткие",
+                  "en": "short"
+                }
+              },
+              {
+                "text": "ושימושיים",
+                "type": "word",
+                "translations": {
+                  "ru": "и полезные",
+                  "en": "and useful"
+                }
+              },
+              {
+                "text": "מהחיים",
+                "type": "word",
+                "translations": {
+                  "ru": "из жизни",
+                  "en": "from life"
+                }
+              },
+              {
+                "text": "הרגילים",
+                "type": "word",
+                "translations": {
+                  "ru": "обычной",
+                  "en": "ordinary"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "הבריח",
+                  "type": "word",
+                  "translations": {
+                    "ru": "защёлка",
+                    "en": "latch"
+                  }
+                },
+                {
+                  "text": "של החלון",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "окна",
+                    "en": "of the window"
+                  }
+                },
+                {
+                  "text": "היה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "был",
+                    "en": "was"
+                  }
+                },
+                {
+                  "text": "קשה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "тугим",
+                    "en": "stiff"
+                  }
+                },
+                {
+                  "text": "להזזה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "для передвижения",
+                    "en": "to move"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "אז",
+                  "type": "word",
+                  "translations": {
+                    "ru": "поэтому",
+                    "en": "so"
+                  }
+                },
+                {
+                  "text": "התקשרתי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "я позвонила",
+                    "en": "I called"
+                  }
+                },
+                {
+                  "text": "לבעל הבית",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "хозяину квартиры",
+                    "en": "the landlord"
+                  }
+                },
+                {
+                  "text": "ושאלתי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и спросила",
+                    "en": "and asked"
+                  }
+                },
+                {
+                  "text": "אם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "можно ли",
+                    "en": "whether"
+                  }
+                },
+                {
+                  "text": "אפשר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "можно",
+                    "en": "I could"
+                  }
+                },
+                {
+                  "text": "לשים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "нанести",
+                    "en": "put"
+                  }
+                },
+                {
+                  "text": "מעט",
+                  "type": "word",
+                  "translations": {
+                    "ru": "немного",
+                    "en": "a little"
+                  }
+                },
+                {
+                  "text": "שמן",
+                  "type": "word",
+                  "translations": {
+                    "ru": "масла",
+                    "en": "oil"
+                  }
+                },
+                {
+                  "text": "ולנסות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и попробовать",
+                    "en": "and try"
+                  }
+                },
+                {
+                  "text": "בעדינות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "аккуратно",
+                    "en": "gently"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "הוא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "он",
+                    "en": "he"
+                  }
+                },
+                {
+                  "text": "אמר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "сказал",
+                    "en": "said"
+                  }
+                },
+                {
+                  "text": "שכן",
+                  "type": "word",
+                  "translations": {
+                    "ru": "что да",
+                    "en": "that I could"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "ואחרי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и после того как",
+                    "en": "and after"
+                  }
+                },
+                {
+                  "text": "ששמתי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "я нанесла",
+                    "en": "I put"
+                  }
+                },
+                {
+                  "text": "מעט",
+                  "type": "word",
+                  "translations": {
+                    "ru": "немного",
+                    "en": "a little"
+                  }
+                },
+                {
+                  "text": "שמן",
+                  "type": "word",
+                  "translations": {
+                    "ru": "масла",
+                    "en": "oil"
+                  }
+                },
+                {
+                  "text": "החלון",
+                  "type": "word",
+                  "translations": {
+                    "ru": "окно",
+                    "en": "the window"
+                  }
+                },
+                {
+                  "text": "נפתח",
+                  "type": "word",
+                  "translations": {
+                    "ru": "открылось",
+                    "en": "opened"
+                  }
+                },
+                {
+                  "text": "בלי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "без",
+                    "en": "without"
+                  }
+                },
+                {
+                  "text": "קושי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "труда",
+                    "en": "difficulty"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "slug": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "type": "current",
+          "category": "everyday",
+          "brief": "On December 1, about 150 parents and students from Haifa’s Aliya School in Bat Galim protested outside city hall, saying the school still had no confirmed replacement location ahead of its planned move in 2027.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "Hai Pa",
+              "title": "Parents of Aliya School protested outside city hall: “We will not study inside a construction site”",
+              "url": "https://haipo.co.il/item/663354"
+            }
+          ],
+          "image": null,
+          "topicId": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "מחאה",
+                "type": "word",
+                "translations": {
+                  "ru": "протест",
+                  "en": "protest"
+                }
+              },
+              {
+                "text": "של",
+                "type": "word",
+                "translations": {
+                  "ru": "со стороны",
+                  "en": "by"
+                }
+              },
+              {
+                "text": "הורים",
+                "type": "word",
+                "translations": {
+                  "ru": "родителей",
+                  "en": "parents"
+                }
+              },
+              {
+                "text": "ותלמידים",
+                "type": "word",
+                "translations": {
+                  "ru": "и учеников",
+                  "en": "and students"
+                }
+              },
+              {
+                "text": "בחיפה",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "в Хайфе",
+                  "en": "in Haifa"
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "ב־1",
+                "type": "word",
+                "translations": {
+                  "ru": "1 декабря",
+                  "en": "on December 1"
+                }
+              },
+              {
+                "text": "בדצמבר",
+                "type": "word",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "הפגינו",
+                "type": "word",
+                "translations": {
+                  "ru": "провели акцию протеста",
+                  "en": "protested"
+                }
+              },
+              {
+                "text": "כ־150",
+                "type": "word",
+                "translations": {
+                  "ru": "около 150",
+                  "en": "about 150"
+                }
+              },
+              {
+                "text": "הורים",
+                "type": "word",
+                "translations": {
+                  "ru": "родителей",
+                  "en": "parents"
+                }
+              },
+              {
+                "text": "ותלמידים",
+                "type": "word",
+                "translations": {
+                  "ru": "и учеников",
+                  "en": "and students"
+                }
+              },
+              {
+                "text": "מבית הספר עלייה",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "из школы «Алия»",
+                  "en": "from Aliya School"
+                }
+              },
+              {
+                "text": "בחיפה",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "в Хайфе",
+                  "en": "in Haifa"
+                }
+              },
+              {
+                "text": "כי",
+                "type": "word",
+                "translations": {
+                  "ru": "потому что",
+                  "en": "because"
+                }
+              },
+              {
+                "text": "עדיין",
+                "type": "word",
+                "translations": {
+                  "ru": "до сих пор",
+                  "en": "still"
+                }
+              },
+              {
+                "text": "אין",
+                "type": "word",
+                "translations": {
+                  "ru": "нет",
+                  "en": "there is no"
+                }
+              },
+              {
+                "text": "לבית הספר",
+                "type": "word",
+                "translations": {
+                  "ru": "у школы",
+                  "en": "for the school"
+                }
+              },
+              {
+                "text": "מקום חדש",
+                "type": "word",
+                "translations": {
+                  "ru": "нового места",
+                  "en": "a new location"
+                }
+              },
+              {
+                "text": "לקראת",
+                "type": "word",
+                "translations": {
+                  "ru": "перед",
+                  "en": "ahead of"
+                }
+              },
+              {
+                "text": "המעבר",
+                "type": "word",
+                "translations": {
+                  "ru": "переездом",
+                  "en": "the move"
+                }
+              },
+              {
+                "text": "בשנת 2027",
+                "type": "word",
+                "translations": {
+                  "ru": "в 2027 году",
+                  "en": "in 2027"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "ב־1",
+                  "type": "word",
+                  "translations": {
+                    "ru": "1 декабря",
+                    "en": "On December 1"
+                  }
+                },
+                {
+                  "text": "בדצמבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "הפגינו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "провели акцию протеста",
+                    "en": "protested"
+                  }
+                },
+                {
+                  "text": "כ־150",
+                  "type": "word",
+                  "translations": {
+                    "ru": "около 150",
+                    "en": "about 150"
+                  }
+                },
+                {
+                  "text": "הורים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "родителей",
+                    "en": "parents"
+                  }
+                },
+                {
+                  "text": "ותלמידים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и учеников",
+                    "en": "and students"
+                  }
+                },
+                {
+                  "text": "מבית הספר עלייה",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "из школы «Алия»",
+                    "en": "from Aliya School"
+                  }
+                },
+                {
+                  "text": "בחיפה",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "в Хайфе",
+                    "en": "in Haifa"
+                  }
+                },
+                {
+                  "text": "ליד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "у",
+                    "en": "outside"
+                  }
+                },
+                {
+                  "text": "בניין העירייה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "здания мэрии",
+                    "en": "the city hall building"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "הם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Они",
+                    "en": "They"
+                  }
+                },
+                {
+                  "text": "אמרו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "сказали",
+                    "en": "said"
+                  }
+                },
+                {
+                  "text": "שעדיין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "что до сих пор",
+                    "en": "that still"
+                  }
+                },
+                {
+                  "text": "אין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "нет",
+                    "en": "there is no"
+                  }
+                },
+                {
+                  "text": "לבית הספר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "у школы",
+                    "en": "for the school"
+                  }
+                },
+                {
+                  "text": "מקום חדש",
+                  "type": "word",
+                  "translations": {
+                    "ru": "нового места",
+                    "en": "a new location"
+                  }
+                },
+                {
+                  "text": "שאושר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "которое было утверждено",
+                    "en": "that has been approved"
+                  }
+                },
+                {
+                  "text": "לקראת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "перед",
+                    "en": "ahead of"
+                  }
+                },
+                {
+                  "text": "המעבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "переездом",
+                    "en": "the move"
+                  }
+                },
+                {
+                  "text": "המתוכנן",
+                  "type": "word",
+                  "translations": {
+                    "ru": "запланированным",
+                    "en": "planned"
+                  }
+                },
+                {
+                  "text": "בשנת 2027",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в 2027 году",
+                    "en": "in 2027"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "tel-aviv-hanukkah-christmas-food-market-2026-2026-12-06",
+          "slug": "tel-aviv-hanukkah-christmas-food-market-2026-2026-12-06",
+          "type": "current",
+          "category": "food",
+          "brief": "Tel Aviv’s Port Market scheduled a joint Hanukkah and Christmas food fair for December 8–10, with chefs, street food, sweets, live music, and local art.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "Tel Aviv-Yafo Municipality",
+              "title": "Hanukkah-Christmas at the Port Market: Moshik Roth and Aharoni",
+              "url": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?ItemId=50155&ListID=969f7de3-0ac9-4a30-88f0-2e1a7281f3d0&WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776"
+            }
+          ],
+          "image": null,
+          "topicId": "tel-aviv-hanukkah-christmas-food-market-2026-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "יריד",
+                "type": "word",
+                "translations": {
+                  "ru": "ярмарка",
+                  "en": "fair"
+                }
+              },
+              {
+                "text": "אוכל",
+                "type": "word",
+                "translations": {
+                  "ru": "еды",
+                  "en": "food"
+                }
+              },
+              {
+                "text": "בנמל",
+                "type": "word",
+                "translations": {
+                  "ru": "в порту",
+                  "en": "at the port"
+                }
+              },
+              {
+                "text": "תל אביב",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "Тель-Авив",
+                  "en": "Tel Aviv"
+                }
+              },
+              {
+                "text": "בחנוכה",
+                "type": "word",
+                "translations": {
+                  "ru": "на Хануку",
+                  "en": "for Hanukkah"
+                }
+              },
+              {
+                "text": "ובחג",
+                "type": "word",
+                "translations": {
+                  "ru": "и на праздник",
+                  "en": "and for the holiday"
+                }
+              },
+              {
+                "text": "המולד",
+                "type": "word",
+                "translations": {
+                  "ru": "Рождества",
+                  "en": "Christmas"
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "מ־8 עד 10 בדצמבר יתקיים יריד אוכל בנמל תל אביב, עם אוכל רחוב, ממתקים, מוזיקה חיה ואמנות מקומית.",
+                "type": "word",
+                "translations": {
+                  "ru": "С 8 по 10 декабря в порту Тель-Авива пройдет ярмарка еды со стритфудом, сладостями, живой музыкой и местным искусством.",
+                  "en": "From December 8 to 10, a food fair will take place at Tel Aviv Port, with street food, sweets, live music, and local art."
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "מ־8",
+                  "type": "word",
+                  "translations": {
+                    "ru": "с 8",
+                    "en": "from the 8th"
+                  }
+                },
+                {
+                  "text": "עד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "до",
+                    "en": "to"
+                  }
+                },
+                {
+                  "text": "10",
+                  "type": "word",
+                  "translations": {
+                    "ru": "10-го",
+                    "en": "the 10th"
+                  }
+                },
+                {
+                  "text": "בדצמבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "декабря",
+                    "en": "in December"
+                  }
+                },
+                {
+                  "text": "יתקיים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "пройдет",
+                    "en": "will take place"
+                  }
+                },
+                {
+                  "text": "בנמל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в порту",
+                    "en": "at the port"
+                  }
+                },
+                {
+                  "text": "תל אביב",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Тель-Авива",
+                    "en": "Tel Aviv"
+                  }
+                },
+                {
+                  "text": "יריד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "ярмарка",
+                    "en": "fair"
+                  }
+                },
+                {
+                  "text": "אוכל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "еды",
+                    "en": "food"
+                  }
+                },
+                {
+                  "text": "לחנוכה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "к Хануке",
+                    "en": "for Hanukkah"
+                  }
+                },
+                {
+                  "text": "ולחג",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и к празднику",
+                    "en": "and for Christmas"
+                  }
+                },
+                {
+                  "text": "המולד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Рождества",
+                    "en": "Christmas"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "השפים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "шеф-повара",
+                    "en": "the chefs"
+                  }
+                },
+                {
+                  "text": "מושיק",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Мошик",
+                    "en": "Moshik"
+                  }
+                },
+                {
+                  "text": "רוט",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Рот",
+                    "en": "Roth"
+                  }
+                },
+                {
+                  "text": "ואהרוני",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "и Аарони",
+                    "en": "and Aharoni"
+                  }
+                },
+                {
+                  "text": "יהיו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "будут",
+                    "en": "will be"
+                  }
+                },
+                {
+                  "text": "שם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "там",
+                    "en": "there"
+                  }
+                },
+                {
+                  "text": "עם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "с",
+                    "en": "with"
+                  }
+                },
+                {
+                  "text": "אוכל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "едой",
+                    "en": "food"
+                  }
+                },
+                {
+                  "text": "רחוב",
+                  "type": "word",
+                  "translations": {
+                    "ru": "уличной",
+                    "en": "street"
+                  }
+                },
+                {
+                  "text": "וממתקים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и сладостями",
+                    "en": "and sweets"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "יהיו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "будут",
+                    "en": "there will be"
+                  }
+                },
+                {
+                  "text": "גם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "также",
+                    "en": "also"
+                  }
+                },
+                {
+                  "text": "מוזיקה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "музыка",
+                    "en": "music"
+                  }
+                },
+                {
+                  "text": "חיה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "живая",
+                    "en": "live"
+                  }
+                },
+                {
+                  "text": "ואמנות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и искусство",
+                    "en": "and art"
+                  }
+                },
+                {
+                  "text": "מקומית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "местное",
+                    "en": "local"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "national-library-israel-founding-and-growth-2026-12-06",
+          "slug": "national-library-israel-founding-and-growth-2026-12-06",
+          "type": "history",
+          "category": "culture",
+          "brief": "Founded in Jerusalem in 1892, the library that became the National Library of Israel grew into a national collection documenting Jewish life and the Land and State of Israel through books, newspapers, music, photographs, maps, and archives.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "National Library of Israel",
+              "title": "Our Story",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/library-history"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "The Library Collections",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/collections"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "About the Newspaper Collection",
+              "url": "https://www.nli.org.il/en/discover/newspapers/about"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "The Music Collection and Sound Archive",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/collections/music-collection"
+            }
+          ],
+          "image": null,
+          "storyBeats": [
+            "The institution that became the National Library of Israel began in Jerusalem in 1892 as the Midrash Abarbanel Library, opened by B’nai B’rith to collect Jewish literature.",
+            "It was Jerusalem’s first free public library and soon became a cultural center of the Jewish community in Palestine.",
+            "In 1895, physician Joseph Chasanowich transferred 10,000 volumes from Bialystok to Jerusalem, substantially enlarging the library.",
+            "When the Hebrew University opened in 1925, the library moved to Mount Scopus and took the name Jewish National and University Library.",
+            "During the 1947–48 War of Independence, access to Mount Scopus from West Jerusalem was cut off; the collection was moved out and dispersed among several city buildings while retaining its role as the central national collection.",
+            "A 1953 legal-deposit law required two copies of every publication in Israel to be deposited in the library for preservation.",
+            "In 1960 the library moved to the Lady Davis Building on the Hebrew University’s Givat Ram campus, where it remained for more than six decades.",
+            "The Knesset’s 2007 National Library Law formally established the National Library of Israel and defined its collecting and preservation mission around the Land of Israel, the State of Israel, and the Jewish people.",
+            "Its holdings extend beyond books to newspapers, manuscripts, maps, photographs, personal and communal archives, and music recordings; the library describes four core collections: Israel, Judaica, Islam and Middle East, and Humanities.",
+            "Its newspaper holdings include Israeli, Jewish, and Arabic press, including newspapers from Ottoman and Mandatory Palestine, as well as children’s and daily newspapers.",
+            "The National Sound Archives collects ethnographic and commercial recordings of Israeli and Jewish music, alongside printed scores, recordings, and archival material such as drafts and correspondence.",
+            "In 2023, the library moved into its new Jerusalem building, located between the Knesset and the Israel Museum."
+          ],
+          "topicId": "national-library-israel-founding-and-growth-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "איך",
+                "type": "word",
+                "translations": {
+                  "ru": "Как",
+                  "en": "How"
+                }
+              },
+              {
+                "text": "גדלה",
+                "type": "word",
+                "translations": {
+                  "ru": "выросла",
+                  "en": "grew"
+                }
+              },
+              {
+                "text": "הספרייה",
+                "type": "word",
+                "translations": {
+                  "ru": "библиотека",
+                  "en": "the library"
+                }
+              },
+              {
+                "text": "הלאומית",
+                "type": "word",
+                "translations": {
+                  "ru": "национальная",
+                  "en": "national"
+                }
+              },
+              {
+                "text": "של",
+                "type": "word",
+                "translations": {
+                  "ru": "—",
+                  "en": "of"
+                }
+              },
+              {
+                "text": "ישראל",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "Израиля",
+                  "en": "Israel"
+                }
+              },
+              {
+                "text": "?",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "הספרייה",
+                "type": "word",
+                "translations": {
+                  "ru": "Библиотека",
+                  "en": "The library"
+                }
+              },
+              {
+                "text": "הלאומית",
+                "type": "word",
+                "translations": {
+                  "ru": "национальная",
+                  "en": "national"
+                }
+              },
+              {
+                "text": "של",
+                "type": "word",
+                "translations": {
+                  "ru": "—",
+                  "en": "of"
+                }
+              },
+              {
+                "text": "ישראל",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "Израиля",
+                  "en": "Israel"
+                }
+              },
+              {
+                "text": "התחילה",
+                "type": "word",
+                "translations": {
+                  "ru": "начала",
+                  "en": "began"
+                }
+              },
+              {
+                "text": "בירושלים",
+                "type": "word",
+                "translations": {
+                  "ru": "в Иерусалиме",
+                  "en": "in Jerusalem"
+                }
+              },
+              {
+                "text": "בשנת",
+                "type": "word",
+                "translations": {
+                  "ru": "в году",
+                  "en": "in the year"
+                }
+              },
+              {
+                "text": "1892",
+                "type": "word",
+                "translations": {
+                  "ru": "1892",
+                  "en": "1892"
+                }
+              },
+              {
+                "text": ",",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "והיום",
+                "type": "word",
+                "translations": {
+                  "ru": "а сегодня",
+                  "en": "and today"
+                }
+              },
+              {
+                "text": "היא",
+                "type": "word",
+                "translations": {
+                  "ru": "она",
+                  "en": "it"
+                }
+              },
+              {
+                "text": "שומרת",
+                "type": "word",
+                "translations": {
+                  "ru": "хранит",
+                  "en": "preserves"
+                }
+              },
+              {
+                "text": "הרבה",
+                "type": "word",
+                "translations": {
+                  "ru": "много",
+                  "en": "many"
+                }
+              },
+              {
+                "text": "סוגים",
+                "type": "word",
+                "translations": {
+                  "ru": "видов",
+                  "en": "kinds"
+                }
+              },
+              {
+                "text": "של",
+                "type": "word",
+                "translations": {
+                  "ru": "—",
+                  "en": "of"
+                }
+              },
+              {
+                "text": "פריטים",
+                "type": "word",
+                "translations": {
+                  "ru": "материалов",
+                  "en": "items"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "В году",
+                    "en": "In the year"
+                  }
+                },
+                {
+                  "text": "1892",
+                  "type": "word",
+                  "translations": {
+                    "ru": "1892",
+                    "en": "1892"
+                  }
+                },
+                {
+                  "text": "נפתחה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "открылась",
+                    "en": "opened"
+                  }
+                },
+                {
+                  "text": "בירושלים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Иерусалиме",
+                    "en": "in Jerusalem"
+                  }
+                },
+                {
+                  "text": "ספריית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "библиотека",
+                    "en": "the library of"
+                  }
+                },
+                {
+                  "text": "מדרש",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Мидраш",
+                    "en": "Midrash"
+                  }
+                },
+                {
+                  "text": "אברבנאל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Абарбанель",
+                    "en": "Abarbanel"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "אנשי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Люди",
+                    "en": "Members"
+                  }
+                },
+                {
+                  "text": "בני",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Бней",
+                    "en": "of B’nai"
+                  }
+                },
+                {
+                  "text": "ברית",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Брит",
+                    "en": "B’rith"
+                  }
+                },
+                {
+                  "text": "פתחו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "открыли",
+                    "en": "opened"
+                  }
+                },
+                {
+                  "text": "אותה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "её",
+                    "en": "it"
+                  }
+                },
+                {
+                  "text": "כדי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "чтобы",
+                    "en": "in order to"
+                  }
+                },
+                {
+                  "text": "לאסוף",
+                  "type": "word",
+                  "translations": {
+                    "ru": "собирать",
+                    "en": "collect"
+                  }
+                },
+                {
+                  "text": "ספרות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "литературу",
+                    "en": "literature"
+                  }
+                },
+                {
+                  "text": "יהודית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "еврейскую",
+                    "en": "Jewish"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "היא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Она",
+                    "en": "It"
+                  }
+                },
+                {
+                  "text": "הייתה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "была",
+                    "en": "was"
+                  }
+                },
+                {
+                  "text": "הספרייה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "библиотекой",
+                    "en": "the library"
+                  }
+                },
+                {
+                  "text": "הציבורית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "общественной",
+                    "en": "public"
+                  }
+                },
+                {
+                  "text": "החינמית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "бесплатной",
+                    "en": "free"
+                  }
+                },
+                {
+                  "text": "הראשונה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "первой",
+                    "en": "first"
+                  }
+                },
+                {
+                  "text": "בירושלים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Иерусалиме",
+                    "en": "in Jerusalem"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "עם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Со",
+                    "en": "Over"
+                  }
+                },
+                {
+                  "text": "השנים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "годами",
+                    "en": "the years"
+                  }
+                },
+                {
+                  "text": "היא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "она",
+                    "en": "it"
+                  }
+                },
+                {
+                  "text": "גדלה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "выросла",
+                    "en": "grew"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "В году",
+                    "en": "In the year"
+                  }
+                },
+                {
+                  "text": "2007",
+                  "type": "word",
+                  "translations": {
+                    "ru": "2007",
+                    "en": "2007"
+                  }
+                },
+                {
+                  "text": "חוק",
+                  "type": "word",
+                  "translations": {
+                    "ru": "закон",
+                    "en": "a law"
+                  }
+                },
+                {
+                  "text": "של",
+                  "type": "word",
+                  "translations": {
+                    "ru": "—",
+                    "en": "of"
+                  }
+                },
+                {
+                  "text": "הכנסת",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Кнессета",
+                    "en": "the Knesset"
+                  }
+                },
+                {
+                  "text": "קבע",
+                  "type": "word",
+                  "translations": {
+                    "ru": "установил",
+                    "en": "established"
+                  }
+                },
+                {
+                  "text": "את",
+                  "type": "word",
+                  "translations": {
+                    "ru": "—",
+                    "en": "the"
+                  }
+                },
+                {
+                  "text": "שמה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "её название",
+                    "en": "its name"
+                  }
+                },
+                {
+                  "text": "ואת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и",
+                    "en": "and"
+                  }
+                },
+                {
+                  "text": "התפקיד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "задачу",
+                    "en": "the mission"
+                  }
+                },
+                {
+                  "text": "שלה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "её",
+                    "en": "its"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "היא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Она",
+                    "en": "It"
+                  }
+                },
+                {
+                  "text": "שומרת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "сохраняет",
+                    "en": "preserves"
+                  }
+                },
+                {
+                  "text": "חומרים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "материалы",
+                    "en": "materials"
+                  }
+                },
+                {
+                  "text": "על",
+                  "type": "word",
+                  "translations": {
+                    "ru": "о",
+                    "en": "about"
+                  }
+                },
+                {
+                  "text": "ארץ",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Земле",
+                    "en": "the Land"
+                  }
+                },
+                {
+                  "text": "ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Израиля",
+                    "en": "of Israel"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "על",
+                  "type": "word",
+                  "translations": {
+                    "ru": "о",
+                    "en": "about"
+                  }
+                },
+                {
+                  "text": "מדינת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Государстве",
+                    "en": "the State"
+                  }
+                },
+                {
+                  "text": "ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Израиля",
+                    "en": "of Israel"
+                  }
+                },
+                {
+                  "text": "ועל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и о",
+                    "en": "and about"
+                  }
+                },
+                {
+                  "text": "העם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "народе",
+                    "en": "the people"
+                  }
+                },
+                {
+                  "text": "היהודי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "еврейском",
+                    "en": "Jewish"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "יש",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Есть",
+                    "en": "There are"
+                  }
+                },
+                {
+                  "text": "בה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в ней",
+                    "en": "in it"
+                  }
+                },
+                {
+                  "text": "לא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "не только",
+                    "en": "not only"
+                  }
+                },
+                {
+                  "text": "רק",
+                  "type": "word",
+                  "translations": {
+                    "ru": "только",
+                    "en": "just"
+                  }
+                },
+                {
+                  "text": "ספרים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "книги",
+                    "en": "books"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "אלא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "но и",
+                    "en": "but also"
+                  }
+                },
+                {
+                  "text": "גם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "также",
+                    "en": "also"
+                  }
+                },
+                {
+                  "text": "עיתונים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "газеты",
+                    "en": "newspapers"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "תמונות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "фотографии",
+                    "en": "photographs"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "מפות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "карты",
+                    "en": "maps"
+                  }
+                },
+                {
+                  "text": "והקלטות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и записи",
+                    "en": "and recordings"
+                  }
+                },
+                {
+                  "text": "של",
+                  "type": "word",
+                  "translations": {
+                    "ru": "—",
+                    "en": "of"
+                  }
+                },
+                {
+                  "text": "מוזיקה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "музыки",
+                    "en": "music"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "В году",
+                    "en": "In the year"
+                  }
+                },
+                {
+                  "text": "2023",
+                  "type": "word",
+                  "translations": {
+                    "ru": "2023",
+                    "en": "2023"
+                  }
+                },
+                {
+                  "text": "הספרייה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "библиотека",
+                    "en": "the library"
+                  }
+                },
+                {
+                  "text": "עברה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "переехала",
+                    "en": "moved"
+                  }
+                },
+                {
+                  "text": "לבניין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в здание",
+                    "en": "to a building"
+                  }
+                },
+                {
+                  "text": "חדש",
+                  "type": "word",
+                  "translations": {
+                    "ru": "новое",
+                    "en": "new"
+                  }
+                },
+                {
+                  "text": "בירושלים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Иерусалиме",
+                    "en": "in Jerusalem"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "bet": {
+      "stories": [
+        {
+          "id": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "slug": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "type": "current",
+          "category": "everyday",
+          "brief": "On December 1, about 150 parents and students from Haifa’s Aliya School in Bat Galim protested outside city hall, saying the school still had no confirmed replacement location ahead of its planned move in 2027.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "Hai Pa",
+              "title": "Parents of Aliya School protested outside city hall: “We will not study inside a construction site”",
+              "url": "https://haipo.co.il/item/663354"
+            }
+          ],
+          "image": null,
+          "topicId": "haifa-aliya-school-relocation-protest-2026-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "מחאה",
+                "type": "word",
+                "translations": {
+                  "ru": "протест",
+                  "en": "protest"
+                }
+              },
+              {
+                "text": "על",
+                "type": "word",
+                "translations": {
+                  "ru": "из-за",
+                  "en": "over"
+                }
+              },
+              {
+                "text": "המעבר",
+                "type": "word",
+                "translations": {
+                  "ru": "переезд",
+                  "en": "the move"
+                }
+              },
+              {
+                "text": "המתוכנן",
+                "type": "word",
+                "translations": {
+                  "ru": "запланированный",
+                  "en": "planned"
+                }
+              },
+              {
+                "text": "של",
+                "type": "word",
+                "translations": {
+                  "ru": "—",
+                  "en": "of"
+                }
+              },
+              {
+                "text": "בית ספר",
+                "type": "expression",
+                "translations": {
+                  "ru": "школы",
+                  "en": "school"
+                }
+              },
+              {
+                "text": "עלייה",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "«Алия»",
+                  "en": "Aliya"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "הורים ותלמידים מבית ספר עלייה מחו בחיפה, כי עדיין לא אושר מקום חלופי לקראת המעבר המתוכנן ב־2027.",
+                "type": "expression",
+                "translations": {
+                  "ru": "Родители и ученики школы «Алия» протестовали в Хайфе, потому что новое место для школы ещё не утвердили перед запланированным переездом в 2027 году.",
+                  "en": "Parents and students from Aliya School protested in Haifa because no replacement location had yet been confirmed ahead of the planned move in 2027."
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "ב־1",
+                  "type": "word",
+                  "translations": {
+                    "ru": "1",
+                    "en": "On the 1st"
+                  }
+                },
+                {
+                  "text": "בדצמבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "декабря",
+                    "en": "of December"
+                  }
+                },
+                {
+                  "text": "מחו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "протестовали",
+                    "en": "protested"
+                  }
+                },
+                {
+                  "text": "כ־150",
+                  "type": "word",
+                  "translations": {
+                    "ru": "около 150",
+                    "en": "about 150"
+                  }
+                },
+                {
+                  "text": "הורים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "родителей",
+                    "en": "parents"
+                  }
+                },
+                {
+                  "text": "ותלמידים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и учеников",
+                    "en": "and students"
+                  }
+                },
+                {
+                  "text": "מבית הספר",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "из школы",
+                    "en": "from the school"
+                  }
+                },
+                {
+                  "text": "עלייה",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "«Алия»",
+                    "en": "Aliya"
+                  }
+                },
+                {
+                  "text": "בחיפה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Хайфе",
+                    "en": "in Haifa"
+                  }
+                },
+                {
+                  "text": "מול",
+                  "type": "word",
+                  "translations": {
+                    "ru": "перед",
+                    "en": "outside"
+                  }
+                },
+                {
+                  "text": "בניין העירייה",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "здания мэрии",
+                    "en": "city hall"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "המפגינים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "участники протеста",
+                    "en": "the protesters"
+                  }
+                },
+                {
+                  "text": "אמרו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "сказали",
+                    "en": "said"
+                  }
+                },
+                {
+                  "text": "שעדיין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "что всё ещё",
+                    "en": "that still"
+                  }
+                },
+                {
+                  "text": "לא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "не",
+                    "en": "no"
+                  }
+                },
+                {
+                  "text": "אושר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "утверждено",
+                    "en": "had been confirmed"
+                  }
+                },
+                {
+                  "text": "מקום",
+                  "type": "word",
+                  "translations": {
+                    "ru": "место",
+                    "en": "location"
+                  }
+                },
+                {
+                  "text": "חלופי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "альтернативное",
+                    "en": "replacement"
+                  }
+                },
+                {
+                  "text": "לבית הספר",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "для школы",
+                    "en": "for the school"
+                  }
+                },
+                {
+                  "text": "לקראת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "перед",
+                    "en": "ahead of"
+                  }
+                },
+                {
+                  "text": "המעבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "переездом",
+                    "en": "the move"
+                  }
+                },
+                {
+                  "text": "המתוכנן",
+                  "type": "word",
+                  "translations": {
+                    "ru": "запланированным",
+                    "en": "planned"
+                  }
+                },
+                {
+                  "text": "ב־2027",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в 2027 году",
+                    "en": "in 2027"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "tel-aviv-hanukkah-christmas-food-market-2026-2026-12-06",
+          "slug": "tel-aviv-hanukkah-christmas-food-market-2026-2026-12-06",
+          "type": "current",
+          "category": "food",
+          "brief": "Tel Aviv’s Port Market scheduled a joint Hanukkah and Christmas food fair for December 8–10, with chefs, street food, sweets, live music, and local art.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "Tel Aviv-Yafo Municipality",
+              "title": "Hanukkah-Christmas at the Port Market: Moshik Roth and Aharoni",
+              "url": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?ItemId=50155&ListID=969f7de3-0ac9-4a30-88f0-2e1a7281f3d0&WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776"
+            }
+          ],
+          "image": null,
+          "topicId": "tel-aviv-hanukkah-christmas-food-market-2026-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "יריד",
+                "type": "word",
+                "translations": {
+                  "ru": "ярмарка",
+                  "en": "fair"
+                }
+              },
+              {
+                "text": "אוכל",
+                "type": "word",
+                "translations": {
+                  "ru": "еды",
+                  "en": "food"
+                }
+              },
+              {
+                "text": "בחג",
+                "type": "word",
+                "translations": {
+                  "ru": "во время праздника",
+                  "en": "during the holiday"
+                }
+              },
+              {
+                "text": "בנמל",
+                "type": "word",
+                "translations": {
+                  "ru": "в порту",
+                  "en": "at the port"
+                }
+              },
+              {
+                "text": "תל",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "Тель",
+                  "en": "Tel"
+                }
+              },
+              {
+                "text": "אביב",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "Авив",
+                  "en": "Aviv"
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "מ-8",
+                "type": "word",
+                "translations": {
+                  "ru": "С 8-го",
+                  "en": "From the 8th"
+                }
+              },
+              {
+                "text": "עד",
+                "type": "word",
+                "translations": {
+                  "ru": "до",
+                  "en": "through"
+                }
+              },
+              {
+                "text": "10",
+                "type": "word",
+                "translations": {
+                  "ru": "10-го",
+                  "en": "the 10th"
+                }
+              },
+              {
+                "text": "בדצמבר",
+                "type": "word",
+                "translations": {
+                  "ru": "декабря",
+                  "en": "in December"
+                }
+              },
+              {
+                "text": "יתקיים",
+                "type": "word",
+                "translations": {
+                  "ru": "пройдёт",
+                  "en": "will take place"
+                }
+              },
+              {
+                "text": "בנמל",
+                "type": "word",
+                "translations": {
+                  "ru": "в порту",
+                  "en": "at the port"
+                }
+              },
+              {
+                "text": "תל",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "Тель",
+                  "en": "Tel"
+                }
+              },
+              {
+                "text": "אביב",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "Авив",
+                  "en": "Aviv"
+                }
+              },
+              {
+                "text": "יריד",
+                "type": "word",
+                "translations": {
+                  "ru": "ярмарка",
+                  "en": "a fair"
+                }
+              },
+              {
+                "text": "אוכל",
+                "type": "word",
+                "translations": {
+                  "ru": "еды",
+                  "en": "food"
+                }
+              },
+              {
+                "text": "משותף",
+                "type": "word",
+                "translations": {
+                  "ru": "совместный",
+                  "en": "joint"
+                }
+              },
+              {
+                "text": "לחנוכה",
+                "type": "word",
+                "translations": {
+                  "ru": "к Хануке",
+                  "en": "for Hanukkah"
+                }
+              },
+              {
+                "text": "ולחג",
+                "type": "word",
+                "translations": {
+                  "ru": "и к празднику",
+                  "en": "and for the holiday"
+                }
+              },
+              {
+                "text": "המולד",
+                "type": "word",
+                "translations": {
+                  "ru": "Рождества",
+                  "en": "Christmas"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "בין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "с",
+                    "en": "from"
+                  }
+                },
+                {
+                  "text": "8",
+                  "type": "word",
+                  "translations": {
+                    "ru": "8-го",
+                    "en": "the 8th"
+                  }
+                },
+                {
+                  "text": "ל-10",
+                  "type": "word",
+                  "translations": {
+                    "ru": "по 10-е",
+                    "en": "through the 10th"
+                  }
+                },
+                {
+                  "text": "בדצמבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "декабря",
+                    "en": "of December"
+                  }
+                },
+                {
+                  "text": "מתוכנן",
+                  "type": "word",
+                  "translations": {
+                    "ru": "запланирован",
+                    "en": "is scheduled"
+                  }
+                },
+                {
+                  "text": "בנמל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в порту",
+                    "en": "at the port"
+                  }
+                },
+                {
+                  "text": "תל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Тель",
+                    "en": "Tel"
+                  }
+                },
+                {
+                  "text": "אביב",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Авив",
+                    "en": "Aviv"
+                  }
+                },
+                {
+                  "text": "יריד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "ярмарка",
+                    "en": "a fair"
+                  }
+                },
+                {
+                  "text": "אוכל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "еды",
+                    "en": "food"
+                  }
+                },
+                {
+                  "text": "שיחבר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "который объединит",
+                    "en": "that will bring together"
+                  }
+                },
+                {
+                  "text": "בין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "между",
+                    "en": "between"
+                  }
+                },
+                {
+                  "text": "חנוכה",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Ханукой",
+                    "en": "Hanukkah"
+                  }
+                },
+                {
+                  "text": "לחג",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и праздником",
+                    "en": "and the holiday"
+                  }
+                },
+                {
+                  "text": "המולד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Рождества",
+                    "en": "Christmas"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "בתוכנית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "В программе",
+                    "en": "The program includes"
+                  }
+                },
+                {
+                  "text": "יהיו",
+                  "type": "word",
+                  "translations": {
+                    "ru": "будут",
+                    "en": "will have"
+                  }
+                },
+                {
+                  "text": "שפים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "шеф-повара",
+                    "en": "chefs"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "אוכל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "еда",
+                    "en": "food"
+                  }
+                },
+                {
+                  "text": "רחוב",
+                  "type": "word",
+                  "translations": {
+                    "ru": "с улицы",
+                    "en": "street"
+                  }
+                },
+                {
+                  "text": "וממתקים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и сладости",
+                    "en": "and sweets"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "לצד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "наряду с",
+                    "en": "alongside"
+                  }
+                },
+                {
+                  "text": "האוכל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "едой",
+                    "en": "the food"
+                  }
+                },
+                {
+                  "text": "מתוכננים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "запланированы",
+                    "en": "are planned"
+                  }
+                },
+                {
+                  "text": "גם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "также",
+                    "en": "also"
+                  }
+                },
+                {
+                  "text": "מוזיקה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "музыка",
+                    "en": "music"
+                  }
+                },
+                {
+                  "text": "חיה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "живая",
+                    "en": "live"
+                  }
+                },
+                {
+                  "text": "ואמנות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и искусство",
+                    "en": "and art"
+                  }
+                },
+                {
+                  "text": "מקומית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "местное",
+                    "en": "local"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "היריד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Ярмарка",
+                    "en": "The fair"
+                  }
+                },
+                {
+                  "text": "יציע",
+                  "type": "word",
+                  "translations": {
+                    "ru": "предложит",
+                    "en": "will offer"
+                  }
+                },
+                {
+                  "text": "למבקרים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "посетителям",
+                    "en": "visitors"
+                  }
+                },
+                {
+                  "text": "טעימות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "дегустации",
+                    "en": "tastings"
+                  }
+                },
+                {
+                  "text": "ואווירה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и атмосферу",
+                    "en": "and an atmosphere"
+                  }
+                },
+                {
+                  "text": "חגיגית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "праздничную",
+                    "en": "festive"
+                  }
+                },
+                {
+                  "text": "משני",
+                  "type": "word",
+                  "translations": {
+                    "ru": "двух",
+                    "en": "two"
+                  }
+                },
+                {
+                  "text": "החגים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "праздников",
+                    "en": "holidays"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "national-library-israel-founding-and-growth-2026-12-06",
+          "slug": "national-library-israel-founding-and-growth-2026-12-06",
+          "type": "history",
+          "category": "culture",
+          "brief": "Founded in Jerusalem in 1892, the library that became the National Library of Israel grew into a national collection documenting Jewish life and the Land and State of Israel through books, newspapers, music, photographs, maps, and archives.",
+          "everydayMeta": null,
+          "sources": [
+            {
+              "publisher": "National Library of Israel",
+              "title": "Our Story",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/library-history"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "The Library Collections",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/collections"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "About the Newspaper Collection",
+              "url": "https://www.nli.org.il/en/discover/newspapers/about"
+            },
+            {
+              "publisher": "National Library of Israel",
+              "title": "The Music Collection and Sound Archive",
+              "url": "https://www.nli.org.il/en/at-your-service/who-we-are/collections/music-collection"
+            }
+          ],
+          "image": null,
+          "storyBeats": [
+            "The institution that became the National Library of Israel began in Jerusalem in 1892 as the Midrash Abarbanel Library, opened by B’nai B’rith to collect Jewish literature.",
+            "It was Jerusalem’s first free public library and soon became a cultural center of the Jewish community in Palestine.",
+            "In 1895, physician Joseph Chasanowich transferred 10,000 volumes from Bialystok to Jerusalem, substantially enlarging the library.",
+            "When the Hebrew University opened in 1925, the library moved to Mount Scopus and took the name Jewish National and University Library.",
+            "During the 1947–48 War of Independence, access to Mount Scopus from West Jerusalem was cut off; the collection was moved out and dispersed among several city buildings while retaining its role as the central national collection.",
+            "A 1953 legal-deposit law required two copies of every publication in Israel to be deposited in the library for preservation.",
+            "In 1960 the library moved to the Lady Davis Building on the Hebrew University’s Givat Ram campus, where it remained for more than six decades.",
+            "The Knesset’s 2007 National Library Law formally established the National Library of Israel and defined its collecting and preservation mission around the Land of Israel, the State of Israel, and the Jewish people.",
+            "Its holdings extend beyond books to newspapers, manuscripts, maps, photographs, personal and communal archives, and music recordings; the library describes four core collections: Israel, Judaica, Islam and Middle East, and Humanities.",
+            "Its newspaper holdings include Israeli, Jewish, and Arabic press, including newspapers from Ottoman and Mandatory Palestine, as well as children’s and daily newspapers.",
+            "The National Sound Archives collects ethnographic and commercial recordings of Israeli and Jewish music, alongside printed scores, recordings, and archival material such as drafts and correspondence.",
+            "In 2023, the library moved into its new Jerusalem building, located between the Knesset and the Israel Museum."
+          ],
+          "topicId": "national-library-israel-founding-and-growth-2026-12-06",
+          "content": {
+            "title": [
+              {
+                "text": "מספרייה",
+                "type": "word",
+                "translations": {
+                  "ru": "От библиотеки",
+                  "en": "From a library"
+                }
+              },
+              {
+                "text": "בירושלים",
+                "type": "word",
+                "translations": {
+                  "ru": "в Иерусалиме",
+                  "en": "in Jerusalem"
+                }
+              },
+              {
+                "text": "לספרייה הלאומית",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "к Национальной библиотеке",
+                  "en": "to the National Library"
+                }
+              }
+            ],
+            "teaser": [
+              {
+                "text": "הספרייה",
+                "type": "word",
+                "translations": {
+                  "ru": "библиотека",
+                  "en": "the library"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "הלאומית",
+                "type": "word",
+                "translations": {
+                  "ru": "национальная",
+                  "en": "national"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "החלה",
+                "type": "word",
+                "translations": {
+                  "ru": "начала",
+                  "en": "began"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "את",
+                "type": "word",
+                "translations": {
+                  "ru": "—",
+                  "en": "—"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "דרכה",
+                "type": "word",
+                "translations": {
+                  "ru": "свой путь",
+                  "en": "its path"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "בירושלים",
+                "type": "word",
+                "translations": {
+                  "ru": "в Иерусалиме",
+                  "en": "in Jerusalem"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "ב־1892",
+                "type": "word",
+                "translations": {
+                  "ru": "в 1892 году",
+                  "en": "in 1892"
+                }
+              },
+              {
+                "text": ",",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "וכיום",
+                "type": "word",
+                "translations": {
+                  "ru": "и сегодня",
+                  "en": "and today"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "היא",
+                "type": "word",
+                "translations": {
+                  "ru": "она",
+                  "en": "it"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "שומרת",
+                "type": "word",
+                "translations": {
+                  "ru": "хранит",
+                  "en": "preserves"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "אוספים",
+                "type": "word",
+                "translations": {
+                  "ru": "коллекции",
+                  "en": "collections"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "מגוונים",
+                "type": "word",
+                "translations": {
+                  "ru": "разнообразные",
+                  "en": "diverse"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "של",
+                "type": "word",
+                "translations": {
+                  "ru": "—",
+                  "en": "of"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "חיי",
+                "type": "word",
+                "translations": {
+                  "ru": "жизни",
+                  "en": "life"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "העם",
+                "type": "word",
+                "translations": {
+                  "ru": "народа",
+                  "en": "the people"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "היהודי",
+                "type": "word",
+                "translations": {
+                  "ru": "еврейского",
+                  "en": "Jewish"
+                }
+              },
+              {
+                "text": " ",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": "וישראל",
+                "type": "word",
+                "translations": {
+                  "ru": "и Израиля",
+                  "en": "and Israel"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
+                }
+              }
+            ],
+            "paragraphs": [
+              [
+                {
+                  "text": "המוסד",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Учреждение",
+                    "en": "The institution"
+                  }
+                },
+                {
+                  "text": "שהפך",
+                  "type": "word",
+                  "translations": {
+                    "ru": "которое стало",
+                    "en": "that became"
+                  }
+                },
+                {
+                  "text": "לספרייה הלאומית",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Национальной библиотекой",
+                    "en": "the National Library"
+                  }
+                },
+                {
+                  "text": "של",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Израиля",
+                    "en": "of"
+                  }
+                },
+                {
+                  "text": "ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Израиля",
+                    "en": "Israel"
+                  }
+                },
+                {
+                  "text": "נפתח",
+                  "type": "word",
+                  "translations": {
+                    "ru": "открылось",
+                    "en": "opened"
+                  }
+                },
+                {
+                  "text": "בירושלים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Иерусалиме",
+                    "en": "in Jerusalem"
+                  }
+                },
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в году",
+                    "en": "in the year"
+                  }
+                },
+                {
+                  "text": "1892",
+                  "type": "word",
+                  "translations": {
+                    "ru": "1892",
+                    "en": "1892"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "ארגון",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Организация",
+                    "en": "The organization"
+                  }
+                },
+                {
+                  "text": "בני ברית",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Бней-Брит",
+                    "en": "B’nai B’rith"
+                  }
+                },
+                {
+                  "text": "הקים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "основала",
+                    "en": "established"
+                  }
+                },
+                {
+                  "text": "אותה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "её",
+                    "en": "it"
+                  }
+                },
+                {
+                  "text": "כספריית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "как библиотеку",
+                    "en": "as a library for"
+                  }
+                },
+                {
+                  "text": "מדרש אברבנאל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Мидраш Абарбанель",
+                    "en": "Midrash Abarbanel"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "כדי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "чтобы",
+                    "en": "in order to"
+                  }
+                },
+                {
+                  "text": "לאסוף",
+                  "type": "word",
+                  "translations": {
+                    "ru": "собирать",
+                    "en": "collect"
+                  }
+                },
+                {
+                  "text": "ספרות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "литературу",
+                    "en": "literature"
+                  }
+                },
+                {
+                  "text": "יהודית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "еврейскую",
+                    "en": "Jewish"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "בשנת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "В",
+                    "en": "In the year"
+                  }
+                },
+                {
+                  "text": "2007",
+                  "type": "word",
+                  "translations": {
+                    "ru": "2007",
+                    "en": "2007"
+                  }
+                },
+                {
+                  "text": "חוק",
+                  "type": "word",
+                  "translations": {
+                    "ru": "закон",
+                    "en": "a law"
+                  }
+                },
+                {
+                  "text": "של",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Кнессета",
+                    "en": "of the"
+                  }
+                },
+                {
+                  "text": "הכנסת",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Кнессета",
+                    "en": "Knesset"
+                  }
+                },
+                {
+                  "text": "הגדיר",
+                  "type": "word",
+                  "translations": {
+                    "ru": "определил",
+                    "en": "defined"
+                  }
+                },
+                {
+                  "text": "רשמית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "официально",
+                    "en": "formally"
+                  }
+                },
+                {
+                  "text": "את",
+                  "type": "word",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "הספרייה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "библиотеку",
+                    "en": "the library"
+                  }
+                },
+                {
+                  "text": "הלאומית",
+                  "type": "word",
+                  "translations": {
+                    "ru": "национальную",
+                    "en": "national"
+                  }
+                },
+                {
+                  "text": "של",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Израиля",
+                    "en": "of"
+                  }
+                },
+                {
+                  "text": "ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Израиля",
+                    "en": "Israel"
+                  }
+                },
+                {
+                  "text": "ואת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и",
+                    "en": "and"
+                  }
+                },
+                {
+                  "text": "תפקידה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "её задачу",
+                    "en": "its role"
+                  }
+                },
+                {
+                  "text": ":",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "לאסוף",
+                  "type": "word",
+                  "translations": {
+                    "ru": "собирать",
+                    "en": "to collect"
+                  }
+                },
+                {
+                  "text": "ולשמור",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и сохранять",
+                    "en": "and preserve"
+                  }
+                },
+                {
+                  "text": "חומרים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "материалы",
+                    "en": "materials"
+                  }
+                },
+                {
+                  "text": "על",
+                  "type": "word",
+                  "translations": {
+                    "ru": "о",
+                    "en": "about"
+                  }
+                },
+                {
+                  "text": "ארץ ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Земле Израиля",
+                    "en": "the Land of Israel"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "מדינת",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Государстве",
+                    "en": "the State of"
+                  }
+                },
+                {
+                  "text": "ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Израиль",
+                    "en": "Israel"
+                  }
+                },
+                {
+                  "text": "והעם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и народе",
+                    "en": "and the people"
+                  }
+                },
+                {
+                  "text": "היהודי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "еврейском",
+                    "en": "Jewish"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ],
+              [
+                {
+                  "text": "האוסף",
+                  "type": "word",
+                  "translations": {
+                    "ru": "Коллекция",
+                    "en": "The collection"
+                  }
+                },
+                {
+                  "text": "כולל",
+                  "type": "word",
+                  "translations": {
+                    "ru": "включает",
+                    "en": "includes"
+                  }
+                },
+                {
+                  "text": "לא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "не только",
+                    "en": "not only"
+                  }
+                },
+                {
+                  "text": "רק",
+                  "type": "word",
+                  "translations": {
+                    "ru": "только",
+                    "en": "just"
+                  }
+                },
+                {
+                  "text": "ספרים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "книги",
+                    "en": "books"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "אלא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "но и",
+                    "en": "but also"
+                  }
+                },
+                {
+                  "text": "גם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "также",
+                    "en": "also"
+                  }
+                },
+                {
+                  "text": "עיתונים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "газеты",
+                    "en": "newspapers"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "כתבי יד",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "рукописи",
+                    "en": "manuscripts"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "מפות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "карты",
+                    "en": "maps"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "תצלומים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "фотографии",
+                    "en": "photographs"
+                  }
+                },
+                {
+                  "text": "והקלטות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и записи",
+                    "en": "and recordings"
+                  }
+                },
+                {
+                  "text": "מוזיקה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "музыки",
+                    "en": "of music"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "ב־2023",
+                  "type": "word",
+                  "translations": {
+                    "ru": "В 2023 году",
+                    "en": "In 2023"
+                  }
+                },
+                {
+                  "text": "היא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "она",
+                    "en": "it"
+                  }
+                },
+                {
+                  "text": "עברה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "переехала",
+                    "en": "moved"
+                  }
+                },
+                {
+                  "text": "למבנה",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в здание",
+                    "en": "to a building"
+                  }
+                },
+                {
+                  "text": "חדש",
+                  "type": "word",
+                  "translations": {
+                    "ru": "новое",
+                    "en": "new"
+                  }
+                },
+                {
+                  "text": "בירושלים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "в Иерусалиме",
+                    "en": "in Jerusalem"
+                  }
+                },
+                {
+                  "text": ",",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "בין",
+                  "type": "word",
+                  "translations": {
+                    "ru": "между",
+                    "en": "between"
+                  }
+                },
+                {
+                  "text": "הכנסת",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Кнессетом",
+                    "en": "the Knesset"
+                  }
+                },
+                {
+                  "text": "למוזיאון",
+                  "type": "word",
+                  "translations": {
+                    "ru": "и музеем",
+                    "en": "and the museum"
+                  }
+                },
+                {
+                  "text": "ישראל",
+                  "type": "properNoun",
+                  "translations": {
+                    "ru": "Израиля",
+                    "en": "Israel"
+                  }
+                },
+                {
+                  "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                }
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
