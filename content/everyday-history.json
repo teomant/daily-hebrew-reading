@@ -49451,6 +49451,1325 @@
         "outcome": "Try a gentle adjustment and find that the window opens smoothly"
       },
       "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "customer-pauses-an-atm-withdrawal-to-check-the-account",
+      "domain": "banking_credit",
+      "scenario": "customer_checks_selected_account_before_confirming_an_atm_withdrawal",
+      "lexicalThemes": [
+        "ATM",
+        "cash withdrawal",
+        "account choice",
+        "screen"
+      ],
+      "targetVocabulary": [
+        "למשוך כסף",
+        "חשבון",
+        "מסך",
+        "לאשר"
+      ],
+      "brief": "At an ATM, the customer checks which account is displayed before confirming, chooses her intended account, and withdraws cash.",
+      "storyPattern": {
+        "goal": "Make a cash withdrawal from the intended account",
+        "relationship": "Customer using an ATM independently",
+        "interaction": "Notice uncertainty about the selected account and check the screen before confirming",
+        "outcome": "Choose the intended account and complete the withdrawal"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-folds-and-keeps-a-document-copy-with-its-cover-note",
+      "domain": "government_documents",
+      "scenario": "resident_prepares_document_copy_and_attaches_cover_note",
+      "lexicalThemes": [
+        "document copy",
+        "signed document",
+        "cover note",
+        "pages",
+        "paper clip"
+      ],
+      "targetVocabulary": [
+        "עותק",
+        "פתק",
+        "למעלה",
+        "מחברת באטב"
+      ],
+      "brief": "A resident prepares a copy of a signed document for an appointment, finds its short note behind the pages, puts the note on top, and fastens the papers together with a paper clip.",
+      "storyPattern": {
+        "goal": "Keep a cover note with the document it accompanies",
+        "relationship": "Resident preparing her own paperwork",
+        "interaction": "Notice that the note has slipped behind the document pages and put it back on top",
+        "outcome": "Fasten the note and document copy together with a paper clip"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "employee-corrects-a-misplaced-name-on-a-break-room-label",
+      "domain": "employment_jobs",
+      "scenario": "employee_relabels_her_lunch_container_after_its_name_is_covered",
+      "lexicalThemes": [
+        "lunch container",
+        "name label",
+        "sticker",
+        "refrigerator"
+      ],
+      "targetVocabulary": [
+        "name",
+        "label",
+        "peel off",
+        "write clearly"
+      ],
+      "brief": "At work, an employee notices that a loose sticker covers the name on her lunch container. She peels it back, writes her name clearly, and returns the container to the refrigerator.",
+      "storyPattern": {
+        "goal": "Make it clear which lunch container is hers",
+        "relationship": "Employee managing her own lunch at work",
+        "interaction": "Notice that a loose sticker hides her name and replace it with a clear label",
+        "outcome": "Write her name clearly and return the container to the refrigerator"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "tenant-asks-the-landlord-before-using-a-spare-key",
+      "domain": "housing_landlord",
+      "scenario": "Tenant sends landlord a photo of an unidentified spare key",
+      "lexicalThemes": [
+        "spare key",
+        "kitchen drawer",
+        "door",
+        "photo"
+      ],
+      "targetVocabulary": [
+        "מפתח נוסף",
+        "מגירה",
+        "איזו דלת",
+        "לשלוח תמונה",
+        "להשאיר"
+      ],
+      "brief": "A tenant finds an unfamiliar spare key in a kitchen drawer, sends her landlord a photo, and leaves the key there until he identifies it.",
+      "storyPattern": {
+        "goal": "Identify an unfamiliar spare key before trying it",
+        "relationship": "Tenant and landlord",
+        "interaction": "Show the key and explain the uncertainty about what it opens",
+        "outcome": "Leave the key in place until the landlord identifies it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-checks-which-name-is-on-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "resident_notes_former_roommates_name_on_household_bill_for_later_clarification",
+      "lexicalThemes": [
+        "household bill",
+        "account name",
+        "former roommate",
+        "note"
+      ],
+      "targetVocabulary": [
+        "חשבון",
+        "שם",
+        "לכתוב",
+        "לשאול"
+      ],
+      "brief": "Noa notices that a household bill still shows her former roommate's name. She keeps the bill with her current account papers and writes down what to ask when she contacts the service later.",
+      "storyPattern": {
+        "goal": "Keep track of an account-name discrepancy without assuming it has been resolved",
+        "relationship": "Resident managing a household bill",
+        "interaction": "Notice the former roommate's name and record the detail for a later clarification",
+        "outcome": "Keep the bill with current account papers and note what to ask"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "passenger-moves-a-small-bag-out-of-the-bus-aisle",
+      "domain": "transport_fares_routes",
+      "scenario": "bus_passenger_moves_her_bag_from_the_aisle_to_her_lap",
+      "lexicalThemes": [
+        "bus",
+        "aisle",
+        "bag",
+        "boarding"
+      ],
+      "targetVocabulary": [
+        "aisle",
+        "move",
+        "on my lap",
+        "clear"
+      ],
+      "brief": "A passenger notices that her small bag sticks into the bus aisle as people get on. She moves it onto her lap, leaving the aisle clear.",
+      "storyPattern": {
+        "goal": "Keep the bus aisle clear while passengers board",
+        "relationship": "Passenger sharing a bus with other riders",
+        "interaction": "Notice that her bag is in the way and move it out of the aisle",
+        "outcome": "Place the bag on her lap"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "dog-owner-chooses-a-different-walking-route-for-a-shy-dog",
+      "domain": "pets_veterinary",
+      "scenario": "noa_and_companion_choose_a_quieter_park_path_for_a_hesitant_dog",
+      "lexicalThemes": [
+        "dog walk",
+        "park",
+        "noise",
+        "quieter path"
+      ],
+      "targetVocabulary": [
+        "hesitant",
+        "noisy",
+        "quieter",
+        "turn onto"
+      ],
+      "brief": "Noa walks her dog in the park. The dog stops near noisy dogs and does not want to get closer. Noa asks her companion to take a quieter path, and they turn onto it together.",
+      "storyPattern": {
+        "goal": "Continue a dog walk in a calmer place",
+        "relationship": "Dog owner and walking companion",
+        "interaction": "Explain the dog's hesitation and ask to take a quieter path",
+        "outcome": "Both take the quieter path together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-share-a-leftover-picnic-blanket",
+      "domain": "family_friends",
+      "scenario": "two_friends_fold_a_picnic_blanket_together",
+      "lexicalThemes": [
+        "picnic",
+        "blanket",
+        "offering help",
+        "folding together"
+      ],
+      "targetVocabulary": [
+        "hold this side",
+        "fold together",
+        "offer help",
+        "accept help"
+      ],
+      "brief": "After their picnic, Liat offers to hold one side while her friend Noa folds the blanket. Noa accepts, and they fold it together.",
+      "storyPattern": {
+        "goal": "Fold a picnic blanket neatly with a friend",
+        "relationship": "Two friends finishing a shared picnic",
+        "interaction": "Liat offers to hold one side of the blanket, and Noa accepts",
+        "outcome": "They fold the blanket together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "visitor-asks-a-gallery-host-before-taking-a-photo",
+      "domain": "arts_events",
+      "scenario": "gallery_visitor_checks_a_photo_permission_for_one_artwork",
+      "lexicalThemes": [
+        "gallery",
+        "painting",
+        "photograph",
+        "permission"
+      ],
+      "targetVocabulary": [
+        "take a photo",
+        "painting",
+        "allowed",
+        "put away"
+      ],
+      "brief": "At a small gallery, a visitor asks the host whether she may photograph a painting. The host says she may photograph the room, but not that painting, so the visitor puts her phone in her bag.",
+      "storyPattern": {
+        "goal": "Respect an artwork's photography restriction",
+        "relationship": "Gallery visitor and host",
+        "interaction": "Ask whether a painting may be photographed and listen to the host's distinction",
+        "outcome": "Put the phone away instead of photographing the painting"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "runner-lends-a-spare-hair-tie-before-a-group-run",
+      "domain": "sports_recreation",
+      "scenario": "runner_offers_a_spare_hair_tie_to_a_friend_before_the_run",
+      "lexicalThemes": [
+        "group run",
+        "hair",
+        "spare item",
+        "offer"
+      ],
+      "targetVocabulary": [
+        "spare",
+        "hair tie",
+        "offer",
+        "before we start"
+      ],
+      "brief": "Before a group run, Dana notices that her friend keeps moving her hair away from her face. Dana offers her a spare hair tie, and her friend ties her hair back before they start running.",
+      "storyPattern": {
+        "goal": "Help a friend keep her hair out of her face during a run",
+        "relationship": "Friends preparing for a group run",
+        "interaction": "Notice a practical distraction and offer a spare hair tie",
+        "outcome": "The friend ties her hair back before the run"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "traveler-keeps-a-paper-ticket-separate-from-snacks",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_moves_a_paper_ticket_to_a_separate_zipped_pocket_for_easy_access",
+      "lexicalThemes": [
+        "day trip",
+        "paper ticket",
+        "pocket",
+        "snack wrapper",
+        "zipper"
+      ],
+      "targetVocabulary": [
+        "כרטיס",
+        "כיס",
+        "נפרד",
+        "קל למצוא"
+      ],
+      "brief": "On a day trip, Amir finds that his paper travel ticket is mixed in with a snack wrapper. He puts it in a separate zipped pocket and finds it easily when he needs it.",
+      "storyPattern": {
+        "goal": "Keep a travel ticket easy to find during a day trip",
+        "relationship": "Traveler managing his own belongings",
+        "interaction": "Notice the ticket mixed in with a snack wrapper and move it to a separate zipped pocket",
+        "outcome": "Find the ticket quickly when needed"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "policyholder-asks-about-a-wet-rug-claim",
+      "domain": "insurance_claims",
+      "scenario": "rina_documents_one_damp_corner_of_a_rug",
+      "lexicalThemes": [
+        "describing visible damage",
+        "reporting when something was noticed",
+        "asking what to record",
+        "photographs and notes",
+        "uncertainty about insurance coverage"
+      ],
+      "targetVocabulary": [
+        "a damp corner",
+        "water dripped",
+        "I saw",
+        "take a photo",
+        "write down the time",
+        "what to record",
+        "coverage is not yet decided"
+      ],
+      "brief": "Rina notices that one corner of the rug in her rented apartment is damp after water drips from a pipe. She calls her insurance representative, describes what she saw, and asks what to record. The representative asks her to photograph the damp area and note when she noticed it, while clarifying that documenting the damage is not a decision about coverage. Rina takes photos, writes down the time, and leaves the rug spread out to dry; coverage remains undecided.",
+      "storyPattern": {
+        "goal": "Make a clear record of limited household damage without assuming its cause or coverage",
+        "relationship": "A policyholder speaking with an insurance representative",
+        "interaction": "Rina describes the visibly wet corner, asks what to record, and hears that documentation is separate from a decision about coverage",
+        "outcome": "Rina photographs the affected area, writes down when she noticed it, and leaves the rug to dry while coverage remains undecided"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-prepare-a-potluck-dish-with-limited-time",
+      "domain": "food_cooking",
+      "scenario": "friends_roast_vegetables_in_stages_for_a_shared_dinner",
+      "lexicalThemes": [
+        "preparing a shared meal",
+        "time pressure",
+        "vegetable size and cooking time",
+        "tasting and adjusting flavor",
+        "packing food to share"
+      ],
+      "targetVocabulary": [
+        "less time",
+        "different sizes",
+        "first",
+        "later",
+        "taste the dish",
+        "a little more lemon",
+        "covered container",
+        "serving spoon"
+      ],
+      "brief": "Yael and Gil have less time than expected to prepare vegetables for a shared dinner. They roast the larger pieces first, add the smaller vegetables later, adjust the taste with lemon, and pack the dish to bring.",
+      "storyPattern": {
+        "goal": "Finish a shared vegetable dish on time by adapting the cooking order to the ingredients",
+        "relationship": "Two adult friends preparing food together for a shared dinner",
+        "interaction": "Yael suggests roasting everything together; Gil explains why differently sized pieces may cook unevenly, and they agree on a practical sequence",
+        "outcome": "They roast larger pieces first, add smaller vegetables later, add lemon after tasting, and pack the ready dish with a spoon"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-chooses-a-practical-way-to-report-a-lost-wallet",
+      "domain": "municipal_services",
+      "scenario": "resident_asks_about_lost_property_and_gets_the_nearby_venue_contact",
+      "lexicalThemes": [
+        "describing a missing personal item",
+        "retracing part of a route",
+        "asking about lost property",
+        "clarifying what a service desk handles",
+        "choosing a next step"
+      ],
+      "targetVocabulary": [
+        "I can't find it",
+        "I already checked",
+        "lost property",
+        "items handed in here",
+        "contact details",
+        "write down the details",
+        "call first"
+      ],
+      "brief": "After checking her bag and retracing part of her route without finding her wallet, Dana asks a municipal information worker about lost property. She learns that the desk accepts items handed in at the building, while a nearby public venue has a separate contact. Dana writes down the venue's details and decides to call there first.",
+      "storyPattern": {
+        "goal": "Find the appropriate contact for a lost wallet after retracing part of a route",
+        "relationship": "Resident and municipal information worker",
+        "interaction": "Describe where the wallet was last remembered and clarify what the local lost-property desk can handle",
+        "outcome": "Get the contact for the nearby public venue and decide to inquire there first"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-and-benefits-worker-clarify-a-document-request",
+      "domain": "social_benefits",
+      "scenario": "resident_clarifies_which_papers_to_bring_for_a_benefits_discussion",
+      "lexicalThemes": [
+        "explaining a change in circumstances",
+        "asking what documents to bring",
+        "clarifying originals and copies",
+        "repeating details for confirmation",
+        "separating preparation from an official decision"
+      ],
+      "targetVocabulary": [
+        "something has changed",
+        "which papers",
+        "originals or copies",
+        "the letters I have",
+        "my own notes",
+        "did I understand correctly",
+        "bring them along"
+      ],
+      "brief": "Yael speaks with benefits-office worker Amir to clarify which papers to bring to a discussion about a change in her income. Amir explains that copies of her letters and notes can help, distinguishes copies from originals, and makes clear that he does not decide the outcome. Yael repeats what she understood and plans to gather the copies she has.",
+      "storyPattern": {
+        "goal": "Prepare for a benefits-office conversation without assuming what decision will be made",
+        "relationship": "Resident asking an office worker about her own upcoming discussion",
+        "interaction": "Describe the change, ask which papers would be useful, and clarify whether originals or copies are meant",
+        "outcome": "Understand the requested papers and gather available copies before the discussion"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-choose-where-to-practice-outdoor-sketching",
+      "domain": "nature_outdoors",
+      "scenario": "friends_choose_a_quieter_garden_spot_for_outdoor_sketching",
+      "lexicalThemes": [
+        "outdoor creative activity",
+        "expressing preferences",
+        "describing light and views",
+        "raising a practical concern",
+        "trying and reassessing a location"
+      ],
+      "targetVocabulary": [
+        "near the flowers",
+        "in the shade",
+        "the path is busy",
+        "people block the view",
+        "try it first",
+        "move if needed",
+        "bring a sketchbook"
+      ],
+      "brief": "Noa and Eitan meet in a public garden to sketch. They compare a sunny place by the flowers with a shaded bench away from the busy path, try the bench, and find they can see the flowers without blocking anyone.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to sketch outdoors with a clear view and without obstructing others",
+        "relationship": "Two adult friends sharing a recreational activity",
+        "interaction": "State different location preferences, raise a concern about the light, and suggest trying one spot before deciding",
+        "outcome": "Test the shaded bench and settle there when the view works"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "customer-pauses-an-atm-withdrawal-to-check-the-account",
+      "domain": "banking_credit",
+      "scenario": "customer_checks_selected_account_before_confirming_an_atm_withdrawal",
+      "lexicalThemes": [
+        "ATM",
+        "cash withdrawal",
+        "account choice",
+        "screen"
+      ],
+      "targetVocabulary": [
+        "withdraw cash",
+        "account",
+        "screen",
+        "confirm"
+      ],
+      "brief": "A customer starts an ATM cash withdrawal, pauses when unsure which account is selected, checks the screen, chooses the intended account, confirms the withdrawal, and receives the cash.",
+      "storyPattern": {
+        "goal": "Make a cash withdrawal from the intended account",
+        "relationship": "Customer using an ATM independently",
+        "interaction": "Notice uncertainty about the selected account and check the screen before confirming",
+        "outcome": "Choose the intended account and complete the withdrawal"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-folds-and-keeps-a-document-copy-with-its-cover-note",
+      "domain": "government_documents",
+      "scenario": "resident_reorders_cover_note_and_document_copy_for_an_appointment",
+      "lexicalThemes": [
+        "document copy",
+        "cover note",
+        "pages",
+        "clip"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "note",
+        "on top",
+        "clip together"
+      ],
+      "brief": "A resident prepares a copy of a signed document for an appointment, notices that its short cover note has slipped behind the pages, puts the note on top, and clips the papers together.",
+      "storyPattern": {
+        "goal": "Keep a cover note with the document it accompanies",
+        "relationship": "Resident preparing her own paperwork",
+        "interaction": "Notice that the note has become separated from the document and put it back on top",
+        "outcome": "Clip the note and document copy together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "employee-corrects-a-misplaced-name-on-a-break-room-label",
+      "domain": "employment_jobs",
+      "scenario": "employee_relabels_her_lunch_container_after_its_name_is_covered",
+      "lexicalThemes": [
+        "lunch container",
+        "name label",
+        "sticker",
+        "refrigerator"
+      ],
+      "targetVocabulary": [
+        "name",
+        "label",
+        "peel off",
+        "write clearly"
+      ],
+      "brief": "At work, an employee notices a loose sticker covering part of her name on her lunch container. She peels it off, writes her name clearly, and returns the container to the refrigerator.",
+      "storyPattern": {
+        "goal": "Make it clear which lunch container is hers",
+        "relationship": "Employee managing her own lunch at work",
+        "interaction": "Notice that a loose sticker hides her name and replace it with a clear label",
+        "outcome": "Write her name clearly and return the container to the refrigerator"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "tenant-asks-the-landlord-before-using-a-spare-key",
+      "domain": "housing_landlord",
+      "scenario": "tenant_finds_spare_key_and_sends_landlord_photo",
+      "lexicalThemes": [
+        "spare key",
+        "kitchen drawer",
+        "door",
+        "photo",
+        "landlord"
+      ],
+      "targetVocabulary": [
+        "spare key",
+        "which door",
+        "send a photo",
+        "leave it in place"
+      ],
+      "brief": "A tenant finds an unfamiliar spare key in a kitchen drawer, sends a photo to her landlord to identify which door it opens, and leaves it in the drawer until he identifies it.",
+      "storyPattern": {
+        "goal": "Identify an unfamiliar spare key before trying it",
+        "relationship": "Tenant and landlord",
+        "interaction": "Show the key to the landlord and explain uncertainty about what it opens",
+        "outcome": "Leave the key in the drawer until the landlord identifies it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-checks-which-name-is-on-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "resident_notes_former_roommates_name_on_household_bill",
+      "lexicalThemes": [
+        "household bill",
+        "account name",
+        "former roommate",
+        "note"
+      ],
+      "targetVocabulary": [
+        "חשבון",
+        "שם בחשבון",
+        "לרשום",
+        "לבדוק"
+      ],
+      "brief": "A resident sees that a household bill still bears her former roommate's name. She keeps it with her current account papers and writes a question to ask the service later, without assuming the account has been updated.",
+      "storyPattern": {
+        "goal": "Keep track of an account-name discrepancy without assuming it has been resolved",
+        "relationship": "Resident managing a household bill",
+        "interaction": "Notice the former roommate's name and record the detail for a later clarification",
+        "outcome": "Keep the bill with current account papers and note what to ask"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "passenger-moves-a-small-bag-out-of-the-bus-aisle",
+      "domain": "transport_fares_routes",
+      "scenario": "bus_passenger_moves_her_bag_from_the_aisle_to_her_lap",
+      "lexicalThemes": [
+        "bus",
+        "aisle",
+        "bag",
+        "boarding"
+      ],
+      "targetVocabulary": [
+        "aisle",
+        "move",
+        "on my lap",
+        "clear"
+      ],
+      "brief": "A passenger notices her small bag sticking into the bus aisle while people board, then lifts it onto her lap to keep the aisle clear.",
+      "storyPattern": {
+        "goal": "Keep the bus aisle clear while passengers board",
+        "relationship": "Passenger sharing a bus with other riders",
+        "interaction": "Notice that her bag is in the way and move it out of the aisle",
+        "outcome": "Place the bag on her lap"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "dog-owner-chooses-a-different-walking-route-for-a-shy-dog",
+      "domain": "pets_veterinary",
+      "scenario": "noa_and_companion_choose_a_quieter_path_for_her_hesitant_dog",
+      "lexicalThemes": [
+        "dog walk",
+        "park",
+        "noisy dogs",
+        "quieter path"
+      ],
+      "targetVocabulary": [
+        "היססה",
+        "רועשים",
+        "מעדיפה",
+        "פנו"
+      ],
+      "brief": "On a park walk, Noa notices that her dog hesitates near noisy dogs. She tells her companion she would rather take a quieter path, and they turn onto it together.",
+      "storyPattern": {
+        "goal": "Continue a dog walk in a calmer place",
+        "relationship": "Dog owner and walking companion",
+        "interaction": "Explain the dog's hesitation and express a preference for a quieter path",
+        "outcome": "Both take the quieter path"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-share-a-leftover-picnic-blanket",
+      "domain": "family_friends",
+      "scenario": "friend_offers_to_hold_one_side_of_a_picnic_blanket_while_it_is_folded",
+      "lexicalThemes": [
+        "picnic",
+        "blanket",
+        "offer help",
+        "fold"
+      ],
+      "targetVocabulary": [
+        "hold this side",
+        "fold together",
+        "offer",
+        "accept"
+      ],
+      "brief": "After a picnic, Liat's friend sees her folding the blanket alone and offers to hold one side. Liat accepts, and they fold the blanket together.",
+      "storyPattern": {
+        "goal": "Fold a picnic blanket neatly with a friend",
+        "relationship": "Two friends finishing a shared picnic",
+        "interaction": "Offer to hold one side of the blanket and accept the offer",
+        "outcome": "Fold the blanket together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "visitor-asks-a-gallery-host-before-taking-a-photo",
+      "domain": "arts_events",
+      "scenario": "gallery_visitor_checks_a_photo_permission_for_one_artwork",
+      "lexicalThemes": [
+        "gallery",
+        "painting",
+        "photograph",
+        "permission"
+      ],
+      "targetVocabulary": [
+        "take a photo",
+        "painting",
+        "allowed",
+        "put away"
+      ],
+      "brief": "Yesterday, a visitor at a small gallery asked the host whether she could photograph a painting. The host said she could photograph the room but not that painting, so the visitor put her phone in her bag.",
+      "storyPattern": {
+        "goal": "Respect an artwork's photography restriction",
+        "relationship": "Gallery visitor and host",
+        "interaction": "Ask whether a painting may be photographed and listen to the host's distinction",
+        "outcome": "Put the phone away instead of photographing the painting"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "runner-lends-a-spare-hair-tie-before-a-group-run",
+      "domain": "sports_recreation",
+      "scenario": "runner_offers_a_spare_hair_tie_to_a_friend_before_the_run",
+      "lexicalThemes": [
+        "group run",
+        "hair",
+        "spare item",
+        "offer"
+      ],
+      "targetVocabulary": [
+        "spare",
+        "hair tie",
+        "offer",
+        "before we start"
+      ],
+      "brief": "Before a group run, Dana notices that her friend keeps pushing her hair away from her face. Dana offers her a spare hair tie, and her friend gathers her hair before they run.",
+      "storyPattern": {
+        "goal": "Help a friend keep her hair out of her face during a run",
+        "relationship": "Friends preparing for a group run",
+        "interaction": "Notice a practical distraction and offer a spare hair tie",
+        "outcome": "The friend ties her hair back before the run"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "traveler-keeps-a-paper-ticket-separate-from-snacks",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_moves_a_paper_ticket_to_a_separate_pocket_for_easy_access",
+      "lexicalThemes": [
+        "day trip",
+        "paper ticket",
+        "pocket",
+        "snack wrapper",
+        "zipper"
+      ],
+      "targetVocabulary": [
+        "ticket",
+        "pocket",
+        "separate",
+        "easy to find"
+      ],
+      "brief": "On a day trip, Amir finds his paper travel ticket mixed with a snack wrapper, moves it to a zipped pocket, and finds it easily when he needs it.",
+      "storyPattern": {
+        "goal": "Keep a travel ticket easy to find during a day trip",
+        "relationship": "Traveler managing his own belongings",
+        "interaction": "Notice the ticket is mixed in with loose items and move it to a separate zipped pocket",
+        "outcome": "Find the ticket easily when needed"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "policyholder-asks-about-a-wet-rug-claim",
+      "domain": "insurance_claims",
+      "scenario": "Rina_documents_one_damp_corner_of_a_rug",
+      "lexicalThemes": [
+        "describing visible damage",
+        "reporting when something was noticed",
+        "asking what to record",
+        "photographs and notes",
+        "uncertainty about a claim"
+      ],
+      "targetVocabulary": [
+        "a damp corner",
+        "a drip",
+        "I noticed",
+        "take a photo",
+        "write it down",
+        "what I saw",
+        "not confirmed"
+      ],
+      "brief": "After noticing a damp corner of a rug in her rented apartment, Rina calls her insurance representative, records what she saw, and leaves the coverage decision open.",
+      "storyPattern": {
+        "goal": "Make a clear record of limited household damage without assuming its cause or coverage",
+        "relationship": "Policyholder speaking with an insurance representative",
+        "interaction": "Describe what is visibly wet, ask what to record, and distinguish documentation from a decision about coverage",
+        "outcome": "Photograph the affected area, note when it was noticed, and leave the coverage decision open"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-prepare-a-potluck-dish-with-limited-time",
+      "domain": "food_cooking",
+      "scenario": "friends_adjust_roasting_order_for_a_shared_potluck_dish",
+      "lexicalThemes": [
+        "preparing a shared meal",
+        "time pressure",
+        "vegetable size and cooking time",
+        "agreeing on a cooking order",
+        "tasting and adjusting flavor"
+      ],
+      "targetVocabulary": [
+        "less time than expected",
+        "cut into different sizes",
+        "roast the larger pieces first",
+        "add later",
+        "taste the dish",
+        "a little more lemon",
+        "pack the dish"
+      ],
+      "brief": "Yael and Gil prepare roasted vegetables for a shared dinner. With less time than expected and vegetables cut in different sizes, they roast the larger pieces first, add the quicker-cooking vegetables later, adjust the flavor with lemon, and bring the dish ready to share.",
+      "storyPattern": {
+        "goal": "Finish a shared vegetable dish on time while adapting the cooking order to the ingredients",
+        "relationship": "Two adult friends, Yael and Gil, preparing food together for a shared dinner",
+        "interaction": "Yael suggests roasting everything together; Gil explains that differently sized vegetables may cook unevenly, and they agree on a practical sequence",
+        "outcome": "They roast larger pieces first, add quicker-cooking vegetables later, add lemon after tasting, and bring the dish ready to share"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-chooses-a-practical-way-to-report-a-lost-wallet",
+      "domain": "municipal_services",
+      "scenario": "resident_finds_the_right_contact_for_a_lost_wallet",
+      "lexicalThemes": [
+        "describing a missing personal item",
+        "retracing part of a route",
+        "asking where to report a lost item",
+        "clarifying the limits of a service desk",
+        "choosing a next step"
+      ],
+      "targetVocabulary": [
+        "I can't find it",
+        "the last time I used it",
+        "I already checked",
+        "lost property",
+        "which desk",
+        "write down the details",
+        "call first"
+      ],
+      "brief": "Dana realizes her wallet is missing on the way home, retraces part of her route, and asks a municipal information worker where to inquire. She learns the desk accepts items handed in there and writes down the contact details for the nearby public venue where she last used the wallet, deciding to call there first.",
+      "storyPattern": {
+        "goal": "Find the appropriate contact for a lost wallet after retracing part of a route",
+        "relationship": "Resident and municipal information worker",
+        "interaction": "Describe where the wallet was last used and clarify what the local lost-property desk can handle",
+        "outcome": "Write down the nearby venue's contact details and call there first"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-and-benefits-worker-clarify-a-document-request",
+      "domain": "social_benefits",
+      "scenario": "yael_clarifies_copies_and_originals_for_a_benefits_discussion",
+      "lexicalThemes": [
+        "explaining a change in circumstances",
+        "asking which papers to bring",
+        "distinguishing originals from copies",
+        "repeating information to confirm",
+        "preparing for a discussion without assuming its outcome"
+      ],
+      "targetVocabulary": [
+        "something has changed",
+        "work hours",
+        "which papers",
+        "letters",
+        "notes",
+        "copies",
+        "originals",
+        "did I understand correctly",
+        "bring along"
+      ],
+      "brief": "Yael explains that her work hours have changed and asks Amir which papers to bring to their conversation. Amir clarifies that copies of her letters and notes are useful, while she may bring originals if she has them. Yael repeats the details and plans to prepare copies; no decision about her application has been made.",
+      "storyPattern": {
+        "goal": "Prepare for a benefits-office conversation without assuming what decision will be made",
+        "relationship": "Resident asking an office worker about her own upcoming discussion",
+        "interaction": "Describe the change, ask which papers would be useful, and clarify whether originals or copies are meant",
+        "outcome": "Understand the requested papers and gather available copies before the discussion"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-choose-where-to-practice-outdoor-sketching",
+      "domain": "nature_outdoors",
+      "scenario": "friends_choose_a_quieter_garden_spot_for_outdoor_sketching",
+      "lexicalThemes": [
+        "outdoor creative activity",
+        "expressing preferences",
+        "describing light and views",
+        "raising a practical concern",
+        "trying and reassessing a location"
+      ],
+      "targetVocabulary": [
+        "מחברת ציור",
+        "עפרונות",
+        "ליד הפרחים",
+        "בצל",
+        "השביל",
+        "להסתיר",
+        "לנסות קודם",
+        "לראות ברור"
+      ],
+      "brief": "Noa and Eitan meet in a public garden to sketch. They compare a bench near the flowers with a shaded bench away from the busy path, try the shaded spot, and find that the view is clear and they are not in anyone's way.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to sketch outdoors with a clear view and without obstructing others",
+        "relationship": "Two adult friends sharing a recreational activity",
+        "interaction": "State different location preferences, raise a concern about the light, and suggest trying one spot before deciding",
+        "outcome": "Test the shaded bench and settle there when the view works"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "customer-pauses-an-atm-withdrawal-to-check-the-account",
+      "domain": "banking_credit",
+      "scenario": "customer_checks_selected_account_before_confirming_an_atm_withdrawal",
+      "lexicalThemes": [
+        "ATM",
+        "cash withdrawal",
+        "account choice",
+        "screen"
+      ],
+      "targetVocabulary": [
+        "withdraw cash",
+        "account",
+        "screen",
+        "confirm"
+      ],
+      "brief": "A customer starts a cash withdrawal at an ATM, checks the selected account before confirming, chooses the intended account, and completes the withdrawal.",
+      "storyPattern": {
+        "goal": "Make a cash withdrawal from the intended account",
+        "relationship": "Customer using an ATM independently",
+        "interaction": "Notice uncertainty about the selected account and check the screen before confirming",
+        "outcome": "Choose the intended account and complete the withdrawal"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-folds-and-keeps-a-document-copy-with-its-cover-note",
+      "domain": "government_documents",
+      "scenario": "resident_reorders_cover_note_and_document_copy_for_an_appointment",
+      "lexicalThemes": [
+        "document copy",
+        "cover note",
+        "pages",
+        "clip"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "note",
+        "on top",
+        "clip together"
+      ],
+      "brief": "A resident prepares a copy of a signed document for an appointment, notices that its short cover note has slipped behind the pages, puts it on top, and clips the papers together.",
+      "storyPattern": {
+        "goal": "Keep a cover note with the document it accompanies",
+        "relationship": "Resident preparing her own paperwork",
+        "interaction": "Notice that the note has become separated from the document and put it back on top",
+        "outcome": "Clip the note and document copy together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "employee-corrects-a-misplaced-name-on-a-break-room-label",
+      "domain": "employment_jobs",
+      "scenario": "employee_relabels_her_lunch_container_after_its_name_is_covered",
+      "lexicalThemes": [
+        "lunch container",
+        "name label",
+        "sticker",
+        "refrigerator"
+      ],
+      "targetVocabulary": [
+        "name",
+        "label",
+        "peel off",
+        "write clearly"
+      ],
+      "brief": "At work, an employee notices a loose sticker is covering part of her name on her lunch container. She peels it back, writes her name clearly, and returns the container to the refrigerator.",
+      "storyPattern": {
+        "goal": "Make it clear which lunch container is hers",
+        "relationship": "Employee managing her own lunch at work",
+        "interaction": "Notice that a loose sticker hides her name and replace it with a clear label",
+        "outcome": "Write her name clearly and return the container to the refrigerator"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "tenant-asks-the-landlord-before-using-a-spare-key",
+      "domain": "housing_landlord",
+      "scenario": "tenant_sends_landlord_a_photo_of_an_unidentified_spare_key",
+      "lexicalThemes": [
+        "spare key",
+        "drawer",
+        "door",
+        "photo"
+      ],
+      "targetVocabulary": [
+        "מפתח נוסף",
+        "מגירה",
+        "איזו דלת",
+        "לשלוח תמונה",
+        "להשאיר"
+      ],
+      "brief": "A tenant finds a spare key in a kitchen drawer and, unsure which door it opens, sends her landlord a photo and leaves the key in the drawer until he identifies it.",
+      "storyPattern": {
+        "goal": "Identify an unfamiliar spare key before trying it",
+        "relationship": "Tenant and landlord",
+        "interaction": "Show the key and explain the uncertainty about what it opens",
+        "outcome": "Leave the key in place until the landlord identifies it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-checks-which-name-is-on-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "resident_notes_a_former_roommates_name_on_a_household_bill_without_assuming_the_account_was_updated",
+      "lexicalThemes": [
+        "household bill",
+        "account name",
+        "former roommate",
+        "note"
+      ],
+      "targetVocabulary": [
+        "bill",
+        "name on the account",
+        "write down",
+        "check"
+      ],
+      "brief": "A resident notices that a household bill still carries her former roommate's name. She keeps it with her current account papers and writes down what to ask when she next contacts the service, without assuming the account has been changed.",
+      "storyPattern": {
+        "goal": "Keep track of an account-name discrepancy without assuming it has been resolved",
+        "relationship": "Resident managing a household bill",
+        "interaction": "Notice the former roommate's name and record the detail for a later clarification",
+        "outcome": "Keep the bill with current account papers and note what to ask"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "passenger-moves-a-small-bag-out-of-the-bus-aisle",
+      "domain": "transport_fares_routes",
+      "scenario": "bus_passenger_moves_her_bag_from_the_aisle_to_her_lap",
+      "lexicalThemes": [
+        "bus",
+        "aisle",
+        "bag",
+        "boarding"
+      ],
+      "targetVocabulary": [
+        "aisle",
+        "move",
+        "on my lap",
+        "clear"
+      ],
+      "brief": "A passenger notices that her small bag sticks into the bus aisle as people board. She lifts it onto her lap, leaving the aisle clear.",
+      "storyPattern": {
+        "goal": "Keep the bus aisle clear while passengers board",
+        "relationship": "Passenger sharing a bus with other riders",
+        "interaction": "Notice that her bag is in the way and move it out of the aisle",
+        "outcome": "Place the bag on her lap"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "dog-owner-chooses-a-different-walking-route-for-a-shy-dog",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_and_friend_choose_a_quieter_park_path",
+      "lexicalThemes": [
+        "dog walk",
+        "park",
+        "noise",
+        "quieter path"
+      ],
+      "targetVocabulary": [
+        "hesitant",
+        "noisy",
+        "quieter",
+        "turn onto"
+      ],
+      "brief": "Noa is walking her dog in the park with a friend. When the dog hesitates near a noisy group of dogs, she suggests taking a quieter path, and they turn onto it together.",
+      "storyPattern": {
+        "goal": "Continue a dog walk in a calmer place",
+        "relationship": "Dog owner and walking companion",
+        "interaction": "Explain the dog's hesitation and express a preference for a quieter path",
+        "outcome": "Both take the quieter path"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-share-a-leftover-picnic-blanket",
+      "domain": "family_friends",
+      "scenario": "friend_offers_to_hold_one_side_of_a_picnic_blanket_while_it_is_folded",
+      "lexicalThemes": [
+        "picnic",
+        "blanket",
+        "offer help",
+        "fold"
+      ],
+      "targetVocabulary": [
+        "hold this side",
+        "fold together",
+        "offer",
+        "accept"
+      ],
+      "brief": "After a picnic, Liat sees that her friend is folding the blanket alone. Liat offers to hold one side, her friend accepts, and they fold it together.",
+      "storyPattern": {
+        "goal": "Fold a picnic blanket neatly with a friend",
+        "relationship": "Two friends finishing a shared picnic",
+        "interaction": "Offer to hold one side of the blanket and accept the offer",
+        "outcome": "Fold the blanket together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "visitor-asks-a-gallery-host-before-taking-a-photo",
+      "domain": "arts_events",
+      "scenario": "gallery_visitor_checks_a_photo_permission_for_one_artwork",
+      "lexicalThemes": [
+        "gallery",
+        "painting",
+        "photograph",
+        "permission"
+      ],
+      "targetVocabulary": [
+        "take a photo",
+        "painting",
+        "allowed",
+        "put away"
+      ],
+      "brief": "A visitor at a small gallery asks the host whether she may photograph a painting. The host explains that photographing the room is allowed, but photographing that painting is not, so the visitor puts her phone away.",
+      "storyPattern": {
+        "goal": "Respect an artwork's photography restriction",
+        "relationship": "Gallery visitor and host",
+        "interaction": "Ask whether a painting may be photographed and listen to the host's distinction",
+        "outcome": "Put the phone away instead of photographing the painting"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "runner-lends-a-spare-hair-tie-before-a-group-run",
+      "domain": "sports_recreation",
+      "scenario": "runner_offers_a_spare_hair_tie_to_a_friend_before_the_run",
+      "lexicalThemes": [
+        "group run",
+        "hair",
+        "spare item",
+        "offer"
+      ],
+      "targetVocabulary": [
+        "spare",
+        "hair tie",
+        "offer",
+        "before we start"
+      ],
+      "brief": "Before a group run, Dana notices that her friend keeps pushing her hair away from her face. Dana offers her a spare hair tie, and her friend ties her hair back before they start running.",
+      "storyPattern": {
+        "goal": "Help a friend keep her hair out of her face during a run",
+        "relationship": "Friends preparing for a group run",
+        "interaction": "Notice a practical distraction and offer a spare hair tie",
+        "outcome": "The friend ties her hair back before the run"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "traveler-keeps-a-paper-ticket-separate-from-snacks",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_moves_a_paper_ticket_to_a_separate_zipped_pocket",
+      "lexicalThemes": [
+        "day trip",
+        "paper travel ticket",
+        "pocket",
+        "snack wrapper",
+        "zipper"
+      ],
+      "targetVocabulary": [
+        "ticket",
+        "pocket",
+        "separate",
+        "easy to find"
+      ],
+      "brief": "On a day trip, Amir notices that his paper travel ticket is mixed in with a snack wrapper. He moves the ticket to a zipped pocket and finds it easily when he needs it.",
+      "storyPattern": {
+        "goal": "Keep a travel ticket easy to find during a day trip",
+        "relationship": "Traveler managing his own belongings",
+        "interaction": "Notice the ticket is mixed in with loose items and move it to a separate zipped pocket",
+        "outcome": "Find the ticket easily when needed"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "policyholder-asks-about-a-wet-rug-claim",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_documents_a_damp_corner_of_a_rug_after_a_pipe_drips",
+      "lexicalThemes": [
+        "describing visible damage",
+        "reporting when something was noticed",
+        "asking what to record",
+        "photographs and notes",
+        "uncertainty about a claim"
+      ],
+      "targetVocabulary": [
+        "a damp corner",
+        "a drip",
+        "I noticed",
+        "take a photo",
+        "write it down",
+        "what I saw",
+        "not confirmed"
+      ],
+      "brief": "Rina finds that a pipe drip has dampened one corner of the rug in her rented apartment. She calls her insurance representative, asks what to record and whether to leave the rug as it is, then photographs the wet area, notes when she noticed it, and leaves the rug spread out to dry. Coverage remains undecided.",
+      "storyPattern": {
+        "goal": "Make a clear record of limited household damage without assuming its cause or coverage",
+        "relationship": "Policyholder speaking with an insurance representative",
+        "interaction": "Describe what is visibly wet, ask what to record, and distinguish documentation from a decision about coverage",
+        "outcome": "Photograph the affected area, note when it was noticed, and leave the coverage decision open"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-prepare-a-potluck-dish-with-limited-time",
+      "domain": "food_cooking",
+      "scenario": "friends_adjust_roasting_order_for_a_shared_potluck_dish",
+      "lexicalThemes": [
+        "preparing a shared meal",
+        "time pressure",
+        "describing food texture and size",
+        "suggesting a compromise",
+        "tasting and adjusting flavor"
+      ],
+      "targetVocabulary": [
+        "we have less time",
+        "cut into different sizes",
+        "first",
+        "add later",
+        "taste it",
+        "a little more lemon",
+        "pack it up"
+      ],
+      "brief": "Yael and Gil have less time than expected to prepare vegetables for a shared dinner. They roast the larger pieces first, add the quicker-cooking vegetables later, adjust the flavor with lemon, and pack the finished dish to share.",
+      "storyPattern": {
+        "goal": "Finish a shared dish on time while adapting the cooking order to the ingredients",
+        "relationship": "Two adult friends preparing food together for a shared dinner",
+        "interaction": "Offer different approaches, explain why the vegetables may cook unevenly, and agree on a practical sequence",
+        "outcome": "Roast the larger pieces first, add the quicker-cooking vegetables later, adjust the flavor, and bring the dish ready to share"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-chooses-a-practical-way-to-report-a-lost-wallet",
+      "domain": "municipal_services",
+      "scenario": "resident_seeks_the_right_lost_property_contact_after_losing_a_wallet",
+      "lexicalThemes": [
+        "describing a missing personal item",
+        "reconstructing where it was last seen",
+        "asking where to report something",
+        "clarifying the limits of a service desk",
+        "choosing a next step"
+      ],
+      "targetVocabulary": [
+        "I can't find it",
+        "the last place I remember",
+        "I already checked",
+        "lost property",
+        "which desk",
+        "write down the number",
+        "call first"
+      ],
+      "brief": "Dana loses her wallet while walking home, retraces part of her route, and asks a municipal information worker where to report it. She learns that the local lost-property desk handles only items handed in at that building, writes down the contact for a nearby public venue, and plans to call there first.",
+      "storyPattern": {
+        "goal": "Find the appropriate contact for a lost item after retracing part of a route",
+        "relationship": "Resident and municipal information worker",
+        "interaction": "Describe where the item was last seen and clarify what the local lost-property desk can handle",
+        "outcome": "Get the contact for the likely venue and choose to inquire there first"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "resident-and-benefits-worker-clarify-a-document-request",
+      "domain": "social_benefits",
+      "scenario": "resident_clarifies_which_papers_to_bring_for_a_benefits_discussion",
+      "lexicalThemes": [
+        "explaining a change in circumstances",
+        "asking what documents to bring",
+        "clarifying originals and copies",
+        "repeating details for confirmation",
+        "separating preparation from an official decision"
+      ],
+      "targetVocabulary": [
+        "something has changed",
+        "which papers",
+        "originals or copies",
+        "the letters I have",
+        "my own notes",
+        "did I understand correctly",
+        "bring them along"
+      ],
+      "brief": "Yael speaks with office worker Amir to prepare for a conversation about a change in her circumstances. Amir explains that copies of her letters and personal notes are useful for this discussion, clarifies that originals are not needed for it, and makes no promise about the later decision. Yael repeats the two kinds of papers and plans to gather her copies.",
+      "storyPattern": {
+        "goal": "Prepare for a benefits-office conversation without assuming what decision will be made",
+        "relationship": "Resident asking an office worker about her own upcoming discussion",
+        "interaction": "Describe the change, ask which papers would be useful, and clarify whether originals or copies are meant",
+        "outcome": "Understand the requested papers and gather available copies before the discussion"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-07",
+      "storyId": "friends-choose-where-to-practice-outdoor-sketching",
+      "domain": "nature_outdoors",
+      "scenario": "friends_choose_a_quieter_garden_spot_for_outdoor_sketching",
+      "lexicalThemes": [
+        "outdoor creative activity",
+        "expressing preferences",
+        "describing light and views",
+        "raising a practical concern",
+        "trying and reassessing a location"
+      ],
+      "targetVocabulary": [
+        "near the flowers",
+        "in the shade",
+        "the path is busy",
+        "the view is blocked",
+        "try it first",
+        "move if needed",
+        "bring my sketchbook"
+      ],
+      "brief": "Noa and Eitan compare two places in a public garden for outdoor sketching, try a shaded bench away from the busy path, and decide to sketch there because they can see the flowers clearly without getting in anyone's way.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to sketch outdoors with a clear view and without obstructing others",
+        "relationship": "Two adult friends sharing a recreational activity",
+        "interaction": "State different location preferences, raise a concern about the light, and suggest trying one spot before deciding",
+        "outcome": "Test the shaded bench and settle there when the view works"
+      },
+      "edition": "bet"
     }
   ]
 }
