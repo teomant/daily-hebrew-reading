@@ -1,5 +1,9 @@
 # Implementation log
 
+## 2026-12-07
+
+- Fixed the home-page random-article test after the December 6 issue published different articles in each edition. The test now uses the Alef archive and checks the exact set of article URLs. Both December 7 preflight failures reproduced as `KeyError: 'alef'` when the test tried to render an article available only in other editions.
+
 ## 2026-12-02
 
 - Diagnosed the failed manual generation run `46925303972`. Generation and the build succeeded, but a configuration push advanced `master` before the issue could be pushed. Recovered the completed issue from that run's checkpoint with zero model requests.

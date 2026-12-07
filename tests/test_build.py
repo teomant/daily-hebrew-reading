@@ -9,7 +9,9 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from src.build_site import build, build_article, build_day, build_home, render_units
-from src.common import ROOT, load_level_config, load_locales, load_site_config, read_json, units_text
+from src.common import ROOT, load_level_config, load_locales, load_site_config, units_text
+from src.common import read_json as read_content_json
+from src.editions import edition_index, edition_issue
 
 from tests.legacy_support import read_legacy_view as read_json
 
@@ -66,30 +68,33 @@ class BuildTests(unittest.TestCase):
         rendered = build_home(issue, read_json(ROOT / "content" / "index.json"), load_site_config(), load_level_config(), load_locales())
         self.assertIn('data-story-index="5"', rendered)
 
-    def test_home_offers_a_random_article_from_any_issue_without_schedule_claims(self) -> None:
-        index = read_json(ROOT / "content" / "index.json")
+    def test_home_offers_a_random_article_from_the_edition_archive_without_schedule_claims(self) -> None:
+        edition = "alef"
+        site = {**load_site_config(), "edition": edition}
+        index = edition_index(read_content_json(ROOT / "content" / "index.json"), edition)
         issues = {
-            item["date"]: read_json(ROOT / "content" / f"{item['date']}.json")
+            item["date"]: edition_issue(read_content_json(ROOT / "content" / f"{item['date']}.json"), edition)
             for item in index["dates"]
         }
         latest = issues[index["dates"][0]["date"]]
         rendered = build_home(
             latest,
             index,
-            load_site_config(),
+            site,
             load_level_config(),
             load_locales(),
             issues,
         )
-        oldest = issues[index["dates"][-1]["date"]]
         runtime_json = rendered.split('<script id="dhr-data" type="application/json">', 1)[1].split("</script>", 1)[0]
         random_articles = json.loads(runtime_json)["payload"]["randomArticles"]
 
         self.assertIn("data-random-article", rendered)
         self.assertIn("Случайная статья", rendered)
-        self.assertIn(f"/{oldest['date']}/{oldest['stories'][0]['slug']}/", rendered)
-        self.assertEqual(len(random_articles), sum(len(item["stories"]) for item in issues.values()))
-        self.assertTrue(all(path.startswith("/daily-hebrew-reading/") for path in random_articles))
+        self.assertEqual(random_articles, [
+            f"/daily-hebrew-reading/alef/{day}/{story['slug']}/"
+            for day, issue in issues.items()
+            for story in issue["stories"]
+        ])
         self.assertNotIn("40–50", rendered)
         self.assertNotIn("01:37 UTC", rendered)
         self.assertNotIn("footer.schedule", rendered)

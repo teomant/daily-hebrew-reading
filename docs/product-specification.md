@@ -349,6 +349,7 @@ Each edition home shows its latest available issue, date, page count, reading ti
 Keep the cream, teal, and rust editorial design with a compact introduction and prominent edition links.
 An edition link navigates to a separate page.
 Archive and random links remain within the edition.
+The home page can choose a random article from any issue in the selected edition's archive.
 Do not advertise a fixed reading duration or publication time.
 
 ## 21. Day page
