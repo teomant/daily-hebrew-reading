@@ -50770,6 +50770,1347 @@
         "outcome": "Test the shaded bench and settle there when the view works"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "tenant-clears-a-sink-trap-with-landlord-guidance",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_asks_landlord_about_slow_bathroom_sink_and_clears_hair_from_cover_surface",
+      "lexicalThemes": [
+        "slow drain",
+        "bathroom sink",
+        "drain cover",
+        "small household repair"
+      ],
+      "targetVocabulary": [
+        "drain",
+        "cover",
+        "slowly",
+        "remove",
+        "leave in place"
+      ],
+      "brief": "A tenant notices water draining slowly from the bathroom sink, asks her landlord whether she can remove the drain cover, and clears visible hair from its surface after he tells her to leave it in place.",
+      "storyPattern": {
+        "goal": "Address a slow sink drain without risking damage",
+        "relationship": "Tenant and landlord discussing a small household repair",
+        "interaction": "Describe the slow drainage and ask whether to remove the cover",
+        "outcome": "Leave the cover in place and clear visible hair from its surface"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "traveler-checks-a-document-pocket-before-leaving-home",
+      "domain": "travel_documents",
+      "scenario": "traveler_finds_travel_document_in_another_bag_pocket_before_departure",
+      "lexicalThemes": [
+        "travel document",
+        "bag pocket",
+        "checking belongings",
+        "getting ready"
+      ],
+      "targetVocabulary": [
+        "document",
+        "pocket",
+        "look for",
+        "find",
+        "put back"
+      ],
+      "brief": "Before leaving for a short trip, a traveler looks for her travel document in its usual pocket. She checks another pocket in her bag, finds it, and puts it in its usual place.",
+      "storyPattern": {
+        "goal": "Locate a travel document before leaving home",
+        "relationship": "Traveler managing her own travel papers",
+        "interaction": "Notice the document is not in its usual pocket and check another pocket",
+        "outcome": "Find the document and return it to its usual place"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "customer-asks-insurer-to-clarify-a-repair-estimate",
+      "domain": "insurance_claims",
+      "scenario": "customer_identifies_side_mirror_repair_line_on_estimate",
+      "lexicalThemes": [
+        "repair estimate",
+        "car mirror",
+        "unclear wording",
+        "insurance call"
+      ],
+      "targetVocabulary": [
+        "דף",
+        "שורה",
+        "מראה",
+        "להבין",
+        "לסמן"
+      ],
+      "brief": "A customer calls her insurance representative to ask which line on a repair estimate describes the cracked side mirror. The representative clarifies the line, and she marks it on her copy.",
+      "storyPattern": {
+        "goal": "Identify the estimate line that describes the car mirror repair",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "The customer asks which line describes the unclear repair item, and the representative explains it",
+        "outcome": "The customer identifies the matching line and marks it on her copy"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "resident-asks-which-office-has-a-quiet-place-to-fill-a-form",
+      "domain": "government_documents",
+      "scenario": "resident_finds_a_seat_to_complete_a_form_in_a_busy_public_service_lobby",
+      "lexicalThemes": [
+        "public-service building",
+        "form",
+        "busy lobby",
+        "finding a seat"
+      ],
+      "targetVocabulary": [
+        "form",
+        "lobby",
+        "sit",
+        "quiet",
+        "bench"
+      ],
+      "brief": "A woman cannot concentrate on a form while standing in a busy public-service lobby. A worker points out an empty bench by the window, where she sits and fills in the form.",
+      "storyPattern": {
+        "goal": "Find a place to complete a form comfortably",
+        "relationship": "Resident and public-service worker",
+        "interaction": "The resident finds it hard to concentrate while standing in the busy lobby, and the worker points out a place to sit",
+        "outcome": "The resident sits on an empty bench by the window and fills in the form"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "employee-asks-a-coworker-to-check-a-label-on-shared-equipment",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_identify_the_meeting_room_projector_cable_by_its_label",
+      "lexicalThemes": [
+        "shared equipment",
+        "projector",
+        "cable label",
+        "workplace"
+      ],
+      "targetVocabulary": [
+        "cable",
+        "label",
+        "projector",
+        "look together",
+        "meeting room"
+      ],
+      "brief": "At work, an employee cannot tell which cable belongs to the shared projector. She asks a coworker to look at the small label with her, and they identify the cable marked for the meeting room.",
+      "storyPattern": {
+        "goal": "Find the correct cable for shared workplace equipment",
+        "relationship": "Coworkers preparing a shared projector",
+        "interaction": "Admit uncertainty about the cable and invite a coworker to check its label",
+        "outcome": "Identify the cable marked for the meeting room"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "shopper-chooses-a-smaller-bag-for-two-loose-items",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_small_produce_bag_for_two_loose_vegetables_at_checkout",
+      "lexicalThemes": [
+        "checkout",
+        "loose vegetables",
+        "produce bag",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "small bag",
+        "vegetables",
+        "loose",
+        "rather than",
+        "hand"
+      ],
+      "brief": "At the supermarket checkout, a shopper asks the cashier for a small bag because her two loose tomatoes are rolling around in her basket. The cashier gives her one.",
+      "storyPattern": {
+        "goal": "Keep a few loose groceries together at checkout",
+        "relationship": "Shopper and cashier",
+        "interaction": "Explain that two vegetables are rolling around and request a small bag",
+        "outcome": "Receive a small produce bag for the vegetables"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "parent-corrects-a-pickup-time-mix-up-with-childcare",
+      "domain": "school_childcare",
+      "scenario": "parent_corrects_wrong_pickup_time_told_to_after_school_caregiver",
+      "lexicalThemes": [
+        "childcare pickup",
+        "time",
+        "owning a mistake",
+        "phone call"
+      ],
+      "targetVocabulary": [
+        "pickup",
+        "time",
+        "I made a mistake",
+        "correct",
+        "repeat"
+      ],
+      "brief": "A mother calls the after-school caregiver to correct the pickup time she gave by mistake. She says she will arrive at four, not three, and the caregiver repeats the corrected time.",
+      "storyPattern": {
+        "goal": "Correct a mistaken pickup time before it causes confusion",
+        "relationship": "Parent and after-school caregiver",
+        "interaction": "Admit the mix-up and state the correct time",
+        "outcome": "Caregiver repeats the corrected pickup time"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "caller-asks-phone-support-how-to-hear-a-saved-voicemail",
+      "domain": "phone_internet",
+      "scenario": "caller_locates_a_saved_voicemail_with_phone_support",
+      "lexicalThemes": [
+        "voicemail",
+        "phone app",
+        "saved message",
+        "finding a tab"
+      ],
+      "targetVocabulary": [
+        "voicemail",
+        "saved",
+        "message",
+        "tab",
+        "open"
+      ],
+      "brief": "A caller cannot find a saved voicemail in her phone app. A support worker directs her to the voicemail tab, and she opens the saved message.",
+      "storyPattern": {
+        "goal": "Replay a saved voicemail",
+        "relationship": "Phone user and support worker",
+        "interaction": "Explain that the saved message is hard to find and ask where it appears",
+        "outcome": "Open the voicemail tab and find the message"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "driver-asks-a-passenger-to-read-a-faded-sign",
+      "domain": "driving_parking",
+      "scenario": "driver_and_passenger_check_a_faded_parking_sign_after_pulling_over",
+      "lexicalThemes": [
+        "parking sign",
+        "faded text",
+        "pulling over",
+        "uncertainty"
+      ],
+      "targetVocabulary": [
+        "sign",
+        "faded",
+        "pull over",
+        "read",
+        "unclear"
+      ],
+      "brief": "A driver pulls over safely because a parking sign is too faded to read from the car. She asks her passenger to read it, but the wording is still unclear, so they do not guess.",
+      "storyPattern": {
+        "goal": "Find out what a faded parking sign says without guessing",
+        "relationship": "Driver and passenger traveling together",
+        "interaction": "Pull over safely and ask the passenger to read the sign",
+        "outcome": "Learn that the wording remains unclear and avoid assuming what it says"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "diner-asks-to-pack-a-small-leftover-portion",
+      "domain": "food_service_orders",
+      "scenario": "diner_requests_a_small_bag_to_take_leftover_bread_home",
+      "lexicalThemes": [
+        "restaurant",
+        "leftovers",
+        "taking food home",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "left over",
+        "take home",
+        "small bag",
+        "please",
+        "pack"
+      ],
+      "brief": "After a meal at a restaurant, a diner has a little bread left. She asks the server for a small bag so she can take the bread home and pack it herself.",
+      "storyPattern": {
+        "goal": "Take a small leftover portion home",
+        "relationship": "Diner and server",
+        "interaction": "The diner says she wants to take the remaining bread home and asks the server for a small bag.",
+        "outcome": "The server brings a bag, and the diner packs the bread herself."
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "friend-checks-the-size-of-a-book-before-borrowing-it",
+      "domain": "books_reading",
+      "scenario": "reader_explains_transport_preference_and_chooses_a_smaller_book_to_borrow",
+      "lexicalThemes": [
+        "borrowing a book",
+        "size",
+        "bus ride",
+        "stating a preference"
+      ],
+      "targetVocabulary": [
+        "borrow",
+        "large",
+        "small",
+        "easy to carry",
+        "choose"
+      ],
+      "brief": "A friend offers Dana a large art book. Dana says she wants a small book that is easy to take on the bus, then chooses a smaller book from the shelf to borrow.",
+      "storyPattern": {
+        "goal": "Choose a book that is comfortable to carry on public transport",
+        "relationship": "Two friends choosing a book to borrow",
+        "interaction": "Politely decline a large book and explain the preference for a lighter, smaller one",
+        "outcome": "Choose the smaller book from the shelf"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "resident-clarifies-which-copy-to-bring-for-a-local-registration",
+      "domain": "government_documents",
+      "scenario": "resident_clarifies_which_page_of_a_supporting_document_to_bring_to_a_registration_appointment",
+      "lexicalThemes": [
+        "appointments and preparation",
+        "document pages and copies",
+        "asking what a request refers to",
+        "checking and confirming details"
+      ],
+      "targetVocabulary": [
+        "supporting document",
+        "page",
+        "copy",
+        "cover page",
+        "appointment",
+        "bring",
+        "print",
+        "clarify"
+      ],
+      "brief": "Dana is preparing for an appointment to register a change in her personal details. She calls the office to clarify which page of a supporting document to bring and whether a phone photo is enough. The clerk says the page showing the change is the useful one and that a printed page is easier to review. Dana prints it, puts it with her appointment note, and leaves prepared.",
+      "storyPattern": {
+        "goal": "Prepare the relevant page of a supporting document for an appointment",
+        "relationship": "Resident and public-service clerk",
+        "interaction": "Describe the unclear request, ask which page is needed, and clarify whether a phone image or paper copy is more practical",
+        "outcome": "Print the relevant page, place it with the appointment note, and leave prepared"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "hikers-adjust-a-nature-walk-after-finding-a-closed-viewpoint",
+      "domain": "nature_outdoors",
+      "scenario": "friends_choose_an_open_picnic_area_when_a_viewpoint_path_is_closed",
+      "lexicalThemes": [
+        "walking outdoors",
+        "noticing a barrier and sign",
+        "expressing disappointment",
+        "choosing an open alternative"
+      ],
+      "targetVocabulary": [
+        "viewpoint",
+        "path",
+        "barrier",
+        "closed",
+        "open",
+        "nearby",
+        "picnic area",
+        "change plans"
+      ],
+      "brief": "Two adult friends find that the path to their remembered lunch viewpoint is closed. They take a nearby open side path to a bench with a view of the hills, eat there, and continue their walk.",
+      "storyPattern": {
+        "goal": "Find a pleasant place to stop for lunch during an outdoor walk",
+        "relationship": "Two adult friends walking together",
+        "interaction": "React to a closed stretch, express disappointment, and choose a nearby open alternative",
+        "outcome": "Take the open side path to a different picnic spot, eat lunch, and continue the walk"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "employee-asks-how-to-record-a-work-expense",
+      "domain": "work_pay",
+      "scenario": "employee_labels_a_small_work_purchase_receipt_with_its_meeting_context",
+      "lexicalThemes": [
+        "workplace expenses",
+        "receipts and notes",
+        "explaining missing context",
+        "asking for a practical filing suggestion"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "expense",
+        "purchase",
+        "meeting",
+        "date",
+        "note",
+        "keep",
+        "file together"
+      ],
+      "brief": "An employee buys water while preparing a team meeting and asks her manager how to keep the receipt understandable later. She writes a short note with the meeting date and purchase reason, checks the date, and files the note beside the receipt.",
+      "storyPattern": {
+        "goal": "Keep a work-related receipt understandable for later reference",
+        "relationship": "Employee and supervisor",
+        "interaction": "Explain why the receipt lacks context and ask how to record what it was for",
+        "outcome": "Add a short identifying note and file it beside the receipt"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "parcel-recipient-redirects-a-package-to-a-neighbor-who-is-home",
+      "domain": "postal_parcels",
+      "scenario": "recipient_arranges_for_a_parcel_to_be_left_at_building_reception_when_she_cannot_wait",
+      "lexicalThemes": [
+        "delivery timing",
+        "parcel ownership",
+        "address label",
+        "reception handoff"
+      ],
+      "targetVocabulary": [
+        "חבילה",
+        "שליח",
+        "תווית",
+        "קבלה",
+        "להשאיר",
+        "לקבל",
+        "לחתום",
+        "אחריות"
+      ],
+      "brief": "Yael cannot wait for her parcel, so she asks the delivery worker to leave it at the building reception desk. Amir agrees to let her know when he sees it there.",
+      "storyPattern": {
+        "goal": "Arrange a practical handoff for a parcel when the recipient cannot wait",
+        "relationship": "Yael, the recipient, and Amir, her neighbor, are at the building entrance",
+        "interaction": "Yael explains she must leave, confirms the parcel is hers and that Amir need not sign or take responsibility, then says she asked the delivery worker to leave it at reception",
+        "outcome": "The worker agrees to leave the parcel at reception, and Amir will tell Yael when he sees it there"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "friends-choose-a-low-data-way-to-share-a-large-video",
+      "domain": "digital_accounts",
+      "scenario": "friends_share_a_large_video_over_wifi_without_compressing_the_original",
+      "lexicalThemes": [
+        "sharing a digital file",
+        "mobile data and Wi-Fi",
+        "stating a preference",
+        "checking that a link works"
+      ],
+      "targetVocabulary": [
+        "video file",
+        "large",
+        "mobile data",
+        "Wi-Fi",
+        "compress",
+        "original",
+        "share a link",
+        "open"
+      ],
+      "brief": "Noa and Eitan filmed a neighborhood performance. They wait for Wi-Fi so Noa can upload the clear original video without using mobile data, then share a link and confirm Eitan can open it.",
+      "storyPattern": {
+        "goal": "Share a large video while preserving its quality and avoiding mobile-data use",
+        "relationship": "Two friends sharing a recording made on one friend's phone",
+        "interaction": "Explain a concern, politely reject a suggested compromise, and compare a link with sending the file directly",
+        "outcome": "Upload the original video over Wi-Fi, send a link, and confirm the friend can open it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "tenant-clears-a-sink-trap-with-landlord-guidance",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_asks_landlord_whether_to_remove_visible_hair_from_slow_bathroom_sink_drain",
+      "lexicalThemes": [
+        "slow drain",
+        "bathroom sink",
+        "drain cover",
+        "small household repair"
+      ],
+      "targetVocabulary": [
+        "drain",
+        "cover",
+        "slowly",
+        "remove",
+        "leave in place"
+      ],
+      "brief": "A tenant notices that water drains slowly from the bathroom sink, asks her landlord whether she may remove the cover, and follows his guidance to leave it in place and clear visible hair from its surface.",
+      "storyPattern": {
+        "goal": "Address a slow sink drain without risking damage",
+        "relationship": "Tenant and landlord discussing a small household repair",
+        "interaction": "Describe the slow drainage and ask whether to remove the cover",
+        "outcome": "Leave the cover in place and clear visible hair from its surface"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "traveler-checks-a-document-pocket-before-leaving-home",
+      "domain": "travel_documents",
+      "scenario": "traveler_finds_travel_document_in_another_bag_pocket_before_departure",
+      "lexicalThemes": [
+        "travel document",
+        "bag pocket",
+        "checking belongings",
+        "getting ready"
+      ],
+      "targetVocabulary": [
+        "document",
+        "pocket",
+        "look for",
+        "find",
+        "put back"
+      ],
+      "brief": "Before leaving for a short trip, the traveler notices that her travel document is not in its usual pocket. She checks another pocket in her bag, finds it, and returns it to its usual place.",
+      "storyPattern": {
+        "goal": "Locate a travel document before leaving home",
+        "relationship": "Traveler managing her own travel papers",
+        "interaction": "Notice the document is not in its usual pocket and check another pocket",
+        "outcome": "Find the document and return it to its usual place"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "customer-asks-insurer-to-clarify-a-repair-estimate",
+      "domain": "insurance_claims",
+      "scenario": "customer_clarifies_side_mirror_line_on_car_repair_estimate",
+      "lexicalThemes": [
+        "repair estimate",
+        "car side mirror",
+        "unclear wording",
+        "insurance call"
+      ],
+      "targetVocabulary": [
+        "הצעת תיקון",
+        "שורה",
+        "מראה",
+        "להסביר",
+        "לסמן"
+      ],
+      "brief": "A customer reads a car repair estimate, asks her insurance representative which line refers to her cracked side mirror, and marks that line on her copy.",
+      "storyPattern": {
+        "goal": "Identify the estimate line that describes a visible car repair",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Explain which damage is unclear and ask what a line on the estimate means",
+        "outcome": "Identify the matching line and mark it on the customer's copy"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "resident-asks-which-office-has-a-quiet-place-to-fill-a-form",
+      "domain": "government_documents",
+      "scenario": "resident_finds_a_seat_to_complete_a_form_in_a_busy_public_service_lobby",
+      "lexicalThemes": [
+        "public-service building",
+        "form",
+        "busy lobby",
+        "finding a seat"
+      ],
+      "targetVocabulary": [
+        "form",
+        "lobby",
+        "sit",
+        "quiet",
+        "bench"
+      ],
+      "brief": "A resident arrives at a public-service building and cannot concentrate on a form in the busy lobby. She asks a worker where she can sit, then fills in the form on an empty bench by the window.",
+      "storyPattern": {
+        "goal": "Find a place to complete a form comfortably",
+        "relationship": "Resident and public-service worker",
+        "interaction": "Explain that the lobby is too busy to concentrate and ask where to sit",
+        "outcome": "Use an empty bench to fill in the form"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "employee-asks-a-coworker-to-check-a-label-on-shared-equipment",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_check_the_label_to_identify_the_shared_projector_cable",
+      "lexicalThemes": [
+        "shared workplace equipment",
+        "projector",
+        "cable",
+        "label",
+        "meeting room"
+      ],
+      "targetVocabulary": [
+        "כבל",
+        "תווית",
+        "מקרן",
+        "להסתכל יחד",
+        "חדר הישיבות"
+      ],
+      "brief": "At work, an employee is unsure which cable belongs to the shared projector and asks a coworker to check the label with her. Together they identify the cable marked for the meeting room.",
+      "storyPattern": {
+        "goal": "Find the correct cable for shared workplace equipment",
+        "relationship": "Coworkers preparing a shared projector",
+        "interaction": "Admit uncertainty about the cable and invite a coworker to check its label",
+        "outcome": "Identify the cable marked for the meeting room"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "shopper-chooses-a-smaller-bag-for-two-loose-items",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_small_produce_bag_for_two_loose_vegetables_at_checkout",
+      "lexicalThemes": [
+        "checkout",
+        "loose vegetables",
+        "produce bag",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "small bag",
+        "vegetables",
+        "loose",
+        "rather than",
+        "hand"
+      ],
+      "brief": "At the supermarket checkout, a shopper's two loose vegetables roll around in her basket. She asks for a small bag rather than a large one, and the cashier gives her one.",
+      "storyPattern": {
+        "goal": "Keep a few loose groceries together at checkout",
+        "relationship": "Shopper and cashier",
+        "interaction": "Explain that two vegetables are rolling around and request a small bag",
+        "outcome": "Receive a small produce bag for the vegetables"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "parent-corrects-a-pickup-time-mix-up-with-childcare",
+      "domain": "school_childcare",
+      "scenario": "parent_calls_after_school_caregiver_to_correct_pickup_time",
+      "lexicalThemes": [
+        "childcare pickup",
+        "time",
+        "owning a mistake",
+        "phone call"
+      ],
+      "targetVocabulary": [
+        "pickup",
+        "time",
+        "I made a mistake",
+        "correct",
+        "repeat"
+      ],
+      "brief": "A mother calls the after-school caregiver after realizing she gave the wrong pickup time. She gives the corrected time, and the caregiver repeats it back.",
+      "storyPattern": {
+        "goal": "Correct a mistaken pickup time before it causes confusion",
+        "relationship": "Parent and after-school caregiver",
+        "interaction": "Admit the mix-up and state the correct time",
+        "outcome": "Caregiver repeats the corrected pickup time"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "caller-asks-phone-support-how-to-hear-a-saved-voicemail",
+      "domain": "phone_internet",
+      "scenario": "caller_locates_a_saved_voicemail_with_phone_support",
+      "lexicalThemes": [
+        "voicemail",
+        "phone app",
+        "saved message",
+        "finding a tab"
+      ],
+      "targetVocabulary": [
+        "voicemail",
+        "saved",
+        "message",
+        "tab",
+        "open"
+      ],
+      "brief": "A phone user cannot find a saved voicemail in her app, asks a support worker where it appears, and opens it from the voicemail tab.",
+      "storyPattern": {
+        "goal": "Replay a saved voicemail",
+        "relationship": "Phone user and support worker",
+        "interaction": "Explain that the saved message is hard to find and ask where it appears",
+        "outcome": "Open the voicemail tab and find the message"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "driver-asks-a-passenger-to-read-a-faded-sign",
+      "domain": "driving_parking",
+      "scenario": "driver_and_passenger_check_a_faded_parking_sign_after_pulling_over",
+      "lexicalThemes": [
+        "parking sign",
+        "faded text",
+        "pulling over",
+        "uncertainty"
+      ],
+      "targetVocabulary": [
+        "sign",
+        "faded",
+        "pull over",
+        "read",
+        "unclear"
+      ],
+      "brief": "A driver and her passenger stop safely to check a faded parking sign. The passenger reads it from the sidewalk but cannot make out the wording, so they do not guess what it says.",
+      "storyPattern": {
+        "goal": "Find out what a faded parking sign says without guessing",
+        "relationship": "Driver and passenger traveling together",
+        "interaction": "The driver pulls over safely and asks the passenger to read the sign from the sidewalk",
+        "outcome": "The passenger cannot make out the wording, so they avoid assuming what it says"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "diner-asks-to-pack-a-small-leftover-portion",
+      "domain": "food_service_orders",
+      "scenario": "diner_requests_a_small_bag_to_take_leftover_bread_home",
+      "lexicalThemes": [
+        "restaurant",
+        "leftovers",
+        "taking food home",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "left over",
+        "take home",
+        "small bag",
+        "please",
+        "pack"
+      ],
+      "brief": "After a meal, a diner has some bread left and asks the server for a small bag so she can take it home. The server brings a bag, and she packs the bread herself.",
+      "storyPattern": {
+        "goal": "Take a small leftover portion home",
+        "relationship": "Diner and server",
+        "interaction": "Say she would like to take the remaining bread home and ask for a small bag",
+        "outcome": "Receive a bag and pack the bread"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "friend-checks-the-size-of-a-book-before-borrowing-it",
+      "domain": "books_reading",
+      "scenario": "dana_chooses_a_small_book_to_borrow_for_the_bus",
+      "lexicalThemes": [
+        "borrowing a book",
+        "book size",
+        "bus travel",
+        "stating a preference"
+      ],
+      "targetVocabulary": [
+        "לשאול",
+        "גדול",
+        "קטן",
+        "קל לקחת",
+        "לבחור"
+      ],
+      "brief": "Dana's friend shows her a large art book. Dana explains that she wants a smaller book that is easy to carry on the bus, and chooses one from the shelf to borrow.",
+      "storyPattern": {
+        "goal": "Choose a book that is comfortable to carry on public transport",
+        "relationship": "Two friends choosing a book to borrow",
+        "interaction": "Dana politely declines a large book and explains that she prefers a smaller one that is easy to carry",
+        "outcome": "Dana chooses the smaller book from the shelf to borrow"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "resident-clarifies-which-copy-to-bring-for-a-local-registration",
+      "domain": "government_documents",
+      "scenario": "resident_calls_to_clarify_and_print_the_relevant_document_page_for_an_appointment",
+      "lexicalThemes": [
+        "appointments and preparation",
+        "document pages and copies",
+        "asking what a request refers to",
+        "checking and confirming details"
+      ],
+      "targetVocabulary": [
+        "supporting document",
+        "page",
+        "copy",
+        "cover page",
+        "appointment",
+        "bring",
+        "print",
+        "clarify"
+      ],
+      "brief": "A resident preparing for an appointment to register a change in her personal details calls the office to clarify which page of a supporting document to bring. The clerk explains that the page showing the change is needed, not the cover page, and says that a paper copy is easier to review at the counter. The resident prints that page, puts it with her appointment note, and is ready to go.",
+      "storyPattern": {
+        "goal": "Prepare the relevant page of a supporting document for an appointment",
+        "relationship": "Resident and public-service clerk",
+        "interaction": "Describe the unclear request, ask which page is needed, and clarify whether a phone image or paper copy is more practical",
+        "outcome": "Print the relevant page, place it with the appointment note, and leave prepared"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "hikers-adjust-a-nature-walk-after-finding-a-closed-viewpoint",
+      "domain": "nature_outdoors",
+      "scenario": "friends_choose_nearby_picnic_spot_after_viewpoint_path_closes",
+      "lexicalThemes": [
+        "walking outdoors",
+        "noticing a barrier and sign",
+        "expressing disappointment",
+        "checking and choosing an open alternative"
+      ],
+      "targetVocabulary": [
+        "viewpoint",
+        "path",
+        "barrier",
+        "closed",
+        "open",
+        "nearby",
+        "picnic spot",
+        "change plans"
+      ],
+      "brief": "Two friends adjust their nature walk and lunch plans after finding the path to a remembered viewpoint closed; they take an open side path to a nearby picnic spot and continue walking.",
+      "storyPattern": {
+        "goal": "Find a pleasant place to stop for lunch during an outdoor walk",
+        "relationship": "Two adult friends walking together",
+        "interaction": "React to a closed stretch, explain a preference, and check whether a nearby alternative is practical",
+        "outcome": "Take the open side path to a different picnic spot, eat lunch, and continue the outing"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "employee-asks-how-to-record-a-work-expense",
+      "domain": "work_pay",
+      "scenario": "employee_labels_a_small_work_purchase_receipt_with_its_meeting_context",
+      "lexicalThemes": [
+        "workplace expenses",
+        "receipts and notes",
+        "explaining missing context",
+        "asking for a practical filing suggestion"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "expense",
+        "purchase",
+        "meeting",
+        "date",
+        "note",
+        "file together"
+      ],
+      "brief": "Yael bought paper for a team meeting and asked her supervisor how to keep the receipt identifiable. She added a note with the meeting date and purpose, checked the date, and filed the note beside the receipt.",
+      "storyPattern": {
+        "goal": "Keep a work-related receipt understandable for later reference",
+        "relationship": "Employee and supervisor",
+        "interaction": "Explain that the receipt does not identify the meeting and ask how to record what the purchase was for",
+        "outcome": "Add a short note with the meeting date and purpose, then file it beside the receipt"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "parcel-recipient-redirects-a-package-to-a-neighbor-who-is-home",
+      "domain": "postal_parcels",
+      "scenario": "yael_arranges_for_her_parcel_to_be_left_at_building_reception",
+      "lexicalThemes": [
+        "delivery timing",
+        "parcel ownership and responsibility",
+        "reading an address label",
+        "alternate parcel handoff"
+      ],
+      "targetVocabulary": [
+        "חבילה",
+        "שליח",
+        "מדבקה",
+        "קבלה",
+        "להשאיר",
+        "לקבל",
+        "לחתום",
+        "אחריות"
+      ],
+      "brief": "Yael cannot wait for a parcel delivery, so she asks the delivery worker to leave her parcel at the building's staffed reception desk. Amir clarifies that the label does not show his apartment number and agrees to let her know when he sees the parcel there.",
+      "storyPattern": {
+        "goal": "Arrange a practical handoff for a parcel when the recipient cannot wait",
+        "relationship": "Recipient and neighbor who meet at the building entrance",
+        "interaction": "Yael explains that she must leave, Amir checks whether the label shows his apartment number, Yael clarifies that he need not sign or take responsibility, and she asks the worker to leave the parcel at reception",
+        "outcome": "The worker agrees to leave the parcel at the building reception desk; Yael leaves knowing where to check, and Amir will message her when he sees it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "friends-choose-a-low-data-way-to-share-a-large-video",
+      "domain": "digital_accounts",
+      "scenario": "friends_share_a_large_video_over_wifi_without_compressing_the_original",
+      "lexicalThemes": [
+        "sharing a digital file",
+        "mobile data and Wi-Fi",
+        "stating a preference",
+        "checking that a link works"
+      ],
+      "targetVocabulary": [
+        "video file",
+        "large",
+        "mobile data",
+        "Wi-Fi",
+        "compress",
+        "original",
+        "share a link",
+        "open"
+      ],
+      "brief": "After filming a neighborhood performance together, Noa and Eitan wait until they have Wi-Fi. Noa uploads the original video, sends Eitan a link, and confirms he can open it, avoiding mobile-data use while keeping the original quality.",
+      "storyPattern": {
+        "goal": "Share a large video while preserving its quality and avoiding mobile-data use",
+        "relationship": "Two friends sharing a recording made on one friend's phone",
+        "interaction": "Explain a concern, politely reject a suggested compromise, and compare a link with sending the file directly",
+        "outcome": "Upload the original video over Wi-Fi, send a link, and confirm the friend can open it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "tenant-clears-a-sink-trap-with-landlord-guidance",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_asks_landlord_about_cleaning_hair_from_bathroom_sink_drain_cover",
+      "lexicalThemes": [
+        "slow drain",
+        "bathroom sink",
+        "drain cover",
+        "small household repair"
+      ],
+      "targetVocabulary": [
+        "drain",
+        "cover",
+        "slowly",
+        "remove",
+        "leave in place"
+      ],
+      "brief": "A tenant notices that water drains slowly from the bathroom sink, asks her landlord whether she can remove the cover, and follows his suggestion to leave it in place and clean visible hair from its surface.",
+      "storyPattern": {
+        "goal": "Address a slow sink drain without risking damage",
+        "relationship": "Tenant and landlord discussing a small household repair",
+        "interaction": "Describe the slow drainage and ask whether to remove the cover",
+        "outcome": "Leave the cover in place and clear visible hair from its surface"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "traveler-checks-a-document-pocket-before-leaving-home",
+      "domain": "travel_documents",
+      "scenario": "traveler_finds_travel_document_in_another_bag_pocket_before_departure",
+      "lexicalThemes": [
+        "travel document",
+        "bag pocket",
+        "checking belongings",
+        "getting ready"
+      ],
+      "targetVocabulary": [
+        "document",
+        "pocket",
+        "look for",
+        "find",
+        "put back"
+      ],
+      "brief": "Before leaving for a short trip, a traveler cannot see her travel document in its usual pocket, checks another pocket in her bag, finds it, and puts it back in its usual place.",
+      "storyPattern": {
+        "goal": "Locate a travel document before leaving home",
+        "relationship": "Traveler managing her own travel papers",
+        "interaction": "Notice the document is not in its usual pocket and check another pocket",
+        "outcome": "Find the document and return it to its usual place"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "customer-asks-insurer-to-clarify-a-repair-estimate",
+      "domain": "insurance_claims",
+      "scenario": "customer_identifies_car_side_mirror_repair_on_an_estimate_with_insurer",
+      "lexicalThemes": [
+        "repair estimate",
+        "car mirror",
+        "unclear wording",
+        "insurance call"
+      ],
+      "targetVocabulary": [
+        "estimate",
+        "line",
+        "mirror",
+        "clarify",
+        "mark"
+      ],
+      "brief": "A policyholder reads a repair estimate, calls her insurance representative to clarify which line describes her cracked side mirror, and marks the matching line on her copy.",
+      "storyPattern": {
+        "goal": "Identify the estimate line that describes a visible car repair",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Explain which damage is unclear and ask what a line on the estimate means",
+        "outcome": "Identify the matching line and mark it on the customer's copy"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "resident-asks-which-office-has-a-quiet-place-to-fill-a-form",
+      "domain": "government_documents",
+      "scenario": "resident_finds_a_seat_to_complete_a_form_in_a_busy_public_service_lobby",
+      "lexicalThemes": [
+        "public-service building",
+        "form",
+        "busy lobby",
+        "finding a seat"
+      ],
+      "targetVocabulary": [
+        "form",
+        "lobby",
+        "sit",
+        "quiet",
+        "bench"
+      ],
+      "brief": "A resident finds a place to sit and complete a form in a busy public-service lobby after asking a worker for help.",
+      "storyPattern": {
+        "goal": "Find a place to complete a form comfortably",
+        "relationship": "Resident and public-service worker",
+        "interaction": "Explain that the lobby is too busy to concentrate and ask where to sit",
+        "outcome": "Use an empty bench to fill in the form"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "employee-asks-a-coworker-to-check-a-label-on-shared-equipment",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_identify_the_meeting_room_projector_cable_by_its_label",
+      "lexicalThemes": [
+        "shared equipment",
+        "projector",
+        "cable label",
+        "workplace"
+      ],
+      "targetVocabulary": [
+        "כבל",
+        "תווית",
+        "מקרן",
+        "לבדוק יחד",
+        "חדר ישיבות"
+      ],
+      "brief": "At work, an employee is unsure which cable belongs to the shared projector. She asks a coworker to check the label with her, and they find the cable marked for the meeting room.",
+      "storyPattern": {
+        "goal": "Find the correct cable for shared workplace equipment",
+        "relationship": "Coworkers preparing a shared projector",
+        "interaction": "Admit uncertainty about the cable and invite a coworker to check its label",
+        "outcome": "Identify the cable marked for the meeting room"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "shopper-chooses-a-smaller-bag-for-two-loose-items",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_small_produce_bag_for_two_cucumbers_at_checkout",
+      "lexicalThemes": [
+        "checkout",
+        "loose vegetables",
+        "produce bag",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "small bag",
+        "cucumbers",
+        "rolling around",
+        "please",
+        "hand"
+      ],
+      "brief": "At the supermarket checkout, a shopper notices that her two loose cucumbers are rolling around in her basket. She asks the cashier for a small bag for them, and the cashier gives her one.",
+      "storyPattern": {
+        "goal": "Keep a few loose groceries together at checkout",
+        "relationship": "Shopper and cashier",
+        "interaction": "Explain that two vegetables are rolling around and request a small bag",
+        "outcome": "Receive a small produce bag for the vegetables"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "parent-corrects-a-pickup-time-mix-up-with-childcare",
+      "domain": "school_childcare",
+      "scenario": "A parent corrects a mistaken pickup time with an after-school caregiver by phone.",
+      "lexicalThemes": [
+        "childcare pickup",
+        "time",
+        "owning a mistake",
+        "phone call"
+      ],
+      "targetVocabulary": [
+        "pickup",
+        "time",
+        "I made a mistake",
+        "correct",
+        "repeat"
+      ],
+      "brief": "A mother calls the after-school caregiver after realizing she gave the wrong pickup time. She admits the mistake, gives the correct time, and the caregiver repeats it.",
+      "storyPattern": {
+        "goal": "Correct a mistaken pickup time before it causes confusion",
+        "relationship": "Parent and after-school caregiver",
+        "interaction": "Admit the mix-up and state the correct time",
+        "outcome": "Caregiver repeats the corrected pickup time"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "caller-asks-phone-support-how-to-hear-a-saved-voicemail",
+      "domain": "phone_internet",
+      "scenario": "caller_finds_and_replays_a_saved_voicemail",
+      "lexicalThemes": [
+        "voicemail",
+        "phone app",
+        "saved message",
+        "finding a tab"
+      ],
+      "targetVocabulary": [
+        "voicemail",
+        "saved",
+        "message",
+        "tab",
+        "open"
+      ],
+      "brief": "A phone user cannot find a saved voicemail in her app, asks a support worker where it appears, and opens and plays the message from the voicemail tab.",
+      "storyPattern": {
+        "goal": "Replay a saved voicemail",
+        "relationship": "Phone user and support worker",
+        "interaction": "Explain that the saved message is hard to find and ask where it appears",
+        "outcome": "Open the voicemail tab and find and play the message"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "diner-asks-to-pack-a-small-leftover-portion",
+      "domain": "food_service_orders",
+      "scenario": "diner_requests_a_small_bag_to_take_leftover_bread_home",
+      "lexicalThemes": [
+        "restaurant",
+        "leftovers",
+        "taking food home",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "left over",
+        "take home",
+        "small bag",
+        "please",
+        "pack"
+      ],
+      "brief": "After her meal at a café, a diner has a little bread left and asks the waitress for a small bag so she can take it home. The waitress brings a bag, and the diner packs the bread herself.",
+      "storyPattern": {
+        "goal": "Take a small leftover portion home",
+        "relationship": "Diner and server",
+        "interaction": "The diner says she would like to take the remaining bread home and asks the waitress for a small bag.",
+        "outcome": "The waitress brings a bag, and the diner packs the bread herself."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "friend-checks-the-size-of-a-book-before-borrowing-it",
+      "domain": "books_reading",
+      "scenario": "reader_explains_transport_preference_and_chooses_a_smaller_book_to_borrow",
+      "lexicalThemes": [
+        "borrowing a book",
+        "size",
+        "bus ride",
+        "stating a preference"
+      ],
+      "targetVocabulary": [
+        "borrow",
+        "large",
+        "small",
+        "easy to carry",
+        "choose"
+      ],
+      "brief": "Dana's friend offers her a large art book, but Dana wants something easy to carry on the bus. Her friend suggests a smaller book from the shelf, and Dana chooses it to borrow.",
+      "storyPattern": {
+        "goal": "Choose a book that is comfortable to carry on public transport",
+        "relationship": "Two friends choosing a book to borrow",
+        "interaction": "Politely decline a large book and explain the preference for a lighter, smaller one",
+        "outcome": "Choose the smaller book from the shelf"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "friends-assemble-a-small-shelf-together",
+      "domain": "family_friends",
+      "scenario": "friends_assemble_a_small_shelf_and_use_instruction_diagram_to_orient_a_panel",
+      "lexicalThemes": [
+        "home assembly",
+        "instructions",
+        "furniture",
+        "helping each other"
+      ],
+      "targetVocabulary": [
+        "shelf",
+        "panel",
+        "instructions",
+        "screw",
+        "hold in place"
+      ],
+      "brief": "Two friends assembled a small shelf at home. When one was unsure which side of a panel should face outward, the other showed how the holes matched the diagram in the instructions. They held the panel in place and tightened the screws together.",
+      "storyPattern": {
+        "goal": "Assemble a small household item with its parts facing the right way",
+        "relationship": "Two friends doing a practical task together",
+        "interaction": "One friend explains what is unclear, and the other uses a diagram to show the correct orientation",
+        "outcome": "They position the panel correctly and tighten the screws together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "resident-clarifies-which-copy-to-bring-for-a-local-registration",
+      "domain": "government_documents",
+      "scenario": "resident_clarifies_which_page_of_a_supporting_document_to_bring_to_a_registration_appointment",
+      "lexicalThemes": [
+        "appointments and preparation",
+        "document pages and copies",
+        "asking what a request refers to",
+        "checking and confirming details"
+      ],
+      "targetVocabulary": [
+        "supporting document",
+        "page",
+        "copy",
+        "cover page",
+        "appointment",
+        "bring",
+        "print",
+        "clarify"
+      ],
+      "brief": "Maya calls a public-service office to clarify which page of a supporting document she should bring to her appointment and whether a phone photo or printed copy is more practical. She prints the relevant page and puts it with her appointment note.",
+      "storyPattern": {
+        "goal": "Prepare the relevant page of a supporting document for an appointment",
+        "relationship": "Resident and public-service clerk",
+        "interaction": "Describe the unclear request, ask which page is needed, and clarify whether a phone image or paper copy is more practical",
+        "outcome": "Print the relevant page, place it with the appointment note, and leave prepared"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "hikers-adjust-a-nature-walk-after-finding-a-closed-viewpoint",
+      "domain": "nature_outdoors",
+      "scenario": "friends_choose_an_open_picnic_area_when_a_viewpoint_path_is_closed",
+      "lexicalThemes": [
+        "walking outdoors",
+        "noticing a barrier and sign",
+        "expressing disappointment",
+        "suggesting and choosing an alternative"
+      ],
+      "targetVocabulary": [
+        "viewpoint",
+        "path",
+        "barrier",
+        "closed",
+        "open",
+        "nearby",
+        "picnic area",
+        "change plans"
+      ],
+      "brief": "Two adult friends find the final stretch to a familiar viewpoint temporarily closed, check that a nearby open side path leads to a picnic area rather than back to the road, eat lunch there with a clear view of the hills, and continue their walk.",
+      "storyPattern": {
+        "goal": "Find a pleasant place to stop for lunch during an outdoor walk",
+        "relationship": "Two adult friends walking together",
+        "interaction": "React to a closed stretch, explain a preference, and check whether a nearby alternative is practical",
+        "outcome": "Take the open side path to a different picnic spot and continue the outing"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "employee-asks-how-to-record-a-work-expense",
+      "domain": "work_pay",
+      "scenario": "employee_labels_a_small_work_purchase_receipt_with_its_meeting_context",
+      "lexicalThemes": [
+        "workplace expenses",
+        "receipts and notes",
+        "explaining a missing context",
+        "asking for a practical filing suggestion"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "expense",
+        "purchase",
+        "meeting",
+        "date",
+        "note",
+        "attach",
+        "file together"
+      ],
+      "brief": "Michal, an employee, buys a few small items for a team meeting and later finds that the receipt does not identify the meeting. She asks her supervisor whether to attach it to the meeting record or keep it with expense papers. He suggests adding a short note with the meeting date and purchase purpose; she checks the date and files the note with the receipt for later reference.",
+      "storyPattern": {
+        "goal": "Keep a work-related receipt understandable for later reference",
+        "relationship": "Employee and supervisor",
+        "interaction": "Explain why the receipt lacks context and ask how to record what it was for",
+        "outcome": "Add a short identifying note and file it beside the receipt"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "parcel-recipient-redirects-a-package-to-a-neighbor-who-is-home",
+      "domain": "postal_parcels",
+      "scenario": "recipient_arranges_for_parcel_to_be_left_at_building_reception",
+      "lexicalThemes": [
+        "delivery timing",
+        "ownership and responsibility",
+        "clarifying a parcel label",
+        "alternative handoff location"
+      ],
+      "targetVocabulary": [
+        "חבילה",
+        "שליח",
+        "מדבקה",
+        "כתובת",
+        "דלפק קבלה",
+        "להשאיר",
+        "לחתום",
+        "אחריות"
+      ],
+      "brief": "At the building entrance, Yael cannot wait for her parcel because she has to leave. She clarifies to neighbor Amir that the parcel is hers and she does not want him to sign for it or take responsibility. Yael asks the delivery worker to leave it at the staffed reception desk; he agrees. Amir will message her when he sees it there.",
+      "storyPattern": {
+        "goal": "Arrange a practical handoff for a parcel when the recipient cannot wait",
+        "relationship": "Recipient Yael and neighbor Amir at the building entrance",
+        "interaction": "Yael explains that she must leave; Amir asks about the label and responsibility; Yael proposes the staffed reception desk and gets the worker's agreement",
+        "outcome": "Yael directs the worker to reception and leaves knowing Amir will message her when he sees the parcel there"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-08",
+      "storyId": "friends-choose-a-low-data-way-to-share-a-large-video",
+      "domain": "digital_accounts",
+      "scenario": "friends_share_a_large_video_over_wifi_without_compressing_the_original",
+      "lexicalThemes": [
+        "sharing a digital file",
+        "mobile data and Wi-Fi",
+        "stating a preference",
+        "checking that a link works"
+      ],
+      "targetVocabulary": [
+        "video file",
+        "large",
+        "mobile data",
+        "Wi-Fi",
+        "compress",
+        "original",
+        "share a link",
+        "open"
+      ],
+      "brief": "Friends Noa and Eitan share a long neighborhood-performance video. Noa wants to keep the clear original and avoid using mobile data, so they wait for Wi-Fi, upload the video, and share a link. Eitan opens it successfully, and Noa keeps the original on her phone.",
+      "storyPattern": {
+        "goal": "Share a large video while preserving its quality and avoiding mobile-data use",
+        "relationship": "Two friends sharing a recording made on one friend's phone",
+        "interaction": "Explain a concern, politely reject a suggested compromise, and compare a link with sending the file directly",
+        "outcome": "Upload the original video over Wi-Fi, send a link, and confirm the friend can open it"
+      },
+      "edition": "bet"
     }
   ]
 }
