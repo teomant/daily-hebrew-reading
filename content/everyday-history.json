@@ -52111,6 +52111,1303 @@
         "outcome": "Upload the original video over Wi-Fi, send a link, and confirm the friend can open it"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "tenant-asks-before-installing-a-curtain-rail",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_existing_wall_holes_before_choosing_curtain_rail",
+      "lexicalThemes": [
+        "renting",
+        "home furnishings",
+        "measurements"
+      ],
+      "targetVocabulary": [
+        "curtain rail",
+        "wall",
+        "holes",
+        "measure"
+      ],
+      "brief": "A tenant asks her landlord before drilling for a curtain rail. He suggests using the existing wall holes, so she measures them and chooses a rail that fits.",
+      "storyPattern": {
+        "goal": "Choose a curtain rail that fits without making new holes",
+        "relationship": "Tenant and landlord discussing a small change to the apartment",
+        "interaction": "Explain the plan and ask before drilling into the wall",
+        "outcome": "Use the existing holes and measure their distance before choosing a fitting rail"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-reports-a-streetlight-that-stays-on",
+      "domain": "municipal_services",
+      "scenario": "resident_identifies_a_streetlight_that_remains_lit_during_daylight",
+      "lexicalThemes": [
+        "neighborhood",
+        "street lighting",
+        "location"
+      ],
+      "targetVocabulary": [
+        "streetlight",
+        "corner",
+        "street sign",
+        "daylight"
+      ],
+      "brief": "A resident notices a streetlight still on during the day, tells a municipal worker where it is, and points out a nearby street sign. The worker records the location.",
+      "storyPattern": {
+        "goal": "Help identify a streetlight that appears to be on during the day",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Describe the observation and give a nearby landmark to pinpoint the location",
+        "outcome": "The worker records the location using the resident's landmark"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-prepares-to-explain-a-change-to-benefits-office",
+      "domain": "social_benefits",
+      "scenario": "Practicing a concise explanation of changed work hours with her sister before a call to an office",
+      "lexicalThemes": [
+        "work hours",
+        "explaining a change",
+        "preparation",
+        "dates"
+      ],
+      "targetVocabulary": [
+        "שעות עבודה",
+        "שינוי",
+        "תאריכים",
+        "להסביר"
+      ],
+      "brief": "A resident practices a short explanation of a recent change in her work hours with her sister and writes down the relevant dates before calling an office.",
+      "storyPattern": {
+        "goal": "Explain a recent change clearly in a benefits-related conversation",
+        "relationship": "A resident prepares with her sister for a call to an office",
+        "interaction": "They practice describing the change and make the explanation clearer together",
+        "outcome": "She keeps a concise explanation and relevant dates ready for the call"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "traveler-checks-a-smudged-document-page",
+      "domain": "travel_documents",
+      "scenario": "traveler_marks_a_smudged_word_on_a_copy_to_ask_the_travel_provider_for_clarification",
+      "lexicalThemes": [
+        "travel papers",
+        "printed details",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "smudged",
+        "printed word",
+        "copy",
+        "mark",
+        "ask"
+      ],
+      "brief": "A traveler reviews her travel document, sees that a printed word is smudged, marks it on her copy, and sets the page aside to ask the travel provider what it should say.",
+      "storyPattern": {
+        "goal": "Clarify a detail that is unreadable on a travel paper",
+        "relationship": "Traveler reviewing her own travel documents",
+        "interaction": "Notice the smudged text and mark the part that needs confirmation",
+        "outcome": "Set the paper aside to ask the travel provider about the unclear detail"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "housemates-compare-two-electricity-meter-readings",
+      "domain": "bills_taxes",
+      "scenario": "housemates_compare_written_electricity_reading_with_photo_and_save_both",
+      "lexicalThemes": [
+        "household bills",
+        "meter readings",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "מד החשמל",
+        "קריאה",
+        "ספרה",
+        "תמונה"
+      ],
+      "brief": "Two housemates compare a meter photo with their earlier written electricity reading, notice a different final digit, then take a new photo together and keep both readings side by side.",
+      "storyPattern": {
+        "goal": "Keep a clear record after noticing two readings do not match",
+        "relationship": "Housemates managing a household account together",
+        "interaction": "Compare the existing photo and written number, then check the meter together",
+        "outcome": "Take a new photo and keep both readings for later reference"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "shopper-asks-to-try-a-different-size",
+      "domain": "shopping_returns",
+      "scenario": "shopper_requests_a_different_jacket_size_after_describing_which_part_fits_and_which_does_not",
+      "lexicalThemes": [
+        "clothing",
+        "fit",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "sleeves",
+        "shoulders",
+        "size",
+        "try on"
+      ],
+      "brief": "A shopper tries on a jacket. The sleeves are too long, although the shoulders fit well, so she asks for a smaller size and the shop assistant brings the same jacket in that size.",
+      "storyPattern": {
+        "goal": "Find a jacket size that fits more comfortably",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Describe what fits and what does not, then request another size",
+        "outcome": "The shop assistant brings the same jacket in a smaller size to try"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "friends-adjust-a-movie-night-plan",
+      "domain": "family_friends",
+      "scenario": "two_friends_adjust_movie_time_and_meeting_point",
+      "lexicalThemes": [
+        "friends",
+        "plans",
+        "polite disagreement",
+        "movie times"
+      ],
+      "targetVocabulary": [
+        "מאוחר",
+        "מוקדם",
+        "סרט",
+        "להיפגש"
+      ],
+      "brief": "Noa suggests a late movie. Mia prefers to be home earlier because she has to get up early the next day. They choose an earlier movie and agree to meet outside the cinema.",
+      "storyPattern": {
+        "goal": "Choose a movie time that suits both friends",
+        "relationship": "Two adult friends planning an evening together",
+        "interaction": "One friend declines a late plan and gives her reason; they choose an earlier screening",
+        "outcome": "They agree on an earlier movie and meet outside the cinema"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "cat-owner-adjusts-a-carrier-for-a-vet-visit",
+      "domain": "pets_veterinary",
+      "scenario": "cat_owner_clears_and_checks_the_carrier_door_before_leaving_for_a_veterinary_visit",
+      "lexicalThemes": [
+        "pet care",
+        "travel carrier",
+        "preparation"
+      ],
+      "targetVocabulary": [
+        "cat carrier",
+        "door",
+        "towel",
+        "open"
+      ],
+      "brief": "Before leaving for a veterinary visit, a cat owner moves a folded towel that partly blocks the carrier door, checks that the door opens freely, and places the carrier by the entrance.",
+      "storyPattern": {
+        "goal": "Make the cat carrier ready to use before leaving",
+        "relationship": "Pet owner preparing for a veterinary visit",
+        "interaction": "Notice that a towel obstructs the carrier door and move it",
+        "outcome": "Check that the door opens freely and set the carrier by the entrance"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "passenger-asks-about-a-stop-near-the-clinic",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_checks_whether_a_bus_stop_is_near_a_clinic_entrance",
+      "lexicalThemes": [
+        "bus travel",
+        "stops",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "next stop",
+        "near",
+        "entrance",
+        "short walk"
+      ],
+      "brief": "A passenger heading to a clinic asks the bus driver whether the next stop is near the entrance. The driver says it is a short walk away, and she gets ready to get off there.",
+      "storyPattern": {
+        "goal": "Know whether to get off at the next stop for a destination",
+        "relationship": "Passenger and bus driver",
+        "interaction": "Name the destination and ask about its distance from the stop",
+        "outcome": "Learn that the stop is a short walk away and prepare to get off"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "dog-owner-cleans-paws-after-a-walk",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_wipes_muddy_paws_at_the_door_after_a_walk",
+      "lexicalThemes": [
+        "dog care",
+        "coming home",
+        "shared help"
+      ],
+      "targetVocabulary": [
+        "כפות",
+        "בוץ",
+        "רצועה",
+        "מטלית"
+      ],
+      "brief": "After a walk on a damp path, the owner sees mud on the dog's paws, asks her partner to hold the leash, and wipes the paws with a cloth at the door before the dog enters the living room.",
+      "storyPattern": {
+        "goal": "Keep muddy paw prints out of the living room",
+        "relationship": "A dog owner and her partner care for their dog together",
+        "interaction": "She asks her partner to hold the leash while she cleans the dog's paws",
+        "outcome": "She wipes the dog's paws with a cloth by the door before it enters the living room"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "driver-makes-room-for-a-bicycle",
+      "domain": "driving_parking",
+      "scenario": "driver_repositions_parked_car_to_leave_space_for_a_bicycle_at_a_rack",
+      "lexicalThemes": [
+        "parking",
+        "bicycles",
+        "shared space"
+      ],
+      "targetVocabulary": [
+        "parked car",
+        "bicycle rack",
+        "space",
+        "pull forward"
+      ],
+      "brief": "A driver notices that her parked car is too close to a bicycle rack. She pulls forward a little and checks that the bicycle can be removed without touching the car.",
+      "storyPattern": {
+        "goal": "Leave enough room for someone to remove a bicycle",
+        "relationship": "Driver sharing a parking area with a cyclist",
+        "interaction": "Notice the tight clearance and move the car a little",
+        "outcome": "Check that the bicycle can be removed without touching the car"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "runner-seeks-care-for-a-sore-ankle",
+      "domain": "injuries_symptoms",
+      "scenario": "dana_describes_ankle_pain_and_books_a_clinic_visit_after_work",
+      "lexicalThemes": [
+        "describing discomfort",
+        "when a symptom began",
+        "asking about appointment availability",
+        "choosing a time",
+        "changing travel plans"
+      ],
+      "targetVocabulary": [
+        "pain",
+        "ankle",
+        "walks downstairs",
+        "after work",
+        "appointment",
+        "later",
+        "write down",
+        "bus instead of running"
+      ],
+      "brief": "After a short neighborhood run, Dana notices ankle pain when walking downstairs. She contacts a clinic, describes when it began, asks about an afternoon appointment, books a later time that works after her job, writes it down, and takes the bus home instead of running.",
+      "storyPattern": {
+        "goal": "Arrange a clinic visit after noticing discomfort during an ordinary activity",
+        "relationship": "Adult resident speaking with clinic staff",
+        "interaction": "Describe when the discomfort began, ask about an afternoon appointment, and clarify that she can come after work",
+        "outcome": "Book a later appointment, write down the time, and take the bus home instead of running"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-clarifies-a-water-bill-reading",
+      "domain": "bills_taxes",
+      "scenario": "resident_reports_a_difference_between_a_water_bill_estimate_and_her_meter_reading",
+      "lexicalThemes": [
+        "household bills",
+        "comparing numbers",
+        "explaining a discrepancy",
+        "confirming details",
+        "keeping a record"
+      ],
+      "targetVocabulary": [
+        "water bill",
+        "meter",
+        "reading",
+        "estimate",
+        "higher than expected",
+        "repeat",
+        "photo",
+        "record"
+      ],
+      "brief": "A resident notices that her water bill is higher than expected and the printed figure differs from her meter. She calls the service desk, learns the bill figure is an estimate, gives and confirms the current reading, sends a clear meter photo, and keeps a note of the call.",
+      "storyPattern": {
+        "goal": "Report a difference between a household bill and a meter reading",
+        "relationship": "Resident managing a household account and service-desk representative",
+        "interaction": "Explain what does not match, ask which reading the bill shows, and repeat the current figure for confirmation",
+        "outcome": "Send a clear meter photo and keep a note of the representative's response"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "swimmers-adjust-a-lane-sharing-plan",
+      "domain": "sports_recreation",
+      "scenario": "friends_choose_a_quieter_pool_lane_for_an_easy_swim",
+      "lexicalThemes": [
+        "recreation facilities",
+        "stating a preference",
+        "asking about availability",
+        "checking an arrangement",
+        "sharing space considerately"
+      ],
+      "targetVocabulary": [
+        "lane",
+        "easy pace",
+        "quieter",
+        "available",
+        "lesson",
+        "move over",
+        "side by side",
+        "space"
+      ],
+      "brief": "Two adult friends at a neighborhood pool want a relaxed swim. Their usual lane is busy with faster swimmers, so they ask the attendant about a quieter lane, confirm it is free of lessons, and move over. They swim side by side only when there is room.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to continue a recreational activity",
+        "relationship": "Two adult friends sharing a public facility",
+        "interaction": "Express a preference for an easier pace, ask about an alternative, and clarify whether it is available",
+        "outcome": "Move to a suitable lane and adapt how they share it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "bank-customer-clarifies-a-card-payment-option",
+      "domain": "banking_credit",
+      "scenario": "customer_uses_chip_payment_after_a_contactless_card_tap_is_not_registered",
+      "lexicalThemes": [
+        "card payments",
+        "explaining what happened",
+        "asking about options",
+        "checking a screen",
+        "confirming a transaction"
+      ],
+      "targetVocabulary": [
+        "bank card",
+        "contactless",
+        "reader",
+        "insert",
+        "try again",
+        "screen",
+        "payment",
+        "receipt"
+      ],
+      "brief": "Rina pays for a household purchase at the bank counter. When a contactless tap does not register, she asks clerk Eyal what to do, inserts her card once, checks the purchase on the screen, sees the confirmation, and keeps the receipt without trying another payment.",
+      "storyPattern": {
+        "goal": "Complete a card payment safely when a contactless tap appears not to register",
+        "relationship": "Customer paying for her own purchase and bank clerk assisting at the counter",
+        "interaction": "Explain that the tap did not work, ask whether to retry or insert the card, and clarify how to recognize a completed payment",
+        "outcome": "Use the alternate payment method, verify the screen confirmation, and keep the receipt"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "neighbors-negotiate-shared-laundry-time",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_coordinate_turns_in_the_shared_laundry_room",
+      "lexicalThemes": [
+        "shared building spaces",
+        "explaining a need",
+        "polite compromise",
+        "clarifying basket ownership",
+        "taking laundry upstairs"
+      ],
+      "targetVocabulary": [
+        "washing machine",
+        "laundry",
+        "work clothes",
+        "minutes",
+        "basket",
+        "wait",
+        "upstairs"
+      ],
+      "brief": "Maya needs to wash work clothes before morning while Oren's laundry cycle is still running. They agree that she will use the machine when it is free; Oren takes his basket upstairs and waits until tomorrow to do another load.",
+      "storyPattern": {
+        "goal": "Use a shared household facility when both neighbors have competing plans",
+        "relationship": "Neighbors sharing a laundry room in the same building",
+        "interaction": "Maya explains her time-sensitive need, Oren acknowledges it and offers to wait, and they clarify whose basket is whose",
+        "outcome": "Maya starts her laundry when the machine is free, while Oren takes his basket upstairs and waits until tomorrow to start another load"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "tenant-asks-before-installing-a-curtain-rail",
+      "domain": "housing_landlord",
+      "scenario": "tenant_measures_existing_wall_holes_before_choosing_a_curtain_rail",
+      "lexicalThemes": [
+        "renting",
+        "home furnishings",
+        "measurements"
+      ],
+      "targetVocabulary": [
+        "curtain rail",
+        "wall",
+        "holes",
+        "measure"
+      ],
+      "brief": "A tenant wants to hang a curtain rail in the living room. Before drilling, she asks her landlord whether she can use the existing holes, measures the distance between them, and chooses a rail that fits.",
+      "storyPattern": {
+        "goal": "Choose a curtain rail that fits without making new holes",
+        "relationship": "Tenant and landlord discussing a small change to the apartment",
+        "interaction": "Explain the plan and ask before drilling into the wall",
+        "outcome": "Use the existing holes and measure them before choosing a fitting rail"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-reports-a-streetlight-that-stays-on",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_daytime_streetlight_and_points_out_nearby_sign",
+      "lexicalThemes": [
+        "neighborhood",
+        "street lighting",
+        "location"
+      ],
+      "targetVocabulary": [
+        "streetlight",
+        "corner",
+        "street sign",
+        "daylight"
+      ],
+      "brief": "A resident tells a municipal worker that a streetlight is still on in daylight, identifies the corner, and points out the nearest street sign so the worker can record the location.",
+      "storyPattern": {
+        "goal": "Help identify a streetlight that appears to be on during the day",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Describe the observation and give a nearby landmark to pinpoint the location",
+        "outcome": "The worker records the location using the resident's landmark"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-prepares-to-explain-a-change-to-benefits-office",
+      "domain": "social_benefits",
+      "scenario": "resident_practices_a_concise_explanation_of_changed_work_hours_before_contacting_benefits_office",
+      "lexicalThemes": [
+        "work hours",
+        "explaining a change",
+        "preparation",
+        "dates"
+      ],
+      "targetVocabulary": [
+        "שעות עבודה",
+        "שינוי",
+        "תאריכים",
+        "להסביר"
+      ],
+      "brief": "A resident practices with her sister how to clearly explain a recent change in her work hours during a call with an office, and writes down the relevant dates.",
+      "storyPattern": {
+        "goal": "Explain a recent change clearly in a benefits-related conversation",
+        "relationship": "Resident preparing with her sister for a call to an office",
+        "interaction": "Practice describing the change and refine the explanation together",
+        "outcome": "Keep a concise explanation and relevant dates ready for the call"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "traveler-checks-a-smudged-document-page",
+      "domain": "travel_documents",
+      "scenario": "traveler_marks_an_unreadable_smudged_detail_on_a_travel_paper_for_clarification",
+      "lexicalThemes": [
+        "travel papers",
+        "printed details",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "smudged",
+        "printed detail",
+        "copy",
+        "check"
+      ],
+      "brief": "A traveler reviews her travel page, finds a smudged printed detail she cannot read, marks it on her copy, and sets it aside so she can ask the travel company what it should say.",
+      "storyPattern": {
+        "goal": "Clarify a detail that is unreadable on a travel paper",
+        "relationship": "Traveler reviewing her own travel documents",
+        "interaction": "Notice the smudged text and mark the part that needs confirmation",
+        "outcome": "Set the paper aside to ask the travel provider about the unclear detail"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "housemates-compare-two-electricity-meter-readings",
+      "domain": "bills_taxes",
+      "scenario": "housemates_compare_meter_photo_and_written_reading_then_record_both",
+      "lexicalThemes": [
+        "household bills",
+        "meter readings",
+        "checking details",
+        "photos"
+      ],
+      "targetVocabulary": [
+        "electricity meter",
+        "reading",
+        "digit",
+        "photo"
+      ],
+      "brief": "Two housemates compared a photo of their electricity meter with the number they had written down earlier. After noticing that the final digit differed, they checked the meter together, took a new photo, and kept both readings side by side.",
+      "storyPattern": {
+        "goal": "Keep a clear record after noticing two readings do not match",
+        "relationship": "Housemates managing a household account together",
+        "interaction": "Compare the existing photo and written number, then check the meter together",
+        "outcome": "Take a new photo and keep both readings for later reference"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "shopper-asks-to-try-a-different-size",
+      "domain": "shopping_returns",
+      "scenario": "shopper_requests_a_smaller_size_of_the_same_jacket_after_describing_its_fit",
+      "lexicalThemes": [
+        "clothing",
+        "fit",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "sleeves",
+        "shoulders",
+        "size",
+        "try on"
+      ],
+      "brief": "A shopper tries on a jacket, explains that it fits well across the shoulders but has sleeves that are too long, and asks to try the same jacket in a smaller size. The shop assistant brings it.",
+      "storyPattern": {
+        "goal": "Find a jacket size that fits more comfortably",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Describe what fits and what does not, then request another size",
+        "outcome": "The shop assistant brings the same jacket in a smaller size to try on"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "friends-adjust-a-movie-night-plan",
+      "domain": "family_friends",
+      "scenario": "friends_choose_an_earlier_movie_screening_before_an_early_workday",
+      "lexicalThemes": [
+        "friends",
+        "plans",
+        "polite disagreement",
+        "movie times"
+      ],
+      "targetVocabulary": [
+        "מאוחר",
+        "מוקדם",
+        "הקרנה",
+        "להיפגש"
+      ],
+      "brief": "Two adult friends adjust their movie-night plan after one explains that she would rather get home early before an early workday. They choose an earlier screening and plan to meet outside the cinema.",
+      "storyPattern": {
+        "goal": "Choose a movie time that suits both friends",
+        "relationship": "Two adult friends planning an evening together",
+        "interaction": "Politely decline a late plan and give a reason, then suggest a compromise",
+        "outcome": "Agree on an earlier screening and a meeting point outside the cinema"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "cat-owner-adjusts-a-carrier-for-a-vet-visit",
+      "domain": "pets_veterinary",
+      "scenario": "cat_owner_clears_and_checks_the_carrier_door_before_leaving_for_a_veterinary_visit",
+      "lexicalThemes": [
+        "pet care",
+        "travel carrier",
+        "preparation"
+      ],
+      "targetVocabulary": [
+        "cat carrier",
+        "door",
+        "towel",
+        "open"
+      ],
+      "brief": "A woman prepares her cat's carrier before a veterinary visit. She moves a towel that blocks the door, checks that the door opens freely, and places the carrier by the entrance.",
+      "storyPattern": {
+        "goal": "Make the cat carrier ready to use before leaving",
+        "relationship": "Pet owner preparing for a veterinary visit",
+        "interaction": "Notice that a towel obstructs the carrier door and move it",
+        "outcome": "Check that the door opens freely and set the carrier by the entrance"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "passenger-asks-about-a-stop-near-the-clinic",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_checks_whether_a_bus_stop_is_near_a_clinic_entrance",
+      "lexicalThemes": [
+        "bus travel",
+        "stops",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "next stop",
+        "near",
+        "entrance",
+        "short walk"
+      ],
+      "brief": "A passenger tells the bus driver she is going to a clinic and asks whether the next stop is near its entrance. The driver says it is a short walk away, and she gets ready to get off there.",
+      "storyPattern": {
+        "goal": "Know whether to get off at the next stop for a destination",
+        "relationship": "Passenger and bus driver",
+        "interaction": "Name the destination and ask about its distance from the stop",
+        "outcome": "Learn that the stop is a short walk away and prepare to get off"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "dog-owner-cleans-paws-after-a-walk",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_wipes_muddy_paws_at_the_door_after_a_walk",
+      "lexicalThemes": [
+        "dog care",
+        "coming home",
+        "shared help"
+      ],
+      "targetVocabulary": [
+        "כפות",
+        "בוץ",
+        "רצועה",
+        "מטלית"
+      ],
+      "brief": "After a walk on a damp path, the dog owner notices mud on the dog's paws and asks her partner to hold the leash. She wipes the paws with a cloth by the door before the dog enters the living room.",
+      "storyPattern": {
+        "goal": "Keep muddy paw prints out of the living room",
+        "relationship": "Pet owner and partner caring for a dog together",
+        "interaction": "Ask the partner to hold the leash while she cleans the dog's paws",
+        "outcome": "Wipe the paws at the door before the dog goes inside"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "driver-makes-room-for-a-bicycle",
+      "domain": "driving_parking",
+      "scenario": "driver_moves_parked_car_forward_to_clear_bicycle_rack",
+      "lexicalThemes": [
+        "parking",
+        "bicycles",
+        "shared space"
+      ],
+      "targetVocabulary": [
+        "parked car",
+        "bicycle rack",
+        "space",
+        "pull forward"
+      ],
+      "brief": "A driver parks beside a bicycle rack, notices that her car leaves too little room, moves it a little forward, and checks that the bicycle can be removed without touching the car.",
+      "storyPattern": {
+        "goal": "Leave enough room for someone to remove a bicycle",
+        "relationship": "Driver sharing a parking area with a cyclist",
+        "interaction": "Notice the tight clearance and move the car a little",
+        "outcome": "Check that the bicycle can be removed without touching the car"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "runner-seeks-care-for-a-sore-ankle",
+      "domain": "injuries_symptoms",
+      "scenario": "runner_describes_sore_ankle_and_books_after_work_visit",
+      "lexicalThemes": [
+        "describing discomfort",
+        "when a symptom began",
+        "asking about appointment availability",
+        "choosing a time",
+        "changing travel plans"
+      ],
+      "targetVocabulary": [
+        "כאב",
+        "קרסול",
+        "כשהיא הולכת",
+        "אחרי העבודה",
+        "תור",
+        "יש תור",
+        "לכתוב את השעה",
+        "במקום לרוץ"
+      ],
+      "brief": "After a short neighborhood run, Dana noticed ankle pain when going downstairs. She called a clinic, described when it began, asked about appointments, booked a time after work, wrote it down, and planned to take the bus home rather than run.",
+      "storyPattern": {
+        "goal": "Arrange a timely clinic visit after noticing discomfort during an ordinary activity",
+        "relationship": "Adult resident speaking with a clinic receptionist",
+        "interaction": "Describe when the discomfort began, ask about available times, and clarify which appointment fits her schedule",
+        "outcome": "Book a suitable visit, note the time, and change her trip home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-clarifies-a-water-bill-reading",
+      "domain": "bills_taxes",
+      "scenario": "resident_reports_a_difference_between_a_water_bill_estimate_and_her_meter_reading",
+      "lexicalThemes": [
+        "household bills",
+        "comparing numbers",
+        "explaining a discrepancy",
+        "confirming details",
+        "keeping a record"
+      ],
+      "targetVocabulary": [
+        "water bill",
+        "meter",
+        "reading",
+        "estimate",
+        "higher than expected",
+        "repeat",
+        "photo",
+        "record"
+      ],
+      "brief": "Dana notices that her household water bill seems higher than expected and that its reading differs from the number she wrote down from the meter. She calls the service representative, learns that the bill's figure is an estimate, confirms the current reading, sends a clear meter photo for later review, and keeps a note of the call.",
+      "storyPattern": {
+        "goal": "Report a difference between a household bill and a meter reading",
+        "relationship": "Resident managing a household account and service-desk representative",
+        "interaction": "Explain what does not match, ask which reading the bill shows, and repeat the current figure for confirmation",
+        "outcome": "Send a clear meter photo and keep a note of the representative's response"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "swimmers-adjust-a-lane-sharing-plan",
+      "domain": "sports_recreation",
+      "scenario": "friends_move_to_a_quieter_lane_for_an_easy_swim",
+      "lexicalThemes": [
+        "recreational swimming",
+        "stating a preference",
+        "asking about lane availability",
+        "checking whether a lane is reserved",
+        "sharing space considerately"
+      ],
+      "targetVocabulary": [
+        "pool lane",
+        "easy pace",
+        "quieter",
+        "reserved",
+        "lesson",
+        "move over",
+        "side by side",
+        "space"
+      ],
+      "brief": "Two adult friends arrive at their neighborhood pool for an easy swim. Their usual lane is busy with faster swimmers, so they ask the attendant about a quieter lane, check that it is not reserved for a lesson, and move there. They agree to swim side by side only when there is room and finish comfortably.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to continue a recreational activity",
+        "relationship": "Two adult friends sharing a public facility",
+        "interaction": "Express a preference for an easier pace, ask about an alternative, and clarify whether it is available",
+        "outcome": "Move to a suitable lane and adapt how they share it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "bank-customer-clarifies-a-card-payment-option",
+      "domain": "banking_credit",
+      "scenario": "customer_uses_chip_payment_after_a_contactless_card_tap_is_not_registered",
+      "lexicalThemes": [
+        "card payments",
+        "explaining what happened",
+        "asking about options",
+        "checking a screen",
+        "confirming a transaction"
+      ],
+      "targetVocabulary": [
+        "bank card",
+        "contactless",
+        "reader",
+        "insert",
+        "try again",
+        "screen",
+        "payment",
+        "receipt"
+      ],
+      "brief": "Rina pays for household items with her bank card after a contactless tap does not register. Eyal explains that she can insert the card once, checks that the screen shows her purchase, and points out the completion confirmation. Rina keeps the receipt and does not try another payment.",
+      "storyPattern": {
+        "goal": "Complete a card payment safely when a contactless tap appears not to register",
+        "relationship": "Customer paying for her own purchase and bank clerk assisting at the counter",
+        "interaction": "Explain that the tap did not work, ask whether to retry or insert the card, and clarify how to recognize a completed payment",
+        "outcome": "Use the alternate payment method, verify the screen confirmation, and keep the receipt"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "neighbors-negotiate-shared-laundry-time",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_agree_to_share_a_building_laundry_room_when_one_needs_work_clothes_soon",
+      "lexicalThemes": [
+        "shared building spaces",
+        "explaining a need",
+        "polite disagreement",
+        "offering a compromise",
+        "clarifying ownership"
+      ],
+      "targetVocabulary": [
+        "laundry room",
+        "cycle",
+        "load",
+        "work clothes",
+        "before morning",
+        "basket",
+        "wait",
+        "take upstairs"
+      ],
+      "brief": "Maya and Oren, neighbors who share a laundry room, agree that Maya can use the machine after Oren's current cycle ends. Oren waits until the next day to do another load, takes his laundry upstairs, and Maya starts washing her work clothes.",
+      "storyPattern": {
+        "goal": "Use a shared household facility when both neighbors have competing plans",
+        "relationship": "Neighbors sharing a laundry room in the same building",
+        "interaction": "Explain the time-sensitive need, acknowledge the other person's plan, and suggest a workable turn-taking arrangement",
+        "outcome": "Oren waits to start another load while Maya uses the machine and he takes his laundry upstairs"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "tenant-asks-before-installing-a-curtain-rail",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_with_landlord_before_using_existing_wall_holes_for_a_curtain_rail",
+      "lexicalThemes": [
+        "renting",
+        "home furnishings",
+        "measurements"
+      ],
+      "targetVocabulary": [
+        "curtain rail",
+        "wall",
+        "holes",
+        "measure"
+      ],
+      "brief": "A tenant asks her landlord before installing a curtain rod, then measures the existing wall holes and chooses a rod that fits.",
+      "storyPattern": {
+        "goal": "Choose a curtain rail that fits without making new holes",
+        "relationship": "Tenant and landlord discussing a small change to the apartment",
+        "interaction": "Explain the plan and ask before drilling into the wall",
+        "outcome": "Use the existing holes and measure them before choosing a fitting rail"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-reports-a-streetlight-that-stays-on",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_a_daytime_streetlight_at_the_herzl_and_hagefen_corner",
+      "lexicalThemes": [
+        "neighborhood",
+        "street lighting",
+        "location",
+        "reporting an observation"
+      ],
+      "targetVocabulary": [
+        "streetlight",
+        "corner",
+        "street sign",
+        "daylight",
+        "municipal worker"
+      ],
+      "brief": "A resident notices a streetlight still on in daylight, tells a municipal worker its corner, and points out the nearest street sign so the worker can record the location.",
+      "storyPattern": {
+        "goal": "Help identify a streetlight that appears to be on during the day",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Describe the observation and give a nearby landmark to pinpoint the location",
+        "outcome": "The worker records the location using the resident's landmark"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-prepares-to-explain-a-change-to-benefits-office",
+      "domain": "social_benefits",
+      "scenario": "resident_practices_a_concise_explanation_of_reduced_work_hours_before_calling_a_benefits_related_office",
+      "lexicalThemes": [
+        "work hours",
+        "explaining a change",
+        "preparation"
+      ],
+      "targetVocabulary": [
+        "שעות העבודה",
+        "שינוי",
+        "תאריכים",
+        "להסביר"
+      ],
+      "brief": "A resident practices with her sister how to explain a recent reduction in her work hours before calling a benefits-related office. They make the explanation concise and keep the dates ready.",
+      "storyPattern": {
+        "goal": "Explain a recent change clearly in a benefits-related conversation",
+        "relationship": "Resident preparing with her sister for a call to an office",
+        "interaction": "Practice describing the change and refine the explanation together",
+        "outcome": "Keep a concise explanation and relevant dates ready for the call"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "traveler-checks-a-smudged-document-page",
+      "domain": "travel_documents",
+      "scenario": "traveler_marks_an_unreadable_smudged_detail_on_a_travel_paper_for_clarification",
+      "lexicalThemes": [
+        "travel papers",
+        "printed details",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "smudged",
+        "printed detail",
+        "copy",
+        "check"
+      ],
+      "brief": "A traveler reviewing her papers before a flight notices that an ink smudge obscures a printed detail. She marks the spot on her copy and sets it aside to ask the travel provider what should be written there.",
+      "storyPattern": {
+        "goal": "Clarify a detail that is unreadable on a travel paper",
+        "relationship": "Traveler reviewing her own travel documents",
+        "interaction": "Notice the smudged text and mark the part that needs confirmation",
+        "outcome": "Set the paper aside to ask the travel provider about the unclear detail"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "housemates-compare-two-electricity-meter-readings",
+      "domain": "bills_taxes",
+      "scenario": "housemates_compare_meter_photo_with_written_reading_and_record_both",
+      "lexicalThemes": [
+        "household bills",
+        "meter readings",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "electricity meter",
+        "reading",
+        "digit",
+        "photo"
+      ],
+      "brief": "Two housemates compare a photo of their electricity meter with the number they wrote down earlier, notice that the final digit differs, take a new photo together, and keep both readings side by side for later reference.",
+      "storyPattern": {
+        "goal": "Keep a clear record after noticing two readings do not match",
+        "relationship": "Housemates managing a household account together",
+        "interaction": "Compare the existing photo and written number, then check the meter together",
+        "outcome": "Take a new photo and keep both readings for later reference"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "shopper-asks-to-try-a-different-size",
+      "domain": "shopping_returns",
+      "scenario": "shopper_requests_a_smaller_size_of_the_same_jacket_after_describing_its_fit",
+      "lexicalThemes": [
+        "clothing",
+        "fit",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "sleeves",
+        "shoulders",
+        "size",
+        "try on"
+      ],
+      "brief": "A shopper tries on a jacket, explains that its sleeves are too long although it fits well across the shoulders, and asks to try the same jacket in a smaller size. The shop assistant brings it for her to try.",
+      "storyPattern": {
+        "goal": "Find a jacket size that fits more comfortably",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Describe what fits and what does not, then request another size",
+        "outcome": "Try the same jacket in a smaller size"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "friends-adjust-a-movie-night-plan",
+      "domain": "family_friends",
+      "scenario": "friends_change_to_an_earlier_movie_screening_after_one_explains_her_preference",
+      "lexicalThemes": [
+        "friends",
+        "plans",
+        "polite disagreement"
+      ],
+      "targetVocabulary": [
+        "late",
+        "early",
+        "screening",
+        "meet"
+      ],
+      "brief": "Two adult friends adjust their movie-night plan: after one explains that she would rather be home early because she gets up early the next day, they choose an earlier screening and agree to meet outside the cinema.",
+      "storyPattern": {
+        "goal": "Choose a movie time that suits both friends",
+        "relationship": "Two adult friends planning an evening together",
+        "interaction": "Politely decline a late plan and give a reason, then suggest a compromise",
+        "outcome": "Agree on an earlier screening and a meeting point"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "cat-owner-adjusts-a-carrier-for-a-vet-visit",
+      "domain": "pets_veterinary",
+      "scenario": "cat_owner_clears_and_checks_the_carrier_door_before_leaving_for_a_veterinary_visit",
+      "lexicalThemes": [
+        "pet care",
+        "travel carrier",
+        "preparation"
+      ],
+      "targetVocabulary": [
+        "cat carrier",
+        "door",
+        "towel",
+        "open"
+      ],
+      "brief": "Before leaving for the veterinarian, Michal notices that a folded towel partly blocks her cat's carrier door. She moves the towel, checks that the door opens freely, and places the carrier by the entrance.",
+      "storyPattern": {
+        "goal": "Make the cat carrier ready to use before leaving",
+        "relationship": "Pet owner preparing for a veterinary visit",
+        "interaction": "Notice that a towel obstructs the carrier door and move it",
+        "outcome": "Check that the door opens freely and set the carrier by the entrance"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "passenger-asks-about-a-stop-near-the-clinic",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_checks_whether_a_bus_stop_is_near_a_clinic_entrance",
+      "lexicalThemes": [
+        "bus travel",
+        "stops",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "next stop",
+        "near",
+        "entrance",
+        "short walk"
+      ],
+      "brief": "A passenger tells the bus driver she is heading to a clinic and asks whether the next stop is near its entrance. The driver says it is a short walk away, and she gets ready to leave at that stop.",
+      "storyPattern": {
+        "goal": "Know whether to get off at the next stop for a destination",
+        "relationship": "Passenger and bus driver",
+        "interaction": "Name the destination and ask about its distance from the stop",
+        "outcome": "Learn that the stop is a short walk away and prepare to get off"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "dog-owner-cleans-paws-after-a-walk",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_wipes_muddy_paws_at_the_door_after_a_walk",
+      "lexicalThemes": [
+        "dog care",
+        "coming home",
+        "shared help"
+      ],
+      "targetVocabulary": [
+        "paws",
+        "muddy",
+        "leash",
+        "cloth"
+      ],
+      "brief": "After a walk on a damp path, a dog owner sees mud on her dog's paws. She asks her partner to hold the leash while she wipes the dog's paws with a cloth at the door, then lets the dog into the living room.",
+      "storyPattern": {
+        "goal": "Keep muddy paw prints out of the living room",
+        "relationship": "Pet owner and partner caring for a dog together",
+        "interaction": "Ask the partner to hold the leash while she cleans the dog's paws",
+        "outcome": "Wipe the paws at the door before the dog goes inside"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "driver-makes-room-for-a-bicycle",
+      "domain": "driving_parking",
+      "scenario": "driver_moves_parked_car_forward_to_clear_bicycle_rack",
+      "lexicalThemes": [
+        "parking",
+        "bicycles",
+        "sharing space"
+      ],
+      "targetVocabulary": [
+        "parked car",
+        "bicycle rack",
+        "space",
+        "move forward"
+      ],
+      "brief": "A driver notices her parked car is too close to a bicycle rack, moves it a little forward, and checks that the bicycle can be removed without touching the car.",
+      "storyPattern": {
+        "goal": "Leave enough room for someone to remove a bicycle",
+        "relationship": "Driver sharing a parking area with a cyclist",
+        "interaction": "Notice the tight clearance and move the car a little",
+        "outcome": "Check that the bicycle can be removed without touching the car"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "runner-seeks-care-for-a-sore-ankle",
+      "domain": "injuries_symptoms",
+      "scenario": "dana_books_a_clinic_visit_for_a_sore_ankle_and_takes_the_bus_home",
+      "lexicalThemes": [
+        "describing discomfort",
+        "when a symptom began",
+        "asking about appointment availability",
+        "choosing a time",
+        "changing travel plans"
+      ],
+      "targetVocabulary": [
+        "כאב",
+        "קרסול",
+        "כשירדה במדרגות",
+        "אחרי העבודה",
+        "תור",
+        "מאוחר יותר",
+        "רשמה",
+        "במקום"
+      ],
+      "brief": "After a short run in her neighborhood, Dana feels pain in her ankle when walking downstairs. She calls a clinic, asks about an appointment that afternoon, books a later time that fits after work, writes it down, and plans to take the bus home instead of running.",
+      "storyPattern": {
+        "goal": "Arrange a timely clinic visit after noticing discomfort during an ordinary activity",
+        "relationship": "Adult resident speaking with a clinic receptionist",
+        "interaction": "Describe when the discomfort began, ask about available times, and clarify which appointment fits her schedule",
+        "outcome": "Book a suitable visit, note the time, and change her trip home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "resident-clarifies-a-water-bill-reading",
+      "domain": "bills_taxes",
+      "scenario": "resident_reports_a_difference_between_a_water_bill_estimate_and_her_meter_reading",
+      "lexicalThemes": [
+        "household bills",
+        "comparing numbers",
+        "explaining a discrepancy",
+        "confirming details",
+        "keeping a record"
+      ],
+      "targetVocabulary": [
+        "water bill",
+        "meter",
+        "reading",
+        "estimate",
+        "higher than expected",
+        "repeat",
+        "photo",
+        "record"
+      ],
+      "brief": "A resident notices that the estimated water-bill reading differs from the number on her meter. She calls the service representative, confirms the current reading, sends a clear photo, and keeps a note of the response.",
+      "storyPattern": {
+        "goal": "Report a difference between a household bill and a meter reading",
+        "relationship": "Resident managing a household account and service-desk representative",
+        "interaction": "Explain what does not match, ask which reading the bill shows, and repeat the current figure for confirmation",
+        "outcome": "Send a clear meter photo and keep a note of the representative's response"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "swimmers-adjust-a-lane-sharing-plan",
+      "domain": "sports_recreation",
+      "scenario": "friends_choose_a_quieter_pool_lane_for_an_easy_swim",
+      "lexicalThemes": [
+        "recreation facilities",
+        "stating a preference",
+        "asking about availability",
+        "checking an arrangement",
+        "sharing space considerately"
+      ],
+      "targetVocabulary": [
+        "lane",
+        "easy pace",
+        "quieter",
+        "reserved",
+        "lesson",
+        "move over",
+        "side by side",
+        "space"
+      ],
+      "brief": "Two adult friends arrive at their neighborhood pool and find their usual lane crowded with fast swimmers. They prefer an easy pace, ask the lifeguard about a quieter lane, confirm it is not being used for a lesson, then move over and share the space considerately.",
+      "storyPattern": {
+        "goal": "Find a comfortable place to continue a recreational activity",
+        "relationship": "Two adult friends sharing a public facility",
+        "interaction": "Express a preference for an easier pace, ask about an alternative, and clarify whether it is available",
+        "outcome": "Move to a suitable lane and adapt how they share it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "bank-customer-clarifies-a-card-payment-option",
+      "domain": "banking_credit",
+      "scenario": "customer_uses_chip_payment_after_a_contactless_card_tap_is_not_registered",
+      "lexicalThemes": [
+        "card payments",
+        "explaining what happened",
+        "asking about payment options",
+        "checking transaction details on a screen",
+        "confirming a payment"
+      ],
+      "targetVocabulary": [
+        "כרטיס",
+        "הקשה",
+        "קורא",
+        "להכניס",
+        "לנסות שוב",
+        "מסך",
+        "תשלום",
+        "קבלה"
+      ],
+      "brief": "Rina pays for a household purchase at a counter. When the contactless reader does not respond, she asks bank clerk Eyal whether to try again or insert the card. Eyal suggests inserting it once and checking the screen first. Rina confirms the purchase details, completes the payment, sees the confirmation, keeps the receipt, and does not try another payment.",
+      "storyPattern": {
+        "goal": "Complete a card payment safely when a contactless tap appears not to register.",
+        "relationship": "Rina is paying for her own purchase; Eyal is the bank clerk assisting her at the counter.",
+        "interaction": "Rina explains that the tap did not work and asks whether to retry or insert the card. Eyal suggests inserting it once; she checks the screen and asks how to recognize a completed payment.",
+        "outcome": "Rina uses the alternate payment method, sees the on-screen confirmation, keeps the receipt, and leaves without trying another payment."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-09",
+      "storyId": "neighbors-negotiate-shared-laundry-time",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_agree_to_share_a_building_laundry_room_when_one_needs_work_clothes_soon",
+      "lexicalThemes": [
+        "shared building spaces",
+        "explaining a need",
+        "polite disagreement",
+        "offering a compromise",
+        "clarifying ownership"
+      ],
+      "targetVocabulary": [
+        "laundry room",
+        "cycle",
+        "load",
+        "work clothes",
+        "before morning",
+        "basket",
+        "wait",
+        "take upstairs"
+      ],
+      "brief": "Maya and Oren, neighbors who share a laundry room, agree that Maya will use the machine when Oren's current cycle ends. Oren postpones his planned extra load, identifies their separate baskets, and takes his laundry upstairs instead of starting another cycle.",
+      "storyPattern": {
+        "goal": "Use a shared household facility when both neighbors have competing plans",
+        "relationship": "Neighbors sharing a laundry room in the same building",
+        "interaction": "Explain the time-sensitive need, acknowledge the other person's plan, and suggest a workable turn-taking arrangement",
+        "outcome": "Maya uses the machine when Oren's cycle ends; Oren waits to start another load and takes his laundry upstairs."
+      },
+      "edition": "bet"
     }
   ]
 }
