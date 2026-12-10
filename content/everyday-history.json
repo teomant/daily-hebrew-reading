@@ -53408,6 +53408,1415 @@
         "outcome": "Maya uses the machine when Oren's cycle ends; Oren waits to start another load and takes his laundry upstairs."
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "customer-checks-a-standing-order-before-changing-it",
+      "domain": "banking_credit",
+      "scenario": "Customer checks the recipient of a monthly transfer before changing it",
+      "lexicalThemes": [
+        "monthly transfer",
+        "account name",
+        "checking details",
+        "waiting before a change"
+      ],
+      "targetVocabulary": [
+        "monthly transfer",
+        "account name",
+        "check",
+        "new details"
+      ],
+      "brief": "A customer asks a bank representative how to check the recipient of a monthly transfer. She recognizes the old account name on screen and waits to change the transfer until she has checked the new details.",
+      "storyPattern": {
+        "goal": "Avoid redirecting a recurring transfer to an unverified account",
+        "relationship": "Bank customer checking her own account details with a bank representative",
+        "interaction": "Ask how to check the recipient and recognize the displayed account name",
+        "outcome": "Confirm the old recipient and wait to change the transfer until the new details are checked"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "resident-asks-how-to-submit-a-signed-consent-page",
+      "domain": "government_documents",
+      "scenario": "Resident checks an unclear signature field on a consent form",
+      "lexicalThemes": [
+        "consent form",
+        "signature",
+        "copy",
+        "asking for clarification",
+        "leaving a form unchanged"
+      ],
+      "targetVocabulary": [
+        "דף הסכמה",
+        "חתימה",
+        "עותק",
+        "לשאול",
+        "להשאיר כמו שהוא"
+      ],
+      "brief": "A resident prepares a consent form, asks a public-office clerk whether another person's signature is needed on the copy, leaves the form unchanged, and writes down the question to ask when bringing it.",
+      "storyPattern": {
+        "goal": "Avoid adding another person's signature incorrectly to a consent form",
+        "relationship": "Resident preparing a document and public-office clerk",
+        "interaction": "Ask the clerk whether the signature field means the other person's signature on the copy",
+        "outcome": "Leave the form unchanged and write down the question to ask when bringing it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "applicant-explains-her-availability-in-a-job-interview",
+      "domain": "employment_jobs",
+      "scenario": "Applicant explains her morning availability in a job interview",
+      "lexicalThemes": [
+        "job interview",
+        "availability",
+        "morning shifts",
+        "weekday commitment",
+        "follow-up question"
+      ],
+      "targetVocabulary": [
+        "בבקרים",
+        "להישאר עד מאוחר",
+        "מתאימים",
+        "רשם",
+        "שעות עבודה"
+      ],
+      "brief": "During a job interview, the applicant says she can work mornings but cannot stay late on Wednesday because of a regular commitment. The interviewer notes her availability and asks which mornings work for her; she names Sunday, Monday, and Thursday.",
+      "storyPattern": {
+        "goal": "Communicate realistic work-hour availability during an interview",
+        "relationship": "Job applicant and interviewer",
+        "interaction": "State a scheduling preference and give a brief reason, then answer a clarifying question",
+        "outcome": "The interviewer notes the availability and the applicant specifies suitable mornings"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "policyholder-asks-which-photos-to-keep-after-a-bicycle-incident",
+      "domain": "insurance_claims",
+      "scenario": "Policyholder photographs a bent bicycle basket and asks which pictures to keep",
+      "lexicalThemes": [
+        "bicycle damage",
+        "photos",
+        "visible detail",
+        "keeping a record",
+        "not guessing"
+      ],
+      "targetVocabulary": [
+        "bent basket",
+        "take a photo",
+        "visible damage",
+        "keep",
+        "assessment"
+      ],
+      "brief": "After a minor bicycle collision, the policyholder photographs the bent basket and the bicycle beside it, asks her insurer which images may be useful to keep, and saves the photos without guessing how the damage will be assessed.",
+      "storyPattern": {
+        "goal": "Preserve a factual record of visible bicycle damage",
+        "relationship": "Policyholder documenting her own bicycle",
+        "interaction": "Ask which photos may be useful while describing only what is visible",
+        "outcome": "Save the photos without assuming what the insurer will decide"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "employee-asks-which-pay-document-to-bring",
+      "domain": "work_pay",
+      "scenario": "An employee clarifies which pay-related paper is needed for a meeting and files it in her folder",
+      "lexicalThemes": [
+        "pay document",
+        "printed statement",
+        "hours list",
+        "clarifying a request",
+        "folder"
+      ],
+      "targetVocabulary": [
+        "pay statement",
+        "hours list",
+        "which one",
+        "clarify",
+        "bring"
+      ],
+      "brief": "An employee asks her workplace contact which pay-related paper to bring to a meeting, then puts the named paper in her folder.",
+      "storyPattern": {
+        "goal": "Bring the intended pay-related paper to a workplace meeting",
+        "relationship": "Employee and workplace contact",
+        "interaction": "Explain the two possible documents and ask which one is meant",
+        "outcome": "Identify the requested paper and place it in the employee's folder"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "recipient-rejects-an-unfamiliar-delivery-substitute",
+      "domain": "delivery_customer_service",
+      "scenario": "Recipient declines an unfamiliar parcel handoff and comes downstairs to collect the parcel",
+      "lexicalThemes": [
+        "parcel handoff",
+        "polite refusal",
+        "unknown neighbor",
+        "coming downstairs",
+        "waiting at the entrance"
+      ],
+      "targetVocabulary": [
+        "I don't know him",
+        "hold on to the parcel",
+        "come downstairs",
+        "collect the parcel",
+        "entrance"
+      ],
+      "brief": "A delivery worker offers to leave the parcel with someone in the neighboring building. The recipient does not know that person, so she asks the worker to hold on to the parcel while she comes downstairs. He waits for her at the entrance.",
+      "storyPattern": {
+        "goal": "Collect a parcel without entrusting it to an unfamiliar person",
+        "relationship": "Parcel recipient and delivery worker",
+        "interaction": "Politely decline the suggested handoff and ask the worker to keep the parcel while she comes to collect it",
+        "outcome": "The worker keeps the parcel and waits at the entrance"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "user-increases-text-size-for-a-recipe",
+      "domain": "digital_accounts",
+      "scenario": "A woman enlarges the text on a recipe page while cooking",
+      "lexicalThemes": [
+        "phone display",
+        "text size",
+        "recipe",
+        "readability",
+        "page view"
+      ],
+      "targetVocabulary": [
+        "כתב",
+        "להגדיל",
+        "מתכון",
+        "קל לקרוא",
+        "עמוד"
+      ],
+      "brief": "A woman cooking finds the recipe text too small on her phone, enlarges the text on the recipe page, and continues reading the ingredients more easily.",
+      "storyPattern": {
+        "goal": "Read a recipe comfortably while cooking",
+        "relationship": "A phone user managing her own screen",
+        "interaction": "She notices that the recipe text is too small and enlarges it on the page",
+        "outcome": "The ingredients are easier to read, and she continues following the recipe"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "parent-declines-an-extra-school-activity",
+      "domain": "school_childcare",
+      "scenario": "A mother declines an extra school activity and confirms regular class attendance",
+      "lexicalThemes": [
+        "school activity",
+        "polite decline",
+        "family plan",
+        "regular classes",
+        "confirmation"
+      ],
+      "targetVocabulary": [
+        "extra activity",
+        "this week",
+        "already have a plan",
+        "regular classes",
+        "attend"
+      ],
+      "brief": "A mother politely declines an optional extra school activity this week because her family already has a plan, and confirms that her daughter will attend regular classes as usual. The teacher acknowledges the message.",
+      "storyPattern": {
+        "goal": "Decline an optional school activity without leaving attendance unclear",
+        "relationship": "Mother and teacher",
+        "interaction": "The mother gives a brief reason for declining and clarifies her daughter's regular attendance",
+        "outcome": "The teacher acknowledges the decision and regular attendance is confirmed"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "shopper-changes-her-mind-about-a-checkout-bag",
+      "domain": "supermarket_queues",
+      "scenario": "Shopper changes her mind about a checkout bag",
+      "lexicalThemes": [
+        "checkout",
+        "change of mind",
+        "bag request",
+        "tote",
+        "packing groceries"
+      ],
+      "targetVocabulary": [
+        "שיניתי את דעתי",
+        "אני לא צריכה שקית",
+        "תיק",
+        "לארוז",
+        "קניות"
+      ],
+      "brief": "At checkout, the shopper asks for a bag, realizes her groceries fit in the tote she brought, withdraws her request, and packs the groceries in the tote.",
+      "storyPattern": {
+        "goal": "Avoid taking an extra checkout bag when a reusable tote is available",
+        "relationship": "Shopper and cashier",
+        "interaction": "Tell the cashier she changed her mind and politely withdraw the bag request",
+        "outcome": "Pack the groceries into the tote she brought"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "diner-politely-declines-a-side-dish",
+      "domain": "food_service_orders",
+      "scenario": "Diner politely declines a side salad and confirms her order",
+      "lexicalThemes": [
+        "meal order",
+        "side dish",
+        "polite refusal",
+        "preference",
+        "confirming an order"
+      ],
+      "targetVocabulary": [
+        "לא תודה",
+        "סלט קטן",
+        "אני מעדיפה",
+        "רק את המנה",
+        "בלי סלט"
+      ],
+      "brief": "A diner orders a main dish, politely declines the offered side salad, and confirms the order without it.",
+      "storyPattern": {
+        "goal": "Order only the meal she wants without an extra side",
+        "relationship": "Diner and server",
+        "interaction": "The server offers a side salad; the diner politely declines and says she wants only the main dish",
+        "outcome": "The server confirms the order without the side salad, and the diner nods"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friend-passes-on-a-potluck-hosts-request",
+      "domain": "family_friends",
+      "scenario": "Two friends prepare reusable cups before going to a shared meal.",
+      "lexicalThemes": [
+        "friends",
+        "shared meal",
+        "passing on a request",
+        "reusable cups"
+      ],
+      "targetVocabulary": [
+        "the host asked",
+        "bring your own",
+        "reusable cup",
+        "pack"
+      ],
+      "brief": "Before a shared meal, Noa tells her friend that the host asked everyone to bring their own cups. Noa has two clean reusable cups and packs one for each of them.",
+      "storyPattern": {
+        "goal": "Make sure both friends bring cups after hearing the host's request",
+        "relationship": "Two friends preparing to attend a shared meal",
+        "interaction": "Pass on what the host said and offer a practical solution",
+        "outcome": "Pack a reusable cup for each friend"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "patient-asks-pharmacist-about-splitting-a-tablet",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "patient_checks_label_against_note_for_different_medicine",
+      "lexicalThemes": [
+        "prescription instructions",
+        "medicine names",
+        "asking for clarification",
+        "repeating information",
+        "keeping notes separate"
+      ],
+      "targetVocabulary": [
+        "label",
+        "instructions",
+        "tablet",
+        "whole",
+        "different medicine",
+        "compare",
+        "check",
+        "repeat",
+        "separate"
+      ],
+      "brief": "Dana asks the pharmacist to compare the prescription label with a doctor’s note, confirms the label belongs to this medicine and says to take the tablet whole, then keeps the unrelated note separate for follow-up with the clinic.",
+      "storyPattern": {
+        "goal": "Match written medicine directions to the correct prescription",
+        "relationship": "Adult patient asking a pharmacist about her own medicine",
+        "interaction": "Dana describes the apparent mismatch; the pharmacist compares the names and explains which directions apply; Dana repeats the instructions",
+        "outcome": "Dana knows to follow the label for this prescription and keeps the unrelated note separate for follow-up with the clinic"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friends-prepare-a-neighborhood-seed-swap-table",
+      "domain": "community_activities",
+      "scenario": "neighbors_label_seed_envelopes_for_a_community_swap",
+      "lexicalThemes": [
+        "community events",
+        "gardening",
+        "describing uncertainty",
+        "making a practical choice",
+        "exchanging items"
+      ],
+      "targetVocabulary": [
+        "seed swap",
+        "envelope",
+        "label",
+        "plant",
+        "season",
+        "not sure",
+        "trade",
+        "packet"
+      ],
+      "brief": "At a neighborhood seed swap, Liat brings seeds from her balcony. She asks another participant what to write on the envelopes, labels known seeds with their plant names and seasons, marks uncertain seeds as unidentified, and trades with a visitor for basil seeds.",
+      "storyPattern": {
+        "goal": "Make home-saved seeds understandable to others at a local exchange",
+        "relationship": "Resident participating with another community member and visitors",
+        "interaction": "Ask what information is useful, distinguish known details from guesses, and exchange a clearly described packet",
+        "outcome": "Label the seeds honestly and trade one packet for a different variety"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friends-choose-which-story-to-read-at-a-book-club",
+      "domain": "books_reading",
+      "scenario": "book_club_switches_to_a_short_story_for_a_single_meeting",
+      "lexicalThemes": [
+        "reading groups",
+        "expressing preferences",
+        "giving reasons",
+        "making a group choice",
+        "sharing interpretations"
+      ],
+      "targetVocabulary": [
+        "book club",
+        "story",
+        "long",
+        "short",
+        "discussion",
+        "take a turn",
+        "prefer",
+        "interpretation",
+        "set aside",
+        "agree"
+      ],
+      "brief": "Two adult neighbors arrive early for their book-club meeting. One prefers a short story so everyone can speak, while the other initially wants the group to keep the original book. They compare the two and choose the short story for tonight, saving the longer book for another meeting. The group begins by sharing what each person liked, without trying to agree on one interpretation.",
+      "storyPattern": {
+        "goal": "Choose a reading that lets everyone participate within the available meeting time",
+        "relationship": "Adult participants in a neighborhood book club",
+        "interaction": "Explain differing preferences, compare the options, and propose a compromise that still supports discussion",
+        "outcome": "Read a short story for the current meeting and reserve the longer book for another time"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "tenant-and-technician-clarify-a-water-heater-visit",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_coordinates_access_for_a_water_heater_inspection",
+      "lexicalThemes": [
+        "home maintenance",
+        "access arrangements",
+        "clarifying a service visit",
+        "explaining availability",
+        "preparing a space"
+      ],
+      "targetVocabulary": [
+        "technician",
+        "water heater",
+        "inspection",
+        "access",
+        "area",
+        "clear",
+        "move",
+        "while",
+        "later",
+        "agree"
+      ],
+      "brief": "Maya asks Oren what space the technician needs for a water-heater inspection. Oren explains that only the area beside the heater must be clear and that Maya should not move the heater. They arrange the visit for after she returns, and Maya moves her laundry basket and waits at home.",
+      "storyPattern": {
+        "goal": "Prepare a limited access area for a household inspection without moving equipment",
+        "relationship": "Tenant coordinating with a building maintenance contact",
+        "interaction": "Clarify what space the technician needs and arrange a visit time that fits the tenant’s availability",
+        "outcome": "Clear only the relevant area and wait at home for the agreed visit"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "colleagues-clarify-a-delayed-payroll-question",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_a_one_time_adjustment_on_a_pay_statement",
+      "lexicalThemes": [
+        "pay statements",
+        "workplace explanations",
+        "asking what a line means",
+        "one-time adjustments",
+        "current hours listed separately",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "תלוש",
+        "שורה",
+        "התאמה",
+        "חד־פעמית",
+        "רישום עבודה",
+        "שעות עבודה",
+        "בנפרד",
+        "מבינה"
+      ],
+      "brief": "Rina asks Eyal, the payroll contact at work, to explain an unfamiliar line on her pay statement. He explains that it is a one-time adjustment connected to an older corrected work entry, while the current period's hours are listed separately. Rina understands and writes down the term for future reference.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar pay-statement entry without assuming it changes current hours or establishes an entitlement",
+        "relationship": "Employee Rina asking Eyal, the workplace payroll contact, about her own statement",
+        "interaction": "Rina points out an unclear line, hears a specific explanation, and asks whether it changes the current-hours entry",
+        "outcome": "Rina distinguishes the one-time adjustment from current hours and writes down the term for future reference"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "customer-checks-a-standing-order-before-changing-it",
+      "domain": "banking_credit",
+      "scenario": "Customer checks the recipient of a monthly transfer before changing it",
+      "lexicalThemes": [
+        "monthly transfer",
+        "recipient",
+        "account name",
+        "checking details",
+        "pausing a change"
+      ],
+      "targetVocabulary": [
+        "monthly transfer",
+        "recipient",
+        "account name",
+        "check",
+        "verify"
+      ],
+      "brief": "A customer notices that a monthly transfer is still set to go to an old shared account. She asks a bank representative who is listed as the recipient, confirms the displayed account name, and pauses the change until she can verify the new details.",
+      "storyPattern": {
+        "goal": "Avoid redirecting a recurring transfer to an unverified account",
+        "relationship": "Bank customer checking her own account details with a bank representative",
+        "interaction": "Explain the uncertainty and verify the displayed recipient before making a change",
+        "outcome": "Confirm the old recipient and pause the change until the new details are verified"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "resident-asks-how-to-submit-a-signed-consent-page",
+      "domain": "government_documents",
+      "scenario": "Resident pauses over an unclear signature field on a consent page",
+      "lexicalThemes": [
+        "consent page",
+        "signature",
+        "signature field",
+        "clarification",
+        "leaving a document unchanged",
+        "writing down a question"
+      ],
+      "targetVocabulary": [
+        "דף הסכמה",
+        "חתימה",
+        "שדה חתימה",
+        "לברר",
+        "להשאיר כמו שהוא",
+        "לכתוב את השאלה"
+      ],
+      "brief": "A resident fills out and signs a consent page, asks a public-office clerk what an unclear signature field refers to, then leaves the page unchanged and writes down the question to bring with it.",
+      "storyPattern": {
+        "goal": "Avoid adding a signature incorrectly to a consent page",
+        "relationship": "Resident preparing a document and public-office clerk",
+        "interaction": "Describe the unclear field and ask what signature it refers to",
+        "outcome": "Leave the page unchanged and note the question to bring with the page"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "applicant-explains-her-availability-in-a-job-interview",
+      "domain": "employment_jobs",
+      "scenario": "Applicant explains her morning availability in a job interview",
+      "lexicalThemes": [
+        "job interview",
+        "work availability",
+        "morning shifts",
+        "regular class",
+        "clarifying question"
+      ],
+      "targetVocabulary": [
+        "ראיון עבודה",
+        "בבקרים",
+        "להישאר עד מאוחר",
+        "שיעור קבוע",
+        "לרשום"
+      ],
+      "brief": "In a job interview, the applicant says she can work mornings but cannot stay late on Wednesday because of a regular class. The interviewer says he will note her availability and asks which mornings suit her; she names Sunday, Monday, and Thursday.",
+      "storyPattern": {
+        "goal": "Communicate realistic work-hour availability during an interview",
+        "relationship": "Job applicant and interviewer",
+        "interaction": "State a scheduling preference and give a brief reason, then answer a clarifying question",
+        "outcome": "The interviewer notes the availability and the applicant specifies suitable mornings"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "policyholder-asks-which-photos-to-keep-after-a-bicycle-incident",
+      "domain": "insurance_claims",
+      "scenario": "A policyholder photographs visible bicycle damage and asks which photos to keep",
+      "lexicalThemes": [
+        "bicycle damage",
+        "photos",
+        "visible detail",
+        "keeping a record",
+        "avoiding assumptions"
+      ],
+      "targetVocabulary": [
+        "bent basket",
+        "take a photo",
+        "visible damage",
+        "keep",
+        "assessment"
+      ],
+      "brief": "After a minor bicycle collision, a policyholder notices that her basket is bent. She photographs the basket and bicycle, asks her insurer which images may be useful to keep, and saves them without guessing how the damage will be assessed.",
+      "storyPattern": {
+        "goal": "Preserve a factual record of visible bicycle damage",
+        "relationship": "Policyholder documenting her own bicycle",
+        "interaction": "Ask which photos may be useful while describing only what is visible",
+        "outcome": "Save the photos without assuming what the insurer will decide"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "employee-asks-which-pay-document-to-bring",
+      "domain": "work_pay",
+      "scenario": "Employee clarifies which pay-related paper to bring to a workplace meeting",
+      "lexicalThemes": [
+        "pay document",
+        "printed statement",
+        "hours list",
+        "clarification",
+        "folder"
+      ],
+      "targetVocabulary": [
+        "pay statement",
+        "hours list",
+        "which one",
+        "clarify",
+        "bring"
+      ],
+      "brief": "An employee preparing for a workplace meeting asks her workplace contact which of two pay-related papers to bring. The contact clarifies that she means the printed pay statement, and the employee puts it in her folder.",
+      "storyPattern": {
+        "goal": "Bring the intended pay-related paper to a workplace meeting",
+        "relationship": "Employee and workplace contact",
+        "interaction": "Explain the two possible documents and ask which one is meant",
+        "outcome": "Identify the requested printed paper and put it in the employee's folder"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "recipient-rejects-an-unfamiliar-delivery-substitute",
+      "domain": "delivery_customer_service",
+      "scenario": "Recipient collects a parcel after declining an unfamiliar handoff",
+      "lexicalThemes": [
+        "parcel handoff",
+        "polite refusal",
+        "unknown neighbor",
+        "coming downstairs",
+        "waiting at the entrance"
+      ],
+      "targetVocabulary": [
+        "I don't know him",
+        "I asked him to wait",
+        "hold on to the parcel",
+        "come downstairs",
+        "entrance"
+      ],
+      "brief": "A recipient declines the delivery worker's offer to leave her parcel with someone in the neighboring building because she does not know that person. She asks the worker to keep the parcel while she comes downstairs, and he agrees to wait at the entrance.",
+      "storyPattern": {
+        "goal": "Collect a parcel without entrusting it to an unfamiliar person",
+        "relationship": "Parcel recipient and delivery worker",
+        "interaction": "Politely decline the suggested handoff and ask to come collect the parcel",
+        "outcome": "The worker agrees to keep the parcel and wait at the entrance"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "user-increases-text-size-for-a-recipe",
+      "domain": "digital_accounts",
+      "scenario": "Enlarging recipe text on a phone page while cooking",
+      "lexicalThemes": [
+        "phone display",
+        "text size",
+        "recipe",
+        "readability",
+        "page view"
+      ],
+      "targetVocabulary": [
+        "הכתב",
+        "להגדיל",
+        "מתכון",
+        "קל לקרוא",
+        "דף"
+      ],
+      "brief": "While cooking, a woman found the recipe text on her phone too small. She enlarged the text on the recipe page without changing the whole phone display, making the recipe easier to read so she could continue cooking.",
+      "storyPattern": {
+        "goal": "Read the recipe comfortably while cooking",
+        "relationship": "A woman managing her own phone screen",
+        "interaction": "She notices the recipe text is too small and enlarges the text on the page, not the whole phone display",
+        "outcome": "The recipe is easier to read and she continues cooking"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "parent-declines-an-extra-school-activity",
+      "domain": "school_childcare",
+      "scenario": "A parent declines an extra school activity and confirms regular class attendance",
+      "lexicalThemes": [
+        "school activity",
+        "polite decline",
+        "family plans",
+        "regular classes",
+        "confirmation"
+      ],
+      "targetVocabulary": [
+        "פעילות נוספת",
+        "השבוע",
+        "כבר קבענו משהו",
+        "כרגיל",
+        "לשיעורים"
+      ],
+      "brief": "A parent declines the teacher's offer of an extra school activity this week because the family already has plans, then confirms that her daughter will attend regular classes.",
+      "storyPattern": {
+        "goal": "Decline an optional school activity without leaving attendance unclear",
+        "relationship": "Parent and teacher",
+        "interaction": "Give a brief reason for declining and clarify the child's regular attendance",
+        "outcome": "The teacher understands the decision and regular attendance is confirmed"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "shopper-changes-her-mind-about-a-checkout-bag",
+      "domain": "supermarket_queues",
+      "scenario": "Shopper withdraws a checkout bag request and packs her groceries into her tote",
+      "lexicalThemes": [
+        "checkout",
+        "change of mind",
+        "bag request",
+        "tote",
+        "packing groceries"
+      ],
+      "targetVocabulary": [
+        "שיניתי את דעתי",
+        "אני לא צריכה שקית",
+        "תיק בד",
+        "לארוז",
+        "קניות"
+      ],
+      "brief": "At checkout, a shopper first asks for a bag, then realizes her groceries fit in the cloth tote she brought. She tells the cashier she changed her mind, withdraws the request, and packs the groceries in her tote.",
+      "storyPattern": {
+        "goal": "Avoid taking an extra checkout bag when a reusable tote is available",
+        "relationship": "Shopper and cashier",
+        "interaction": "Admit a change of mind and politely withdraw the bag request",
+        "outcome": "Pack the groceries into the tote she brought"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "diner-politely-declines-a-side-dish",
+      "domain": "food_service_orders",
+      "scenario": "Diner declines an offered side salad and confirms a simpler order",
+      "lexicalThemes": [
+        "meal order",
+        "side dish",
+        "polite refusal",
+        "preference",
+        "confirm order"
+      ],
+      "targetVocabulary": [
+        "no thank you",
+        "side salad",
+        "I'd rather",
+        "just the main dish",
+        "that’s right"
+      ],
+      "brief": "At a restaurant, a woman orders a main dish, politely declines the offered side salad, and confirms that she wants only the main dish. The server confirms the order without the salad, and she nods before the server leaves.",
+      "storyPattern": {
+        "goal": "Order only the meal she wants without an extra side",
+        "relationship": "Diner and server",
+        "interaction": "Politely decline the side dish and state her preference",
+        "outcome": "The server confirms the order without the side salad"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friend-passes-on-a-potluck-hosts-request",
+      "domain": "family_friends",
+      "scenario": "Two friends prepare for a shared meal; Noa passes on the host's request to bring their own cups, and her friend packs two clean reusable cups, one for each of them.",
+      "lexicalThemes": [
+        "friends",
+        "shared meal",
+        "passing on a request",
+        "reusable cups"
+      ],
+      "targetVocabulary": [
+        "the host asked",
+        "bring your own",
+        "reusable cup",
+        "pack"
+      ],
+      "brief": "Before a shared meal, Noa tells her friend that the host asked guests to bring their own cups. Her friend has two clean reusable cups and packs one for each of them.",
+      "storyPattern": {
+        "goal": "Make sure both friends bring cups after hearing the host's request",
+        "relationship": "Two friends preparing to attend a shared meal",
+        "interaction": "Pass on what the host said and offer a practical solution",
+        "outcome": "Pack a reusable cup for each friend"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "patient-asks-pharmacist-about-splitting-a-tablet",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "patient_clarifies_which_instructions_match_a_prescription",
+      "lexicalThemes": [
+        "prescription instructions",
+        "medicine names",
+        "asking for clarification",
+        "repeating information",
+        "keeping notes organized"
+      ],
+      "targetVocabulary": [
+        "prescription",
+        "label",
+        "instructions",
+        "tablet",
+        "whole",
+        "different",
+        "compare",
+        "which one",
+        "repeat",
+        "confirm"
+      ],
+      "brief": "A woman picking up a prescription notices that the package and a note from her doctor seem to give different directions. She asks the pharmacist to compare the medicine names, confirms that the package instruction applies to this prescription, repeats it back, and keeps the unrelated note for follow-up with the clinic.",
+      "storyPattern": {
+        "goal": "Match spoken and written medicine directions to the correct prescription",
+        "relationship": "Adult patient asking a pharmacist about her own medicine",
+        "interaction": "Describe an apparent mismatch, compare the medicine names, and repeat the clarified directions to check understanding",
+        "outcome": "Leave knowing which instructions apply and keep the unrelated note separate for clinic follow-up"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friends-prepare-a-neighborhood-seed-swap-table",
+      "domain": "community_activities",
+      "scenario": "neighbors_label_seed_envelopes_for_a_community_swap",
+      "lexicalThemes": [
+        "community events",
+        "gardening",
+        "describing uncertainty",
+        "making a practical choice",
+        "exchanging items"
+      ],
+      "targetVocabulary": [
+        "seed swap",
+        "envelope",
+        "label",
+        "plant",
+        "season",
+        "probably",
+        "not sure",
+        "trade",
+        "packet",
+        "take"
+      ],
+      "brief": "At a neighborhood seed-swap afternoon, Liat brings saved seeds from her balcony. She and another participant label the envelopes with the plant name and likely season, marking uncertain seeds as unidentified. A visitor recognizes one packet from its description and trades it for basil seeds.",
+      "storyPattern": {
+        "goal": "Make home-saved seeds understandable to others at a local exchange",
+        "relationship": "Resident participating with another community member and visitors",
+        "interaction": "Ask what information is useful, distinguish known details from guesses, and exchange a clearly described packet",
+        "outcome": "Label the seeds honestly and trade one packet for a different variety"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friends-choose-which-story-to-read-at-a-book-club",
+      "domain": "books_reading",
+      "scenario": "book_club_switches_to_a_short_story_for_a_single_meeting",
+      "lexicalThemes": [
+        "reading groups",
+        "expressing preferences",
+        "giving reasons",
+        "making a group choice",
+        "sharing interpretations"
+      ],
+      "targetVocabulary": [
+        "book club",
+        "story",
+        "long",
+        "short",
+        "discussion",
+        "take a turn",
+        "prefer",
+        "interpretation",
+        "set aside",
+        "agree"
+      ],
+      "brief": "Two adult members of a neighborhood book club arrive early and realize they have little time to discuss the long book they planned to read. After comparing it with a short story, they choose the story for that evening and save the book for a later meeting, beginning with what stood out to each person.",
+      "storyPattern": {
+        "goal": "Choose a reading that lets everyone participate within the available meeting time",
+        "relationship": "Adult participants in a neighborhood book club",
+        "interaction": "Explain differing preferences, compare the options, and propose a compromise that still supports discussion",
+        "outcome": "Read a short story for the current meeting and reserve the longer book for another time"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "tenant-and-technician-clarify-a-water-heater-visit",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_coordinates_water_heater_inspection_access_and_return_time",
+      "lexicalThemes": [
+        "home maintenance",
+        "access arrangements",
+        "clarifying a service visit",
+        "availability",
+        "preparing a space"
+      ],
+      "targetVocabulary": [
+        "technician",
+        "water heater",
+        "inspection",
+        "area",
+        "clear",
+        "move",
+        "laundry basket",
+        "later",
+        "return",
+        "wait"
+      ],
+      "brief": "Maya, a tenant, coordinates with Oren, the building maintenance contact, about a technician inspecting her water heater. Oren explains that only the area beside the heater needs to be clear and asks her not to move the heater. Maya says she will be out briefly and wants the bathroom door open only while she is home. They agree that the technician can come after she returns; Maya moves a laundry basket and will wait at home for the visit.",
+      "storyPattern": {
+        "goal": "Prepare only the needed area for a water-heater inspection without moving the appliance",
+        "relationship": "Tenant coordinating with a building maintenance contact",
+        "interaction": "Clarify the space needed and arrange the visit for after the tenant returns home",
+        "outcome": "Move the laundry basket away from the heater and wait at home for the agreed visit"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "colleagues-clarify-a-delayed-payroll-question",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_a_one_time_adjustment_on_a_pay_statement",
+      "lexicalThemes": [
+        "pay statements",
+        "workplace explanations",
+        "asking what a line means",
+        "one-time and recurring items",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "תלוש",
+        "שורה",
+        "תיקון",
+        "חד פעמי",
+        "תשלום קבוע",
+        "רישום",
+        "תקופה קודמת",
+        "שעות",
+        "נפרדת",
+        "להבין"
+      ],
+      "brief": "Rina asks Eyal, the workplace payroll contact, about an unclear line on her pay statement. He explains that it describes a one-time adjustment for a corrected work entry from an earlier period, not a recurring payment, and that current hours appear separately. Rina compares the lines and writes down the term for future reference.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar pay-statement entry without assuming it changes current hours or establishes an entitlement",
+        "relationship": "Employee Rina asking Eyal, the workplace payroll contact, about her own statement",
+        "interaction": "Rina points out the unclear line, hears a specific explanation, and asks how it differs from the current-hours entry",
+        "outcome": "Rina distinguishes a one-time adjustment from current hours and writes down the term for future reference"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "customer-checks-a-standing-order-before-changing-it",
+      "domain": "banking_credit",
+      "scenario": "Customer checks the displayed recipient name before changing a monthly transfer",
+      "lexicalThemes": [
+        "recurring transfer",
+        "recipient",
+        "account details",
+        "verification",
+        "pausing a change"
+      ],
+      "targetVocabulary": [
+        "monthly transfer",
+        "recipient details",
+        "account name",
+        "check",
+        "verify"
+      ],
+      "brief": "A customer notices that a monthly transfer is still directed to an old shared account. A bank representative shows her the displayed account name; she recognizes the old account and pauses the change until she can verify the new details.",
+      "storyPattern": {
+        "goal": "Avoid redirecting a recurring transfer to an unverified account",
+        "relationship": "A bank customer checking her own account details with a bank representative",
+        "interaction": "Explain the uncertainty and verify the displayed recipient before making a change",
+        "outcome": "Confirm the old recipient and pause the change until the new details are verified"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "resident-asks-how-to-submit-a-signed-consent-page",
+      "domain": "government_documents",
+      "scenario": "Resident checks an unclear signature field on a consent page",
+      "lexicalThemes": [
+        "consent page",
+        "signature field",
+        "copy",
+        "clarification",
+        "written question"
+      ],
+      "targetVocabulary": [
+        "עמוד הסכמה חתום",
+        "שדה חתימה",
+        "עותק",
+        "לברר",
+        "להשאיר כמו שהוא"
+      ],
+      "brief": "A resident preparing a signed consent page notices an unclear field for another person's signature. She asks a public-office clerk what the field means, leaves the page unchanged, and writes down the question to bring with it.",
+      "storyPattern": {
+        "goal": "Avoid adding a signature incorrectly to a consent page",
+        "relationship": "Resident preparing a document and public-office clerk",
+        "interaction": "Describe the unclear field and ask what signature it refers to",
+        "outcome": "Leave the page unchanged and note the question for clarification"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "policyholder-asks-which-photos-to-keep-after-a-bicycle-incident",
+      "domain": "insurance_claims",
+      "scenario": "Policyholder photographs visible bicycle damage and keeps the record",
+      "lexicalThemes": [
+        "bicycle damage",
+        "photos",
+        "visible detail",
+        "keeping a record",
+        "avoiding assumptions"
+      ],
+      "targetVocabulary": [
+        "bent basket",
+        "take a photo",
+        "visible damage",
+        "keep",
+        "assessment"
+      ],
+      "brief": "After a minor bicycle collision, the policyholder photographs her bent basket and the bicycle beside it, asks the insurer which images may be useful to keep, describes only what is visible, and saves the photos without guessing how the damage will be assessed.",
+      "storyPattern": {
+        "goal": "Preserve a factual record of visible bicycle damage",
+        "relationship": "Policyholder documenting her own bicycle",
+        "interaction": "Ask the insurer which photos may be useful to keep while describing only what is visible",
+        "outcome": "Save the photos without assuming what the insurer will decide"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "employee-asks-which-pay-document-to-bring",
+      "domain": "work_pay",
+      "scenario": "Employee clarifies which pay-related paper to bring to a meeting",
+      "lexicalThemes": [
+        "pay document",
+        "printed statement",
+        "hours list",
+        "clarification",
+        "folder"
+      ],
+      "targetVocabulary": [
+        "pay statement",
+        "hours list",
+        "which one",
+        "clarify",
+        "bring"
+      ],
+      "brief": "An employee is asked to bring a pay document to a workplace meeting. Unsure whether the request means a printed pay statement or a personal hours list, she asks the workplace contact and then puts the named document in her folder.",
+      "storyPattern": {
+        "goal": "Bring the intended pay-related paper to a workplace meeting",
+        "relationship": "Employee and workplace contact",
+        "interaction": "Explain the two possible documents and ask which one is meant",
+        "outcome": "Identify the requested paper and place it in the employee's folder"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "recipient-rejects-an-unfamiliar-delivery-substitute",
+      "domain": "delivery_customer_service",
+      "scenario": "Recipient declines an unfamiliar parcel handoff and comes downstairs to collect it",
+      "lexicalThemes": [
+        "parcel handoff",
+        "polite refusal",
+        "unfamiliar person",
+        "coming downstairs",
+        "waiting at the entrance"
+      ],
+      "targetVocabulary": [
+        "אני לא מכירה אותו",
+        "אני מעדיפה שלא",
+        "לרדת למטה",
+        "לשמור את החבילה",
+        "בכניסה"
+      ],
+      "brief": "A delivery worker offers to leave a parcel with someone in a nearby building. The recipient does not know that person, politely declines the handoff, and asks the worker to keep the parcel while she comes downstairs. He agrees and waits at the entrance.",
+      "storyPattern": {
+        "goal": "Collect a parcel without entrusting it to an unfamiliar person",
+        "relationship": "Parcel recipient and delivery worker",
+        "interaction": "Politely decline the suggested handoff and ask the worker to keep the parcel while she comes downstairs",
+        "outcome": "The worker keeps the parcel and waits at the entrance"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "user-increases-text-size-for-a-recipe",
+      "domain": "digital_accounts",
+      "scenario": "Enlarging text on a recipe page while cooking",
+      "lexicalThemes": [
+        "phone display",
+        "text size",
+        "recipe",
+        "readability",
+        "page view",
+        "cooking"
+      ],
+      "targetVocabulary": [
+        "גודל הטקסט",
+        "להגדיל",
+        "מתכון",
+        "קל לקרוא",
+        "עמוד"
+      ],
+      "brief": "While making soup, a woman finds the recipe text on her phone too small to read. She enlarges the text in the page view, making the ingredients easier to read so she can continue cooking.",
+      "storyPattern": {
+        "goal": "Read a recipe comfortably while cooking",
+        "relationship": "A phone user managing her own screen",
+        "interaction": "Notice that the text is too small and change the page's text size",
+        "outcome": "The recipe ingredients become easier to read, and she continues cooking"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "parent-declines-an-extra-school-activity",
+      "domain": "school_childcare",
+      "scenario": "A mother declines a one-time extra school activity and confirms her son's regular attendance",
+      "lexicalThemes": [
+        "school activity",
+        "polite decline",
+        "family commitment",
+        "regular classes",
+        "confirming attendance"
+      ],
+      "targetVocabulary": [
+        "extra activity",
+        "this week",
+        "we already have a plan",
+        "regular classes",
+        "attend"
+      ],
+      "brief": "A mother tells her son's teacher that he cannot join an optional school activity this week because the family already has a commitment. She confirms that he will attend regular classes, and the teacher acknowledges her message.",
+      "storyPattern": {
+        "goal": "Decline an optional school activity without leaving attendance unclear",
+        "relationship": "A mother and her son's teacher",
+        "interaction": "The mother gives a brief reason for declining and clarifies that her son will attend regular classes",
+        "outcome": "The teacher acknowledges the message and the son's regular attendance is confirmed"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "shopper-changes-her-mind-about-a-checkout-bag",
+      "domain": "supermarket_queues",
+      "scenario": "A shopper changes her mind about a checkout bag",
+      "lexicalThemes": [
+        "checkout",
+        "changing one's mind",
+        "asking for a bag",
+        "cloth tote",
+        "packing groceries"
+      ],
+      "targetVocabulary": [
+        "I changed my mind",
+        "I don't need a bag",
+        "tote",
+        "pack",
+        "groceries"
+      ],
+      "brief": "At the checkout, a shopper asks for a bag, remembers she brought a cloth tote, withdraws her request, and packs her groceries into it.",
+      "storyPattern": {
+        "goal": "Avoid taking an extra checkout bag when a reusable tote is available",
+        "relationship": "Shopper and cashier",
+        "interaction": "Admit a change of mind and politely withdraw the bag request",
+        "outcome": "Pack the groceries into the tote she brought"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "diner-politely-declines-a-side-dish",
+      "domain": "food_service_orders",
+      "scenario": "Diner politely declines a small side salad",
+      "lexicalThemes": [
+        "ordering a meal",
+        "side salad",
+        "polite refusal",
+        "stating a preference",
+        "confirming an order"
+      ],
+      "targetVocabulary": [
+        "לא תודה",
+        "סלט קטן",
+        "אני מעדיפה",
+        "רק את המנה העיקרית",
+        "ההזמנה בלי סלט"
+      ],
+      "brief": "A diner orders a main dish, politely declines the offered small side salad, and confirms that she wants only the main dish. The server repeats the order without salad, and she nods.",
+      "storyPattern": {
+        "goal": "Order only the meal she wants without an extra side",
+        "relationship": "Diner and server",
+        "interaction": "The server offers a small side salad; the diner politely declines and states her preference",
+        "outcome": "The server confirms the order without salad, and the diner nods"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friend-passes-on-a-potluck-hosts-request",
+      "domain": "family_friends",
+      "scenario": "Two friends pass on the host's request and pack reusable cups before a shared meal.",
+      "lexicalThemes": [
+        "friends",
+        "shared meal",
+        "passing on a request",
+        "reusable cups"
+      ],
+      "targetVocabulary": [
+        "the host asked",
+        "bring your own",
+        "reusable cup",
+        "pack"
+      ],
+      "brief": "Before a shared meal, Dana tells her friend Noa that the host asked everyone to bring their own cups. Noa says she has two clean reusable cups and packs one for each of them.",
+      "storyPattern": {
+        "goal": "Make sure both friends bring cups after hearing the host's request",
+        "relationship": "Two friends preparing to attend a shared meal",
+        "interaction": "One friend passes on what the host said, and the other offers a practical solution",
+        "outcome": "They pack a reusable cup for each friend"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "resident-prefers-paper-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "A resident explains to a household-service representative that she prefers paper bills because they are easier for her to read; the representative records her preference, and she keeps the current bill with her account papers.",
+      "lexicalThemes": [
+        "household bill",
+        "paper copy",
+        "reading preference",
+        "account papers"
+      ],
+      "targetVocabulary": [
+        "prefer",
+        "paper bill",
+        "easier to read",
+        "note a preference",
+        "account papers"
+      ],
+      "brief": "A resident tells her household-service representative that she prefers paper bills because they are easier for her to read. The representative notes the preference, and the resident keeps the current bill with her account papers.",
+      "storyPattern": {
+        "goal": "Express a preference for receiving a household bill in a readable format",
+        "relationship": "Resident speaking with a household-service representative",
+        "interaction": "Explain why a paper bill is easier to read and ask to note that preference",
+        "outcome": "The representative notes the preference, and the resident keeps the current bill with her account papers"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "patient-asks-pharmacist-about-splitting-a-tablet",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "patient_clarifies_which_instructions_match_a_prescription",
+      "lexicalThemes": [
+        "prescription instructions",
+        "medicine names",
+        "asking for clarification",
+        "repeating information",
+        "keeping notes organized"
+      ],
+      "targetVocabulary": [
+        "prescription",
+        "label",
+        "instructions",
+        "tablet",
+        "whole",
+        "different",
+        "compare",
+        "which one",
+        "repeat",
+        "confirm"
+      ],
+      "brief": "An adult patient notices that the instructions on her prescription label seem different from a note she brought. She asks the pharmacist to compare the medicine names, confirms that the label applies to her prescription and says to take the tablet whole, then repeats the directions and keeps the unrelated note separate for clinic follow-up.",
+      "storyPattern": {
+        "goal": "Match spoken and written medicine directions to the correct prescription",
+        "relationship": "Adult patient asking a pharmacist about her own medicine",
+        "interaction": "Describe an apparent mismatch, compare the medicine names, and repeat the clarified directions to check understanding",
+        "outcome": "Leave knowing which instructions apply and keep the unrelated note separate for clinic follow-up"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friends-prepare-a-neighborhood-seed-swap-table",
+      "domain": "community_activities",
+      "scenario": "neighbors_label_seed_envelopes_for_a_community_swap",
+      "lexicalThemes": [
+        "community events",
+        "gardening",
+        "describing uncertainty",
+        "making a practical choice",
+        "exchanging items"
+      ],
+      "targetVocabulary": [
+        "seed swap",
+        "envelope",
+        "label",
+        "plant",
+        "season",
+        "probably",
+        "not sure",
+        "trade",
+        "packet",
+        "take"
+      ],
+      "brief": "At a neighborhood seed-swap afternoon, Liat brings seeds saved from her balcony. She and another participant decide to label each envelope with the plant name and likely season, while marking uncertain varieties as unidentified rather than guessing. A visitor recognizes one packet from its description and trades Liat basil seeds.",
+      "storyPattern": {
+        "goal": "Make home-saved seeds understandable to others at a local exchange",
+        "relationship": "Resident participating with another community member and visitors",
+        "interaction": "Ask what information is useful, distinguish known details from guesses, and exchange a clearly described packet",
+        "outcome": "Label the seeds honestly and trade one packet for a different variety"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "friends-choose-which-story-to-read-at-a-book-club",
+      "domain": "books_reading",
+      "scenario": "friends_choose_short_story_for_neighborhood_book_club",
+      "lexicalThemes": [
+        "reading groups",
+        "expressing preferences",
+        "giving reasons",
+        "comparing reading choices",
+        "sharing interpretations"
+      ],
+      "targetVocabulary": [
+        "book club",
+        "story",
+        "long",
+        "short",
+        "discussion",
+        "take a turn",
+        "prefer",
+        "interpretation",
+        "set aside",
+        "agree"
+      ],
+      "brief": "Two adult friends arrive early at their neighborhood book club and find that the planned book is too long to discuss with everyone that evening. They compare it with a short story, agree to read the story at this meeting, save the longer book for another time, and begin by sharing what stood out to them without trying to settle on one interpretation.",
+      "storyPattern": {
+        "goal": "Choose a reading that lets everyone participate within the available meeting time",
+        "relationship": "Adult participants in a neighborhood book club",
+        "interaction": "Explain differing preferences, compare the options, and propose a compromise that still supports discussion",
+        "outcome": "Read a short story for the current meeting and reserve the longer book for another time"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "tenant-and-technician-clarify-a-water-heater-visit",
+      "domain": "home_repairs_utilities",
+      "scenario": "tenant_coordinates_access_for_a_water_heater_inspection",
+      "lexicalThemes": [
+        "home maintenance",
+        "access arrangements",
+        "clarifying a service visit",
+        "explaining availability",
+        "preparing a space"
+      ],
+      "targetVocabulary": [
+        "technician",
+        "water heater",
+        "inspection",
+        "access",
+        "area",
+        "clear",
+        "move",
+        "while",
+        "later",
+        "agree"
+      ],
+      "brief": "Maya asks building maintenance coordinator Oren about a technician's water-heater inspection. They clarify that only the area beside the heater needs to be clear and that Maya should not move the heater herself. Maya explains when she will be home, and they arrange for the technician to come after she returns. She moves a laundry basket away from the heater and waits at home.",
+      "storyPattern": {
+        "goal": "Prepare only the access area needed for a household water-heater inspection without moving the equipment",
+        "relationship": "Tenant coordinating with a building maintenance contact",
+        "interaction": "Clarify what space the technician needs and arrange a visit time that fits the tenant’s availability",
+        "outcome": "Move the laundry basket away from the heater and wait at home for the agreed visit"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-10",
+      "storyId": "colleagues-clarify-a-delayed-payroll-question",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_a_one_time_adjustment_on_a_pay_statement",
+      "lexicalThemes": [
+        "pay statements",
+        "workplace explanations",
+        "asking what a line means",
+        "distinguishing one-time from recurring items",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "pay statement",
+        "line",
+        "entry",
+        "adjustment",
+        "one-time",
+        "recurring",
+        "earlier period",
+        "hours",
+        "separately",
+        "understand"
+      ],
+      "brief": "Rina asks Eyal, the payroll contact at their workplace, about an unfamiliar line on her pay statement. Eyal explains that it is a one-time adjustment connected to a corrected work entry from an earlier period, not a recurring payment. He clarifies that the current period's hours appear separately; Rina understands the distinction and notes the term for future reference.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar pay-statement entry without assuming it changes current hours or establishes an entitlement",
+        "relationship": "Employee asking the workplace payroll contact about her own statement",
+        "interaction": "Point out the unclear line, hear a specific explanation, and ask how it differs from the current-hours entry",
+        "outcome": "Distinguish a one-time adjustment from current hours and keep the term for future reference"
+      },
+      "edition": "bet"
     }
   ]
 }
