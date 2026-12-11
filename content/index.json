@@ -2,6 +2,23 @@
   "schemaVersion": 2,
   "dates": [
     {
+      "date": "2026-12-11",
+      "editions": {
+        "alef": {
+          "storyCount": 11,
+          "readingMinutes": 26
+        },
+        "alefPlus": {
+          "storyCount": 11,
+          "readingMinutes": 26
+        },
+        "bet": {
+          "storyCount": 11,
+          "readingMinutes": 24
+        }
+      }
+    },
+    {
       "date": "2026-12-10",
       "editions": {
         "alef": {

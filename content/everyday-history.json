@@ -54817,6 +54817,1295 @@
         "outcome": "Distinguish a one-time adjustment from current hours and keep the term for future reference"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "customer-asks-bank-to-pause-a-card-replacement",
+      "domain": "banking_credit",
+      "scenario": "customer_finds_reported_card_and_asks_about_pausing_replacement",
+      "lexicalThemes": [
+        "bank cards",
+        "lost and found",
+        "checking status"
+      ],
+      "targetVocabulary": [
+        "card",
+        "replacement",
+        "pause",
+        "confirm"
+      ],
+      "brief": "A customer finds the card she reported missing and asks the bank representative whether the replacement can still be paused. The representative cannot confirm this yet, so the customer keeps the message and writes down what to ask on her next call.",
+      "storyPattern": {
+        "goal": "Find out whether a requested card replacement can be paused after the original turns up",
+        "relationship": "Bank customer and bank representative",
+        "interaction": "Explain that the card has been found and ask whether the replacement can still be paused",
+        "outcome": "The answer remains unconfirmed, so the customer keeps the message and notes what to ask next"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "tenant-asks-landlord-about-a-door-that-will-not-lock",
+      "domain": "housing_landlord",
+      "scenario": "tenant_reports_apartment_door_lock_key_will_not_turn_and_agrees_not_to_force_it",
+      "lexicalThemes": [
+        "apartment entrance",
+        "lock and key",
+        "describing a problem"
+      ],
+      "targetVocabulary": [
+        "door",
+        "lock",
+        "key",
+        "force"
+      ],
+      "brief": "A tenant tells her landlord that the apartment door closes but the key will not turn in the lock. He asks her not to force it, and she leaves the lock alone until they can check it together.",
+      "storyPattern": {
+        "goal": "Avoid damaging a door lock that is not turning normally",
+        "relationship": "Tenant and landlord discussing an apartment issue",
+        "interaction": "Describe what happens when the key is turned and listen to advice not to force it",
+        "outcome": "Leave the lock alone until they can check it together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "policyholder-asks-how-to-describe-a-scratched-phone",
+      "domain": "insurance_claims",
+      "scenario": "woman_describes_phone_screen_scratch_without_guessing_when_it_happened",
+      "lexicalThemes": [
+        "personal property",
+        "visible damage",
+        "uncertain cause"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "screen",
+        "describe",
+        "not sure"
+      ],
+      "brief": "A woman takes her phone out of her bag, notices a scratch, and asks her insurance company how to describe it without guessing when it happened.",
+      "storyPattern": {
+        "goal": "Describe visible damage to a personal item without guessing its cause",
+        "relationship": "A policyholder asking an insurance representative about her own item",
+        "interaction": "Explain what is visible and say that she is unsure when it happened",
+        "outcome": "Record the visible detail while leaving the cause unresolved"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-asks-benefits-worker-what-a-letter-means",
+      "domain": "social_benefits",
+      "scenario": "resident_calls_to_understand_a_letter_sentence",
+      "lexicalThemes": [
+        "office correspondence",
+        "plain language",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "sentence",
+        "explain",
+        "understand"
+      ],
+      "brief": "Dana calls the office because she does not understand a sentence in a letter. A worker explains that the request is still being checked, and Dana repeats her understanding to make sure she has it right.",
+      "storyPattern": {
+        "goal": "Understand one unclear phrase in a benefits letter",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Ask for a plain-language explanation and repeat the meaning back",
+        "outcome": "The worker rephrases it, and the resident checks her understanding"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "customer-asks-pharmacist-about-a-prescription-container",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "customer_asks_pharmacist_to_check_loose_prescription_container_cap",
+      "lexicalThemes": [
+        "prescription container",
+        "packaging",
+        "describing a concern"
+      ],
+      "targetVocabulary": [
+        "cap",
+        "container",
+        "loose",
+        "secure"
+      ],
+      "brief": "A customer feels that the cap on her prescription container is loose, asks the pharmacist to check it, and leaves with the cap secured.",
+      "storyPattern": {
+        "goal": "Make sure a prescription container is closed securely",
+        "relationship": "Customer and pharmacist",
+        "interaction": "The customer points out that the container cap feels loose and asks the pharmacist to check it",
+        "outcome": "The pharmacist secures the cap, and the customer leaves with the container closed"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "sender-checks-a-parcel-label-at-the-post-office",
+      "domain": "postal_parcels",
+      "scenario": "sender_corrects_recipient_apartment_number_written_in_return_address_space",
+      "lexicalThemes": [
+        "parcel label",
+        "addresses",
+        "correcting a mistake"
+      ],
+      "targetVocabulary": [
+        "recipient",
+        "return address",
+        "line",
+        "rewrite"
+      ],
+      "brief": "A woman sending a parcel notices that she wrote the recipient’s apartment number in the return-address space. She asks the postal clerk which line to correct, rewrites the label, and hands over the parcel.",
+      "storyPattern": {
+        "goal": "Correct an address mix-up before sending a parcel",
+        "relationship": "Parcel sender and postal clerk",
+        "interaction": "Admit where the number was written and ask which line needs correcting",
+        "outcome": "Rewrite the label with the number in the right place"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "driver-checks-a-car-door-before-leaving",
+      "domain": "driving_parking",
+      "scenario": "driver_notices_passenger_door_ajar_after_parking_and_asks_passenger_to_close_it",
+      "lexicalThemes": [
+        "parking",
+        "car doors",
+        "quick safety check"
+      ],
+      "targetVocabulary": [
+        "חניה",
+        "דלת",
+        "פתוחה",
+        "לסגור"
+      ],
+      "brief": "After parking, the driver notices that the passenger door looks slightly open and asks the passenger to check and close it. He shuts it firmly, and she sees that it is closed.",
+      "storyPattern": {
+        "goal": "Make sure a car door is closed before walking away",
+        "relationship": "Driver and passenger",
+        "interaction": "The driver points out that the passenger door looks open and asks the passenger to check and close it",
+        "outcome": "The passenger closes the door firmly, and the driver sees it is shut"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "dog-owner-asks-vet-to-trim-one-nail",
+      "domain": "pets_veterinary",
+      "scenario": "Owner asks veterinarian to check and trim one nail catching on a blanket",
+      "lexicalThemes": [
+        "pet care",
+        "grooming",
+        "asking for a specific check"
+      ],
+      "targetVocabulary": [
+        "ציפורן",
+        "נתפסת",
+        "לבדוק",
+        "לגזור"
+      ],
+      "brief": "At a veterinary visit, the owner points out one nail that catches on the dog's blanket. The owner steadies the dog while the veterinarian checks the nail and trims its edge.",
+      "storyPattern": {
+        "goal": "Address one nail that keeps catching on fabric",
+        "relationship": "Dog owner and veterinarian",
+        "interaction": "Describe the specific issue and ask the veterinarian to check the nail",
+        "outcome": "The veterinarian trims the nail's edge while the owner steadies the dog"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "passenger-asks-driver-to-open-a-bus-ramp",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_with_rolling_cart_requests_bus_ramp_and_boards",
+      "lexicalThemes": [
+        "bus boarding",
+        "accessibility",
+        "making a request"
+      ],
+      "targetVocabulary": [
+        "ramp",
+        "entrance",
+        "cart",
+        "board"
+      ],
+      "brief": "A passenger with a rolling cart asks the bus driver to open the ramp because the entrance is high. The driver opens it, and the passenger boards with the cart.",
+      "storyPattern": {
+        "goal": "Board a bus with a rolling cart more easily",
+        "relationship": "Passenger and bus driver",
+        "interaction": "Explain that the entrance is difficult to manage and request the ramp",
+        "outcome": "The driver opens the ramp, and the passenger boards with the cart"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "shopper-returns-a-mug-with-a-chipped-handle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_returns_and_exchanges_mug_with_chipped_handle",
+      "lexicalThemes": [
+        "store return",
+        "describing a defect",
+        "exchange"
+      ],
+      "targetVocabulary": [
+        "ספל",
+        "ידית",
+        "שבר",
+        "להחליף"
+      ],
+      "brief": "A shopper finds a small chip in the handle of a mug after unpacking it at home. She returns to the shop, shows the assistant the damage, asks for another mug, and receives one from the shelf.",
+      "storyPattern": {
+        "goal": "Replace a mug with a chipped handle",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Show the defect and ask for an exchange",
+        "outcome": "Receive another mug from the shelf"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "friends-clarify-a-misheard-message-about-dinner",
+      "domain": "family_friends",
+      "scenario": "friends_clarify_dinner_host_request_to_arrive_early",
+      "lexicalThemes": [
+        "passing on information",
+        "mishearing",
+        "clarifying a request"
+      ],
+      "targetVocabulary": [
+        "host",
+        "arrive",
+        "bring",
+        "actually"
+      ],
+      "brief": "Two friends clarify a message from their dinner host. One friend thought she heard that guests should bring food; the other confirms the host only asked them to arrive early.",
+      "storyPattern": {
+        "goal": "Understand what a host asked guests to do",
+        "relationship": "Two friends discussing a message from a host",
+        "interaction": "Explain what was misheard and ask the friend to confirm the wording",
+        "outcome": "Learn that the request was to arrive early, not bring dinner"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-reports-a-sidewalk-obstruction-and-helps-clarify-a-safe-route",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_fallen_branch_and_uses_other_side_of_street",
+      "lexicalThemes": [
+        "sidewalk obstruction",
+        "location near a shop",
+        "pedestrian access",
+        "reporting a city problem",
+        "temporary safe route"
+      ],
+      "targetVocabulary": [
+        "מדרכה",
+        "ענף",
+        "חוסם",
+        "מול",
+        "לעבור",
+        "בצד השני",
+        "בינתיים"
+      ],
+      "brief": "A resident reports a fallen branch blocking the sidewalk near a shop, clarifies its location to a municipal service worker, takes the clear route across the street, and later finds the sidewalk passable.",
+      "storyPattern": {
+        "goal": "Make a blocked pedestrian route known and keep moving safely",
+        "relationship": "Resident and municipal service worker",
+        "interaction": "Describe the obstruction, clarify its exact location, and explain that pedestrians can barely pass",
+        "outcome": "The worker relays the location, and the resident uses the clear route across the street until the sidewalk is open"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "friends-adjust-a-batch-of-pita-dough-after-it-sticks",
+      "domain": "food_cooking",
+      "scenario": "friends_rest_sticky_pita_dough_before_shaping_and_baking",
+      "lexicalThemes": [
+        "making bread at home",
+        "describing texture",
+        "disagreeing gently",
+        "trying a small adjustment",
+        "sharing a meal"
+      ],
+      "targetVocabulary": [
+        "dough",
+        "sticky",
+        "firm",
+        "let it rest",
+        "cover",
+        "a little flour",
+        "shape",
+        "tray"
+      ],
+      "brief": "Two adult friends making pita at home find that the dough sticks to the counter. They let it rest under a clean cloth while heating the oven and preparing a tray, then shape it with a little flour and bake pitas for dinner.",
+      "storyPattern": {
+        "goal": "Make a manageable batch of bread for a shared meal",
+        "relationship": "Adult friends cooking together",
+        "interaction": "Disagree about adding an ingredient and propose a low-risk alternative based on what they notice",
+        "outcome": "Rest the dough, shape it with little extra flour, and bake bread in time for dinner"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-selects-a-different-date-for-a-passport-appointment",
+      "domain": "travel_documents",
+      "scenario": "noa_changes_travel_document_appointment_due_to_work",
+      "lexicalThemes": [
+        "travel-document appointments",
+        "work schedule conflict",
+        "comparing dates",
+        "confirming the location",
+        "bringing prepared papers"
+      ],
+      "targetVocabulary": [
+        "תור",
+        "עובדת",
+        "להציע",
+        "לבחור",
+        "מקום",
+        "ניירות",
+        "לבטל"
+      ],
+      "brief": "Noa cannot attend her travel-document appointment because it conflicts with work. She calls the office, compares two offered dates, confirms the later date is at the same location, chooses it, and has the original appointment canceled.",
+      "storyPattern": {
+        "goal": "Find an appointment time compatible with an unavoidable work commitment",
+        "relationship": "Noa arranges her own travel-document appointment with an office clerk",
+        "interaction": "She explains the work conflict, compares two offered dates, and asks whether the preferred date is at the same location",
+        "outcome": "She chooses Wednesday, confirms the location and papers, and the clerk cancels her original appointment"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "neighbors-coordinate-a-brief-quiet-period-for-a-remote-meeting",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_agree_on_quiet_during_short_remote_meeting_and_delay_blender",
+      "lexicalThemes": [
+        "neighbors and shared walls",
+        "remote work",
+        "household routines",
+        "polite requests",
+        "compromise"
+      ],
+      "targetVocabulary": [
+        "שקט",
+        "פגישה",
+        "קצת",
+        "חשבתי",
+        "אחרי",
+        "בסדר",
+        "בלנדר",
+        "לסגור חלון"
+      ],
+      "brief": "Neighbors Lior and Maya agree to keep the apartment building quiet during Lior's short remote work meeting. Maya prepares fruit beforehand and uses the blender afterward, while Lior closes his window.",
+      "storyPattern": {
+        "goal": "Protect a short period of concentration while respecting a neighbor's household plan",
+        "relationship": "Neighbors in adjacent apartments",
+        "interaction": "Explain competing needs, clarify the meeting duration, and agree on a compromise",
+        "outcome": "Maya prepares fruit beforehand and blends it after the meeting; Lior closes his window, so the meeting starts without the blender."
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "caller-asks-clinic-to-change-an-appointment-location",
+      "domain": "health_appointments",
+      "scenario": "patient_moves_routine_appointment_to_a_nearby_branch",
+      "lexicalThemes": [
+        "appointment arrangements",
+        "explaining a work constraint",
+        "checking an alternative branch",
+        "confirming time and address",
+        "writing down new details"
+      ],
+      "targetVocabulary": [
+        "תור",
+        "מרפאה",
+        "סניף",
+        "מתאים",
+        "קצת יותר מאוחר",
+        "כתובת",
+        "להעביר",
+        "פרטים"
+      ],
+      "brief": "Neta calls receptionist Omer to move her routine appointment to a nearby clinic branch because the original location is far from work. They confirm that the appointment type is unchanged, agree on a later time, repeat the new address, and update the appointment.",
+      "storyPattern": {
+        "goal": "Keep a routine appointment while moving it to a location that works better with Neta's workday",
+        "relationship": "Patient arranging her own appointment with a clinic receptionist",
+        "interaction": "Neta explains that the time works but the original location is far from work, then checks the appointment type and a later time at another branch",
+        "outcome": "Omer moves the appointment to the nearby branch and Neta confirms the time and address"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "customer-asks-bank-to-pause-a-card-replacement",
+      "domain": "banking_credit",
+      "scenario": "customer_calls_bank_after_finding_reported_card",
+      "lexicalThemes": [
+        "bank cards",
+        "lost and found",
+        "checking status"
+      ],
+      "targetVocabulary": [
+        "card",
+        "replacement",
+        "pause",
+        "confirm"
+      ],
+      "brief": "A customer found the card she had reported missing and called the bank to ask whether its replacement could still be paused. The representative could not confirm that yet, so she kept the new-card message and wrote down what to ask on her next call.",
+      "storyPattern": {
+        "goal": "Find out whether a requested card replacement can be paused after the original turns up",
+        "relationship": "Bank customer and bank representative",
+        "interaction": "Explain that the card has been found and ask whether the replacement can still be paused",
+        "outcome": "The answer remains unconfirmed, so the customer keeps the message and notes what to ask next"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "tenant-asks-landlord-about-a-door-that-will-not-lock",
+      "domain": "housing_landlord",
+      "scenario": "tenant_calls_landlord_about_key_not_turning_in_apartment_lock",
+      "lexicalThemes": [
+        "apartment entrance",
+        "lock and key",
+        "describing a problem"
+      ],
+      "targetVocabulary": [
+        "door",
+        "lock",
+        "key",
+        "force"
+      ],
+      "brief": "A tenant calls her landlord because the apartment door closes but the key will not turn in the lock. He tells her not to force it, and she leaves it alone until they can check it together.",
+      "storyPattern": {
+        "goal": "Avoid damaging a door lock that is not turning normally",
+        "relationship": "Tenant and landlord discussing an apartment issue",
+        "interaction": "Describe what happens when the key is turned and listen to advice not to force it",
+        "outcome": "Leave the lock alone until they can check it together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "policyholder-asks-how-to-describe-a-scratched-phone",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_describes_visible_phone_scratch_without_assuming_when_it_happened",
+      "lexicalThemes": [
+        "personal property",
+        "visible damage",
+        "uncertain cause"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "screen",
+        "describe",
+        "not sure"
+      ],
+      "brief": "After taking her phone out of her bag, a policyholder sees a scratch on the screen. She asks her insurer how to describe it without guessing when it happened and records only what she can see.",
+      "storyPattern": {
+        "goal": "Describe visible damage to a personal item without guessing its cause",
+        "relationship": "Policyholder asking an insurance representative about her own item",
+        "interaction": "Explain what is visible and say that she is unsure when it happened",
+        "outcome": "Record the visible detail while leaving the cause unresolved"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-asks-benefits-worker-what-a-letter-means",
+      "domain": "social_benefits",
+      "scenario": "resident_calls_about_a_phrase_in_a_benefits_letter",
+      "lexicalThemes": [
+        "office correspondence",
+        "plain language",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "מכתב",
+        "משפט",
+        "להסביר",
+        "להבין"
+      ],
+      "brief": "A resident calls a benefits-office worker to understand one unclear phrase in a letter. The worker explains it in plain language, and the resident repeats the meaning to check her understanding.",
+      "storyPattern": {
+        "goal": "Understand one unclear phrase in a benefits letter",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "The resident asks for a plain-language explanation and repeats the meaning back",
+        "outcome": "The worker rephrases the phrase, and the resident checks that she understood"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "customer-asks-pharmacist-about-a-prescription-container",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "customer_asks_pharmacist_to_check_loose_prescription_container_cap",
+      "lexicalThemes": [
+        "prescription container",
+        "packaging",
+        "describing a concern"
+      ],
+      "targetVocabulary": [
+        "cap",
+        "container",
+        "loose",
+        "secure"
+      ],
+      "brief": "A customer notices that the cap on her prescription container feels loose and asks the pharmacist to check it. The pharmacist secures the cap, and she takes the closed container home.",
+      "storyPattern": {
+        "goal": "Make sure a prescription container is closed securely",
+        "relationship": "Customer and pharmacist",
+        "interaction": "Point out that the container cap feels loose and ask the pharmacist to check it",
+        "outcome": "The pharmacist secures the cap, and the customer leaves with it closed"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "sender-checks-a-parcel-label-at-the-post-office",
+      "domain": "postal_parcels",
+      "scenario": "sender_corrects_recipient_apartment_number_written_in_return_address_space",
+      "lexicalThemes": [
+        "parcel label",
+        "addresses",
+        "correcting a mistake"
+      ],
+      "targetVocabulary": [
+        "recipient",
+        "return address",
+        "line",
+        "rewrite"
+      ],
+      "brief": "At the post office, a sender notices that she wrote the recipient’s apartment number in the return-address space. She asks the clerk which line to correct, rewrites the label with the number in the recipient-address line, and hands over the parcel.",
+      "storyPattern": {
+        "goal": "Correct an address mix-up before sending a parcel",
+        "relationship": "Parcel sender and postal clerk",
+        "interaction": "Admit where the number was written and ask which line needs correcting",
+        "outcome": "Rewrite the label with the number in the right place"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "driver-checks-a-car-door-before-leaving",
+      "domain": "driving_parking",
+      "scenario": "driver_notices_passenger_door_ajar_after_parking_and_asks_passenger_to_close_it",
+      "lexicalThemes": [
+        "parking",
+        "car doors",
+        "quick safety check"
+      ],
+      "targetVocabulary": [
+        "park",
+        "door",
+        "open",
+        "close"
+      ],
+      "brief": "After parking near home, a driver notices that the passenger door looks slightly open and asks the passenger to close it before they leave. The passenger closes it, and the driver sees that it is shut.",
+      "storyPattern": {
+        "goal": "Make sure a car door is closed before walking away",
+        "relationship": "Driver and passenger",
+        "interaction": "The driver points out that the passenger door looks open and asks the passenger to check and close it",
+        "outcome": "The passenger closes the door, and the driver sees it is shut"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "dog-owner-asks-vet-to-trim-one-nail",
+      "domain": "pets_veterinary",
+      "scenario": "owner_asks_vet_to_check_one_nail_catching_on_blanket",
+      "lexicalThemes": [
+        "pet care",
+        "grooming",
+        "asking for a specific check"
+      ],
+      "targetVocabulary": [
+        "ציפורן",
+        "נתפסה",
+        "לבדוק",
+        "קיצר"
+      ],
+      "brief": "During a veterinary visit, the dog’s owner notices one nail catching on the blanket and asks the veterinarian to check it. The veterinarian trims the nail’s edge while the owner steadies the dog.",
+      "storyPattern": {
+        "goal": "Address one nail that keeps catching on fabric",
+        "relationship": "Dog owner and veterinarian",
+        "interaction": "Describe the specific issue and ask the veterinarian to check the nail",
+        "outcome": "The veterinarian trims the nail's edge while the owner steadies the dog"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "passenger-asks-driver-to-open-a-bus-ramp",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_with_rolling_cart_requests_bus_ramp_and_boards",
+      "lexicalThemes": [
+        "bus boarding",
+        "accessibility",
+        "making a request"
+      ],
+      "targetVocabulary": [
+        "רמפה",
+        "כניסה",
+        "עגלה",
+        "לעלות לאוטובוס"
+      ],
+      "brief": "A passenger rides a bus with a small rolling cart. The entrance is too high to manage comfortably, so the passenger asks the driver to open the ramp. The driver opens it, and the passenger boards with the cart.",
+      "storyPattern": {
+        "goal": "Board a bus with a rolling cart more easily",
+        "relationship": "Passenger and bus driver",
+        "interaction": "Explain that the entrance is difficult to manage and request the ramp",
+        "outcome": "The driver opens the ramp, and the passenger boards with the cart"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "shopper-returns-a-mug-with-a-chipped-handle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_shows_chipped_mug_handle_and_exchanges_mug",
+      "lexicalThemes": [
+        "store return",
+        "describing a defect",
+        "exchange"
+      ],
+      "targetVocabulary": [
+        "mug",
+        "handle",
+        "chip",
+        "exchange"
+      ],
+      "brief": "A shopper discovers a small chip on a mug handle after unpacking it at home, shows it to a shop assistant, asks for an exchange, and receives another mug from the shelf.",
+      "storyPattern": {
+        "goal": "Replace a mug with a chipped handle",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Show the defect and ask to exchange the item",
+        "outcome": "Receive another mug from the shelf"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "friends-clarify-a-misheard-message-about-dinner",
+      "domain": "family_friends",
+      "scenario": "friends_clarify_misheard_dinner_message",
+      "lexicalThemes": [
+        "passing on information",
+        "mishearing",
+        "clarifying a request"
+      ],
+      "targetVocabulary": [
+        "host",
+        "arrive",
+        "bring",
+        "actually"
+      ],
+      "brief": "Two friends clarify a message from a dinner host. One friend thought the host asked guests to bring dinner, but learns the request was only to arrive early.",
+      "storyPattern": {
+        "goal": "Understand what a host asked guests to do",
+        "relationship": "Two friends discussing a message from a host",
+        "interaction": "Explain what was misheard and ask the friend to confirm the wording",
+        "outcome": "Learn that the request was to arrive early, not bring dinner"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-reports-a-sidewalk-obstruction-and-helps-clarify-a-safe-route",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_fallen_branch_blocking_sidewalk_and_uses_clear_alternative",
+      "lexicalThemes": [
+        "sidewalk obstructions",
+        "describing a location",
+        "pedestrian access",
+        "reporting a municipal issue",
+        "temporary route choices"
+      ],
+      "targetVocabulary": [
+        "sidewalk",
+        "branch",
+        "blocking",
+        "across from",
+        "nearby",
+        "pass through",
+        "on the other side",
+        "for now"
+      ],
+      "brief": "A resident reports a fallen branch blocking most of the sidewalk near a shop, clarifies its exact location to a municipal service worker, takes the clear sidewalk across the street for now, and later finds the branch moved to the curb.",
+      "storyPattern": {
+        "goal": "Make a blocked pedestrian route known and keep moving safely",
+        "relationship": "Resident and municipal service worker",
+        "interaction": "Describe the obstruction, clarify its exact location, and explain who is affected",
+        "outcome": "The worker relays the location, and the resident uses a clear alternate route until the sidewalk is open"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "friends-adjust-a-batch-of-pita-dough-after-it-sticks",
+      "domain": "food_cooking",
+      "scenario": "friends_rest_sticky_pita_dough_before_shaping_and_baking",
+      "lexicalThemes": [
+        "making bread at home",
+        "describing texture",
+        "disagreeing gently",
+        "trying a small adjustment",
+        "sharing a meal"
+      ],
+      "targetVocabulary": [
+        "dough",
+        "sticky",
+        "firm",
+        "let it rest",
+        "cover",
+        "a little flour",
+        "shape",
+        "tray"
+      ],
+      "brief": "Roni and Gil make pita dough for a shared dinner at home. When it sticks to the counter, they disagree gently about adding flour; Gil suggests letting it rest. They cover it, heat the oven, and prepare a tray. The rested dough is easier to handle, so they shape the pitas with little extra flour and bake them in time for dinner.",
+      "storyPattern": {
+        "goal": "Make a manageable batch of bread for a shared meal",
+        "relationship": "Adult friends cooking together",
+        "interaction": "Disagree about adding an ingredient and propose a low-risk alternative based on what they notice",
+        "outcome": "Rest the dough, shape it with little extra flour, and bake bread in time for dinner"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-selects-a-different-date-for-a-passport-appointment",
+      "domain": "travel_documents",
+      "scenario": "traveler_reschedules_document_appointment_after_work_conflict",
+      "lexicalThemes": [
+        "travel-document appointments",
+        "work schedule conflicts",
+        "comparing appointment options",
+        "confirming a location",
+        "recording a new appointment"
+      ],
+      "targetVocabulary": [
+        "תור",
+        "מסמכי נסיעה",
+        "התנגש",
+        "אפשרויות",
+        "מוקדמת",
+        "מאוחר",
+        "אותו מקום",
+        "לבחור",
+        "לבטל"
+      ],
+      "brief": "A woman calls the office after a work commitment conflicts with her travel-document appointment. She compares two alternatives, confirms the preferred appointment is at the same place, chooses it, and has the clerk cancel the original booking.",
+      "storyPattern": {
+        "goal": "Find an appointment time compatible with an unavoidable work commitment",
+        "relationship": "A resident arranging her own travel-document appointment with an office clerk",
+        "interaction": "Explain the conflict, compare two offered alternatives, and clarify whether the preferred slot is at the same place",
+        "outcome": "Choose the workable option, confirm its location, note the date and place, and cancel the original booking"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "neighbors-coordinate-a-brief-quiet-period-for-a-remote-meeting",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_coordinate_blender_use_around_short_remote_meeting",
+      "lexicalThemes": [
+        "neighbors and shared walls",
+        "remote work",
+        "household routines",
+        "polite requests",
+        "compromise"
+      ],
+      "targetVocabulary": [
+        "פגישה",
+        "שקט",
+        "לחתוך",
+        "להפעיל",
+        "אחר כך",
+        "לסגור חלון",
+        "רעש מהמסדרון"
+      ],
+      "brief": "Two neighbors agree that Maya will prepare smoothie ingredients before Lior's short remote work meeting and use the blender afterward, while Lior closes his window to reduce hallway noise. They confirm their actions, and the meeting can start without the blender running.",
+      "storyPattern": {
+        "goal": "Protect a short period of concentration while respecting a neighbor's household plan",
+        "relationship": "Neighbors in adjacent apartments",
+        "interaction": "Explain competing needs, clarify the duration, and agree on a practical sequence rather than demand silence",
+        "outcome": "Maya prepares fruit before the meeting and runs the blender afterward; Lior closes his window, and his meeting starts without blender noise"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "caller-asks-clinic-to-change-an-appointment-location",
+      "domain": "health_appointments",
+      "scenario": "patient_moves_routine_appointment_to_a_more_convenient_clinic_branch",
+      "lexicalThemes": [
+        "appointment arrangements",
+        "explaining a work constraint",
+        "checking an alternative branch",
+        "clarifying time and address",
+        "writing down updated details"
+      ],
+      "targetVocabulary": [
+        "תור",
+        "סניף",
+        "מקום",
+        "בערך באותה שעה",
+        "מתאים לי",
+        "קצת יותר מאוחר",
+        "כתובת",
+        "רשמתי"
+      ],
+      "brief": "Neta calls receptionist Omer and moves her routine appointment to a more convenient clinic branch while keeping the appointment time workable. She confirms the appointment type, new address, and time, and writes down the details.",
+      "storyPattern": {
+        "goal": "Keep a routine appointment while making its location workable with a person's workday",
+        "relationship": "Patient arranging her own appointment with clinic receptionist",
+        "interaction": "Explain that the time is workable but the location is not, then clarify the alternative's appointment type and timing",
+        "outcome": "Receptionist moves the appointment to a suitable branch and the patient confirms and writes down the updated details"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "customer-asks-bank-to-pause-a-card-replacement",
+      "domain": "banking_credit",
+      "scenario": "customer_finds_reported_card_and_asks_if_replacement_can_be_paused",
+      "lexicalThemes": [
+        "bank cards",
+        "lost and found",
+        "checking status"
+      ],
+      "targetVocabulary": [
+        "card",
+        "replacement",
+        "pause",
+        "confirm"
+      ],
+      "brief": "A customer finds the card she had reported missing and asks whether its replacement can still be paused. The representative cannot confirm this yet, so the customer keeps the new-card message and notes what to ask on her next call.",
+      "storyPattern": {
+        "goal": "Find out whether a requested card replacement can be paused after the original turns up",
+        "relationship": "Bank customer and bank representative",
+        "interaction": "Explain that the card has been found and ask whether the replacement can still be paused",
+        "outcome": "The answer remains unconfirmed, so the customer keeps the message and notes what to ask next"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "tenant-asks-landlord-about-a-door-that-will-not-lock",
+      "domain": "housing_landlord",
+      "scenario": "tenant_reports_apartment_lock_and_agrees_to_check_it_with_landlord",
+      "lexicalThemes": [
+        "apartment entrance",
+        "lock and key",
+        "describing a problem"
+      ],
+      "targetVocabulary": [
+        "door",
+        "lock",
+        "key",
+        "force"
+      ],
+      "brief": "A tenant tells her landlord that the apartment door closes but the key will not turn in the lock. He asks her not to force it, and she leaves the lock alone until they can check it together the next day.",
+      "storyPattern": {
+        "goal": "Avoid damaging a door lock that is not turning normally",
+        "relationship": "Tenant and landlord discussing an apartment issue",
+        "interaction": "Describe what happens when the key is turned and listen to advice not to force it",
+        "outcome": "Leave the lock alone until they can check it together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "policyholder-asks-how-to-describe-a-scratched-phone",
+      "domain": "insurance_claims",
+      "scenario": "woman_records_visible_phone_scratch_without_guessing_its_cause",
+      "lexicalThemes": [
+        "personal property",
+        "visible damage",
+        "uncertain cause"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "screen",
+        "describe",
+        "not sure"
+      ],
+      "brief": "A woman notices a scratch on her phone screen after taking it out of her bag. Unsure when it happened, she asks an insurance representative how to describe it and records only what she can see.",
+      "storyPattern": {
+        "goal": "Describe visible damage to a personal item without guessing its cause",
+        "relationship": "A policyholder asking an insurance representative about her own phone",
+        "interaction": "Explain what is visible and say she is unsure when it happened",
+        "outcome": "Record the visible detail while leaving the cause unresolved"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-asks-benefits-worker-what-a-letter-means",
+      "domain": "social_benefits",
+      "scenario": "resident_calls_to_clarify_a_sentence_in_a_letter",
+      "lexicalThemes": [
+        "office correspondence",
+        "plain language",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "sentence",
+        "explain",
+        "understand"
+      ],
+      "brief": "A resident calls a benefits-office worker to understand one unclear sentence in a letter. The worker explains it in plain language, and the resident repeats the meaning to check her understanding.",
+      "storyPattern": {
+        "goal": "Understand one unclear phrase in a benefits letter",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Ask for a plain-language explanation and repeat the meaning back",
+        "outcome": "The worker rephrases it, and the resident checks her understanding"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "customer-asks-pharmacist-about-a-prescription-container",
+      "domain": "pharmacy_prescriptions",
+      "scenario": "customer_asks_pharmacist_to_check_loose_prescription_container_cap",
+      "lexicalThemes": [
+        "prescription container",
+        "packaging",
+        "describing a concern"
+      ],
+      "targetVocabulary": [
+        "cap",
+        "container",
+        "loose",
+        "secure"
+      ],
+      "brief": "At the pharmacy, a customer notices that the cap on her prescription container feels loose and asks the pharmacist to check it. The pharmacist secures the cap, and the customer leaves with the container closed.",
+      "storyPattern": {
+        "goal": "Make sure a prescription container is closed securely",
+        "relationship": "Customer and pharmacist",
+        "interaction": "Point out that the container cap feels loose and ask the pharmacist to check it",
+        "outcome": "The pharmacist secures the cap, and the customer leaves with it closed"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "sender-checks-a-parcel-label-at-the-post-office",
+      "domain": "postal_parcels",
+      "scenario": "sender_corrects_recipient_apartment_number_written_in_return_address_space",
+      "lexicalThemes": [
+        "parcel label",
+        "addresses",
+        "correcting a mistake"
+      ],
+      "targetVocabulary": [
+        "recipient",
+        "return address",
+        "line",
+        "rewrite"
+      ],
+      "brief": "At the post office, a sender realizes she wrote the recipient’s apartment number in the return-address space. She asks the clerk which line to correct, rewrites the label with the number in the recipient’s address, and hands over the parcel.",
+      "storyPattern": {
+        "goal": "Correct an address mix-up before sending a parcel",
+        "relationship": "Parcel sender and postal clerk",
+        "interaction": "Admit where the number was written and ask which line needs correcting",
+        "outcome": "Rewrite the label with the number in the right place and hand over the parcel"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "driver-checks-a-car-door-before-leaving",
+      "domain": "driving_parking",
+      "scenario": "driver_and_passenger_check_the_passenger_door_after_parking",
+      "lexicalThemes": [
+        "parking",
+        "car doors",
+        "quick safety check"
+      ],
+      "targetVocabulary": [
+        "park",
+        "door",
+        "open",
+        "close"
+      ],
+      "brief": "After parking, a driver notices that the passenger door looks slightly open, asks her passenger to close it before they walk away, and sees that it is shut.",
+      "storyPattern": {
+        "goal": "Make sure a car door is closed before walking away",
+        "relationship": "Driver and passenger",
+        "interaction": "The driver points out that the passenger door looks open and asks the passenger to check and close it",
+        "outcome": "The passenger closes the door firmly, and the driver sees it is shut"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "dog-owner-asks-vet-to-trim-one-nail",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_asks_vet_to_check_nail_catching_on_blanket",
+      "lexicalThemes": [
+        "pet care",
+        "grooming",
+        "asking for a specific check"
+      ],
+      "targetVocabulary": [
+        "nail",
+        "catch",
+        "check",
+        "trim"
+      ],
+      "brief": "During a veterinary visit, a dog owner notices that one nail catches on the dog's blanket, asks the veterinarian to check it, and steadies the dog while the veterinarian trims the nail's edge.",
+      "storyPattern": {
+        "goal": "Address one nail that keeps catching on fabric",
+        "relationship": "Dog owner and veterinarian",
+        "interaction": "The owner describes the specific issue and asks the veterinarian to check the nail",
+        "outcome": "The veterinarian trims the nail's edge while the owner steadies the dog"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "passenger-asks-driver-to-open-a-bus-ramp",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_with_rolling_cart_requests_bus_ramp_and_boards",
+      "lexicalThemes": [
+        "bus boarding",
+        "accessibility",
+        "making a request"
+      ],
+      "targetVocabulary": [
+        "ramp",
+        "entrance",
+        "cart",
+        "board"
+      ],
+      "brief": "A passenger finds the bus entrance too high to manage comfortably with her rolling cart, asks the driver to open the ramp, and boards with the cart.",
+      "storyPattern": {
+        "goal": "Board a bus with a rolling cart more easily",
+        "relationship": "Passenger and bus driver",
+        "interaction": "Explain that the entrance is difficult to manage and request the ramp",
+        "outcome": "The driver opens the ramp, and the passenger boards with the cart"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "shopper-returns-a-mug-with-a-chipped-handle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_shows_chipped_mug_handle_and_exchanges_mug",
+      "lexicalThemes": [
+        "store return",
+        "describing a defect",
+        "exchange"
+      ],
+      "targetVocabulary": [
+        "mug",
+        "handle",
+        "chip",
+        "exchange",
+        "shelf"
+      ],
+      "brief": "A shopper noticed a small chip on a mug's handle after unpacking it at home. She showed the shop assistant and asked to exchange it, and the assistant gave her another mug from the shelf.",
+      "storyPattern": {
+        "goal": "Replace a mug with a chipped handle",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Show the defect and ask to exchange the item",
+        "outcome": "Receive another mug from the shelf"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "friends-clarify-a-misheard-message-about-dinner",
+      "domain": "family_friends",
+      "scenario": "friends_clarify_host_request_about_arriving_early",
+      "lexicalThemes": [
+        "passing on information",
+        "mishearing",
+        "clarifying a request"
+      ],
+      "targetVocabulary": [
+        "host",
+        "arrive",
+        "bring",
+        "actually"
+      ],
+      "brief": "Dana tells Maya that the host asked the guests to arrive early, before dinner. Maya thought she heard that they should bring dinner, so she asks Dana to confirm the request. Dana clarifies that they only need to arrive early.",
+      "storyPattern": {
+        "goal": "Understand what a host asked guests to do",
+        "relationship": "Two friends discussing a message from a host",
+        "interaction": "Maya explains what she misheard and asks Dana to confirm the wording",
+        "outcome": "Maya learns that the request was to arrive early, not bring dinner"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-reports-a-sidewalk-obstruction-and-helps-clarify-a-safe-route",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_branch_blocking_sidewalk_and_uses_alternate_route",
+      "lexicalThemes": [
+        "sidewalk obstructions",
+        "describing a location",
+        "pedestrian access",
+        "municipal reports",
+        "temporary route choices"
+      ],
+      "targetVocabulary": [
+        "מדרכה",
+        "ענף",
+        "חוסם",
+        "מול",
+        "מעבר צר",
+        "לעבור",
+        "בצד השני",
+        "בינתיים"
+      ],
+      "brief": "A resident reports a fallen branch blocking most of a sidewalk, clarifies its location to a municipal service worker, takes the clear sidewalk on the other side of the street, and later finds the route passable.",
+      "storyPattern": {
+        "goal": "Make a blocked pedestrian route known and keep moving safely",
+        "relationship": "A resident and a municipal service worker",
+        "interaction": "The resident describes the obstruction and clarifies its exact location and effect on pedestrians",
+        "outcome": "The worker relays the location to the crew; the resident uses a clear alternate route until the sidewalk is passable"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "friends-adjust-a-batch-of-pita-dough-after-it-sticks",
+      "domain": "food_cooking",
+      "scenario": "friends_rest_sticky_pita_dough_before_shaping_and_baking",
+      "lexicalThemes": [
+        "making bread at home",
+        "describing dough texture",
+        "disagreeing gently",
+        "trying a small adjustment",
+        "sharing a meal"
+      ],
+      "targetVocabulary": [
+        "dough",
+        "sticky",
+        "firm",
+        "let it rest",
+        "cover",
+        "a little flour",
+        "shape",
+        "tray"
+      ],
+      "brief": "Two adult friends make pita at home for dinner. When the dough sticks to the counter, they discuss whether to add flour or let it rest. They cover it, prepare the oven and tray, then shape the easier-to-handle dough with little flour and serve the pitas warm.",
+      "storyPattern": {
+        "goal": "Make a manageable batch of bread for a shared meal",
+        "relationship": "Adult friends cooking together",
+        "interaction": "Disagree about adding an ingredient and propose a low-risk alternative based on what they notice",
+        "outcome": "Rest the dough, shape it with little extra flour, and bake bread in time for dinner"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "resident-selects-a-different-date-for-a-passport-appointment",
+      "domain": "travel_documents",
+      "scenario": "traveler_reschedules_document_appointment_after_work_conflict",
+      "lexicalThemes": [
+        "travel-document appointments",
+        "work-shift conflicts",
+        "comparing alternative times",
+        "confirming the location",
+        "cancelling an appointment"
+      ],
+      "targetVocabulary": [
+        "appointment",
+        "work shift",
+        "conflict",
+        "earlier",
+        "later",
+        "same location",
+        "choose",
+        "cancel"
+      ],
+      "brief": "A resident's work shift conflicts with her travel-document appointment. She calls the office, compares two alternative times, checks that the later appointment is at the same location, confirms she can bring her prepared documents, and cancels the original appointment.",
+      "storyPattern": {
+        "goal": "Find an appointment time compatible with an unavoidable work commitment",
+        "relationship": "A resident arranging her own travel-document appointment with an office clerk",
+        "interaction": "Explain the work conflict, compare the offered alternatives, and check whether the preferred appointment is at the same location",
+        "outcome": "Choose the workable Thursday appointment, note its location, and cancel the original booking"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "neighbors-coordinate-a-brief-quiet-period-for-a-remote-meeting",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_agree_on_brief_quiet_period_around_remote_work_meeting_and_blender_use",
+      "lexicalThemes": [
+        "neighbors and shared walls",
+        "remote work",
+        "household routines",
+        "polite requests",
+        "compromise"
+      ],
+      "targetVocabulary": [
+        "שקט",
+        "פגישה",
+        "לזמן קצר",
+        "תכננתי",
+        "מראש",
+        "אחרי",
+        "זה יעזור",
+        "אסגור"
+      ],
+      "brief": "Lior and Maya, neighbors in adjacent apartments, agree on a short quiet period for Lior's remote work meeting. Maya prepares smoothie ingredients beforehand and waits to use the blender until the meeting ends; Lior closes his window to reduce hallway noise.",
+      "storyPattern": {
+        "goal": "Protect a short period of concentration while respecting a neighbor's household plan",
+        "relationship": "Neighbors in adjacent apartments",
+        "interaction": "Explain competing needs, clarify the meeting duration, and suggest a compromise rather than demand silence",
+        "outcome": "Maya prepares ingredients before the meeting and uses the blender afterward; Lior closes his window, and the meeting starts without blender noise"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-11",
+      "storyId": "caller-asks-clinic-to-change-an-appointment-location",
+      "domain": "health_appointments",
+      "scenario": "patient_moves_routine_appointment_to_a_more_convenient_clinic_branch",
+      "lexicalThemes": [
+        "appointment arrangements",
+        "explaining a practical constraint",
+        "checking an alternative",
+        "clarifying appointment type, time, and location",
+        "repeating and writing down details"
+      ],
+      "targetVocabulary": [
+        "appointment",
+        "branch",
+        "location",
+        "around the same time",
+        "works for me",
+        "a little later",
+        "address",
+        "write it down"
+      ],
+      "brief": "Neta calls clinic receptionist Omer to move her routine appointment to a more convenient branch while keeping a workable appointment time. Omer offers a suitable opening at another branch, confirms it is the same appointment type, and updates the booking after Neta repeats the details.",
+      "storyPattern": {
+        "goal": "Keep a routine appointment while making its location workable with a person's workday",
+        "relationship": "Patient arranging her own appointment with clinic receptionist",
+        "interaction": "Explain that the time is workable but the location is not, then clarify the alternative's appointment type and timing",
+        "outcome": "Receptionist moves the appointment to a suitable branch and the patient confirms the updated details"
+      },
+      "edition": "bet"
     }
   ]
 }
