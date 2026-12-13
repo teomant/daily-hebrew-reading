@@ -1,0 +1,86 @@
+{
+  "israel": {
+    "people_and_decisions": [
+      "Who trained people for a profession that was unfamiliar locally?",
+      "What obstacle did an organizer have to overcome to make a public service work?",
+      "How did a researcher move from an unsuccessful first attempt to a practical result?",
+      "Whose otherwise overlooked work made a well-known person's project possible?",
+      "What did a public figure do over several years to get one specific undertaking going?",
+      "How did a teacher adapt lessons to students who spoke different first languages?",
+      "What did an engineer change after a first design failed a test?",
+      "Who recovered a forgotten way of making an everyday object, and how?"
+    ],
+    "laws_and_institutions": [
+      "How did residents first obtain an everyday service after a public rule changed?",
+      "What changed when several local rules were replaced by a common system?",
+      "How did a new identity document start being used, and by whom?",
+      "How did people submit complaints or applications as a public office changed its practices?",
+      "What did one committee decision change for the people using an ordinary institution?",
+      "How did a new rule affect a concrete interaction between a worker and an employer?",
+      "How did keeping public records become a distinct job?",
+      "Why did an early public rule or decision have to change once people put it into practice?"
+    ],
+    "places_and_residents": [
+      "How did a neighborhood grow around a workplace?",
+      "How did residents use shared space while a new neighborhood still lacked familiar services?",
+      "How did better transport change what residents thought of as the center or outskirts?",
+      "What did successive groups of users do with the same public building?",
+      "How did residents adapt buildings to local weather?",
+      "How did a suburb develop its own patterns of shopping, meeting, or working?",
+      "What can residents with different occupations tell us about one neighborhood?",
+      "How did moving an institution alter the routes people took across a city?"
+    ],
+    "projects_and_infrastructure": [
+      "What did people learn on a trial section that changed a larger project?",
+      "What difficulties did the first users of a new service encounter?",
+      "How did a new way of moving goods change someone's daily work?",
+      "How did a small project become usable in several communities?",
+      "Who kept a system functioning after it opened, and what did their work involve?",
+      "What changed when more people began using a service than its designers expected?",
+      "How did a new public works project affect neighboring trades or households?",
+      "What practical problem did a first design leave unresolved, and how did people respond?"
+    ],
+    "work_and_technology": [
+      "How was an everyday object made before it could be produced in quantity?",
+      "How did workers learn to use unfamiliar machinery?",
+      "How did small farms or workshops pool purchases or sales?",
+      "How did a workshop train the next people to practice its trade?",
+      "How did merchants keep perishable goods usable during delivery?",
+      "How did a change in packaging alter how something was stored or sold?",
+      "How did a single occupation split into several specialized jobs?",
+      "How did a device once used by institutions find a place in people's homes?"
+    ],
+    "culture_and_daily_life": [
+      "How did people hear about local news before a later channel became common?",
+      "How did radio or cinema change one recognizable family habit?",
+      "How did the experience of moving show up in cooking or household possessions?",
+      "How did children get to school and spend their time after lessons?",
+      "How did audiences first see an unfamiliar form of performance or art?",
+      "How did residents of a new neighborhood make leisure activities accessible?",
+      "How did one local custom spread among neighbors?",
+      "What can a documented shift in dress tell us about a change in work or education?"
+    ]
+  },
+  "diaspora": {
+    "communities_and_daily_life": [
+      "How did members of a Jewish community teach a trade across generations after migrating?",
+      "How did a Jewish household use different languages at home, in school, and at work?",
+      "How did a Jewish community help newcomers find a place to live and a way to earn money?",
+      "How did a trade route connect Jewish families across several towns?",
+      "How did readers or students in a Jewish community reach its library or school?",
+      "How did Jewish families with different customs organize a shared celebration?",
+      "How did Jewish residents earn a living in a neighborhood with several communities?",
+      "What do accounts from two generations reveal about life in the same Jewish household?"
+    ],
+    "culture_print_and_institutions": [
+      "How did a Jewish bilingual school develop its teaching materials?",
+      "How did a small Jewish newspaper solicit and use letters from readers?",
+      "How did a collection of Jewish books or manuscripts survive its owners' move?",
+      "How did a Jewish library make its books available to people who worked nearby?",
+      "How did Jewish printers choose a language and script for different readers?",
+      "Who funded early classes or performances in a Jewish community space?",
+      "How did a role once filled by a volunteer become a paid Jewish communal position?",
+      "How did a Jewish community's records become available to researchers, and what daily work do they document?"
+    ]
+  }
+}

@@ -127,6 +127,8 @@ Newly generated and appended issues use EVERYDAY, DIALOG, CURRENT, HISTORY after
 - `content/everyday-history.json` — EVERYDAY, DIALOG, and individual SHORTS scenario history used to reduce repetition.
 - `config/site.json` — base path, enabled locales, defaults, flexible new-issue count range, and prompt lookback windows: fourteen days for HISTORY, seven for CURRENT and generated scenarios.
 - `config/common-verbs.json` — 50 ordered verbs with meanings and source attribution.
+- `config/scenario-topics.json` — 320 concrete scenario starters grouped by activity, domain, and eligible formats.
+- `config/history-search-topics.json` — 64 open HISTORY search questions grouped by geographic scope and angle.
 - `config/reading-levels.json` — ordered level IDs, wording guidance, and reading speeds.
 - `i18n/*.json` — interface dictionaries. Adding a locale requires a matching dictionary and adding its code to `site.json`.
 - `prompts/*.md` — sourced editorial, selected-HISTORY research, deduplication, everyday, dialogue, adaptation, and curated frequent-Hebrew guidance.
@@ -170,9 +172,11 @@ Full-story planning aims to include a fresh experience with useful spoken langua
 EVERYDAY, DIALOG, and SHORTS receive ranked domains from the previous 28 calendar days and a shared [diversity guide](prompts/scenario-diversity.md).
 The ranking favors domains absent from the most recent issue, then domains used on fewer issue dates. Each domain counts once per date across editions and formats.
 Planning gives priority to domains unused in the current issue, including on retries and appends.
+Python rotates concrete starters by issue date and offers up to three per planned item, favoring varied domains and topic groups. All three formats share one rotation during a run, so retries and SHORTS replacements draw from fresh suggestions. Planners may choose another fresh situation and report the actual scenario in the existing metadata.
 Planners choose a specific activity and a communicative purpose, such as declining an offer or proposing a compromise, before expanding `everydayMeta.storyPattern` into a brief.
 Seven days of detailed scenario history and same-issue context help planners give narrow activities and repeated plot patterns a break across formats.
 These preferences are editorial guidance within the existing planning calls.
+HISTORY discovery receives up to four open search questions per pass. The two Israeli passes get different questions, and the final pass uses questions about Jewish communities outside Israel. Evidence determines the actual subjects.
 HISTORY excludes fourteen days of recent subjects; CURRENT and generated scenarios use seven days.
 Older stored content without pattern metadata remains supported.
 

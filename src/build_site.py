@@ -12,14 +12,12 @@ from typing import Any
 from .common import (
     ROOT,
     ensure_base_path,
-    issue_minutes,
     load_level_config,
     load_locales,
     load_site_config,
     prioritize_practice_pages,
     read_json,
     site_url,
-    story_minutes,
     units_need_space,
     units_text,
 )
@@ -44,11 +42,6 @@ def asset_url(filename: str, site: dict[str, Any]) -> str:
 def format_date(value: str, locale: str = "") -> str:
     del locale
     return value
-
-
-def minutes_label(minutes: int, locale: str, copy: dict[str, str]) -> str:
-    del locale, copy
-    return str(minutes)
 
 
 def issue_level(issue: dict[str, Any], site: dict[str, Any]) -> str:
@@ -161,7 +154,7 @@ def story_kind(story: dict[str, Any], copy: dict[str, str]) -> str:
     return f"{label} · {copy['type.aiGenerated']}" if story["type"] in {"everyday", "dialog", "shorts", "verbs"} else label
 
 
-def story_card(story: dict[str, Any], index: int, issue: dict[str, Any], site: dict[str, Any], levels: list[dict[str, Any]], copy: dict[str, str], lead: bool = False) -> str:
+def story_card(story: dict[str, Any], index: int, issue: dict[str, Any], site: dict[str, Any], copy: dict[str, str], lead: bool = False) -> str:
     level_id = issue_level(issue, site)
     level = story["levels"][level_id]
     url = edition_url(f"{issue['date']}/{story['slug']}/", site)
@@ -172,7 +165,7 @@ def story_card(story: dict[str, Any], index: int, issue: dict[str, Any], site: d
     css = "story-card lead-card" if lead else "story-card"
     if image:
         css += " has-image"
-    return f'''<article class="{css}" data-story-index="{index}">{image}<div class="card-copy"><span class="story-kind" data-story-kind>{esc(story_kind(story, copy))}</span><h2 dir="rtl" data-story-title>{render_units(level["title"])}</h2><p dir="rtl" data-story-teaser>{render_units(level["teaser"])}</p><footer><span data-story-minutes>{esc(minutes_label(story_minutes(story, level_id, levels), site["defaultInterfaceLocale"], copy))}</span><a href="{esc(url)}"><span data-i18n="meta.read">{esc(copy['meta.read'])}</span> →</a></footer></div></article>'''
+    return f'''<article class="{css}" data-story-index="{index}">{image}<div class="card-copy"><span class="story-kind" data-story-kind>{esc(story_kind(story, copy))}</span><h2 dir="rtl" data-story-title>{render_units(level["title"])}</h2><p dir="rtl" data-story-teaser>{render_units(level["teaser"])}</p><footer><a href="{esc(url)}"><span data-i18n="meta.read">{esc(copy['meta.read'])}</span> →</a></footer></div></article>'''
 
 
 def article_routes(index: dict[str, Any], issues: dict[str, dict[str, Any]], site: dict[str, Any]) -> list[str]:
@@ -192,13 +185,11 @@ def build_home(
     issues: dict[str, dict[str, Any]] | None = None,
 ) -> str:
     copy = locales[site["defaultInterfaceLocale"]]
-    level_id = issue_level(issue, site)
-    minutes = issue_minutes(issue, level_id, levels)
     first = issue["stories"][0]
     available_issues = issues or {issue["date"]: issue}
     random_articles = article_routes(index, available_issues, site)
     random_fallback = random_articles[0] if random_articles else edition_url("archive/", site)
-    cards = "".join(story_card(story, i, issue, site, levels, copy) for i, story in enumerate(issue["stories"]))
+    cards = "".join(story_card(story, i, issue, site, copy) for i, story in enumerate(issue["stories"]))
     image = ""
     if first.get("image"):
         image = f'''<figure class="hero-image"><img src="{esc(first["image"]["url"])}" alt="{esc(image_alt(first["image"], site["defaultInterfaceLocale"]))}" referrerpolicy="no-referrer"><figcaption>{esc(first["image"]["credit"])} · <a href="{esc(first["image"]["sourceUrl"])}" rel="noopener noreferrer" target="_blank" data-i18n="article.imageSource">{esc(copy['article.imageSource'])}</a> · <a href="{esc(first["image"]["rightsUrl"])}" rel="noopener noreferrer" target="_blank" data-i18n="article.imageRights">{esc(copy['article.imageRights'])}</a></figcaption></figure>'''
@@ -209,7 +200,7 @@ def build_home(
     body = f'''
 <section class="page home-page">
   <div class="home-kicker"><span data-i18n="home.dailyIssue">{esc(copy['home.dailyIssue'])}</span><time data-date="{esc(issue['date'])}">{esc(format_date(issue['date'], site['defaultInterfaceLocale']))}</time></div>
-  <section class="home-hero{' has-image' if image else ''}"><div class="hero-copy"><p class="overline"><span data-date="{esc(issue['date'])}">{esc(format_date(issue['date'], site['defaultInterfaceLocale']))}</span> · {len(issue['stories'])} <span data-i18n="meta.materials">{esc(copy['meta.materials'])}</span> · <span data-i18n="meta.about">{esc(copy['meta.about'])}</span> <span data-issue-minutes>{minutes}</span> <span data-minutes-word>{esc(copy['meta.minutesMany'])}</span></p><h1><span data-i18n="home.heroTitle">{esc(copy['home.heroTitle'])}</span></h1><p class="hero-summary" data-i18n="home.heroSummary">{esc(copy['home.heroSummary'])}</p><div class="hero-actions"><a class="primary-action" href="{esc(edition_url(issue['date'] + '/', site))}" data-i18n="home.startIssue">{esc(copy['home.startIssue'])}</a><a class="random-action" href="{esc(random_fallback)}" data-random-article data-i18n="home.randomArticle">{esc(copy['home.randomArticle'])}</a>{level_controls(issue, levels, 'article.level', site)}</div></div>{image}</section>
+  <section class="home-hero{' has-image' if image else ''}"><div class="hero-copy"><p class="overline"><span data-date="{esc(issue['date'])}">{esc(format_date(issue['date'], site['defaultInterfaceLocale']))}</span> · {len(issue['stories'])} <span data-i18n="meta.materials">{esc(copy['meta.materials'])}</span></p><h1><span data-i18n="home.heroTitle">{esc(copy['home.heroTitle'])}</span></h1><p class="hero-summary" data-i18n="home.heroSummary">{esc(copy['home.heroSummary'])}</p><div class="hero-actions"><a class="primary-action" href="{esc(edition_url(issue['date'] + '/', site))}" data-i18n="home.startIssue">{esc(copy['home.startIssue'])}</a><a class="random-action" href="{esc(random_fallback)}" data-random-article data-i18n="home.randomArticle">{esc(copy['home.randomArticle'])}</a>{level_controls(issue, levels, 'article.level', site)}</div></div>{image}</section>
   <section class="story-section"><header class="section-heading"><div><span data-i18n="home.inIssue">{esc(copy['home.inIssue'])}</span><h2 data-i18n="home.chooseStory">{esc(copy['home.chooseStory'])}</h2></div><a href="{esc(edition_url(issue['date'] + '/', site))}" data-i18n="home.allStories">{esc(copy['home.allStories'])}</a></header><div class="story-list">{cards}</div></section>
   <section class="home-bottom"><div><span class="small-label" data-i18n="home.previousIssues">{esc(copy['home.previousIssues'])}</span>{old}</div><a class="archive-link" href="{esc(edition_url('archive/', site))}" data-i18n="nav.archive">{esc(copy['nav.archive'])}</a></section>
 </section>'''
@@ -226,9 +217,8 @@ def build_home(
 
 def build_day(issue: dict[str, Any], site: dict[str, Any], levels: list[dict[str, Any]], locales: dict[str, dict[str, str]]) -> str:
     copy = locales[site["defaultInterfaceLocale"]]
-    minutes = issue_minutes(issue, issue_level(issue, site), levels)
-    cards = "".join(story_card(story, i, issue, site, levels, copy, i == 0) for i, story in enumerate(issue["stories"]))
-    body = f'''<section class="page day-page"><header class="day-heading"><a href="{esc(edition_url('archive/', site))}">← <span data-i18n="nav.archive">{esc(copy['nav.archive'])}</span></a><div><p class="overline" data-i18n="day.issue">{esc(copy['day.issue'])}</p><h1 data-date="{esc(issue['date'])}">{esc(format_date(issue['date'], site['defaultInterfaceLocale']))}</h1><p>{len(issue['stories'])} <span data-i18n="meta.materials">{esc(copy['meta.materials'])}</span> · <span data-i18n="meta.about">{esc(copy['meta.about'])}</span> <span data-issue-minutes>{minutes}</span> <span data-minutes-word>{esc(copy['meta.minutesMany'])}</span></p></div>{level_controls(issue, levels, 'day.readingLevel', site)}</header><div class="day-grid">{cards}</div></section>'''
+    cards = "".join(story_card(story, i, issue, site, copy, i == 0) for i, story in enumerate(issue["stories"]))
+    body = f'''<section class="page day-page"><header class="day-heading"><a href="{esc(edition_url('archive/', site))}">← <span data-i18n="nav.archive">{esc(copy['nav.archive'])}</span></a><div><p class="overline" data-i18n="day.issue">{esc(copy['day.issue'])}</p><h1 data-date="{esc(issue['date'])}">{esc(format_date(issue['date'], site['defaultInterfaceLocale']))}</h1><p>{len(issue['stories'])} <span data-i18n="meta.materials">{esc(copy['meta.materials'])}</span></p></div>{level_controls(issue, levels, 'day.readingLevel', site)}</header><div class="day-grid">{cards}</div></section>'''
     return shell(title=format_date(issue["date"], site["defaultInterfaceLocale"]), body=body, page="day", site=site, levels=levels, locales=locales, payload={"issue": issue})
 
 
@@ -238,7 +228,7 @@ def build_archive(index: dict[str, Any], issues: dict[str, dict[str, Any]], site
     for position, item in enumerate(index["dates"]):
         counts = Counter(story["type"] for story in issues[item["date"]]["stories"])
         tags = "".join(f'<span data-type-count="{kind}" data-count="{counts[kind]}">{counts[kind]} {copy["type." + kind]}</span>' for kind in ("verbs", "shorts", "current", "everyday", "dialog", "history") if counts[kind])
-        cards.append(f'''<article class="issue-card{' current-issue' if position == 0 else ''}"><time datetime="{esc(item['date'])}" data-date="{esc(item['date'])}">{esc(format_date(item['date'], site['defaultInterfaceLocale']))}</time><div><p>{item['storyCount']} <span data-i18n="meta.materials">{esc(copy['meta.materials'])}</span> · <span data-i18n="meta.about">{esc(copy['meta.about'])}</span> {item['readingMinutes']} <span data-minutes-word data-minutes="{item['readingMinutes']}">{esc(copy['meta.minutesMany'])}</span></p><div class="issue-tags">{tags}</div></div><a href="{esc(edition_url(item['date'] + '/', site))}" data-i18n="archive.open">{esc(copy['archive.open'])}</a></article>''')
+        cards.append(f'''<article class="issue-card{' current-issue' if position == 0 else ''}"><time datetime="{esc(item['date'])}" data-date="{esc(item['date'])}">{esc(format_date(item['date'], site['defaultInterfaceLocale']))}</time><div><p>{item['storyCount']} <span data-i18n="meta.materials">{esc(copy['meta.materials'])}</span></p><div class="issue-tags">{tags}</div></div><a href="{esc(edition_url(item['date'] + '/', site))}" data-i18n="archive.open">{esc(copy['archive.open'])}</a></article>''')
     body = f'''<section class="page archive-page"><header class="page-title"><p class="overline" data-i18n="nav.archive">{esc(copy['nav.archive'])}</p><h1 data-i18n="archive.title">{esc(copy['archive.title'])}</h1><p data-i18n="archive.summary">{esc(copy['archive.summary'])}</p>{level_controls({'availableLevels': list(site.get('editionLinks', {})) or [site['defaultReadingLevel']]}, levels, 'edition.choose', site)}</header><div class="archive-list">{''.join(cards)}</div></section>'''
     return shell(title=copy["archive.title"], body=body, page="archive", site=site, levels=levels, locales=locales)
 
@@ -290,7 +280,7 @@ def build_article(
     random_nav = f'<a class="article-random" href="{esc(random_fallback)}" data-random-article data-i18n="home.randomArticle">{esc(copy["home.randomArticle"])}</a>'
     level = next(item for item in levels if item["id"] == level_id)
     article_class = "hebrew-article shorts-list" if story["type"] in {"shorts", "verbs"} else "hebrew-article"
-    body = f'''<article class="page article-page"><div class="article-progress"><span style="width:{round((position + 1) / len(issue['stories']) * 100)}%"></span></div><header class="article-topline"><a href="{esc(edition_url(issue['date'] + '/', site))}">← <span data-i18n="nav.backToIssue">{esc(copy['nav.backToIssue'])}</span></a><span>{position + 1} <span data-i18n="article.of">{esc(copy['article.of'])}</span> {len(issue['stories'])}</span></header><div class="article-layout"><aside class="article-tools"><div class="edition-badge"><span data-i18n="edition.label">{esc(copy['edition.label'])}</span><strong>{esc(level['label'])} · {esc(level['name'])}</strong></div><div class="translation-control"><span data-i18n="article.translation">{esc(copy['article.translation'])}</span><div>{translation_buttons}</div></div><p data-i18n="article.translationHelp">{esc(copy['article.translationHelp'])}</p></aside><div class="article-main"><header class="article-heading"><span class="story-kind" data-story-kind>{esc(story_kind(story, copy))}</span><h1 dir="rtl" data-article-title>{render_units(story['levels'][level_id]['title'], True)}</h1><p class="article-dek" dir="rtl" data-article-teaser>{render_units(story['levels'][level_id]['teaser'], True)}</p><div class="article-meta"><span data-date="{esc(issue['date'])}">{esc(format_date(issue['date'], site['defaultInterfaceLocale']))}</span><span data-article-minutes>{minutes_label(story_minutes(story, level_id, levels), site['defaultInterfaceLocale'], copy)}</span><span data-article-level>{esc(level['label'])} · {esc(level['approximateCefr'])}</span></div></header>{image}<div class="{article_class}" dir="rtl" data-article-body>{paragraphs}</div>{sources}<nav class="article-pagination">{nav[0]}{random_nav}{nav[1]}</nav></div></div></article>'''
+    body = f'''<article class="page article-page"><div class="article-progress"><span style="width:{round((position + 1) / len(issue['stories']) * 100)}%"></span></div><header class="article-topline"><a href="{esc(edition_url(issue['date'] + '/', site))}">← <span data-i18n="nav.backToIssue">{esc(copy['nav.backToIssue'])}</span></a><span>{position + 1} <span data-i18n="article.of">{esc(copy['article.of'])}</span> {len(issue['stories'])}</span></header><div class="article-layout"><aside class="article-tools"><div class="edition-badge"><span data-i18n="edition.label">{esc(copy['edition.label'])}</span><strong>{esc(level['label'])} · {esc(level['name'])}</strong></div><div class="translation-control"><span data-i18n="article.translation">{esc(copy['article.translation'])}</span><div>{translation_buttons}</div></div><p data-i18n="article.translationHelp">{esc(copy['article.translationHelp'])}</p></aside><div class="article-main"><header class="article-heading"><span class="story-kind" data-story-kind>{esc(story_kind(story, copy))}</span><h1 dir="rtl" data-article-title>{render_units(story['levels'][level_id]['title'], True)}</h1><p class="article-dek" dir="rtl" data-article-teaser>{render_units(story['levels'][level_id]['teaser'], True)}</p><div class="article-meta"><span data-date="{esc(issue['date'])}">{esc(format_date(issue['date'], site['defaultInterfaceLocale']))}</span><span data-article-level>{esc(level['label'])} · {esc(level['approximateCefr'])}</span></div></header>{image}<div class="{article_class}" dir="rtl" data-article-body>{paragraphs}</div>{sources}<nav class="article-pagination">{nav[0]}{random_nav}{nav[1]}</nav></div></div></article>'''
     return shell(title=units_text(story["levels"][level_id]["title"]), body=body, page="article", site=site, levels=levels, locales=locales, payload={"issue": issue, "storyIndex": position, "randomArticles": random_choices})
 
 

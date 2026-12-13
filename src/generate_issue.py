@@ -27,6 +27,7 @@ from .editions import build_index, to_editions, topic_records
 from .generation_usage import record_usage, usage_run
 from .generation_summary import observe, record_targets, summary_run
 from .generation_state import current_state, digest, generation_session, ResearchBudgetExhausted, SEARCH_LIMIT, DISCOVERY_LIMIT
+from .topic_guidance import ScenarioTopicRotation, history_search_guidance
 from .verbs import daily_verbs, verb_batch_index, verb_seed, verbs_page
 from .validation import (
     briefs_are_near_duplicates,
@@ -96,6 +97,7 @@ GENERATED_SCENARIO_POOLS = {
     "routine": [
         "supermarket_queues",
         "shopping_returns",
+        "personal_services",
         "pets_veterinary",
         "transport_fares_routes",
         "driving_parking",
@@ -947,6 +949,8 @@ def _sourced_discovery_request(
     selected_stories: list[dict[str, Any]],
     feedback: list[str] | None = None,
     worldwide_fallback: bool = False,
+    *,
+    topic_guidance: str = "",
 ) -> str:
     if current_count and history_count:
         candidate_mix = (
@@ -1003,6 +1007,7 @@ def _sourced_discovery_request(
 Target publication date: {target_date}
 The issue still needs up to {current_count} CURRENT and up to {history_count} HISTORY stories. {candidate_count_instruction} even though fewer final slots remain. These are candidates for later deduplication and selection, not final stories. {candidate_mix}
 {retry_scope}{retry}
+{topic_guidance if history_count else ""}
 
 SEARCH PROCESS
 - Use web search and begin from the target date and permitted editorial areas, never from the forbidden records.
@@ -1164,14 +1169,19 @@ def _rank_generated_domains(history: dict[str, Any], target: date) -> dict[str, 
     }
 
 
+def _scenario_domains(retained_stories: list[dict[str, Any]]) -> set[str]:
+    return {
+        domain
+        for story in retained_stories
+        if (domain := story.get("domain") or (story.get("everydayMeta") or {}).get("domain"))
+    }
+
+
 def _generated_topic_guidance(
     ranked_domains: dict[str, list[str]],
     retained_stories: list[dict[str, Any]],
 ) -> str:
-    used_domains = {
-        story.get("domain") or (story.get("everydayMeta") or {}).get("domain")
-        for story in retained_stories
-    }
+    used_domains = _scenario_domains(retained_stories)
     preferred = {
         pool: [domain for domain in domains if domain not in used_domains][:GENERATED_TOPIC_PREFERENCES_PER_POOL]
         for pool, domains in ranked_domains.items()
@@ -1198,6 +1208,8 @@ def _generated_planning_request(
     feedback: list[str] | None = None,
     retained_generated: list[dict[str, Any]] | None = None,
     existing_scenarios: list[dict[str, Any]] | None = None,
+    *,
+    topic_guidance: str = "",
 ) -> str:
     mode = "append new stories to the existing issue" if is_append else "complete the new issue after sourced discovery"
     retained_generated = retained_generated or []
@@ -1222,6 +1234,7 @@ def _generated_planning_request(
     return f"""
 Task: {mode}.
 {_generated_topic_guidance(ranked_domains, [*(existing_scenarios or []), *retained_generated])}
+{topic_guidance}
 Generate exactly {target_count} new stories, using only EVERYDAY and DIALOG. {f'Return exactly {everyday_count} EVERYDAY and {dialog_count} DIALOG stories.' if not is_append else 'For this same-day append, either generated type may be used.'} Do not use web search and do not produce CURRENT or HISTORY stories.
 
 Create each scenario independently from a concrete situation in the life of someone living in Israel. Prioritize what a learner needs to say or understand in ordinary life. Give every story a goal or need, an interaction or shared action, useful questions or explanations, a meaningful development, and an outcome or next step. A reader should be able to reuse language from the story in a comparable situation. Return only English scenario briefs and metadata; do not write Hebrew adaptations.
@@ -1272,6 +1285,8 @@ def _short_planning_request(
     feedback: list[str] | None = None,
     retained_shorts: list[dict[str, Any]] | None = None,
     retained_full_stories: list[dict[str, Any]] | None = None,
+    *,
+    topic_guidance: str = "",
 ) -> str:
     requested_pools = _requested_pool_counts(
         SHORTS_POOL_TARGETS,
@@ -1285,6 +1300,7 @@ def _short_planning_request(
     )
     return f"""
 {_generated_topic_guidance(ranked_domains, [*(retained_full_stories or []), *(retained_shorts or [])])}
+{topic_guidance}
 Generate up to {target_count} independent mini-situations for one SHORTS page. Return them as EVERYDAY planning records; Python will mark them as short items and adapt each one separately. Do not use web search or write Hebrew prose.
 
 - Use only these canonical `domain` values: {json.dumps(GENERATED_SCENARIO_DOMAINS)}.
@@ -2561,6 +2577,13 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
     standard_story_target = target_count - int(include_shorts_page) - int(include_verbs_page)
     exclusions = _existing_exclusions(existing)
     ranked_domains = _rank_generated_domains(history, target)
+    config_dir = root / "config"
+    scenario_topics = ScenarioTopicRotation(
+        read_json(config_dir / "scenario-topics.json"),
+        target,
+        ranked_domains,
+        tuple(story["id"] for story in exclusions["stories"] if story.get("id")),
+    )
     recent = _recent_history(history, target, int(site["everydayHistoryDays"]))
     recent_issues = _recent_issue_context(
         content_dir,
@@ -2595,6 +2618,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
     sourced_seeds: list[dict[str, Any]] = []
     sourced_reserves: list[dict[str, Any]] = []
     if existing is None:
+        history_topics = read_json(config_dir / "history-search-topics.json")
         sourced_target = min(standard_story_target, CURRENT_TARGET + HISTORY_TARGET)
         current_target = min(CURRENT_TARGET, sourced_target)
         history_target = min(HISTORY_TARGET, sourced_target - current_target)
@@ -2645,6 +2669,9 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                         [_compact_story_record(story) for story in reviewed_sourced],
                         sourced_feedback,
                         worldwide_fallback,
+                        topic_guidance=history_search_guidance(
+                            history_topics, target, history_remaining, attempt, worldwide_fallback,
+                        ),
                     ),
                     _sourced_candidate_batch_schema(
                         requested_types,
@@ -2956,6 +2983,14 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                     generated_feedback,
                     same_issue_generated,
                     exclusions["stories"],
+                    topic_guidance=scenario_topics.guidance(
+                        [
+                            *(["everyday"] * requested_everyday),
+                            *(["dialog"] * requested_dialog),
+                            *(["full story"] * (request_target - requested_everyday - requested_dialog)),
+                        ],
+                        _scenario_domains([*exclusions["stories"], *generated_seeds]),
+                    ),
                 ),
                 _seed_batch_schema(
                     0,
@@ -3066,6 +3101,10 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                         short_feedback,
                         short_seeds,
                         generated_seeds,
+                        topic_guidance=scenario_topics.guidance(
+                            ["shorts"] * request_target,
+                            _scenario_domains([*generated_seeds, *short_seeds]),
+                        ),
                     ),
                     _seed_batch_schema(
                         request_target,
@@ -3183,6 +3222,9 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
                             replacement_feedback,
                             adapted_short_items,
                             new_stories,
+                            topic_guidance=scenario_topics.guidance(
+                                ["shorts"], _scenario_domains([*new_stories, *short_seeds]),
+                            ),
                         ),
                         _seed_batch_schema(1, 1, levels, locales, image_locales, ["everyday"]),
                         use_web_search=False,

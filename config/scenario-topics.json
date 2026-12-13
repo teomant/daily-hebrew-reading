@@ -1,0 +1,717 @@
+{
+  "hair_salon": {
+    "domain": "personal_services",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Show a reference photo and point out the one detail to copy",
+      "Ask to keep the length at the back",
+      "Explain how your hair falls when you let it dry naturally",
+      "Choose between two ways to cut your bangs",
+      "Ask to see the back of the haircut in the mirror",
+      "Explain why you want a subtler hair color",
+      "Choose a cut you can style quickly at home",
+      "Ask for a small correction because one side falls differently"
+    ]
+  },
+  "nail_salon": {
+    "domain": "personal_services",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask to remove the old nail polish without applying another coat",
+      "Show which nail has cracked",
+      "Choose a nail length that lets you work comfortably with your hands",
+      "Ask to try a shade on one nail",
+      "Choose between a matte and a glossy finish",
+      "Say the treatment is uncomfortable and ask for a pause",
+      "Decline an extra treatment offered during the appointment",
+      "Ask if two friends can see different nail technicians at the same time"
+    ]
+  },
+  "tailoring": {
+    "domain": "personal_services",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Mark trouser length while wearing the shoes that go with them",
+      "Ask to keep the original hem on a pair of jeans",
+      "Show where a shirt pulls when you raise your arms",
+      "Find a button that matches the others",
+      "Ask whether a pocket can be made deeper",
+      "Choose a new lining for a coat",
+      "Ask the tailor to leave extra fabric in the seam",
+      "Decide whether a garment can be altered to fit a different person"
+    ]
+  },
+  "shoes_and_bags": {
+    "domain": "shopping_returns",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Try on shoes with your own insoles",
+      "Explain that a shoe presses only when walking downhill",
+      "Find a replacement belt to fit an old buckle",
+      "Show where a bag starts tearing when it is full",
+      "Ask about replacing a single suitcase wheel",
+      "Choose a slip-resistant sole for a pair of work shoes",
+      "Find a backpack that fits a particular laptop",
+      "Ask whether a metal watchband can be shortened"
+    ]
+  },
+  "dry_cleaning_and_laundry": {
+    "domain": "personal_services",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Tell a dry cleaner what caused a stain",
+      "Point out a removable fur trim before leaving a coat",
+      "Ask whether just one section of a rug can be cleaned",
+      "Find a washing machine that fits a large duvet",
+      "Pick up one part of a dry-cleaning order early",
+      "Explain that a curtain has fragile hooks",
+      "Choose packaging for a dress with a long hem",
+      "Ask the laundry to return an object found in a pocket"
+    ]
+  },
+  "groceries_and_market": {
+    "domain": "supermarket_queues",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Choose fruit that will ripen at home",
+      "Ask for cheese cut thick enough to fry",
+      "Find out when a seasonal product is coming in",
+      "Ask to weigh nuts without counting your own jar",
+      "Ask a fishmonger to clean a fish and leave it whole",
+      "Choose bread that is easy to freeze in portions",
+      "Check the ingredients of a prepared salad for a guest",
+      "Choose another herb when the one you came for is unavailable"
+    ]
+  },
+  "restaurants_and_takeout": {
+    "domain": "food_service_orders",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask for the child's dish to come out first",
+      "Ask for a milder dish and describe what you like",
+      "Find a place for a stroller that leaves a clear passage",
+      "Choose a quiet table where the group can talk",
+      "Find dishes that are easy to share among three people",
+      "Say that you received a similar-looking order meant for another table",
+      "Decide with a friend what each of you wants to try",
+      "Ask to pack just the part of the meal you want to take home"
+    ]
+  },
+  "large_purchases_and_rentals": {
+    "domain": "shopping_returns",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Show a photo of a connector to find a suitable adapter",
+      "Test a used appliance with its seller before paying",
+      "Work out whether disassembled furniture will fit in the lift",
+      "Ask which drill bit comes with a rented tool",
+      "Ask how a folding item locks when folded",
+      "Find out whether a single replacement part can be bought",
+      "Listen to how loud an appliance is before buying it",
+      "Ask to hold a display item to judge its weight"
+    ]
+  },
+  "payments_and_banking": {
+    "domain": "banking_credit",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Explain that a cash machine kept your card",
+      "Ask for transfer confirmation to send to the recipient",
+      "Report a transaction you do not recognize",
+      "Find out where a refund went after your card was replaced",
+      "Check the final total before confirming a purchase in another currency",
+      "Agree with friends on how to split shared expenses",
+      "Check whether a written estimate includes delivery",
+      "Ask how to move a recurring payment to another account"
+    ]
+  },
+  "insurance_and_damage": {
+    "domain": "insurance_claims",
+    "formats": [
+      "dialog",
+      "everyday"
+    ],
+    "topics": [
+      "Ask which photos are useful after a leak damages an apartment",
+      "Describe luggage damage at the airport service desk",
+      "Document signs of water damage together with a neighbor",
+      "Ask whether you can submit your own repair estimate",
+      "Find out where to get a copy of an inspection report",
+      "Explain why shipping damage became visible only after unpacking",
+      "Point out an existing scratch while picking up a rental car",
+      "Ask how to request a refund after an organizer cancels a class"
+    ]
+  },
+  "parking": {
+    "domain": "driving_parking",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask which row of spaces a parking sign applies to",
+      "Find out where the residents' parking zone ends",
+      "Find the entrance to the clinic car park",
+      "Explain that the parking machine has kept the ticket",
+      "Ask a driver to clear a blocked gate",
+      "Find a convenient place to drop off a passenger",
+      "Tell the owner of a car that you bumped its bumper",
+      "Ask where a van can stop to unload"
+    ]
+  },
+  "car_service": {
+    "domain": "driving_parking",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Describe a noise that only happens when the car turns",
+      "Ask the mechanic to show you the part they propose replacing",
+      "Explain that a wiper leaves a streak in front of the driver",
+      "Ask to be present when the car is first inspected",
+      "Find out what is included in a tire shop's estimate",
+      "Show which button on the car key no longer works",
+      "Arrange to collect a car after the garage closes",
+      "Describe your location to roadside assistance using a landmark"
+    ]
+  },
+  "public_transport": {
+    "domain": "transport_fares_routes",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Find a temporary bus stop while a street is being repaired",
+      "Ask which side the train doors will open on",
+      "Ask a passenger to steady a folded stroller",
+      "Choose a connection with a lift",
+      "Show a visitor where to get off using a map",
+      "Find which side of the road the return bus stops on",
+      "Choose a carriage near the exit of your destination station",
+      "Explain that two similar-looking buses go to different neighborhoods"
+    ]
+  },
+  "taxis_and_rides": {
+    "domain": "transport_fares_routes",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Tell a driver which entrance to meet you at",
+      "Ask whether a folding chair will fit in the trunk",
+      "Ask to stop where someone can get out with a walking stick",
+      "Work out which side of the street a taxi can approach",
+      "Agree on a short stop on the way",
+      "Ask a driver to check the back seat after a ride",
+      "Offer a lift as far as a convenient connection",
+      "Arrange transport for a group that cannot fit in one car"
+    ]
+  },
+  "bikes_and_scooters": {
+    "domain": "sports_recreation",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Set the saddle height when collecting a rented bike",
+      "Borrow a pump from someone by the bike path",
+      "Find the edge of the allowed return area for a rental",
+      "Ask to park a bicycle in a gated courtyard during a visit",
+      "Tell a mechanic which gear makes the chain skip",
+      "Agree who should ride through a narrow opening first",
+      "Find a way around a bike path that ends at stairs",
+      "Compare how two helmets fit"
+    ]
+  },
+  "parcels_and_collection": {
+    "domain": "postal_parcels",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Find which pickup point has your parcel",
+      "Explain how to tell two similar entrances apart",
+      "Report that the barcode on a parcel label is smudged",
+      "Arrange for a second person to help collect a heavy box",
+      "Ask for extra packing around a fragile object",
+      "Arrange for someone who will be home to receive the parcel",
+      "Identify your parcel by its shape and wrapping",
+      "Find where to get a dispatch receipt or postal stamp"
+    ]
+  },
+  "hotels_and_stays": {
+    "domain": "travel_day_trips",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask to be shown an entrance without stairs",
+      "Leave luggage at reception after checking out",
+      "Explain why you would like a room farther from the lift",
+      "Find out how to collect a key when arriving late at night",
+      "Ask for an early breakfast to take away",
+      "Find out how to open the gate when coming back late",
+      "Ask for a second key card for the person sharing your room",
+      "Ask where wet clothes can be hung to dry"
+    ]
+  },
+  "airports_and_tours": {
+    "domain": "travel_day_trips",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Describe what makes your suitcase different from a similar one",
+      "Ask where to arrange help with an airport connection",
+      "Choose a meeting point for people on different flights",
+      "Find where to get a torn luggage tag reattached",
+      "Ask an organizer to mark the end of a tour on your map",
+      "Arrange where to join a tour group partway through",
+      "Ask if there will be a place to rest briefly on a tour",
+      "Choose where to wait after screening for a companion who takes longer"
+    ]
+  },
+  "apartment_rental": {
+    "domain": "housing_landlord",
+    "formats": [
+      "dialog",
+      "everyday"
+    ],
+    "topics": [
+      "Record the condition of the furniture together when moving in",
+      "Find out which key opens the shared storage room",
+      "Ask where the apartment water can be shut off",
+      "Discuss whether a pet can live in the apartment",
+      "Find out who will collect furniture left by previous tenants",
+      "Show marks on the wall that were there before moving in",
+      "Arrange for a technician to get into the apartment when you are away",
+      "Arrange to return the keys after moving to another city"
+    ]
+  },
+  "home_repairs": {
+    "domain": "home_repairs_utilities",
+    "formats": [
+      "dialog",
+      "everyday"
+    ],
+    "topics": [
+      "Describe when water appears underneath the sink",
+      "Tell a technician which appliance was running when the lights went out",
+      "Choose which way a replacement door should open",
+      "Compare two tile samples in daylight",
+      "Ask how long a passage will be unavailable during repairs",
+      "Agree where to leave access to a meter",
+      "Ask if removal of the old appliance is included",
+      "Ask a technician to show what portion of the furniture needs dismantling"
+    ]
+  },
+  "moving_and_furnishing": {
+    "domain": "housing_landlord",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Check whether a wardrobe will fit around a turn in the stairs",
+      "Tell movers which room each box should go to",
+      "Set aside one box for the first night in a new home",
+      "Agree where to leave an old sofa for someone collecting it",
+      "Move a rug before a visit by someone using a walker",
+      "Decide which boxes should travel separately from the furniture",
+      "Find a suitable way to hang a picture on a particular wall",
+      "Move a desk so daylight comes from the side"
+    ]
+  },
+  "neighbors_and_common_areas": {
+    "domain": "neighbors_building",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Agree where to move bicycles to leave room for a stroller",
+      "Hand a neighbor a letter delivered to the wrong mailbox",
+      "Tell a neighbor their window is open before rain",
+      "Agree where to put a shelf for exchanging books",
+      "Ask a neighbor to let you know when the service lift is free",
+      "Ask a neighbor to help identify a ring found outside",
+      "Discuss where to put a bench in the courtyard",
+      "Agree with a ground-floor resident how visitors should get their attention"
+    ]
+  },
+  "municipal_services": {
+    "domain": "municipal_services",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Use a photo to explain where a paving stone sticks up",
+      "Find where to drop off spent batteries or an old appliance",
+      "Ask where to take a large piece of packaging",
+      "Report broken glass beside a playground",
+      "Ask for a larger route map at a neighborhood event",
+      "Find a locker or restroom in a public building",
+      "Explain which side to approach a courtyard from",
+      "Find where to collect items after a shared room was repaired"
+    ]
+  },
+  "documents_and_applications": {
+    "domain": "government_documents",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Explain why a surname is spelled differently on two documents",
+      "Ask for a copy of a damaged certificate",
+      "Find out whether another person can collect a finished document",
+      "Ask a translator to include the official stamp",
+      "Point out that two names were swapped in a document",
+      "Check whether a digital copy is accepted for a particular application",
+      "Hand over separate sets of papers for two family members",
+      "Ask for proof that your documents were received"
+    ]
+  },
+  "phones_and_digital_services": {
+    "domain": "digital_accounts",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Send a location pin at the correct entrance instead of the general address",
+      "Save a ticket so it can open without internet",
+      "Show an error on screen while covering personal details",
+      "Make television subtitles larger for someone else",
+      "Record a device's unusual sound to show the repair technician",
+      "Remove a location tag from a photo before sharing it",
+      "Ask for a long address by text to paste into navigation",
+      "Change the language on a self-service terminal"
+    ]
+  },
+  "health_services": {
+    "domain": "health_appointments",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Tell a dentist which tooth bothers you when chewing",
+      "Describe to a doctor the movement that brings on pain",
+      "Ask how to prepare for a scheduled test",
+      "Ask for a plain-language explanation of an abbreviation in a report",
+      "Show an optician where glasses press behind the ear",
+      "Ask a pharmacist to point out the name on a package",
+      "Find out where to obtain a copy of test results",
+      "Ask someone at the clinic to write down whom to contact with follow-up questions"
+    ]
+  },
+  "accessibility": {
+    "domain": "municipal_services",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask someone to face you so you can read their lips",
+      "Read a notice aloud to someone who has trouble seeing it",
+      "Find a seat for someone who cannot stand for long",
+      "Ask for a clear approach to a table",
+      "Ask whether a venue offers hearing assistance",
+      "Ask how to help a person with a walking stick get through a door",
+      "Find a quiet room to rest at a loud event",
+      "Ask a staff member to show you the route without stairs"
+    ]
+  },
+  "school_and_childcare": {
+    "domain": "school_childcare",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask if a parent can come along to a trial class",
+      "Explain that a child struggles in a noisy group",
+      "Find out which class materials are supplied on site",
+      "Discuss how a child will get to know their new classmates",
+      "Ask a teacher to show an example without revealing the answer",
+      "Find where forgotten sports equipment is kept",
+      "Discuss a seat closer to the board",
+      "Ask a coach to give a beginner time to get used to things before the first game"
+    ]
+  },
+  "family_and_care": {
+    "domain": "family_friends",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Help a relative collect their questions for an appointment",
+      "Tell a babysitter which objects a child looks for at bedtime",
+      "Arrange a visit to a relative who just returned from hospital",
+      "Ask whether someone would prefer help with shopping or with getting somewhere",
+      "Ask relatives to call before they visit",
+      "Decide who would like to keep a set of old family photographs",
+      "Give a child time to answer an adult's question on their own",
+      "Offer to take care of one concrete task for a person having a hard time"
+    ]
+  },
+  "job_search": {
+    "domain": "employment_jobs",
+    "formats": [
+      "dialog",
+      "everyday"
+    ],
+    "topics": [
+      "Ask whether to bring work samples to an interview",
+      "Ask to move an interview to a place where it is easier to hear",
+      "Describe a skill learned outside your previous job",
+      "Ask what happens on the first day of work",
+      "Find out who answers questions during training",
+      "Explain when you could start after finishing your current work",
+      "Ask for a written description of the proposed employment terms",
+      "Politely decline a position and give a reason"
+    ]
+  },
+  "workplace_conversations": {
+    "domain": "work_pay",
+    "formats": [
+      "dialog",
+      "everyday"
+    ],
+    "topics": [
+      "Ask to see one good example of the expected result",
+      "Agree who will explain a decision to a customer",
+      "Ask to finish your point in a meeting",
+      "Say that a figure needs checking against the paperwork",
+      "Volunteer to handle the part of a task you know best",
+      "Tell a supervisor you have not used a particular tool before",
+      "Decide who will present a shared project",
+      "Explain to a newcomer when to pass a question to the supervisor"
+    ]
+  },
+  "language_learning": {
+    "domain": "books_reading",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask a partner to correct pronunciation after you finish a phrase",
+      "Ask someone to say the same thing in simpler words",
+      "Find a more polite way to phrase a request in conversation",
+      "Repeat an instruction in your own words to check your understanding",
+      "Ask someone to write an unfamiliar word in Hebrew",
+      "Agree to use voice messages for a language exchange",
+      "Explain where a literal translation led you astray",
+      "Ask someone to repeat their surname more slowly before an introduction"
+    ]
+  },
+  "pets": {
+    "domain": "pets_veterinary",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Read the number on a found dog's tag",
+      "Describe a change in a cat's behavior to the vet",
+      "Tell a pet sitter how an animal reacts to other pets",
+      "Ask a dog owner to wait while a child walks past",
+      "Check that a pet carrier fits a particular trip",
+      "Tell a groomer which paw an animal does not let people touch",
+      "Show someone how to latch a cage door",
+      "Describe the space and routine your household can offer an animal from a shelter"
+    ]
+  },
+  "sport_and_swimming": {
+    "domain": "sports_recreation",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask to see a movement demonstrated from the side",
+      "Compare two group levels at a trial class",
+      "Ask where to leave a valuable item before swimming",
+      "Ask a partner to start at an easier pace",
+      "Offer a beginner a different role in a team game",
+      "Decide how to continue after a disputed point",
+      "Find out what to bring to your first class",
+      "Agree on turns when several people want the same exercise machine"
+    ]
+  },
+  "beach_and_outdoors": {
+    "domain": "nature_outdoors",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask a lifeguard where people can enter the water today",
+      "Choose the path with fewer steps",
+      "Explain why you want to turn back because of the wind",
+      "Find a shaded resting place for a group with children",
+      "Agree who will stay with the bags",
+      "Ask where water bottles can be refilled along a route",
+      "Show a stranger where their trail starts",
+      "Tell the walk leader that the group's pace is too fast for you"
+    ]
+  },
+  "cinema_theater_and_museums": {
+    "domain": "arts_events",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask which language the subtitles will be in",
+      "Find a seat from which the translation above the stage is visible",
+      "Find out whether late arrivals can enter a show",
+      "Ask where to get an audio guide in your language",
+      "Ask people to leave a clear path to a seat for someone using a walking stick",
+      "Explain why you want to go back to one exhibit",
+      "Discuss a film while keeping spoilers from a third person",
+      "Find the room for a discussion with the director after the screening"
+    ]
+  },
+  "workshops_and_hobbies": {
+    "domain": "creative_hobbies",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask a potter to show how to strengthen the rim of a cup",
+      "Find out whether you can bring your own fabric to a class",
+      "Ask a photographer where to place the light",
+      "Compare two fasteners for a piece of jewelry",
+      "Agree where to leave an unfinished project after a class",
+      "Ask a music teacher to play a passage more slowly",
+      "Ask how to get a print of something you made",
+      "Choose a project that can be finished during one trial lesson"
+    ]
+  },
+  "visits_celebrations_and_gifts": {
+    "domain": "family_friends",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask the host what you could bring for dinner",
+      "Offer a guest a portion to take to someone who could not come",
+      "Tell the host you need to leave before dessert",
+      "Ask to take a group photo once everyone arrives",
+      "Let a child hand over a gift themselves",
+      "Check if someone would enjoy a surprise involving people they do not know",
+      "Suggest muting a family video before showing it to guests",
+      "Send a gift with a friend and ask them to say who it is from"
+    ]
+  },
+  "volunteering_and_exchange": {
+    "domain": "community_activities",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Offer a seated role to someone helping at a clothing drive",
+      "Find out which items a donation center actually needs",
+      "Arrange to give a bicycle to another family",
+      "Ask if a library takes books in a particular language",
+      "Help a participant introduce their stand to neighbors",
+      "Suggest adding a map of the accessible entrance to a poster",
+      "Find someone who can collect leftovers after an event",
+      "Take a photo for a swap listing that clearly shows the item's flaw"
+    ]
+  },
+  "awkward_and_unexpected_talks": {
+    "domain": "family_friends",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask a photographer to keep a picture of a child offline",
+      "Tell an acquaintance that their joke hurt you",
+      "Respond calmly when someone keeps interrupting",
+      "Ask a passerby to stay while you call someone close to you",
+      "Tell a friend you only want them to listen for a moment",
+      "Offer help to someone who dropped their shopping",
+      "Admit that you did not recognize someone when you met",
+      "End a conversation politely because you have to leave"
+    ]
+  }
+}

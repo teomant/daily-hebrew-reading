@@ -1,5 +1,13 @@
 # Implementation log
 
+## 2026-12-13
+
+- Added an editable catalog of 320 practical situations for EVERYDAY, DIALOG, and SHORTS, including a personal services domain for hairdressing, manicures, tailoring, and dry cleaning. The existing planners receive up to three optional suggestions per item. A shared date-based rotation supplies fresh options to retries and replacements.
+- Added 64 open questions for HISTORY discovery, with different selections on the Israeli passes and a separate bank for the Jewish-history fallback. Search continues to identify subjects through evidence.
+- Kept topic guidance advisory within existing requests, with the usual metadata and acceptance checks applied to the actual output.
+- Removed reading-time labels from homes, issue pages, archives, story cards, and article headers. Removed client-side minute formatting and preserved the stored index format.
+- Passed 90 generation and build tests, repository content validation, and a check of the rendered pages in both interface languages and all three editions. Verification used no paid model calls.
+
 ## 2026-12-07
 
 - Fixed the home-page random-article test after the December 6 issue published different articles in each edition. The test now uses the Alef archive and checks the exact set of article URLs. Both December 7 preflight failures reproduced as `KeyError: 'alef'` when the test tried to render an article available only in other editions.

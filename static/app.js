@@ -38,9 +38,6 @@
   };
   const textFor = units => units.reduce((text, unit, index) => text + (index && unitsNeedSpace(units[index - 1], unit) ? " " : "") + unit.text, "");
   const levelInfo = id => levels.find(level => level.id === id) || levels[0];
-  const wordCount = level => level.paragraphs.reduce((total, paragraph) => total + paragraph.reduce((sum, unit) => sum + (unit.type === "separator" ? 0 : Math.max(1, unit.text.trim().split(/\s+/).length)), 0), 0);
-  const storyMinutes = story => Math.max(1, Math.ceil(wordCount(story.levels[readingLevel]) / levelInfo(readingLevel).learnerWordsPerMinute));
-  const issueMinutes = () => issue.stories.reduce((sum, story) => sum + storyMinutes(story), 0);
   const randomIndex = length => {
     if (window.crypto?.getRandomValues) {
       const value = new Uint32Array(1);
@@ -48,11 +45,6 @@
       return Math.floor(value[0] / 2 ** 32 * length);
     }
     return Math.floor(Math.random() * length);
-  };
-  const minuteWord = count => {
-    const category = new Intl.PluralRules(interfaceLocale).select(count);
-    const key = category === "one" ? "meta.minute" : category === "few" ? "meta.minutesFew" : "meta.minutesMany";
-    return locales[interfaceLocale][key] || locales[interfaceLocale]["meta.minutesMany"];
   };
   const formatDate = value => new Intl.DateTimeFormat(interfaceLocale, {day:"numeric", month:"long", year:"numeric", timeZone:"UTC"}).format(new Date(`${value}T00:00:00Z`));
   const kind = story => {
@@ -124,7 +116,6 @@
       section.append(number, paragraph);
       return section;
     }));
-    document.querySelector("[data-article-minutes]").textContent = `${storyMinutes(story)} ${minuteWord(storyMinutes(story))}`;
     const info = levelInfo(readingLevel);
     document.querySelector("[data-article-level]").textContent = `${info.label} · ${info.approximateCefr}`;
     document.querySelectorAll(".article-pagination [data-story-target]").forEach(link => {
@@ -140,12 +131,10 @@
       const content = story.levels[readingLevel];
       card.querySelector("[data-story-title]").textContent = textFor(content.title);
       card.querySelector("[data-story-teaser]").textContent = textFor(content.teaser);
-      card.querySelector("[data-story-minutes]").textContent = `${storyMinutes(story)} ${minuteWord(storyMinutes(story))}`;
       card.querySelector("[data-story-kind]").textContent = kind(story);
       const image = card.querySelector("img");
       if (image && story.image) image.alt = story.image.alt[interfaceLocale] || Object.values(story.image.alt)[0];
     });
-    document.querySelectorAll("[data-issue-minutes]").forEach(node => node.textContent = issueMinutes());
   }
 
   function renderLocale() {
@@ -154,11 +143,6 @@
     document.querySelector(".site-nav")?.setAttribute("aria-label", copy("accessibility.primaryNavigation"));
     document.querySelectorAll("[data-date]").forEach(node => node.textContent = formatDate(node.dataset.date));
     document.querySelectorAll("[data-type-count]").forEach(node => node.textContent = `${node.dataset.count} ${copy(`type.${node.dataset.typeCount}`)}`);
-    document.querySelectorAll("[data-minutes-word]").forEach(node => {
-      const sibling = node.previousElementSibling;
-      const count = node.dataset.minutes ? Number(node.dataset.minutes) : (sibling && Number(sibling.textContent));
-      node.textContent = minuteWord(Number.isFinite(count) ? count : 2);
-    });
     const select = document.getElementById("interface-locale");
     if (select) select.value = interfaceLocale;
     if (issue && page === "article") {

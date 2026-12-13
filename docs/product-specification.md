@@ -22,7 +22,7 @@ A new issue is generated automatically every day. A typical issue contains:
 This normally produces 12 pages.
 Missing sourced material may make the issue smaller, but it does not expand the fixed generated allocation.
 
-Reading time is calculated from the resulting content rather than enforced as a generation quota. CURRENT articles normally contain 2–4 paragraphs as the material supports; the generation schema permits 2–12. Alef HISTORY and EVERYDAY normally use 2–4 short paragraphs, with a schema minimum of two.
+CURRENT articles normally contain 2–4 paragraphs as the material supports; the generation schema permits 2–12. Alef HISTORY and EVERYDAY normally use 2–4 short paragraphs, with a schema minimum of two.
 Alef Plus and Bet HISTORY and EVERYDAY permit 2–12 paragraphs, with the same minimum of two as Alef.
 Two or three complete paragraphs are enough when they cover the material; use 4–5 only when distinct supported details need the space.
 DIALOG uses 8–12 short speaker turns, each on its own line.
@@ -262,12 +262,16 @@ Missing legacy values remain valid.
 Preserve patterns and individual SHORTS briefs in recent and same-day append context.
 Planners compare patterns across domains and vary the communicative purpose. Detailed scenario context covers seven days plus the existing issue. A separate domain ranking uses 28 prior calendar days and counts each domain once per issue date across editions and formats.
 
+The scenario catalog supplies up to three optional starters per planned EVERYDAY, DIALOG, or SHORTS item. Its initial 320 situations cover practical services, errands, travel, home life, work, and recreation. Python rotates eligible starters by date, spreads suggestions across domains and activity groups, and gives preference to domains absent from the current selections. Retries and replacements draw from the remaining catalog. Planners may use a different suitable scenario and record the actual activity in the ordinary brief and metadata. Catalog matching plays no part in accepting a story.
+
 For a new complete issue, the generated allocation targets one ten-item VERBS page, three EVERYDAY stories, two DIALOG stories, and one SHORTS page with eleven items; zero valid SHORTS items omit only that page.
 The normal sourced target is two CURRENT and three HISTORY stories.
 Discovery returns up to eighteen screening candidates, including up to six genuine CURRENT subjects.
 All discovery passes may return fewer candidates, even none, within the research budget.
 CURRENT candidates with no actual event, no usable source after cleanup, or no established Israeli setting are discarded, and an unfilled CURRENT slot is preferable to a placeholder article.
 Duplicate-reviewed but unselected HISTORY candidates remain in a reserve queue, with Israel-focused passes ordered ahead of the worldwide fallback.
+
+HISTORY discovery can use up to four rotating open questions per pass. Questions cover people, decisions, places, institutions, projects, and changes in everyday life. They give search angles and leave the subject, place, and period to the evidence. The initial catalog has 48 questions for the Israeli passes and 16 for the final Jewish-history fallback. The existing discovery and research requests carry the guidance and factual coverage, respectively.
 Deep research normally uses one batched call for the selected three.
 Two consecutive HISTORY research request failures abort generation rather than silently publishing an all-generated substitute issue.
 Missing sourced slots do not expand the generated allocation.
@@ -288,7 +292,7 @@ This updates card and article-navigation order.
 ## 12. Generated-scenario domains
 
 The essential pool covers banking and credit, bills and taxes, government documents, health appointments, injuries and symptoms, pharmacies and prescriptions, housing and landlords, home repairs and utilities, work and pay, insurance claims, travel documents, municipal services, employment and job search, and social benefits.
-The routine pool covers supermarket queues, shopping returns, pets and veterinary care, transport routes and fares, driving and parking, delivery and customer service, digital accounts, school and childcare, neighbors and building issues, food service orders, phone and internet service, post and parcels, and everyday relationships with family and friends.
+The routine pool covers supermarket queues, shopping returns, personal services such as hairdressing and tailoring, pets and veterinary care, transport routes and fares, driving and parking, delivery and customer service, digital accounts, school and childcare, neighbors and building issues, food service orders, phone and internet service, post and parcels, and everyday relationships with family and friends.
 The experience pool covers cooking, day trips and travel, arts and events, nature and outdoor activities, books and reading, recreational sports, creative hobbies, and community activities.
 
 ## 13. Do not repeat scenarios
@@ -332,7 +336,7 @@ The MVP does not need roots, binyanim, conjugation, transliteration, niqqud, wor
 
 On desktop, hover reveals a translation and keyboard focus must provide the same access. On mobile, tapping reveals it and tapping outside closes it. The reader chooses one available translation language and sees only that language. The initial choices are RU and EN. The popover must not move the text or break the layout.
 
-The site interface itself also has an independent language selector, initially with Russian and English options. Interface language changes navigation, labels, categories, dates, reading-time text, source labels, and accessibility text; it does not translate the Hebrew article content. Interface strings live in locale dictionaries keyed by locale code, and UI components must not contain language-specific branching. Persist the selected interface language in `localStorage`.
+The site interface itself also has an independent language selector, initially with Russian and English options. Interface language changes navigation, labels, categories, dates, source labels, and accessibility text; it does not translate the Hebrew article content. Interface strings live in locale dictionaries keyed by locale code, and UI components must not contain language-specific branching. Persist the selected interface language in `localStorage`.
 
 ## 19. Site structure and URLs
 
@@ -345,7 +349,7 @@ Compatibility pages also provide ordinary links when JavaScript is disabled.
 
 ## 20. Home page
 
-Each edition home shows its latest available issue, date, page count, reading time, and complete story list.
+Each edition home shows its latest available issue, date, page count, and complete story list.
 Keep the cream, teal, and rust editorial design with a compact introduction and prominent edition links.
 An edition link navigates to a separate page.
 Archive and random links remain within the edition.
@@ -355,13 +359,13 @@ Do not advertise a fixed reading duration or publication time.
 ## 21. Day page
 
 The dated page shows the selected edition's table of contents.
-Cards contain Hebrew titles, categories, teasers, reading times, and fixed-edition article links.
+Cards contain Hebrew titles, categories, teasers, and fixed-edition article links.
 Edition navigation lists only editions available on that date.
-Counts and reading times are computed for the selected edition.
+Counts refer to the selected edition.
 
 ## 22. Article page
 
-Show the article's fixed edition, date, type, title, reading time, and text.
+Show the article's fixed edition, date, type, title, and text.
 Do not show a reading-level switch.
 Retain translation-language and interface-language controls, lexical popovers, and available sources.
 Back, previous, next, random, brand, and archive navigation remain in the edition.
@@ -371,9 +375,9 @@ Persist the chosen edition for future visits through old links.
 Translation and interface languages remain separate preferences.
 Reading must work when browser storage is unavailable.
 
-## 23. Reading time
+## 23. Reading-time metadata
 
-Show approximate reading time for each article and issue. A simple calculation based on Hebrew word count and level is sufficient. It should reflect that a learner reads more slowly than a native speaker, without imposing a fixed issue-duration target.
+Reading-time estimates are retained in the stored edition index for schema compatibility. Reader-facing pages omit those estimates.
 
 ## 24. Sources and external images
 
@@ -601,7 +605,7 @@ Do not present invented current news as factual reporting.
 
 ## 39. User experience
 
-The product should feel like a small daily magazine for a full commute. A day page shows the date, story count, approximate reading time, edition navigation links, and concise cards for locally relevant CURRENT, practical EVERYDAY, natural DIALOG, and relatable HISTORY entries. Opening one should provide a calm reading experience followed by a simple move to the next.
+The product should feel like a small daily magazine for a full commute. A day page shows the date, story count, edition navigation links, and concise cards for locally relevant CURRENT, practical EVERYDAY, natural DIALOG, and relatable HISTORY entries. Opening one should provide a calm reading experience followed by a simple move to the next.
 
 ## 40. Product philosophy
 
