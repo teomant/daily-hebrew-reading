@@ -57458,6 +57458,1309 @@
         "outcome": "Take water and the sketchbook, leave the snacks at home, and stop to sketch a flowering tree"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "customer-checks-a-foreign-currency-total-before-paying",
+      "domain": "banking_credit",
+      "scenario": "customer_and_friend_notice_they_are_viewing_item_price_not_final_checkout_total",
+      "lexicalThemes": [
+        "currency",
+        "checkout total",
+        "purchase",
+        "confirm",
+        "screen"
+      ],
+      "targetVocabulary": [
+        "total",
+        "currency",
+        "confirm",
+        "price"
+      ],
+      "brief": "A woman wants to buy a bag online at a price shown in another currency. She and her friend read the displayed amount together, realize it is the item price rather than the final checkout total, and pause before confirming the purchase.",
+      "storyPattern": {
+        "goal": "Avoid confirming a purchase before understanding its displayed total",
+        "relationship": "Customer checking an online purchase with a friend",
+        "interaction": "Point out that the displayed amount may be the item price rather than the final total and ask a friend to check it together",
+        "outcome": "Notice the checkout total has not been reviewed and pause before confirming"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-checks-a-digital-copy-before-an-application",
+      "domain": "government_documents",
+      "scenario": "resident_notes_a_question_about_acceptance_of_a_digital_supporting_document_copy",
+      "lexicalThemes": [
+        "application",
+        "supporting document",
+        "digital copy",
+        "uncertain requirement"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "document",
+        "application",
+        "ask"
+      ],
+      "brief": "Roni prepares her own application and notices that she has a supporting document on her phone. Unsure whether that copy is suitable, she writes down the question beside the application and leaves the form unfinished rather than guessing.",
+      "storyPattern": {
+        "goal": "Avoid assuming whether a digital document copy is suitable for an application",
+        "relationship": "Resident preparing her own application",
+        "interaction": "Recognize uncertainty about a document format and record a clear question for verification",
+        "outcome": "Leave the form unfinished and keep the question with the application"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "policyholder-notes-what-she-saw-on-a-damaged-suitcase",
+      "domain": "insurance_claims",
+      "scenario": "traveler_notes_visible_loose_suitcase_wheel",
+      "lexicalThemes": [
+        "suitcase",
+        "loose wheel",
+        "visible condition",
+        "factual description",
+        "receipt"
+      ],
+      "targetVocabulary": [
+        "גלגל",
+        "רופף",
+        "לתאר",
+        "קבלה"
+      ],
+      "brief": "A traveler tells her insurance representative that one suitcase wheel is loose but does not know when it happened. She writes down what she can see and keeps the note with the receipt.",
+      "storyPattern": {
+        "goal": "Record visible damage to a travel item without inventing its cause",
+        "relationship": "Policyholder describing her own suitcase to an insurance representative",
+        "interaction": "State what is visibly wrong and distinguish observation from an uncertain explanation",
+        "outcome": "Write a factual description and keep it with the purchase receipt"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-asks-how-to-update-contact-details-for-benefits",
+      "domain": "social_benefits",
+      "scenario": "resident_reports_changed_phone_number_and_writes_it_down",
+      "lexicalThemes": [
+        "contact details",
+        "phone number",
+        "office",
+        "checking information"
+      ],
+      "targetVocabulary": [
+        "number",
+        "changed",
+        "check",
+        "write down"
+      ],
+      "brief": "A resident tells a benefits-office worker that her phone number has changed and asks whether the office has the new one. The worker cannot confirm it during their brief exchange, so the resident writes down the number to provide it later.",
+      "storyPattern": {
+        "goal": "Make sure the office has the resident's current contact number",
+        "relationship": "Resident speaking with a benefits-office worker",
+        "interaction": "The resident says her phone number changed and asks whether the new number is on file",
+        "outcome": "The worker cannot check it then, so the resident writes down the number to provide it next time"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "visitor-asks-about-the-stamp-on-a-translated-document",
+      "domain": "travel_documents",
+      "scenario": "traveler_asks_translator_to_identify_stamp_on_translated_document",
+      "lexicalThemes": [
+        "translation",
+        "stamp",
+        "final page",
+        "document"
+      ],
+      "targetVocabulary": [
+        "חותמת",
+        "עמוד",
+        "תרגום",
+        "מצביעה"
+      ],
+      "brief": "Maya points to a stamp on the last page of a translated document and asks the translator what it is. The translator confirms that it is the stamp on the translation.",
+      "storyPattern": {
+        "goal": "Identify a stamp on a translated travel document",
+        "relationship": "Traveler and translator reviewing a document together",
+        "interaction": "Point to a mark and ask the translator to identify what it is",
+        "outcome": "Learn that the mark is the stamp on the translation"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "customer-asks-a-tailor-to-match-a-replacement-button",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_a_matching_button_to_guide_replacement",
+      "lexicalThemes": [
+        "tailor",
+        "shirt",
+        "button",
+        "match"
+      ],
+      "targetVocabulary": [
+        "button",
+        "shirt",
+        "match",
+        "replace"
+      ],
+      "brief": "A woman brings a shirt with a missing button to a tailor, points to a matching button on the sleeve, and the tailor selects a similar replacement from a small box.",
+      "storyPattern": {
+        "goal": "Replace a missing shirt button with one that looks similar",
+        "relationship": "Customer and tailor",
+        "interaction": "The customer points to a matching button on the sleeve as a guide for choosing a replacement",
+        "outcome": "The tailor chooses a similar button from a small box"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "driver-asks-to-watch-the-first-car-inspection",
+      "domain": "driving_parking",
+      "scenario": "driver_and_mechanic_examine_a_car_dent_together",
+      "lexicalThemes": [
+        "car",
+        "repair shop",
+        "dent",
+        "inspection"
+      ],
+      "targetVocabulary": [
+        "שקע",
+        "לבדוק",
+        "יחד",
+        "מכונאי"
+      ],
+      "brief": "A driver brings her car to a repair shop and asks to be present when the mechanic first examines a dent near the rear door. The mechanic agrees, and they look at the dent together before discussing repairs.",
+      "storyPattern": {
+        "goal": "See the initial inspection of a car dent before discussing repairs",
+        "relationship": "Driver and mechanic at a repair shop",
+        "interaction": "The driver asks to be present while the mechanic first examines the visible damage",
+        "outcome": "The mechanic agrees, and they look at the dent together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-take-a-group-photo-after-everyone-arrives",
+      "domain": "family_friends",
+      "scenario": "friends_wait_to_take_a_group_photo_until_all_guests_arrive",
+      "lexicalThemes": [
+        "group photo",
+        "guests",
+        "arrival",
+        "waiting"
+      ],
+      "targetVocabulary": [
+        "תמונה",
+        "להגיע",
+        "לחכות",
+        "כולם"
+      ],
+      "brief": "At a family gathering, friends want to take a group photo. Noa notices that two guests have not arrived and suggests waiting; everyone agrees and puts the phone aside.",
+      "storyPattern": {
+        "goal": "Include all guests in a group photograph",
+        "relationship": "Friends attending a family gathering",
+        "interaction": "Point out that some guests are missing and propose waiting before taking the photo",
+        "outcome": "The group agrees and sets the phone aside"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "shopper-weighs-nuts-without-counting-her-jar",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_nuts_be_weighed_without_her_own_jar",
+      "lexicalThemes": [
+        "nuts",
+        "jar",
+        "weighing",
+        "market counter"
+      ],
+      "targetVocabulary": [
+        "אגוזים",
+        "צנצנת",
+        "ריקה",
+        "לשקול"
+      ],
+      "brief": "At a market, a shopper puts nuts in her own jar and asks the vendor to weigh the nuts without the jar. The vendor sets the empty jar aside, weighs the nuts, and returns the jar filled.",
+      "storyPattern": {
+        "goal": "Weigh loose nuts without including the shopper's container",
+        "relationship": "Shopper and market vendor",
+        "interaction": "The shopper puts nuts in her own jar and asks the vendor to weigh them without the jar",
+        "outcome": "The vendor sets the empty jar aside, weighs the nuts, and returns it filled"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-reports-a-broken-bench-near-a-walking-path",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_a_loose_slat_on_a_bench_and_uses_another_seat",
+      "lexicalThemes": [
+        "bench",
+        "loose slat",
+        "walking path",
+        "location"
+      ],
+      "targetVocabulary": [
+        "bench",
+        "loose",
+        "near",
+        "another"
+      ],
+      "brief": "A resident spots a loose slat on a bench beside a neighborhood walking path, tells a municipal worker where it is, and rests at another bench.",
+      "storyPattern": {
+        "goal": "Make a damaged public bench known while choosing a usable place to rest",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Describe the visible damage and identify the bench by its location",
+        "outcome": "The worker notes the location, and the resident rests at another bench"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-choose-a-different-role-in-a-team-game",
+      "domain": "sports_recreation",
+      "scenario": "beginner_explains_preference_and_switches_to_playing_in_the_back",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "position",
+        "support"
+      ],
+      "targetVocabulary": [
+        "role",
+        "position",
+        "try",
+        "switch"
+      ],
+      "brief": "A beginner tells her teammate that she is uncomfortable playing up front and asks to try playing in the back instead. Her teammate agrees, and they switch places.",
+      "storyPattern": {
+        "goal": "Find a comfortable way for a beginner to participate in a team game",
+        "relationship": "Beginner and teammate playing together",
+        "interaction": "Explain discomfort with one position and propose trying a supporting role",
+        "outcome": "The teammate agrees, and they switch positions"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-asks-clinic-to-explain-a-report-abbreviation",
+      "domain": "health_appointments",
+      "scenario": "resident_asks_clinic_to_explain_an_abbreviation_in_a_report",
+      "lexicalThemes": [
+        "medical reports",
+        "plain-language clarification",
+        "follow-up questions",
+        "appointment paperwork"
+      ],
+      "targetVocabulary": [
+        "report",
+        "abbreviation",
+        "sentence",
+        "explain",
+        "understand",
+        "action",
+        "appointment papers"
+      ],
+      "brief": "Mia receives a clinic report and calls to ask what an unfamiliar abbreviation means and whether the report asks her to do anything. A clinic staff member explains that it labels a section, points out the relevant sentence, and Mia keeps the report with her appointment papers.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar label in a personal report before deciding what to do",
+        "relationship": "Resident clarifying her own report with clinic staff",
+        "interaction": "Point out an unfamiliar abbreviation, ask what it means in context, and check whether the report asks for any action",
+        "outcome": "Understand that the abbreviation labels a section and keep the report with appointment papers"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-asks-to-add-a-helper-for-a-heavy-postal-parcel",
+      "domain": "postal_parcels",
+      "scenario": "resident_arranges_for_her_brother_to_help_carry_a_heavy_parcel_from_the_post_office",
+      "lexicalThemes": [
+        "collecting a parcel",
+        "weight and carrying",
+        "asking for assistance",
+        "checking a label"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "box",
+        "heavy",
+        "carry",
+        "counter",
+        "label",
+        "help"
+      ],
+      "brief": "A woman collects a large, heavy parcel at a post office. The clerk brings it to the counter, and the woman and her brother carry it out together.",
+      "storyPattern": {
+        "goal": "Collect a bulky item without trying to carry more than one person can manage",
+        "relationship": "Parcel recipient working with a clerk and a family member",
+        "interaction": "Explain the carrying difficulty and ask how a companion can assist, then clarify what the clerk can do at the counter",
+        "outcome": "Have the parcel brought within reach and carry it out together with the companion"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-choose-a-shorter-route-on-a-day-trip",
+      "domain": "travel_day_trips",
+      "scenario": "friends_choose_a_shorter_day_trip_route_after_spending_longer_at_a_stop",
+      "lexicalThemes": [
+        "day trips",
+        "routes and signs",
+        "preferences and reasons",
+        "time planning"
+      ],
+      "targetVocabulary": [
+        "junction",
+        "route",
+        "shorter",
+        "longer",
+        "viewpoint",
+        "sign",
+        "bus stop"
+      ],
+      "brief": "Two friends on a day trip choose the shorter route after spending longer than expected at their first stop. They pause at a nearby viewpoint and reach the bus stop with time to get a drink.",
+      "storyPattern": {
+        "goal": "Adjust an outing's route to fit the time and energy the travelers have left",
+        "relationship": "Two adult friends sharing a day trip",
+        "interaction": "Express a preference for a shorter option with a reason, compare it with a tempting alternative, and agree on a small compromise",
+        "outcome": "Take the shorter route, pause at a nearby viewpoint, and reach the return stop comfortably"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "coworkers-agree-on-a-taxi-pickup-side-of-the-street",
+      "domain": "transport_fares_routes",
+      "scenario": "coworkers_choose_a_clear_taxi_pickup_point_away_from_a_blocked_curb",
+      "lexicalThemes": [
+        "taxi pickups",
+        "street directions",
+        "explaining a concern",
+        "agreeing on a meeting point"
+      ],
+      "targetVocabulary": [
+        "taxi",
+        "pickup point",
+        "entrance",
+        "side street",
+        "curb",
+        "corner",
+        "block"
+      ],
+      "brief": "Coworkers Maya and Gil finish an event, avoid blocking the entrance, check a clear curb at the side-street corner, request a taxi pickup there, and leave together.",
+      "storyPattern": {
+        "goal": "Choose an accessible pickup point that does not obstruct a busy entrance",
+        "relationship": "Coworkers leaving an event together, sharing responsibility for the pickup plan",
+        "interaction": "Raise a concern about the entrance, compare nearby options, and verify that the alternative curb is clear",
+        "outcome": "Request pickup at the side-street corner and leave together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-compare-fasteners-for-a-handmade-necklace",
+      "domain": "creative_hobbies",
+      "scenario": "friends_test_and_adjust_a_necklace_fastener_for_easier_handling",
+      "lexicalThemes": [
+        "craft materials",
+        "comparing options",
+        "expressing a preference",
+        "testing and adjusting"
+      ],
+      "targetVocabulary": [
+        "necklace",
+        "fastener",
+        "clasp",
+        "hook",
+        "cord",
+        "loop",
+        "secure"
+      ],
+      "brief": "At a community craft table, Noa and Eitan try two fasteners for Noa's handmade necklace. She finds the small clasp hard to use, so they test a larger hook, move the loop inward to shorten the necklace, and confirm that the finished piece is comfortable and secure.",
+      "storyPattern": {
+        "goal": "Finish a handmade item with a closure that is manageable and secure",
+        "relationship": "A maker and her friend cooperate at a community craft table",
+        "interaction": "Noa explains that the small clasp is hard to use; Eitan shows how the larger hook closes and lets her try it; they adjust the loop to fix the extra length",
+        "outcome": "They test the adjusted necklace, agree that the closure is comfortable and secure, and Noa takes it home"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "customer-checks-a-foreign-currency-total-before-paying",
+      "domain": "banking_credit",
+      "scenario": "customer_and_friend_check_a_bag_price_in_euros_and_pause_before_confirming",
+      "lexicalThemes": [
+        "currency",
+        "checkout total",
+        "online purchase",
+        "confirmation",
+        "screen"
+      ],
+      "targetVocabulary": [
+        "total",
+        "currency",
+        "confirm",
+        "price"
+      ],
+      "brief": "A customer and her friend notice that the amount displayed for an online purchase in euros is the item price, not the final checkout total, and pause before confirming the purchase.",
+      "storyPattern": {
+        "goal": "Avoid confirming a purchase before understanding its displayed total",
+        "relationship": "Customer checking an online purchase with a friend",
+        "interaction": "Read the displayed amount together and notice it is the item price rather than the final checkout total",
+        "outcome": "Pause the purchase before confirming because the checkout total has not been reviewed"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-checks-a-digital-copy-before-an-application",
+      "domain": "government_documents",
+      "scenario": "resident_writes_down_a_question_about_a_digital_document_copy_while_preparing_an_application",
+      "lexicalThemes": [
+        "application",
+        "supporting document",
+        "digital copy",
+        "uncertain requirement"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "document",
+        "application",
+        "ask"
+      ],
+      "brief": "A resident preparing her own application finds that she has a digital copy of a supporting document but is unsure whether it will be accepted. She writes down the question beside the application and leaves the form unfinished rather than guessing.",
+      "storyPattern": {
+        "goal": "Avoid assuming whether a digital document copy is suitable for an application",
+        "relationship": "Resident preparing her own application",
+        "interaction": "Recognize uncertainty about a document format and record a clear question for verification",
+        "outcome": "Leave the form unfinished and keep the question with the application"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "policyholder-notes-what-she-saw-on-a-damaged-suitcase",
+      "domain": "insurance_claims",
+      "scenario": "traveler_notes_visible_loose_suitcase_wheel",
+      "lexicalThemes": [
+        "suitcase",
+        "loose wheel",
+        "visible condition",
+        "factual description",
+        "receipt"
+      ],
+      "targetVocabulary": [
+        "wheel",
+        "loose",
+        "describe",
+        "receipt"
+      ],
+      "brief": "A traveler notices that one wheel on her suitcase is loose, describes only what she can see to her insurance representative, and writes the description on a note that she keeps with the receipt.",
+      "storyPattern": {
+        "goal": "Record visible damage to a travel item without inventing its cause",
+        "relationship": "Policyholder describing her own suitcase to an insurance representative",
+        "interaction": "State what is visibly wrong and distinguish observation from an uncertain explanation",
+        "outcome": "Write a factual description and keep it with the purchase receipt"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-asks-how-to-update-contact-details-for-benefits",
+      "domain": "social_benefits",
+      "scenario": "Resident reports a changed phone number and writes it down for later confirmation",
+      "lexicalThemes": [
+        "contact details",
+        "phone number",
+        "office",
+        "verification"
+      ],
+      "targetVocabulary": [
+        "number",
+        "changed",
+        "confirm",
+        "write down"
+      ],
+      "brief": "A resident tells a benefits-office worker that her phone number has changed and asks whether the office has the new one. The worker cannot confirm it during the brief exchange, so the resident writes down the number to provide it later.",
+      "storyPattern": {
+        "goal": "Make sure an office has the resident's current contact number",
+        "relationship": "Resident speaking with a benefits-office worker",
+        "interaction": "Explain that the phone number has changed and ask whether the new number is recorded",
+        "outcome": "The record remains unconfirmed, so the resident writes down the number to provide it later"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "visitor-asks-about-the-stamp-on-a-translated-document",
+      "domain": "travel_documents",
+      "scenario": "traveler_points_to_stamp_on_final_page_and_asks_translator_to_identify_it",
+      "lexicalThemes": [
+        "translation",
+        "stamp",
+        "final page",
+        "document"
+      ],
+      "targetVocabulary": [
+        "stamp",
+        "page",
+        "translation",
+        "identify"
+      ],
+      "brief": "A traveler points to a stamp on the final page of a translated document and asks the translator what it is. The translator confirms that it is the stamp on the translation.",
+      "storyPattern": {
+        "goal": "Identify a stamp on a translated travel document",
+        "relationship": "Traveler and translator reviewing a document together",
+        "interaction": "Point to a mark and ask the translator to identify what it is",
+        "outcome": "Learn that the mark is the stamp on the translation"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "customer-asks-a-tailor-to-match-a-replacement-button",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_matching_button_for_replacement",
+      "lexicalThemes": [
+        "tailor",
+        "shirt",
+        "button",
+        "matching"
+      ],
+      "targetVocabulary": [
+        "כפתור",
+        "חולצה",
+        "דומה",
+        "להחליף"
+      ],
+      "brief": "A customer brings a shirt with one missing button to a tailor, points to a matching button on the cuff, and the tailor selects a similar replacement from a small box.",
+      "storyPattern": {
+        "goal": "Replace a missing shirt button with one that looks similar",
+        "relationship": "Customer and tailor",
+        "interaction": "Show a matching button on the garment as a reference for choosing a replacement",
+        "outcome": "The tailor selects a similar button from a small box"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "driver-asks-to-watch-the-first-car-inspection",
+      "domain": "driving_parking",
+      "scenario": "driver_requests_to_be_present_for_initial_inspection_of_a_car_dent",
+      "lexicalThemes": [
+        "car",
+        "repair shop",
+        "dent",
+        "inspection"
+      ],
+      "targetVocabulary": [
+        "dent",
+        "look",
+        "together",
+        "mechanic"
+      ],
+      "brief": "A driver brings her car to a repair shop, asks to be present when the mechanic first examines a dent by the rear door, and looks at it with the mechanic before discussing repairs.",
+      "storyPattern": {
+        "goal": "See the initial inspection of a car dent before discussing repairs",
+        "relationship": "Driver and mechanic at a repair shop",
+        "interaction": "Ask to be present while the mechanic first examines the visible damage",
+        "outcome": "The mechanic agrees, and they look at the dent together before discussing repairs"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-take-a-group-photo-after-everyone-arrives",
+      "domain": "family_friends",
+      "scenario": "Friends wait to take a group photo until all guests arrive",
+      "lexicalThemes": [
+        "group photo",
+        "guests",
+        "arrival",
+        "waiting"
+      ],
+      "targetVocabulary": [
+        "תמונה",
+        "להגיע",
+        "לחכות",
+        "כולם"
+      ],
+      "brief": "At a family gathering, friends notice that two guests have not arrived yet. They agree to wait before taking a group photo and set the phone aside until everyone is there.",
+      "storyPattern": {
+        "goal": "Include all guests in a group photograph",
+        "relationship": "Friends attending a family gathering",
+        "interaction": "One friend points out that two guests are missing and suggests waiting before taking the photo",
+        "outcome": "The group agrees to wait and sets the phone aside until everyone arrives"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "shopper-weighs-nuts-without-counting-her-jar",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_bringing_jar_for_separate_nut_weighing",
+      "lexicalThemes": [
+        "nuts",
+        "jar",
+        "weighing",
+        "market counter"
+      ],
+      "targetVocabulary": [
+        "weigh",
+        "jar",
+        "empty",
+        "nuts"
+      ],
+      "brief": "A shopper brings a small jar to a market counter and asks the vendor to weigh loose nuts without including the jar. The vendor sets the empty jar aside, weighs the nuts, and returns them in the jar.",
+      "storyPattern": {
+        "goal": "Weigh loose nuts without including the shopper's container",
+        "relationship": "Shopper and market vendor",
+        "interaction": "The shopper explains that the jar is hers and asks the vendor to weigh the nuts separately",
+        "outcome": "The vendor sets the empty jar aside, weighs the nuts, and returns them in the jar"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-reports-a-broken-bench-near-a-walking-path",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_a_loose_slat_on_a_bench_and_uses_another_seat",
+      "lexicalThemes": [
+        "bench",
+        "loose slat",
+        "walking path",
+        "location"
+      ],
+      "targetVocabulary": [
+        "bench",
+        "loose",
+        "near",
+        "another"
+      ],
+      "brief": "A resident sees a loose slat on a bench beside a neighborhood walking path, tells a municipal worker where it is, and rests on another bench.",
+      "storyPattern": {
+        "goal": "Make a damaged public bench known while choosing a usable place to rest",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Describe the visible damage and identify the bench by its location",
+        "outcome": "The worker notes the location, and the resident rests at another bench"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-choose-a-different-role-in-a-team-game",
+      "domain": "sports_recreation",
+      "scenario": "beginner_asks_to_try_a_supporting_role_in_a_team_game_and_switches_positions",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "position",
+        "support"
+      ],
+      "targetVocabulary": [
+        "role",
+        "position",
+        "try",
+        "switch"
+      ],
+      "brief": "During a casual team game, a beginner who is uncomfortable in the front position asks to try a supporting role. Her teammate agrees, and they switch positions.",
+      "storyPattern": {
+        "goal": "Find a comfortable way for a beginner to participate in a team game",
+        "relationship": "Beginner and teammate playing together",
+        "interaction": "Explain discomfort with one position and propose trying a supporting role",
+        "outcome": "The teammate agrees, and they switch positions"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-asks-clinic-to-explain-a-report-abbreviation",
+      "domain": "health_appointments",
+      "scenario": "resident_asks_clinic_to_explain_an_abbreviation_in_a_report",
+      "lexicalThemes": [
+        "medical reports",
+        "plain-language clarification",
+        "follow-up questions",
+        "appointment paperwork"
+      ],
+      "targetVocabulary": [
+        "report",
+        "abbreviation",
+        "sentence",
+        "explain",
+        "understand",
+        "action",
+        "appointment papers"
+      ],
+      "brief": "Yael receives a clinic report, calls to ask about an unfamiliar abbreviation, learns that it labels a section rather than giving a new instruction, confirms that no action is requested, and keeps the report with her appointment papers.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar label in a personal report before deciding what to do",
+        "relationship": "Resident clarifying her own report with clinic staff",
+        "interaction": "Point out an unfamiliar abbreviation, ask what it means in context, and check whether the report asks for any action",
+        "outcome": "Understand that the abbreviation labels a section and keep the report with appointment papers"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-asks-to-add-a-helper-for-a-heavy-postal-parcel",
+      "domain": "postal_parcels",
+      "scenario": "resident_arranges_for_her_brother_to_help_carry_a_heavy_parcel_from_the_post_office",
+      "lexicalThemes": [
+        "collecting a parcel",
+        "weight and carrying",
+        "asking for assistance",
+        "checking a label"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "box",
+        "heavy",
+        "carry",
+        "counter",
+        "label",
+        "help"
+      ],
+      "brief": "Michal collects a large, heavy parcel at the post office. After explaining that she cannot carry it alone, she asks her brother to come in, and they take the parcel out together after the clerk brings it to the counter.",
+      "storyPattern": {
+        "goal": "Collect a bulky item without trying to carry more than one person can manage",
+        "relationship": "Parcel recipient working with a clerk and her brother",
+        "interaction": "Explain the carrying difficulty and ask how her brother can assist, then clarify what the clerk can do at the counter",
+        "outcome": "Have the parcel brought within reach and carry it out together with her brother"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-choose-a-shorter-route-on-a-day-trip",
+      "domain": "travel_day_trips",
+      "scenario": "friends_choose_a_shorter_day_trip_route_after_spending_longer_at_a_stop",
+      "lexicalThemes": [
+        "day trips",
+        "routes and signs",
+        "preferences and reasons",
+        "time planning"
+      ],
+      "targetVocabulary": [
+        "junction",
+        "route",
+        "shorter",
+        "longer",
+        "viewpoint",
+        "sign",
+        "bus stop"
+      ],
+      "brief": "Two adult friends spend longer than expected at their first stop on a day trip, choose the shorter route, pause at a nearby viewpoint, and reach the bus stop with time for a drink before going home.",
+      "storyPattern": {
+        "goal": "Adjust an outing's route to fit the time and energy the travelers have left",
+        "relationship": "Two adult friends sharing a day trip",
+        "interaction": "One friend prefers a shorter route because they spent longer than expected at the first stop; they consider the scenic longer route and agree to take the short route while pausing at a nearby viewpoint",
+        "outcome": "They follow the signs, enjoy the view without rushing, and reach the bus stop with time to get a drink before heading home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "coworkers-agree-on-a-taxi-pickup-side-of-the-street",
+      "domain": "transport_fares_routes",
+      "scenario": "coworkers_choose_a_clear_taxi_pickup_point_away_from_a_blocked_curb",
+      "lexicalThemes": [
+        "taxi pickups",
+        "street directions",
+        "explaining a concern",
+        "agreeing on a meeting point"
+      ],
+      "targetVocabulary": [
+        "taxi",
+        "pickup point",
+        "entrance",
+        "side street",
+        "curb",
+        "corner",
+        "block"
+      ],
+      "brief": "After an evening event, coworkers Maya and Gil discuss where a taxi can pick them up without blocking the busy entrance. They check that the curb at a nearby side-street corner is clear, request pickup there, and plan to leave together.",
+      "storyPattern": {
+        "goal": "Choose an accessible pickup point that does not obstruct a busy entrance",
+        "relationship": "Coworkers leaving an event together, with each sharing responsibility for the pickup plan",
+        "interaction": "Raise a concern about the first meeting point, compare nearby options, and verify that the alternative curb is clear",
+        "outcome": "Walk to the side-street corner, arrange the taxi pickup there, and leave together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-compare-fasteners-for-a-handmade-necklace",
+      "domain": "creative_hobbies",
+      "scenario": "friends_test_and_adjust_a_necklace_fastener_for_easier_handling",
+      "lexicalThemes": [
+        "craft materials",
+        "comparing options",
+        "expressing a preference",
+        "testing and adjusting"
+      ],
+      "targetVocabulary": [
+        "necklace",
+        "fastener",
+        "clasp",
+        "hook",
+        "cord",
+        "loop",
+        "secure"
+      ],
+      "brief": "At a community craft table, Noa and Eitan compare two fasteners for Noa's handmade necklace. She finds the small clasp difficult to handle, so they try a larger hook on a spare cord. It is easier to use but makes the necklace too long, so they move the loop inward, test it again, and finish the necklace.",
+      "storyPattern": {
+        "goal": "Finish a handmade item with a closure that is both manageable and secure",
+        "relationship": "Maker and friend cooperating at a community craft table",
+        "interaction": "Explain a difficulty with one option, compare another by trying it, and suggest an adjustment to resolve a trade-off",
+        "outcome": "Adjust the necklace length, test the chosen closure, and take the finished piece home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "customer-checks-a-foreign-currency-total-before-paying",
+      "domain": "banking_credit",
+      "scenario": "customer_and_friend_notice_they_are_viewing_item_price_not_final_checkout_total",
+      "lexicalThemes": [
+        "currency",
+        "checkout total",
+        "purchase",
+        "confirm",
+        "screen"
+      ],
+      "targetVocabulary": [
+        "total",
+        "currency",
+        "confirm",
+        "price"
+      ],
+      "brief": "A customer asks a friend to check the displayed amount for an online purchase in a foreign currency. They realize they are looking at the item price, not the final checkout total, and pause before confirming.",
+      "storyPattern": {
+        "goal": "Avoid confirming a purchase before understanding its displayed total",
+        "relationship": "Customer checking an online purchase with a friend",
+        "interaction": "Point out that the displayed amount may be the item price rather than the final total and ask a friend to check it together",
+        "outcome": "Notice the checkout total has not been reviewed and pause before confirming"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-checks-a-digital-copy-before-an-application",
+      "domain": "government_documents",
+      "scenario": "resident_writes_down_a_question_about_a_digital_document_copy",
+      "lexicalThemes": [
+        "application",
+        "supporting document",
+        "digital copy",
+        "uncertain requirement"
+      ],
+      "targetVocabulary": [
+        "copy",
+        "document",
+        "application",
+        "ask"
+      ],
+      "brief": "A resident filling out her own application notices that she has only a digital copy of a document to attach. Unsure whether it will be accepted, she writes down a clear question beside the form and leaves the application unfinished until she can confirm.",
+      "storyPattern": {
+        "goal": "Avoid assuming whether a digital document copy is suitable for an application",
+        "relationship": "Resident preparing her own application",
+        "interaction": "Recognize uncertainty about a document format and record a clear question for verification",
+        "outcome": "Leave the form unfinished and keep the question with the application"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "policyholder-notes-what-she-saw-on-a-damaged-suitcase",
+      "domain": "insurance_claims",
+      "scenario": "traveler_describes_loose_suitcase_wheel_and_keeps_note_with_receipt",
+      "lexicalThemes": [
+        "suitcase",
+        "loose wheel",
+        "visible condition",
+        "factual description",
+        "receipt"
+      ],
+      "targetVocabulary": [
+        "גלגל",
+        "רופף",
+        "לתאר",
+        "קבלה"
+      ],
+      "brief": "A traveler notices a loose wheel on her suitcase, tells her insurance representative only what she can see, and writes the factual description on a note that she keeps with the receipt.",
+      "storyPattern": {
+        "goal": "Record visible damage to a travel item without inventing its cause",
+        "relationship": "Policyholder describing her own suitcase to an insurance representative",
+        "interaction": "State what is visibly wrong and distinguish observation from an uncertain explanation",
+        "outcome": "Write a factual description and keep it with the purchase receipt"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "visitor-asks-about-the-stamp-on-a-translated-document",
+      "domain": "travel_documents",
+      "scenario": "traveler_points_to_a_stamp_on_a_translated_document_and_asks_the_translator_to_identify_it",
+      "lexicalThemes": [
+        "translation",
+        "stamp",
+        "final page",
+        "document"
+      ],
+      "targetVocabulary": [
+        "stamp",
+        "page",
+        "translation",
+        "identify"
+      ],
+      "brief": "A traveler reviews a translated document with the translator, points to the stamp on the final page, and asks what it is. The translator confirms that it is the stamp on the translation.",
+      "storyPattern": {
+        "goal": "Identify a stamp on a translated travel document",
+        "relationship": "Traveler and translator reviewing a document together",
+        "interaction": "Point to a mark and ask the translator to identify what it is",
+        "outcome": "Learn that the mark is the stamp on the translation"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "customer-asks-a-tailor-to-match-a-replacement-button",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_a_matching_button_to_guide_replacement",
+      "lexicalThemes": [
+        "tailor",
+        "shirt",
+        "button",
+        "match"
+      ],
+      "targetVocabulary": [
+        "button",
+        "shirt",
+        "match",
+        "replace"
+      ],
+      "brief": "A customer brings a shirt missing a button to a tailor, points out a similar button on the cuff, and the tailor chooses a similar replacement from a small box.",
+      "storyPattern": {
+        "goal": "Replace a missing shirt button with one that looks similar",
+        "relationship": "Customer and tailor",
+        "interaction": "Show a matching button on the garment as a reference for choosing a replacement",
+        "outcome": "The tailor selects a similar button from a small box"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "driver-asks-to-watch-the-first-car-inspection",
+      "domain": "driving_parking",
+      "scenario": "driver_requests_to_be_present_for_initial_inspection_of_a_car_dent",
+      "lexicalThemes": [
+        "car",
+        "repair shop",
+        "dent",
+        "inspection"
+      ],
+      "targetVocabulary": [
+        "dent",
+        "look",
+        "together",
+        "mechanic"
+      ],
+      "brief": "A driver brings her car to a repair shop because there is a dent near the rear door. She asks to be beside the mechanic during his first inspection, and he agrees; they look at the dent together before discussing repairs.",
+      "storyPattern": {
+        "goal": "See the initial inspection of a car dent before discussing repairs",
+        "relationship": "Driver and mechanic at a repair shop",
+        "interaction": "Ask to be present while the mechanic first examines the visible damage",
+        "outcome": "The mechanic agrees, and they look at the dent together before discussing repairs"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-take-a-group-photo-after-everyone-arrives",
+      "domain": "family_friends",
+      "scenario": "friends_wait_to_take_a_group_photo_until_all_guests_arrive",
+      "lexicalThemes": [
+        "group photo",
+        "guests",
+        "arrival",
+        "waiting"
+      ],
+      "targetVocabulary": [
+        "photo",
+        "arrive",
+        "wait",
+        "everyone"
+      ],
+      "brief": "At a family gathering, friends notice that two guests have not arrived and agree to wait before taking a group photo. They set the phone aside until the guests arrive.",
+      "storyPattern": {
+        "goal": "Include all guests in a group photograph",
+        "relationship": "Friends attending a family gathering",
+        "interaction": "One friend points out that two guests have not arrived and suggests waiting before taking the photo",
+        "outcome": "The friends agree and set the phone aside until the guests arrive"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "shopper-weighs-nuts-without-counting-her-jar",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_asks_vendor_to_weigh_nuts_without_small_jar",
+      "lexicalThemes": [
+        "nuts",
+        "jar",
+        "weighing",
+        "market counter"
+      ],
+      "targetVocabulary": [
+        "לשקול",
+        "צנצנת",
+        "ריקה",
+        "אגוזים"
+      ],
+      "brief": "At a market stall, a shopper asks the vendor to weigh the nuts without including her small jar. The vendor weighs the nuts separately and returns them in the jar.",
+      "storyPattern": {
+        "goal": "Weigh loose nuts without including the shopper's container",
+        "relationship": "Shopper and market vendor",
+        "interaction": "Explain that the jar is hers and ask for the nuts to be weighed separately",
+        "outcome": "The vendor weighs the nuts apart from the empty jar and returns them in it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-reports-a-broken-bench-near-a-walking-path",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_a_loose_slat_on_a_bench_and_uses_another_seat",
+      "lexicalThemes": [
+        "bench",
+        "loose wooden slat",
+        "walking path",
+        "location",
+        "rest"
+      ],
+      "targetVocabulary": [
+        "ספסל",
+        "רופף",
+        "ליד",
+        "אחר"
+      ],
+      "brief": "A resident notices a loose wooden slat on a bench beside a neighborhood walking path, tells a municipal worker where the bench is, and rests at another bench.",
+      "storyPattern": {
+        "goal": "Make a damaged public bench known while choosing a usable place to rest",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Describe the visible damage and identify the bench by its location",
+        "outcome": "The worker notes the location, and the resident rests at another bench"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-choose-a-different-role-in-a-team-game",
+      "domain": "sports_recreation",
+      "scenario": "beginner_dana_switches_from_front_position_to_supporting_role_in_team_game",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "position",
+        "support"
+      ],
+      "targetVocabulary": [
+        "role",
+        "position",
+        "try",
+        "switch"
+      ],
+      "brief": "At a casual team game, beginner Dana says she is not ready to play in the front position and asks to try a role that supports the team. Her teammate agrees, and they switch places before the game continues.",
+      "storyPattern": {
+        "goal": "Find a comfortable way for a beginner to participate in a team game",
+        "relationship": "Beginner and teammate playing together",
+        "interaction": "Explain discomfort with one position and propose trying a supporting role",
+        "outcome": "The teammate agrees, and they switch positions"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "tenant-asks-how-to-hang-a-picture-without-drilling",
+      "domain": "housing_landlord",
+      "scenario": "tenant_chooses_a_removable_hook_to_hang_a_small_picture_without_drilling",
+      "lexicalThemes": [
+        "wall",
+        "picture",
+        "removable hook",
+        "drill",
+        "hang"
+      ],
+      "targetVocabulary": [
+        "picture",
+        "wall",
+        "hook",
+        "hang",
+        "drill"
+      ],
+      "brief": "A tenant wanted to hang a small picture in the living room without drilling. She asked her landlord whether a removable hook would suit the wall; he suggested a light hook, and she used it to hang the picture.",
+      "storyPattern": {
+        "goal": "Hang a small picture without drilling into the wall",
+        "relationship": "Tenant and landlord discussing a small change to the apartment",
+        "interaction": "Explain a preference to avoid drilling and ask whether a removable hook is suitable",
+        "outcome": "Use a light removable hook to hang the picture"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-asks-clinic-to-explain-a-report-abbreviation",
+      "domain": "health_appointments",
+      "scenario": "resident_asks_clinic_to_explain_an_abbreviation_in_a_report",
+      "lexicalThemes": [
+        "medical reports",
+        "plain-language clarification",
+        "follow-up questions",
+        "appointment paperwork"
+      ],
+      "targetVocabulary": [
+        "report",
+        "abbreviation",
+        "sentence",
+        "explain",
+        "understand",
+        "action",
+        "appointment papers"
+      ],
+      "brief": "A resident calls the clinic after noticing an unfamiliar abbreviation in her report. A staff member explains that it labels a section, points her to the relevant sentence, and confirms that the report contains no new request for her. She understands and keeps the report with her appointment papers.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar label in a personal report before deciding what to do",
+        "relationship": "Resident clarifying her own report with clinic staff",
+        "interaction": "Point out an unfamiliar abbreviation, ask what it means in context, and check whether the report asks for any action",
+        "outcome": "Understand that the abbreviation labels a section and keep the report with appointment papers"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "resident-asks-to-add-a-helper-for-a-heavy-postal-parcel",
+      "domain": "postal_parcels",
+      "scenario": "resident_arranges_for_her_brother_to_help_carry_a_heavy_parcel_from_the_post_office",
+      "lexicalThemes": [
+        "collecting a parcel",
+        "weight and carrying",
+        "asking for assistance",
+        "checking a label"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "box",
+        "heavy",
+        "carry",
+        "counter",
+        "label",
+        "help"
+      ],
+      "brief": "A woman collected a large, heavy parcel at the post office. She explained that she could identify it but could not carry it alone, and asked whether her brother, waiting outside, could help. The clerk offered to bring the box to the counter so she would not have to lift it from the floor. Her brother came in, they lifted it together, she checked the label and thanked the clerk, and they left with her brother carrying the heavier end.",
+      "storyPattern": {
+        "goal": "Collect a bulky item without trying to carry more than one person can manage",
+        "relationship": "Parcel recipient working with a clerk and her brother",
+        "interaction": "Explain the carrying difficulty and ask how her brother can assist; the clerk clarifies that he can bring the parcel to the counter",
+        "outcome": "The parcel is brought within reach, lifted together, checked, and carried out with the brother taking the heavier end"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-choose-a-shorter-route-on-a-day-trip",
+      "domain": "travel_day_trips",
+      "scenario": "friends_choose_shorter_route_and_pause_at_nearby_viewpoint",
+      "lexicalThemes": [
+        "day trips",
+        "routes and signs",
+        "preferences and reasons",
+        "time planning"
+      ],
+      "targetVocabulary": [
+        "junction",
+        "shorter route",
+        "longer route",
+        "viewpoint",
+        "signs",
+        "bus stop",
+        "day trip"
+      ],
+      "brief": "Two friends took the shorter route on their day trip after spending longer than expected at the first stop. They followed the signs, made a brief stop at a nearby viewpoint, and reached the bus stop with time to get a drink before going home.",
+      "storyPattern": {
+        "goal": "Adjust an outing's route to fit the time and energy the travelers have left",
+        "relationship": "Two adult friends sharing a day trip",
+        "interaction": "Express a preference for a shorter option with a reason, compare it with a tempting alternative, and agree on a small compromise",
+        "outcome": "Take the shorter route, pause at a nearby viewpoint, and reach the return stop comfortably"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "coworkers-agree-on-a-taxi-pickup-side-of-the-street",
+      "domain": "transport_fares_routes",
+      "scenario": "coworkers_choose_a_clear_taxi_pickup_point_away_from_a_blocked_curb",
+      "lexicalThemes": [
+        "taxi pickup",
+        "street directions",
+        "raising a concern",
+        "checking a clear curb",
+        "agreeing on a meeting point"
+      ],
+      "targetVocabulary": [
+        "מונית",
+        "נקודת איסוף",
+        "כניסה",
+        "רחוב צדדי",
+        "מדרכה",
+        "פינה",
+        "לחסום"
+      ],
+      "brief": "After an evening event, coworkers Maya and Gil avoid the busy entrance and arrange their taxi pickup at a clear side-street corner after checking that the curb is open.",
+      "storyPattern": {
+        "goal": "Choose an accessible taxi pickup point that does not obstruct a busy entrance.",
+        "relationship": "Coworkers leaving an evening event together and sharing responsibility for the pickup plan.",
+        "interaction": "Raise a concern about the entrance, compare a nearby side street, and check that its curb is clear.",
+        "outcome": "Walk together to the side-street corner, arrange the taxi pickup there, and leave together."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-13",
+      "storyId": "friends-compare-fasteners-for-a-handmade-necklace",
+      "domain": "creative_hobbies",
+      "scenario": "friends_test_and_adjust_a_necklace_fastener_for_easier_handling",
+      "lexicalThemes": [
+        "craft materials",
+        "comparing options",
+        "expressing a preference",
+        "testing and adjusting"
+      ],
+      "targetVocabulary": [
+        "necklace",
+        "fastener",
+        "clasp",
+        "hook",
+        "cord",
+        "loop",
+        "secure"
+      ],
+      "brief": "At a community craft table, Noa and Eitan compare a small clasp with a larger hook for Noa's handmade necklace. The clasp is hard for her to handle, so she tests the hook on a spare cord; it is easier to use but makes the necklace longer. They move the loop inward, test the hook on the necklace, and Noa takes the finished piece home.",
+      "storyPattern": {
+        "goal": "Finish a handmade item with a closure that is both manageable and secure",
+        "relationship": "Maker and friend cooperating at a community craft table",
+        "interaction": "Explain a difficulty with one option, compare another by trying it, and suggest an adjustment to resolve a trade-off",
+        "outcome": "Adjust the necklace length, test the chosen closure, and take the finished piece home"
+      },
+      "edition": "bet"
     }
   ]
 }
