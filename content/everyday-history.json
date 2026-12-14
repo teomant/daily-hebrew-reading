@@ -58761,6 +58761,1281 @@
         "outcome": "Adjust the necklace length, test the chosen closure, and take the finished piece home"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "tenant-asks-before-moving-a-wall-shelf",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_with_landlord_before_moving_a_wall_shelf",
+      "lexicalThemes": [
+        "small home changes",
+        "asking permission",
+        "wall shelf",
+        "old screw holes"
+      ],
+      "targetVocabulary": [
+        "להזיז (move)",
+        "מדף (shelf)",
+        "חורים (holes)",
+        "להשאיר (leave)"
+      ],
+      "brief": "A tenant wants to move a small shelf, asks her landlord whether to fill its old screw holes, and moves it while leaving the holes untouched.",
+      "storyPattern": {
+        "goal": "Move a small household fixture without making extra changes to the wall",
+        "relationship": "A tenant checks a minor apartment change with her landlord",
+        "interaction": "She explains the plan and asks what to do about the existing holes",
+        "outcome": "She moves the shelf and leaves the holes untouched"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-explains-a-file-naming-choice-to-a-coworker",
+      "domain": "employment_jobs",
+      "scenario": "employee_explains_why_date_goes_first_on_paper_report_title",
+      "lexicalThemes": [
+        "work communication",
+        "explaining a choice",
+        "report titles"
+      ],
+      "targetVocabulary": [
+        "date",
+        "title",
+        "newest report",
+        "easy to find"
+      ],
+      "brief": "At work, Dana asks Maya why she puts the date at the start of a paper report's title. Maya explains that this makes the newest report easy to find. Dana uses the same format on the next report.",
+      "storyPattern": {
+        "goal": "Help a coworker understand a practical labeling choice",
+        "relationship": "Coworkers handling similar paper reports",
+        "interaction": "Explain why a date is placed first in a report title",
+        "outcome": "The coworker adopts the same clear format"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "resident-asks-about-a-new-line-on-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "resident_reads_an_unfamiliar_bill_description_aloud_without_assuming_its_meaning",
+      "lexicalThemes": [
+        "household bills",
+        "descriptions",
+        "clarifying a detail"
+      ],
+      "targetVocabulary": [
+        "bill",
+        "line",
+        "description",
+        "read it aloud"
+      ],
+      "brief": "A resident notices an unfamiliar new description on a household bill, reads it aloud to a service representative, and writes down the exact wording when the representative cannot identify it during the brief call.",
+      "storyPattern": {
+        "goal": "Identify an unfamiliar bill description without guessing its meaning",
+        "relationship": "Resident and household-service representative",
+        "interaction": "Read the unclear wording aloud and ask what it refers to",
+        "outcome": "The detail remains unresolved, and the resident writes down the exact wording"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "resident-tells-a-municipal-worker-about-a-spilled-bin",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_overturned_public_recycling_bin_by_corner",
+      "lexicalThemes": [
+        "public spaces",
+        "recycling",
+        "giving a location"
+      ],
+      "targetVocabulary": [
+        "recycling bin",
+        "tipped over",
+        "papers",
+        "corner"
+      ],
+      "brief": "A resident sees an overturned public recycling bin and scattered papers by a corner. She tells a municipal worker the location, and he records it.",
+      "storyPattern": {
+        "goal": "Let the municipality know about a small public-space mess",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Describe what happened and identify the location",
+        "outcome": "The worker records the location"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-asks-a-coworker-to-explain-a-shortcut",
+      "domain": "work_pay",
+      "scenario": "employee_learns_printer_shortcut_for_printing_one_selected_page",
+      "lexicalThemes": [
+        "workplace equipment",
+        "asking for an explanation",
+        "printing"
+      ],
+      "targetVocabulary": [
+        "קיצור",
+        "עמוד נבחר",
+        "מדפסת",
+        "עמוד אחד"
+      ],
+      "brief": "At work, an employee asks a coworker how a printer shortcut works, then uses it to print only the page she needs.",
+      "storyPattern": {
+        "goal": "Print one needed page without printing the whole document",
+        "relationship": "Coworkers using shared office equipment",
+        "interaction": "Ask how a printer shortcut works and hear a brief explanation",
+        "outcome": "Use the shortcut to print only the selected page"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "customer-asks-a-tailor-to-shorten-a-loose-thread",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_a_loose_thread_inside_jacket_and_requests_trim",
+      "lexicalThemes": [
+        "clothing care",
+        "small repair",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "loose thread",
+        "inside",
+        "seam",
+        "trim"
+      ],
+      "brief": "A customer shows a tailor a long loose thread inside her jacket and asks him to trim it without changing the seam. He trims the thread.",
+      "storyPattern": {
+        "goal": "Neaten a loose thread without altering a garment's seam",
+        "relationship": "Customer and tailor",
+        "interaction": "The customer points out the thread and asks the tailor to trim it without changing the seam",
+        "outcome": "The tailor trims the thread"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-choose-a-quiet-table-for-a-board-game",
+      "domain": "community_activities",
+      "scenario": "friends_move_board_game_from_noisy_entrance_table",
+      "lexicalThemes": [
+        "community spaces",
+        "recreation",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "table",
+        "doorway",
+        "noisy",
+        "move the game"
+      ],
+      "brief": "Two friends at a community center move their board game from a noisy table by the entrance to an empty table farther inside.",
+      "storyPattern": {
+        "goal": "Play a board game where conversation is easier",
+        "relationship": "Two friends sharing a community-center activity",
+        "interaction": "Explain a preference for a quieter spot and agree to move",
+        "outcome": "Carry the game to an empty table farther from the entrance"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "customer-asks-which-phone-cable-fits-her-device",
+      "domain": "phone_internet",
+      "scenario": "customer_identifies_compatible_charging_cable_at_shop",
+      "lexicalThemes": [
+        "phone accessories",
+        "describing a mismatch",
+        "choosing an item"
+      ],
+      "targetVocabulary": [
+        "charging cable",
+        "fit",
+        "socket",
+        "connector"
+      ],
+      "brief": "A customer brings her phone to a shop. Her cable does not fit, so the assistant compares its connector with the phone and shows her a matching cable.",
+      "storyPattern": {
+        "goal": "Find a cable that fits the customer's phone",
+        "relationship": "Customer and shop assistant",
+        "interaction": "Describe the mismatch and compare the connector with the device",
+        "outcome": "Identify a cable with a matching connector"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-decide-how-to-share-a-borrowed-umbrella",
+      "domain": "family_friends",
+      "scenario": "friends_adjust_positions_to_share_one_umbrella_in_windy_rain",
+      "lexicalThemes": [
+        "friends helping",
+        "expressing a preference",
+        "weather"
+      ],
+      "targetVocabulary": [
+        "מטרייה",
+        "להשאיל",
+        "רוח",
+        "ללכת יחד"
+      ],
+      "brief": "Two friends share one umbrella during a windy rain shower. One offers to lend the umbrella, and the other says she prefers to hold it on the windier side. They change positions and continue walking together under it.",
+      "storyPattern": {
+        "goal": "Share an umbrella comfortably during a short walk in the rain",
+        "relationship": "Two friends walking together",
+        "interaction": "Accept an offer but express a preference about where to hold the umbrella",
+        "outcome": "Adjust positions and continue walking together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "dog-owner-asks-a-friend-to-hold-the-leash-while-she-fills-a-bowl",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_and_friend_fill_travel_bowl_at_park_fountain",
+      "lexicalThemes": [
+        "pet care",
+        "asking for brief help",
+        "shared action"
+      ],
+      "targetVocabulary": [
+        "leash",
+        "hold",
+        "travel bowl",
+        "fill"
+      ],
+      "brief": "At a park water fountain, a dog owner asks her friend Dana to hold the leash while she fills the dog's travel bowl. Dana holds the leash, and the owner fills the bowl with water.",
+      "storyPattern": {
+        "goal": "Fill a dog's water bowl while keeping the leash under control",
+        "relationship": "Dog owner and friend at a park",
+        "interaction": "Ask a friend to hold the leash for a moment",
+        "outcome": "The friend holds the leash while the owner fills the bowl with water"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "passenger-asks-a-coworker-to-save-a-seat-on-the-train",
+      "domain": "transport_fares_routes",
+      "scenario": "coworker_saves_adjacent_train_seat_while_passenger_lets_someone_pass",
+      "lexicalThemes": [
+        "public transport",
+        "polite requests",
+        "seating"
+      ],
+      "targetVocabulary": [
+        "train",
+        "seat",
+        "beside",
+        "let someone pass"
+      ],
+      "brief": "Two coworkers board a train together. One steps aside to let a woman pass and asks her coworker to keep the empty seat beside him for her. He saves it, and she sits beside him.",
+      "storyPattern": {
+        "goal": "Keep two coworkers seated together after briefly separating while boarding",
+        "relationship": "Coworkers riding the train together",
+        "interaction": "Ask a coworker to save the adjacent empty seat",
+        "outcome": "The coworker keeps the seat while the passenger takes her place"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-volunteers-for-the-part-of-a-task-she-knows-best",
+      "domain": "employment_jobs",
+      "scenario": "employee_offers_to_handle_the_part_of_a_shared_task_she_knows_best",
+      "lexicalThemes": [
+        "workplace tasks",
+        "strengths and preferences",
+        "dividing responsibilities",
+        "deadlines",
+        "reviewing work"
+      ],
+      "targetVocabulary": [
+        "shared task",
+        "charts",
+        "summary",
+        "I know this part best",
+        "I can take care of it",
+        "deadline",
+        "check the final version"
+      ],
+      "brief": "At a small workplace team meeting, Maya explains that she is more confident making charts than writing the report summary. She offers to prepare the charts, confirms the Thursday deadline, and sends them to her coworker, who is assembling the report.",
+      "storyPattern": {
+        "goal": "Contribute effectively to a shared task by taking responsibility for a part the employee knows well",
+        "relationship": "Employee and coworker collaborating on a team report",
+        "interaction": "Explain which part she can do confidently, offer to own it, and clarify the deadline and review plan",
+        "outcome": "Complete and send the charts while the coworker assembles the report, with responsibilities clearly divided"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "visitor-asks-for-a-clear-path-to-a-seat-at-a-performance",
+      "domain": "arts_events",
+      "scenario": "visitor_requests_a_clear_aisle_to_reach_her_seat_at_a_performance",
+      "lexicalThemes": [
+        "live performance",
+        "seating and aisles",
+        "mobility access",
+        "polite requests",
+        "clarifying a remaining obstacle"
+      ],
+      "targetVocabulary": [
+        "walking stick",
+        "aisle",
+        "seat",
+        "in the way",
+        "move aside",
+        "clear path",
+        "reach my seat"
+      ],
+      "brief": "At a neighborhood performance, Ruth uses a walking stick and asks nearby audience members to clear bags and a coat from the aisle so she can reach her seat. They move the remaining coat, check that she can pass, and she sits down before the performance begins.",
+      "storyPattern": {
+        "goal": "Reach a seat at a public event with a clear and usable path",
+        "relationship": "Visitor attending a performance and nearby audience members",
+        "interaction": "Politely request space, then clarify that one remaining item still blocks the way",
+        "outcome": "Nearby people move their belongings and check the path so the visitor can reach her seat"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "neighbors-check-when-the-building-service-lift-is-free",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_coordinates_turns_for_shared_service_lift",
+      "lexicalThemes": [
+        "shared building facilities",
+        "neighbors",
+        "estimating wait time",
+        "taking turns",
+        "keeping hallways clear"
+      ],
+      "targetVocabulary": [
+        "service lift",
+        "in use",
+        "how long",
+        "free",
+        "wait by the entrance",
+        "hallway"
+      ],
+      "brief": "Dana waits for her neighbor to finish using the building service lift, then takes her boxes upstairs without leaving them in the hallway.",
+      "storyPattern": {
+        "goal": "Use the shared service lift without blocking common areas",
+        "relationship": "Two neighbors coordinating access to a shared service lift",
+        "interaction": "Ask how long the neighbor needs the lift, clarify what remains, and agree on where to wait",
+        "outcome": "Wait until the lift is free, then take the boxes upstairs without leaving them in the hallway"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-find-shareable-dishes-for-three-at-a-restaurant",
+      "domain": "food_service_orders",
+      "scenario": "three_friends_choose_two_dishes_to_share_at_a_restaurant",
+      "lexicalThemes": [
+        "restaurant ordering",
+        "sharing food",
+        "portion size",
+        "expressing a concern",
+        "confirming a group order"
+      ],
+      "targetVocabulary": [
+        "לחלוק",
+        "מנה קטנה",
+        "משביעה",
+        "לכולם",
+        "צלחות קטנות",
+        "מספיק"
+      ],
+      "brief": "Yael and Amir order a small dish and a more filling dish to share with their seated friend. Amir asks the waiter about portion size and relays the suggestion; they agree on the combination, request small plates, and the dishes arrive.",
+      "storyPattern": {
+        "goal": "Order a suitable amount of food for three friends to share",
+        "relationship": "Two friends ordering a meal for their group at a restaurant",
+        "interaction": "Compare portion sizes, express concern about ordering too much or too little, and agree on a balanced combination",
+        "outcome": "Order two dishes to share, request small plates, and receive the dishes"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-agree-on-who-watches-their-bags-during-a-short-nature-stop",
+      "domain": "nature_outdoors",
+      "scenario": "friends_take_turns_watching_their_bags_during_a_short_stop_on_a_walk",
+      "lexicalThemes": [
+        "walking outdoors",
+        "viewpoints and trail signs",
+        "belongings",
+        "taking turns",
+        "agreeing on a compromise"
+      ],
+      "targetVocabulary": [
+        "viewpoint",
+        "trail",
+        "bags",
+        "keep an eye on",
+        "take turns",
+        "within sight",
+        "refill a bottle"
+      ],
+      "brief": "During a walk, Noa and Gil move their bags to a bench near a viewpoint and take turns watching them so each can enjoy the view and refill a bottle before continuing along the trail.",
+      "storyPattern": {
+        "goal": "Enjoy a brief stop during an outdoor walk without leaving shared belongings unattended",
+        "relationship": "Two adult friends walking together and responsible for their own bags",
+        "interaction": "Raise a concern about leaving the bags, clarify each person's preference, and propose taking turns",
+        "outcome": "Move the bags to a visible bench, take turns watching them, and continue the walk"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "tenant-asks-before-moving-a-wall-shelf",
+      "domain": "housing_landlord",
+      "scenario": "tenant_asks_about_old_holes_before_moving_a_living_room_shelf",
+      "lexicalThemes": [
+        "small home changes",
+        "asking permission",
+        "wall shelf"
+      ],
+      "targetVocabulary": [
+        "להזיז",
+        "מדף",
+        "חורים",
+        "להשאיר כמו שהם"
+      ],
+      "brief": "A tenant asked her landlord what to do with the old holes before moving a small shelf, then moved it without making new holes.",
+      "storyPattern": {
+        "goal": "Move a small household fixture without making extra changes to the wall",
+        "relationship": "Tenant checking a minor apartment change with her landlord",
+        "interaction": "Explain the plan and ask what to do about the existing holes",
+        "outcome": "Move the shelf and leave the holes untouched"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-explains-a-file-naming-choice-to-a-coworker",
+      "domain": "employment_jobs",
+      "scenario": "employee_explains_why_date_goes_first_on_paper_report_title",
+      "lexicalThemes": [
+        "work communication",
+        "explaining a choice",
+        "paper reports",
+        "report titles"
+      ],
+      "targetVocabulary": [
+        "date",
+        "title",
+        "newest copy",
+        "easy to identify"
+      ],
+      "brief": "Yesterday, an employee prepared a paper report and put the date at the start of its title. Her coworker Dani asked why. She explained that this makes the newest copy easy to identify, and today he used the same format on his next report.",
+      "storyPattern": {
+        "goal": "Help a coworker understand a practical labeling choice",
+        "relationship": "Coworkers handling similar paper reports",
+        "interaction": "Explain why a date is placed first in a report title",
+        "outcome": "The coworker adopts the same clear format on his next report"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "resident-asks-about-a-new-line-on-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "resident_reads_an_unfamiliar_bill_description_aloud_without_assuming_its_meaning",
+      "lexicalThemes": [
+        "household bills",
+        "descriptions",
+        "clarifying a detail"
+      ],
+      "targetVocabulary": [
+        "bill",
+        "line",
+        "description",
+        "read it aloud"
+      ],
+      "brief": "A resident notices an unfamiliar new line on her household bill, calls customer service, reads the wording aloud, and writes it down after the representative cannot identify it during the brief call.",
+      "storyPattern": {
+        "goal": "Identify an unfamiliar bill description without guessing its meaning",
+        "relationship": "Resident and household-service representative",
+        "interaction": "Read the unclear wording aloud and ask what it refers to",
+        "outcome": "The detail remains unresolved, and the resident writes down the exact wording"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-asks-a-coworker-to-explain-a-shortcut",
+      "domain": "work_pay",
+      "scenario": "employee_learns_printer_shortcut_for_printing_one_selected_page",
+      "lexicalThemes": [
+        "workplace equipment",
+        "asking for an explanation",
+        "printing"
+      ],
+      "targetVocabulary": [
+        "קיצור דרך",
+        "עמוד נבחר",
+        "מדפסת",
+        "עמוד אחד"
+      ],
+      "brief": "At work, an employee sees a coworker use a shortcut on the shared printer, asks what it does, and uses it to print one selected page.",
+      "storyPattern": {
+        "goal": "Print one needed page without printing the whole document",
+        "relationship": "Coworkers using shared office equipment",
+        "interaction": "Ask how a printer shortcut works and hear a brief explanation",
+        "outcome": "Use the shortcut to print only the selected page"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "customer-asks-a-tailor-to-shorten-a-loose-thread",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_a_loose_thread_inside_jacket_and_requests_trim",
+      "lexicalThemes": [
+        "clothing care",
+        "small repair",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "loose thread",
+        "inside",
+        "seam",
+        "trim"
+      ],
+      "brief": "A customer shows a tailor a long loose thread inside her jacket, asks him to trim only the thread without changing the seam, and he trims it.",
+      "storyPattern": {
+        "goal": "Neaten a loose thread without altering a garment's seam",
+        "relationship": "Customer and tailor",
+        "interaction": "Point out the thread and specify what should not be changed",
+        "outcome": "The tailor trims the thread"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-choose-a-quiet-table-for-a-board-game",
+      "domain": "community_activities",
+      "scenario": "friends_move_board_game_from_noisy_entrance_table",
+      "lexicalThemes": [
+        "community spaces",
+        "recreation",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "table",
+        "doorway",
+        "noisy",
+        "move the game"
+      ],
+      "brief": "At a community center, two friends found the table near the doorway too noisy for their board game, so they carried the game to an empty table farther inside.",
+      "storyPattern": {
+        "goal": "Play a board game where conversation is easier",
+        "relationship": "Two friends sharing a community-center activity",
+        "interaction": "One friend explains that the table near the doorway is too noisy; the other agrees to move",
+        "outcome": "They carry the game to an empty table farther from the entrance"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "customer-asks-which-phone-cable-fits-her-device",
+      "domain": "phone_internet",
+      "scenario": "customer_identifies_compatible_charging_cable_at_shop",
+      "lexicalThemes": [
+        "phone accessories",
+        "describing a mismatch",
+        "choosing an item"
+      ],
+      "targetVocabulary": [
+        "charging cable",
+        "fit",
+        "socket",
+        "connector"
+      ],
+      "brief": "A customer brings her phone to a shop because the charging cable she bought does not fit its socket. The shop assistant compares the connector with the phone and shows her a cable that fits.",
+      "storyPattern": {
+        "goal": "Find a cable that fits the customer's phone",
+        "relationship": "Customer and shop assistant",
+        "interaction": "Describe the mismatch and compare the connector with the device",
+        "outcome": "The assistant shows a cable with a matching connector"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-decide-how-to-share-a-borrowed-umbrella",
+      "domain": "family_friends",
+      "scenario": "friends_adjust_positions_to_share_one_umbrella_in_windy_rain",
+      "lexicalThemes": [
+        "friends helping",
+        "expressing a preference",
+        "weather"
+      ],
+      "targetVocabulary": [
+        "מטרייה",
+        "להשאיל",
+        "רוח",
+        "ללכת יחד"
+      ],
+      "brief": "When rain starts during a walk, two friends share one umbrella. One friend prefers to hold it on the windier side, so they switch positions and continue walking together.",
+      "storyPattern": {
+        "goal": "Share an umbrella comfortably during a short walk in the rain",
+        "relationship": "Two friends walking together",
+        "interaction": "Accept an offer but express a preference about where to hold the umbrella",
+        "outcome": "Adjust positions and continue walking together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "dog-owner-asks-a-friend-to-hold-the-leash-while-she-fills-a-bowl",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_and_friend_fill_travel_bowl_at_park_fountain",
+      "lexicalThemes": [
+        "pet care",
+        "asking for brief help",
+        "shared action"
+      ],
+      "targetVocabulary": [
+        "רצועה",
+        "להחזיק",
+        "קערה",
+        "למלא"
+      ],
+      "brief": "At a park fountain, Noa asks her friend Dani to hold the dog's leash while she fills its travel bowl with water. Dani holds the leash, and the dog drinks.",
+      "storyPattern": {
+        "goal": "Fill a dog's water bowl while keeping the leash under control",
+        "relationship": "Dog owner and friend at a park",
+        "interaction": "Ask a friend to hold the leash for a moment",
+        "outcome": "The friend holds it while the owner fills the bowl"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "resident-asks-driver-to-clear-building-gate",
+      "domain": "driving_parking",
+      "scenario": "resident_returns_home_and_asks_a_driver_to_clear_the_building_gate",
+      "lexicalThemes": [
+        "polite requests",
+        "building access",
+        "moving a car"
+      ],
+      "targetVocabulary": [
+        "שער",
+        "בניין",
+        "להתקדם",
+        "לעבור",
+        "סליחה"
+      ],
+      "brief": "A resident returns home, finds a car blocking her building gate, asks the driver to move forward, and gets through after he apologizes and moves the car.",
+      "storyPattern": {
+        "goal": "Get through a building gate blocked by a stopped car",
+        "relationship": "Resident asking the driver of a temporarily stopped car to make room",
+        "interaction": "Politely explain that the car is blocking the entrance and ask the driver to move forward",
+        "outcome": "The driver apologizes and moves the car clear of the gate"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "parent-finds-forgotten-sports-gear-at-after-school",
+      "domain": "school_childcare",
+      "scenario": "mother_finds_sons_forgotten_sports_shoes_on_labeled_shelf_at_after_school",
+      "lexicalThemes": [
+        "after-school care",
+        "sports equipment",
+        "finding belongings"
+      ],
+      "targetVocabulary": [
+        "sports shoes",
+        "shelf",
+        "forgotten",
+        "where"
+      ],
+      "brief": "A mother asks the after-school caregiver where her son's forgotten sports shoes are kept. The caregiver points to a labeled shelf, and the mother finds and takes the shoes.",
+      "storyPattern": {
+        "goal": "Find her child's forgotten sports shoes at after-school care",
+        "relationship": "Mother and after-school caregiver",
+        "interaction": "The mother asks where the forgotten sports shoes are kept; the caregiver points to a labeled shelf",
+        "outcome": "The mother finds the shoes on the shelf and takes them"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-volunteers-for-the-part-of-a-task-she-knows-best",
+      "domain": "employment_jobs",
+      "scenario": "employee_offers_to_prepare_charts_for_shared_team_report",
+      "lexicalThemes": [
+        "workplace tasks",
+        "strengths and preferences",
+        "dividing responsibilities",
+        "deadlines",
+        "reviewing work"
+      ],
+      "targetVocabulary": [
+        "shared report",
+        "charts",
+        "summary",
+        "know this part best",
+        "take responsibility",
+        "deadline",
+        "check the final version"
+      ],
+      "brief": "At a small team meeting, Dana volunteers to prepare the charts for a shared report because she has experience with them. The team agrees on a Thursday deadline, and Uri assembles and checks the final report. Dana sends him the charts on Wednesday, leaving each coworker with a clear responsibility.",
+      "storyPattern": {
+        "goal": "Contribute effectively to a shared task by taking responsibility for the part Dana knows well",
+        "relationship": "Employee Dana and coworker Uri collaborating on a team report",
+        "interaction": "Dana explains she is less confident writing the summary, offers to prepare charts, and clarifies the deadline and review plan",
+        "outcome": "Dana prepares and sends the charts to Uri, who assembles and checks the final report; responsibilities are clear"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "visitor-asks-for-a-clear-path-to-a-seat-at-a-performance",
+      "domain": "arts_events",
+      "scenario": "visitor_requests_a_clear_aisle_to_reach_her_seat_at_a_performance",
+      "lexicalThemes": [
+        "live performance",
+        "seating and aisles",
+        "mobility access",
+        "polite requests",
+        "clarifying a remaining obstacle"
+      ],
+      "targetVocabulary": [
+        "walking stick",
+        "aisle",
+        "seat",
+        "in the way",
+        "move aside",
+        "clear path",
+        "reach my seat"
+      ],
+      "brief": "At a neighborhood performance, a visitor using a walking stick politely asks nearby audience members to clear bags and a coat from the aisle so she can safely reach her seat. After clarifying that the coat still blocks the way, they move it and check the path; she reaches her seat before the show begins.",
+      "storyPattern": {
+        "goal": "Reach a seat at a public event with a clear and usable path",
+        "relationship": "Visitor attending a performance and nearby audience members",
+        "interaction": "Politely request space, then clarify that one remaining item still blocks the way",
+        "outcome": "Nearby people move their belongings and check the path so the visitor can reach her seat"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "neighbors-check-when-the-building-service-lift-is-free",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_coordinates_turn_for_shared_service_lift",
+      "lexicalThemes": [
+        "shared building facilities",
+        "neighbors",
+        "estimating time",
+        "taking turns",
+        "keeping common areas clear"
+      ],
+      "targetVocabulary": [
+        "מעלית",
+        "תפוסה",
+        "כמה זמן",
+        "פנויה",
+        "לחכות ליד הכניסה",
+        "מסדרון"
+      ],
+      "brief": "A resident asked her neighbor how much longer he needed the shared service lift, waited by the entrance while he took up one last cabinet, then carried her boxes upstairs without blocking the hallway.",
+      "storyPattern": {
+        "goal": "Use the shared building lift without obstructing common areas",
+        "relationship": "Two neighbors coordinating access to a shared service lift",
+        "interaction": "Ask how much longer the neighbor needs the lift, clarify what remains, and agree where to wait",
+        "outcome": "Wait by the entrance, then take the boxes upstairs while keeping the hallway clear"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-find-shareable-dishes-for-three-at-a-restaurant",
+      "domain": "food_service_orders",
+      "scenario": "friends_choose_two_restaurant_dishes_to_share_among_three",
+      "lexicalThemes": [
+        "restaurant ordering",
+        "sharing food",
+        "portion size",
+        "expressing a concern",
+        "confirming a group order"
+      ],
+      "targetVocabulary": [
+        "share",
+        "portion",
+        "small dish",
+        "filling",
+        "in the middle",
+        "serving plates",
+        "that should be enough"
+      ],
+      "brief": "At a restaurant, Yael and Amir ask about portions and choose a small dish with a filling dish to share with their seated friend. They confirm the amount, place the order, request serving plates, and receive both dishes together.",
+      "storyPattern": {
+        "goal": "Order a suitable amount of food for three friends to share",
+        "relationship": "Two friends ordering a meal for their group at a restaurant",
+        "interaction": "Ask about portion sizes, consider whether the food will be enough, and agree on a balanced combination",
+        "outcome": "Order two shared dishes, request plates for sharing, and receive the dishes together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-agree-on-who-watches-their-bags-during-a-short-nature-stop",
+      "domain": "nature_outdoors",
+      "scenario": "friends_take_turns_watching_their_bags_during_a_short_stop_on_a_walk",
+      "lexicalThemes": [
+        "walking outdoors",
+        "viewpoints and trail signs",
+        "belongings",
+        "taking turns",
+        "agreeing on a compromise"
+      ],
+      "targetVocabulary": [
+        "viewpoint",
+        "trail",
+        "bags",
+        "keep an eye on",
+        "take turns",
+        "within sight",
+        "refill a bottle"
+      ],
+      "brief": "During a walk, friends Noa and Gil stop at a signed viewpoint. They move their two bags to a bench where they can see them, then take turns: Noa refills her bottle while Gil watches the bags, and Gil looks at the view while Noa watches them. They continue along the trail.",
+      "storyPattern": {
+        "goal": "Enjoy a brief stop during an outdoor walk without leaving shared belongings unattended",
+        "relationship": "Two adult friends walking together and responsible for their own bags",
+        "interaction": "Raise a concern about leaving the bags, clarify each person's preference, and propose taking turns",
+        "outcome": "Move the bags to a visible bench, take turns watching them, and continue the walk"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "tenant-asks-before-moving-a-wall-shelf",
+      "domain": "housing_landlord",
+      "scenario": "tenant_moves_small_wall_shelf_after_checking_about_old_holes",
+      "lexicalThemes": [
+        "small home changes",
+        "asking permission",
+        "wall shelf"
+      ],
+      "targetVocabulary": [
+        "move",
+        "shelf",
+        "screw holes",
+        "leave it as it is"
+      ],
+      "brief": "A tenant asks her landlord what to do with the old screw holes before moving a small wall shelf. He says to leave them for now, and she moves the shelf without making new holes.",
+      "storyPattern": {
+        "goal": "Move a small household fixture without making extra changes to the wall",
+        "relationship": "Tenant checking a minor apartment change with her landlord",
+        "interaction": "Explain the plan and ask what to do about the existing holes",
+        "outcome": "Move the shelf and leave the holes untouched"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-explains-a-file-naming-choice-to-a-coworker",
+      "domain": "employment_jobs",
+      "scenario": "coworker_adopts_date-first_title_format_for_paper_reports",
+      "lexicalThemes": [
+        "work communication",
+        "explaining a choice",
+        "report titles"
+      ],
+      "targetVocabulary": [
+        "date",
+        "title",
+        "newest copy",
+        "easy to find"
+      ],
+      "brief": "At work, Dana asks why Yael puts the date first in a paper report's title. Yael explains that this makes the newest copy easy to identify and find among the reports. On the next report, Dana uses the same format.",
+      "storyPattern": {
+        "goal": "Help a coworker understand a practical labeling choice",
+        "relationship": "Coworkers handling similar paper reports",
+        "interaction": "Explain why a date is placed first in a report title",
+        "outcome": "The coworker adopts the same clear format"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "resident-asks-about-a-new-line-on-a-household-bill",
+      "domain": "bills_taxes",
+      "scenario": "resident_reads_an_unfamiliar_bill_description_aloud_without_assuming_its_meaning",
+      "lexicalThemes": [
+        "household bills",
+        "descriptions",
+        "clarifying a detail"
+      ],
+      "targetVocabulary": [
+        "bill",
+        "line",
+        "description",
+        "read it aloud"
+      ],
+      "brief": "Maya notices an unfamiliar description on her household bill, calls the service, reads the wording aloud, and writes it down when the representative cannot identify it from the call.",
+      "storyPattern": {
+        "goal": "Identify an unfamiliar bill description without guessing its meaning",
+        "relationship": "Resident and household-service representative",
+        "interaction": "Read the unclear wording aloud and ask what it refers to",
+        "outcome": "The detail remains unresolved, and the resident writes down the exact wording"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "resident-tells-a-municipal-worker-about-a-spilled-bin",
+      "domain": "municipal_services",
+      "scenario": "resident_reports_overturned_public_recycling_bin_by_corner",
+      "lexicalThemes": [
+        "public spaces",
+        "recycling",
+        "giving a location"
+      ],
+      "targetVocabulary": [
+        "recycling bin",
+        "tipped over",
+        "papers",
+        "corner"
+      ],
+      "brief": "A resident sees an overturned public recycling bin and scattered papers by a corner, tells a municipal worker where it is, and the worker records the location.",
+      "storyPattern": {
+        "goal": "Let the municipality know about a small public-space mess",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Describe what happened and identify the location",
+        "outcome": "The worker records the location"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-asks-a-coworker-to-explain-a-shortcut",
+      "domain": "work_pay",
+      "scenario": "employee_learns_printer_shortcut_for_printing_one_selected_page",
+      "lexicalThemes": [
+        "workplace equipment",
+        "asking for an explanation",
+        "printing"
+      ],
+      "targetVocabulary": [
+        "shortcut",
+        "selected page",
+        "printer",
+        "single page"
+      ],
+      "brief": "At work, an employee asks a coworker how a printer shortcut works, then uses it to print only one selected page from a long document.",
+      "storyPattern": {
+        "goal": "Print one needed page without printing the whole document",
+        "relationship": "Coworkers using shared office equipment",
+        "interaction": "Ask how a printer shortcut works and hear a brief explanation",
+        "outcome": "Use the shortcut to print only the selected page"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "customer-asks-a-tailor-to-shorten-a-loose-thread",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_a_loose_thread_inside_jacket_and_requests_trim",
+      "lexicalThemes": [
+        "clothing care",
+        "small repair",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "loose thread",
+        "inside",
+        "seam",
+        "trim"
+      ],
+      "brief": "A customer shows a tailor a long loose thread inside her jacket and asks to have it trimmed without changing the seam. The tailor cuts the thread, leaving the seam unchanged.",
+      "storyPattern": {
+        "goal": "Neaten a loose thread without altering a garment's seam",
+        "relationship": "Customer and tailor",
+        "interaction": "Point out the thread and specify what should not be changed",
+        "outcome": "The tailor trims the thread"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-choose-a-quiet-table-for-a-board-game",
+      "domain": "community_activities",
+      "scenario": "friends_move_board_game_from_noisy_entrance_table",
+      "lexicalThemes": [
+        "community spaces",
+        "recreation",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "table",
+        "doorway",
+        "noisy",
+        "move the game"
+      ],
+      "brief": "At a community center, Roi says the table near the entrance is too noisy for talking during their board game. Dana agrees, and they move the game to an empty table farther inside.",
+      "storyPattern": {
+        "goal": "Play a board game where conversation is easier",
+        "relationship": "Two friends sharing a community-center activity",
+        "interaction": "Roi explains that the spot near the entrance is too noisy for talking, and Dana agrees to move",
+        "outcome": "They carry the game to an empty table farther from the entrance"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "customer-asks-which-phone-cable-fits-her-device",
+      "domain": "phone_internet",
+      "scenario": "customer_identifies_compatible_charging_cable_at_shop",
+      "lexicalThemes": [
+        "phone accessories",
+        "describing a mismatch",
+        "choosing an item"
+      ],
+      "targetVocabulary": [
+        "charging cable",
+        "fit",
+        "socket",
+        "connector"
+      ],
+      "brief": "A customer brings her phone to a shop because the charging cable she bought does not fit its socket. The shop assistant compares the connector with the phone and shows her a cable that fits.",
+      "storyPattern": {
+        "goal": "Find a cable that fits the customer's phone",
+        "relationship": "Customer and shop assistant",
+        "interaction": "Describe the mismatch and compare the connector with the device",
+        "outcome": "Identify a cable with a matching connector"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-decide-how-to-share-a-borrowed-umbrella",
+      "domain": "family_friends",
+      "scenario": "friends_adjust_positions_to_share_one_umbrella_in_windy_rain",
+      "lexicalThemes": [
+        "friends helping",
+        "expressing a preference",
+        "weather"
+      ],
+      "targetVocabulary": [
+        "umbrella",
+        "lend",
+        "windy",
+        "walk together"
+      ],
+      "brief": "Two friends walking home in the rain share one umbrella. One offers to lend it, and the other says she prefers to hold it on the windier side. They switch positions and continue walking together under it.",
+      "storyPattern": {
+        "goal": "Share an umbrella comfortably during a short walk in the rain",
+        "relationship": "Two friends walking together",
+        "interaction": "Accept an offer but express a preference about where to hold the umbrella",
+        "outcome": "Adjust positions and continue walking together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "dog-owner-asks-a-friend-to-hold-the-leash-while-she-fills-a-bowl",
+      "domain": "pets_veterinary",
+      "scenario": "noa_fills_dogs_travel_bowl_at_park_fountain_with_danas_help",
+      "lexicalThemes": [
+        "pet care",
+        "asking for brief help",
+        "shared action"
+      ],
+      "targetVocabulary": [
+        "רצועה (leash)",
+        "להחזיק (hold)",
+        "קערת מים (water bowl)",
+        "למלא (fill)"
+      ],
+      "brief": "At a park fountain, Noa asks her friend Dana to hold the dog's leash while she fills the dog's travel bowl with water. Dana holds it until the bowl is full.",
+      "storyPattern": {
+        "goal": "Fill a dog's water bowl while keeping the leash under control",
+        "relationship": "Dog owner and friend at a park",
+        "interaction": "Ask a friend to hold the leash for a moment",
+        "outcome": "The friend holds it while the owner fills the bowl"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "passenger-asks-a-coworker-to-save-a-seat-on-the-train",
+      "domain": "transport_fares_routes",
+      "scenario": "coworker_saves_adjacent_train_seat_while_passenger_lets_someone_pass",
+      "lexicalThemes": [
+        "public transport",
+        "polite requests",
+        "seating"
+      ],
+      "targetVocabulary": [
+        "train",
+        "seat",
+        "beside",
+        "let someone pass"
+      ],
+      "brief": "Two coworkers board a train together, but one steps aside to let another passenger pass. She asks her coworker to keep the empty seat beside him for her, and he nods as she takes her place.",
+      "storyPattern": {
+        "goal": "Keep two coworkers seated together after briefly separating while boarding",
+        "relationship": "Coworkers riding the train together",
+        "interaction": "Ask a coworker to save the adjacent empty seat",
+        "outcome": "The coworker keeps the seat while the passenger takes her place"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "employee-volunteers-for-the-part-of-a-task-she-knows-best",
+      "domain": "employment_jobs",
+      "scenario": "employee_offers_to_handle_the_part_of_a_shared_task_she_knows_best",
+      "lexicalThemes": [
+        "workplace tasks",
+        "strengths and preferences",
+        "dividing responsibilities",
+        "deadlines",
+        "reviewing work"
+      ],
+      "targetVocabulary": [
+        "shared task",
+        "charts",
+        "summary",
+        "I know this part best",
+        "I can take care of it",
+        "deadline",
+        "check the final version"
+      ],
+      "brief": "At a small team meeting, Michal offers to prepare the charts for a shared report because she knows that part well. She and Uri agree on a Thursday deadline and on Uri checking the assembled final report. Michal sends him the charts, leaving their responsibilities clear.",
+      "storyPattern": {
+        "goal": "Contribute effectively to a shared task by taking responsibility for a part the employee knows well",
+        "relationship": "Employee and coworker collaborating on a team report",
+        "interaction": "Explain which part she can confidently do, offer to own it, and clarify the deadline and review plan",
+        "outcome": "Prepare and send the charts while the coworker assembles the report, with responsibilities clearly divided"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "visitor-asks-for-a-clear-path-to-a-seat-at-a-performance",
+      "domain": "arts_events",
+      "scenario": "visitor_requests_a_clear_aisle_to_reach_her_seat_at_a_performance",
+      "lexicalThemes": [
+        "live performance",
+        "seating and aisles",
+        "mobility access",
+        "polite requests",
+        "clarifying a remaining obstacle"
+      ],
+      "targetVocabulary": [
+        "walking stick",
+        "aisle",
+        "seat",
+        "in the way",
+        "move aside",
+        "clear path",
+        "reach my seat"
+      ],
+      "brief": "At a neighborhood performance, a visitor using a walking stick politely asks nearby audience members to clear bags and a coat from the aisle so she can reach her seat safely. After one person moves a bag but leaves a coat in the way, she clarifies the problem. The group moves both items, checks the path, and she reaches her seat before the performance begins.",
+      "storyPattern": {
+        "goal": "Reach a seat at a public event with a clear and usable path",
+        "relationship": "Visitor attending a performance and nearby audience members",
+        "interaction": "Politely request space, then clarify that one remaining item still blocks the way",
+        "outcome": "Nearby people move their belongings and check the path so the visitor can reach her seat"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "neighbors-check-when-the-building-service-lift-is-free",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_waits_for_service_lift_and_moves_boxes_without_blocking_passage",
+      "lexicalThemes": [
+        "shared building facilities",
+        "neighbors",
+        "estimating time",
+        "taking turns",
+        "keeping common areas clear"
+      ],
+      "targetVocabulary": [
+        "service lift",
+        "in use",
+        "how long",
+        "free shortly",
+        "take a turn",
+        "wait by the entrance",
+        "shared passage"
+      ],
+      "brief": "A resident asks a neighbor using the building's service lift how long it will take. They agree she will wait by the entrance until he finishes, then she takes her boxes upstairs without leaving them in the shared passage.",
+      "storyPattern": {
+        "goal": "Use a shared building facility without obstructing common areas",
+        "relationship": "Two neighbors coordinating access to a shared service lift",
+        "interaction": "Ask for an approximate wait, clarify what remains, and agree on a considerate way to take the next turn",
+        "outcome": "Wait until the lift is free and move the boxes upstairs without leaving them in the hallway"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-find-shareable-dishes-for-three-at-a-restaurant",
+      "domain": "food_service_orders",
+      "scenario": "friends_choose_a_balanced_shared_order_for_three_at_a_restaurant",
+      "lexicalThemes": [
+        "ordering at a restaurant",
+        "sharing food",
+        "portion size",
+        "expressing a concern",
+        "agreeing on a group order"
+      ],
+      "targetVocabulary": [
+        "לחלוק",
+        "מנה",
+        "קטן",
+        "משביע",
+        "באמצע השולחן",
+        "צלחות לחלוקה",
+        "מספיק"
+      ],
+      "brief": "At a restaurant, Yael and Amir order a small salad and more filling roasted potatoes to share with their third friend. Amir reports the waiter's portion advice, Yael checks that the combination works for everyone, and they request sharing plates. The dishes arrive together.",
+      "storyPattern": {
+        "goal": "Order a suitable amount of food for three friends to share",
+        "relationship": "Two friends ordering a meal for their group at a restaurant",
+        "interaction": "Compare portion sizes, consider whether the food will be enough, and agree on a balanced combination",
+        "outcome": "Order a small salad and filling roasted potatoes with plates for sharing; the dishes arrive together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-14",
+      "storyId": "friends-agree-on-who-watches-their-bags-during-a-short-nature-stop",
+      "domain": "nature_outdoors",
+      "scenario": "friends_take_turns_watching_their_bags_during_a_short_stop_on_a_walk",
+      "lexicalThemes": [
+        "walking outdoors",
+        "viewpoints and trail signs",
+        "belongings",
+        "taking turns",
+        "agreeing on a compromise"
+      ],
+      "targetVocabulary": [
+        "viewpoint",
+        "trail",
+        "bags",
+        "keep an eye on",
+        "take turns",
+        "within sight",
+        "refill a bottle"
+      ],
+      "brief": "During a walk, Noa and Gil stop at a signed viewpoint. They carry their two bags together to a nearby bench within sight, then take turns: Gil watches the bags while Noa refills her bottle, and Noa watches them while Gil enjoys the view. They continue their walk with their belongings.",
+      "storyPattern": {
+        "goal": "Enjoy a brief stop during an outdoor walk without leaving shared belongings unattended",
+        "relationship": "Two adult friends walking together and responsible for their own bags",
+        "interaction": "Raise a concern about leaving the bags, clarify each person's preference, and propose taking turns",
+        "outcome": "Move the bags to a visible bench, take turns watching them, and continue the walk"
+      },
+      "edition": "bet"
     }
   ]
 }
