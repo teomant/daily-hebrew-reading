@@ -60036,6 +60036,1308 @@
         "outcome": "Move the bags to a visible bench, take turns watching them, and continue the walk"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-benefit-letter-date",
+      "domain": "social_benefits",
+      "scenario": "resident_checks_which_date_in_benefits_letter_to_mention_in_reply",
+      "lexicalThemes": [
+        "letters",
+        "dates",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "date",
+        "paragraph",
+        "reply",
+        "write down"
+      ],
+      "brief": "A resident sees two different dates on a benefits letter and asks an office worker which date beside the relevant paragraph to mention in her reply. The worker points it out, and the resident writes it down.",
+      "storyPattern": {
+        "goal": "Identify the relevant date in a benefits letter before replying",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Admit uncertainty about two dates and ask which one relates to the paragraph",
+        "outcome": "Identify the relevant date and write it down"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "traveler-checks-document-name-spelling",
+      "domain": "travel_documents",
+      "scenario": "traveler_marks_two_name_spellings_and_asks_provider_which_is_in_its_record",
+      "lexicalThemes": [
+        "names",
+        "spelling",
+        "travel papers"
+      ],
+      "targetVocabulary": [
+        "name",
+        "spelling",
+        "document",
+        "mark",
+        "record"
+      ],
+      "brief": "A traveler finds that her name is spelled differently in her travel document and personal note. She marks both versions and asks the travel provider which spelling appears in its record. The answer is not yet available, so she keeps both versions ready to clarify.",
+      "storyPattern": {
+        "goal": "Clarify a name spelling difference before relying on it",
+        "relationship": "Traveler reviewing her own travel papers and contacting a provider",
+        "interaction": "Point out the two spellings and ask which one appears in the provider's record",
+        "outcome": "Leave the discrepancy unresolved and keep both spellings ready to clarify"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "policyholder-asks-about-claim-reference-number",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_distinguishes_claim_reference_numbers_on_two_messages",
+      "lexicalThemes": [
+        "insurance messages",
+        "reference numbers",
+        "notes"
+      ],
+      "targetVocabulary": [
+        "claim",
+        "message",
+        "number",
+        "use",
+        "note"
+      ],
+      "brief": "A policyholder sees different reference numbers in two messages about the same claim. She asks the insurance representative which one to use, then writes the number from the newer message at the top of her note.",
+      "storyPattern": {
+        "goal": "Use the correct reference number when discussing a claim",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Explain that two messages show different numbers and ask which one to use",
+        "outcome": "Identify the number on the newer message and add it to her notes"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "tenant-asks-landlord-about-a-window-latch",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_with_landlord_about_stiff_window_handle",
+      "lexicalThemes": [
+        "windows",
+        "small household issues",
+        "caution"
+      ],
+      "targetVocabulary": [
+        "window",
+        "handle",
+        "stiff",
+        "gently",
+        "force"
+      ],
+      "brief": "A tenant notices that the window handle feels stiff, asks her landlord whether to keep trying it, and follows his suggestion to leave it alone and close the window gently without forcing it.",
+      "storyPattern": {
+        "goal": "Avoid forcing a stiff window latch",
+        "relationship": "Tenant and landlord discussing a minor household issue",
+        "interaction": "Describe how the latch feels and ask whether to keep trying it",
+        "outcome": "Leave the latch alone and close the window gently"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-benefits-call-back",
+      "domain": "social_benefits",
+      "scenario": "resident_misses_benefits_office_call_and_keeps_phone_available",
+      "lexicalThemes": [
+        "phone calls",
+        "missed calls",
+        "follow-up"
+      ],
+      "targetVocabulary": [
+        "missed call",
+        "phone",
+        "message",
+        "available",
+        "call back"
+      ],
+      "brief": "A resident notices a missed call, contacts a benefits-office worker to ask what it was about, and keeps her phone nearby when the worker cannot identify the call during their brief exchange.",
+      "storyPattern": {
+        "goal": "Understand the purpose of a missed office call",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Explain that she missed the call and ask whether its purpose is known",
+        "outcome": "The purpose remains unclear, and she keeps her phone nearby for follow-up"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "customer-asks-groomer-about-a-dog-paw",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_asks_groomer_to_leave_sensitive_paw_until_last",
+      "lexicalThemes": [
+        "pet grooming",
+        "preferences",
+        "handling",
+        "calming a dog"
+      ],
+      "targetVocabulary": [
+        "paw",
+        "groomer",
+        "last",
+        "gentle",
+        "calm"
+      ],
+      "brief": "At a dog grooming shop, the owner asks the groomer to handle the paw her dog pulls away from last. The groomer agrees, and they start with the other paws while the owner calms the dog.",
+      "storyPattern": {
+        "goal": "Make a grooming visit easier for a dog that resists handling one paw",
+        "relationship": "Dog owner and groomer working together",
+        "interaction": "Explain which paw the dog pulls away and request that it be handled last",
+        "outcome": "The groomer agrees, and they begin with the other paws"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "shopper-checks-for-a-single-replacement-part",
+      "domain": "shopping_returns",
+      "scenario": "shopper_buys_a_matching_replacement_lid_for_a_container",
+      "lexicalThemes": [
+        "replacement parts",
+        "household goods",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "מכסה",
+        "קופסה",
+        "שבור",
+        "מתאים",
+        "יושב טוב"
+      ],
+      "brief": "A shopper brings a broken lid to a household-goods shop, explains that only the lid is broken, and asks about replacing just that part. The assistant finds a matching lid, and the shopper checks that it fits and takes it.",
+      "storyPattern": {
+        "goal": "Replace one broken component instead of the whole item",
+        "relationship": "Shopper and household-goods shop assistant",
+        "interaction": "Bring the broken lid and explain that only the lid is broken",
+        "outcome": "Find a matching lid, check that it fits, and take it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "passenger-finds-return-bus-stop-side",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_locates_return_bus_stop_across_road",
+      "lexicalThemes": [
+        "bus stops",
+        "directions",
+        "return trips"
+      ],
+      "targetVocabulary": [
+        "return bus",
+        "stop",
+        "side of the road",
+        "across",
+        "walk"
+      ],
+      "brief": "A passenger gets off a bus, asks a nearby driver which side of the road the return bus stops on, then walks to the stop across the street.",
+      "storyPattern": {
+        "goal": "Find the correct stop for the return bus",
+        "relationship": "Passenger and nearby bus driver",
+        "interaction": "Ask which side of the road the return bus uses",
+        "outcome": "Learn that it stops across the street and walk there"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friend-offers-help-after-shopping-bag-spill",
+      "domain": "family_friends",
+      "scenario": "friend_offers_help_after_companion_drops_oranges",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "small mishaps"
+      ],
+      "targetVocabulary": [
+        "drop",
+        "orange",
+        "pick up",
+        "help",
+        "bag"
+      ],
+      "brief": "Outside a shop, Michal drops a few oranges from her bag. Her friend offers to help, and they gather the oranges together and put them back in the bag.",
+      "storyPattern": {
+        "goal": "Help a friend gather groceries that fell from a bag",
+        "relationship": "Two friends leaving a shop together",
+        "interaction": "Offer practical help after seeing the dropped groceries",
+        "outcome": "Pick up the oranges together and put them back in the bag"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "customer-chooses-a-subtler-hair-color",
+      "domain": "personal_services",
+      "scenario": "customer_explains_preference_for_subtle_hair_color",
+      "lexicalThemes": [
+        "salon",
+        "appearance preferences",
+        "describing shades"
+      ],
+      "targetVocabulary": [
+        "hair color",
+        "subtle",
+        "shade",
+        "softer",
+        "try"
+      ],
+      "brief": "At a salon, a customer says the color in the displayed picture looks too strong and asks for a subtler hair color. The stylist suggests a softer shade, and the customer agrees to try it.",
+      "storyPattern": {
+        "goal": "Choose a hair color that feels understated",
+        "relationship": "Customer and stylist discussing a salon service",
+        "interaction": "The customer explains that the displayed example is too strong and prefers a subtler shade; the stylist suggests a softer shade",
+        "outcome": "The customer agrees to try the stylist's softer shade"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-a-delayed-benefits-payment",
+      "domain": "social_benefits",
+      "scenario": "resident_records_expected_payment_date_when_status_cannot_be_checked",
+      "lexicalThemes": [
+        "payments",
+        "dates",
+        "keeping records"
+      ],
+      "targetVocabulary": [
+        "payment",
+        "account",
+        "date",
+        "check",
+        "message"
+      ],
+      "brief": "Ronit notices that an expected benefits payment is not visible in her account. An office worker cannot check its status during their brief conversation, so she writes down the expected date and keeps the message she received.",
+      "storyPattern": {
+        "goal": "Ask about an expected payment without assuming its status",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Explain that the payment is not visible and ask whether its status can be checked",
+        "outcome": "Status remains unconfirmed, and the resident notes the expected date and keeps the message"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "learner-arranges-slower-music-practice",
+      "domain": "creative_hobbies",
+      "scenario": "adult_piano_learner_practices_a_fast_melody_in_sections",
+      "lexicalThemes": [
+        "music lessons",
+        "tempo and repetition",
+        "describing difficulty",
+        "practice choices"
+      ],
+      "targetVocabulary": [
+        "melody",
+        "slower",
+        "section",
+        "both hands",
+        "lose my place",
+        "try again",
+        "practice at home"
+      ],
+      "brief": "At a neighborhood piano lesson, adult beginner Noa finds a short melody too fast to play comfortably with both hands. She asks the teacher to play it more slowly, identifies the transition between sections as difficult, practices it with one hand first, then plays the full melody and notes the section for home practice.",
+      "storyPattern": {
+        "goal": "Build confidence practicing a difficult musical passage at a manageable pace",
+        "relationship": "Adult learner and music teacher in a neighborhood lesson",
+        "interaction": "Admit difficulty keeping up, request a slower demonstration, and identify the transition that remains challenging",
+        "outcome": "Practice the passage in sections and play it through at a workable pace"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "shopper-chooses-freezer-friendly-bread",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_unsliced_loaf_to_freeze_in_small_portions",
+      "lexicalThemes": [
+        "choosing groceries",
+        "bread and slices",
+        "expressing preferences",
+        "storing food"
+      ],
+      "targetVocabulary": [
+        "loaf",
+        "sliced",
+        "unsliced",
+        "portion",
+        "freeze",
+        "paper bag",
+        "basket"
+      ],
+      "brief": "During her weekly shopping, a woman chooses a whole loaf after asking the bakery worker about sliced and unsliced bread. She takes it in a paper bag, then cuts it into small portions at home, freezes most of it, and leaves a few slices for breakfast.",
+      "storyPattern": {
+        "goal": "Choose bread that can be stored in convenient portions",
+        "relationship": "Shopper making a practical grocery choice with help from a bakery worker",
+        "interaction": "Explain the intended use, ask about the available options, and state a preference for controlling the portion size herself",
+        "outcome": "Choose an unsliced loaf, take it home safely, and freeze most of it in portions"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "neighbors-agree-to-water-balcony-plants",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_waters_balcony_herbs_while_resident_is_away",
+      "lexicalThemes": [
+        "neighborly cooperation",
+        "asking a favor",
+        "balcony plant care",
+        "clarifying which plants need water"
+      ],
+      "targetVocabulary": [
+        "balcony",
+        "pots",
+        "herbs",
+        "thick-leaved plant",
+        "water",
+        "while away",
+        "watering can"
+      ],
+      "brief": "Dana is leaving town for a few days and asks her neighbor to water the balcony herbs. They look at the pots together, and Dana points out the herbs and the thick-leaved plant that should be left alone. She leaves a small watering can by the balcony door. The neighbor waters the herbs while Dana is away, and Dana returns to healthy plants and finds the watering can back in its place.",
+      "storyPattern": {
+        "goal": "Arrange simple care for household plants during a brief absence",
+        "relationship": "Neighbors who live in the same building",
+        "interaction": "Ask for a favor, explain which plants need water, and clarify which plant should be left alone",
+        "outcome": "The neighbor waters the herbs, and the resident returns to plants in good shape"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friends-choose-a-joining-point-for-a-day-tour",
+      "domain": "travel_day_trips",
+      "scenario": "friends_choose_to_join_a_guided_day_tour_at_the_junction_by_the_bridge",
+      "lexicalThemes": [
+        "day tours",
+        "meeting points",
+        "explaining a timing conflict",
+        "comparing route options",
+        "coordinating arrival"
+      ],
+      "targetVocabulary": [
+        "starting point",
+        "join the group",
+        "junction",
+        "next stop",
+        "route",
+        "bridge",
+        "guide",
+        "arrival"
+      ],
+      "brief": "Dana cannot reach the guided day tour's starting point on time, so she and Amir compare joining at a route junction with joining at the next stop. They choose the junction by the bridge, where they can spend more time together, and agree to tell the guide and message each other when they arrive.",
+      "storyPattern": {
+        "goal": "Join a shared outing despite being unable to reach its original starting point",
+        "relationship": "Two adult friends planning the same guided day trip",
+        "interaction": "Explain a timing constraint, compare intermediate meeting options, and clarify which landmark offers enough time together",
+        "outcome": "Choose a practical joining point and agree how to coordinate arrival"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friends-plan-accessible-entrance-on-event-poster",
+      "domain": "community_activities",
+      "scenario": "neighbors_add_accessible_entrance_map_to_community_workshop_poster",
+      "lexicalThemes": [
+        "community events",
+        "giving design feedback",
+        "accessibility",
+        "suggesting a compact solution"
+      ],
+      "targetVocabulary": [
+        "poster",
+        "workshop",
+        "entrance",
+        "accessible",
+        "map",
+        "arrow",
+        "noticeboard"
+      ],
+      "brief": "Neighbors Noa and Eitan add a small map showing the accessible entrance to their community workshop poster, then display the updated notice.",
+      "storyPattern": {
+        "goal": "Make practical arrival information clear on a community event notice",
+        "relationship": "Two neighbors collaborating on publicity for a local workshop",
+        "interaction": "Noa explains that visitors may miss the separate accessible entrance and proposes a small map when Eitan notes that the poster is crowded",
+        "outcome": "They add a readable entrance map, adjust the time on the poster, and put the revised notice on the community center board"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-benefit-letter-date",
+      "domain": "social_benefits",
+      "scenario": "resident_checks_which_date_in_benefits_letter_to_mention_in_reply",
+      "lexicalThemes": [
+        "letters",
+        "dates",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "date",
+        "paragraph",
+        "reply",
+        "write down"
+      ],
+      "brief": "A resident receives a benefits-office letter with two dates, asks an office worker which date beside the relevant paragraph belongs in her reply, and writes it down.",
+      "storyPattern": {
+        "goal": "Identify the relevant date in a benefits letter before replying",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "The resident admits she is unsure about two dates and asks which one relates to the paragraph",
+        "outcome": "The worker shows her the relevant date, and she writes it down"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "traveler-checks-document-name-spelling",
+      "domain": "travel_documents",
+      "scenario": "traveler_flags_name_spelling_difference_between_travel_document_and_personal_note",
+      "lexicalThemes": [
+        "names",
+        "spelling",
+        "travel papers"
+      ],
+      "targetVocabulary": [
+        "name",
+        "spelling",
+        "document",
+        "mark",
+        "record"
+      ],
+      "brief": "A traveler notices that her name is spelled differently on her travel document and her personal note. She marks both spellings and asks the travel provider which one appears in its record. The answer is not available yet, so she keeps both versions ready to clarify the difference later.",
+      "storyPattern": {
+        "goal": "Clarify a name spelling difference before relying on it",
+        "relationship": "Traveler reviewing her own travel papers and contacting a provider",
+        "interaction": "Point out the two spellings and ask which one appears in the provider's record",
+        "outcome": "Leave the discrepancy unresolved and keep both spellings ready to clarify"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "policyholder-asks-about-claim-reference-number",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_distinguishes_claim_reference_numbers_on_two_messages",
+      "lexicalThemes": [
+        "insurance messages",
+        "reference numbers",
+        "notes"
+      ],
+      "targetVocabulary": [
+        "claim",
+        "message",
+        "number",
+        "use",
+        "note"
+      ],
+      "brief": "A policyholder receives two messages about the same claim, notices that each shows a different reference number, asks the insurance representative which number to use when calling, and writes the number from the newer message at the top of her note.",
+      "storyPattern": {
+        "goal": "Use the correct reference number when discussing a claim",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Explain that two messages show different numbers and ask which one to use",
+        "outcome": "Identify the number on the newer message and add it to her notes"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "tenant-asks-landlord-about-a-window-latch",
+      "domain": "housing_landlord",
+      "scenario": "tenant_checks_before_trying_a_stiff_window_latch_again",
+      "lexicalThemes": [
+        "windows",
+        "small household issues",
+        "caution"
+      ],
+      "targetVocabulary": [
+        "חלון",
+        "תפס",
+        "קשה להזזה",
+        "ללחוץ",
+        "בעדינות"
+      ],
+      "brief": "A tenant notices that the window latch is stiff, asks her landlord whether she should keep trying it, and then leaves it alone and closes the window gently.",
+      "storyPattern": {
+        "goal": "Avoid forcing a stiff window latch",
+        "relationship": "Tenant and landlord discussing a minor household issue",
+        "interaction": "Describe how the latch feels and ask whether to keep trying it",
+        "outcome": "Leave the latch alone and close the window gently"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-benefits-call-back",
+      "domain": "social_benefits",
+      "scenario": "resident_misses_benefits_office_call_and_keeps_phone_available",
+      "lexicalThemes": [
+        "phone calls",
+        "missed calls",
+        "follow-up"
+      ],
+      "targetVocabulary": [
+        "missed call",
+        "phone",
+        "message",
+        "available",
+        "call back"
+      ],
+      "brief": "A resident missed a benefits-office call, asked a worker what it was about, and kept her phone nearby when the worker could not identify the purpose during their brief exchange.",
+      "storyPattern": {
+        "goal": "Understand the purpose of a missed office call",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Explain that she missed the call and ask whether its purpose is known",
+        "outcome": "The purpose remains unclear, and she keeps her phone nearby for follow-up"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "customer-asks-groomer-about-a-dog-paw",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_requests_sensitive_paw_last_at_grooming_visit",
+      "lexicalThemes": [
+        "pet grooming",
+        "preferences",
+        "handling"
+      ],
+      "targetVocabulary": [
+        "paw",
+        "groomer",
+        "last",
+        "gentle",
+        "calm"
+      ],
+      "brief": "At a dog-grooming salon, the owner explains that Lula pulls her back paw away when it is touched and asks the groomer to leave that paw until last. The groomer agrees, and the owner calms Lula while the groomer works on the other paws.",
+      "storyPattern": {
+        "goal": "Make a grooming visit easier for a dog that resists handling one paw",
+        "relationship": "Dog owner and groomer working together",
+        "interaction": "Explain which paw the dog pulls away and request that it be handled last",
+        "outcome": "The groomer agrees, and they begin with the other paws"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "shopper-checks-for-a-single-replacement-part",
+      "domain": "shopping_returns",
+      "scenario": "shopper_buys_single_replacement_lid_for_existing_container",
+      "lexicalThemes": [
+        "replacement parts",
+        "household goods",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "lid",
+        "container",
+        "replace",
+        "match",
+        "fit"
+      ],
+      "brief": "A shopper brought a broken lid to a household-goods shop, asked for a replacement lid rather than a whole new container, and took a matching lid after checking that it fit.",
+      "storyPattern": {
+        "goal": "Replace one broken component instead of the whole item",
+        "relationship": "Shopper and household-goods shop assistant",
+        "interaction": "Explain that only the lid is broken and ask for a single replacement",
+        "outcome": "The assistant finds a matching lid; the shopper checks that it fits and takes it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "passenger-finds-return-bus-stop-side",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_locates_return_bus_stop_across_road",
+      "lexicalThemes": [
+        "bus stops",
+        "directions",
+        "return trips"
+      ],
+      "targetVocabulary": [
+        "return bus",
+        "stop",
+        "side of the road",
+        "across",
+        "walk"
+      ],
+      "brief": "A passenger gets off a bus, asks a nearby driver which side of the road the return bus stops on, learns it stops across the street, and walks to that stop.",
+      "storyPattern": {
+        "goal": "Find the correct stop for the return bus",
+        "relationship": "Passenger and nearby bus driver",
+        "interaction": "Ask which side of the road the return bus uses",
+        "outcome": "Learn that it stops across the street and walk there"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friend-offers-help-after-shopping-bag-spill",
+      "domain": "family_friends",
+      "scenario": "Friends gather oranges that fell from a shopping bag outside a shop",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "small mishaps"
+      ],
+      "targetVocabulary": [
+        "נפלו",
+        "תפוזים",
+        "להרים",
+        "לעזור",
+        "תיק"
+      ],
+      "brief": "Two friends leave a shop. When several oranges fall from Michal's bag, her friend offers help, and they pick them up together and put them back in the bag.",
+      "storyPattern": {
+        "goal": "Help a friend gather groceries that fell from a bag",
+        "relationship": "Two friends leaving a shop together",
+        "interaction": "Offer practical help after seeing the dropped groceries",
+        "outcome": "Pick up the oranges together and put them back in the bag"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "customer-chooses-a-subtler-hair-color",
+      "domain": "personal_services",
+      "scenario": "customer_explains_preference_for_subtle_hair_color",
+      "lexicalThemes": [
+        "salon",
+        "appearance preferences",
+        "describing shades"
+      ],
+      "targetVocabulary": [
+        "hair color",
+        "subtle",
+        "shade",
+        "softer",
+        "try"
+      ],
+      "brief": "At a salon, a customer says the example hair color looks too strong and chooses to try the stylist's softer shade.",
+      "storyPattern": {
+        "goal": "Choose a hair color that feels understated",
+        "relationship": "Customer and stylist discussing a salon service",
+        "interaction": "Explain that the displayed example is too strong and state a preference for a subtler shade",
+        "outcome": "Choose to try the stylist's softer shade"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-a-delayed-benefits-payment",
+      "domain": "social_benefits",
+      "scenario": "resident_records_expected_payment_date_when_status_cannot_be_checked",
+      "lexicalThemes": [
+        "payments",
+        "dates",
+        "keeping records"
+      ],
+      "targetVocabulary": [
+        "payment",
+        "account",
+        "date",
+        "check",
+        "message"
+      ],
+      "brief": "A resident checks her account, asks a benefits-office worker whether the status of an expected payment can be checked, and, when it cannot be confirmed during their conversation, writes down the expected date and keeps the message she received.",
+      "storyPattern": {
+        "goal": "Ask about an expected payment without assuming its status",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Explain that the payment is not visible and ask whether its status can be checked",
+        "outcome": "Status remains unconfirmed, and the resident notes the expected date and keeps the message"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "learner-arranges-slower-music-practice",
+      "domain": "creative_hobbies",
+      "scenario": "adult_piano_learner_practices_a_difficult_transition_at_a_manageable_pace",
+      "lexicalThemes": [
+        "music lessons",
+        "tempo and repetition",
+        "describing difficulty",
+        "practice choices"
+      ],
+      "targetVocabulary": [
+        "passage",
+        "slower",
+        "section",
+        "both hands",
+        "lose my place",
+        "try again",
+        "practice at home"
+      ],
+      "brief": "At a neighborhood piano lesson, Michal asks her teacher to slow down a short melody because she loses her place when the passage speeds up. The teacher plays it in smaller sections and asks which part is still difficult. Michal identifies the transition, practices it first with one hand at a comfortable pace, then plays the whole passage and writes down what to practice at home.",
+      "storyPattern": {
+        "goal": "Build confidence practicing a difficult musical passage at a manageable pace",
+        "relationship": "Adult learner and music teacher in a neighborhood lesson",
+        "interaction": "Admit difficulty keeping up, request a slower demonstration, and identify the transition that remains challenging",
+        "outcome": "Practice the passage in sections and play it through at a workable pace"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "shopper-chooses-freezer-friendly-bread",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_unsliced_loaf_to_freeze_in_small_portions",
+      "lexicalThemes": [
+        "choosing groceries",
+        "bread and slices",
+        "expressing preferences",
+        "storing food"
+      ],
+      "targetVocabulary": [
+        "loaf",
+        "sliced",
+        "unsliced",
+        "portion",
+        "freeze",
+        "paper bag",
+        "basket"
+      ],
+      "brief": "During her weekly grocery shopping, a shopper chooses an unsliced loaf so she can cut it into small portions, freeze most of it, and leave a few slices for breakfast.",
+      "storyPattern": {
+        "goal": "Choose bread that can be stored in convenient portions",
+        "relationship": "Shopper making a practical grocery choice with help from a bakery worker",
+        "interaction": "Explain the intended use, ask about the available options, and state a preference for controlling the portion size herself",
+        "outcome": "Choose an unsliced loaf, take it home safely, and freeze most of it in portions"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "neighbors-agree-to-water-balcony-plants",
+      "domain": "neighbors_building",
+      "scenario": "resident_explains_which_balcony_plants_need_watering_while_away",
+      "lexicalThemes": [
+        "neighborly cooperation",
+        "asking a favor",
+        "plant care",
+        "clarifying instructions"
+      ],
+      "targetVocabulary": [
+        "balcony",
+        "pots",
+        "herbs",
+        "succulent",
+        "water",
+        "while I am away",
+        "watering can"
+      ],
+      "brief": "A resident leaves town for a few days and asks her neighbor to water the balcony herbs, explaining which plants need water and which should be left alone. The neighbor waters the herbs while she is away, and the resident returns to find the plants in good shape.",
+      "storyPattern": {
+        "goal": "Arrange simple care for household plants during a brief absence",
+        "relationship": "Neighbors who live in the same building",
+        "interaction": "Ask for a favor, explain which plants need attention, and clarify which plant should be left alone",
+        "outcome": "The neighbor waters the specified plants, and the resident returns to healthy herbs"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friends-choose-a-joining-point-for-a-day-tour",
+      "domain": "travel_day_trips",
+      "scenario": "friends_coordinate_joining_a_guided_day_tour_at_an_intermediate_junction",
+      "lexicalThemes": [
+        "day tours",
+        "meeting points",
+        "explaining a schedule conflict",
+        "comparing options",
+        "routes and landmarks",
+        "arrival coordination"
+      ],
+      "targetVocabulary": [
+        "starting point",
+        "join the group",
+        "junction",
+        "next stop",
+        "route",
+        "landmark",
+        "arrival"
+      ],
+      "brief": "Dana and Amir coordinate joining a guided day tour at an intermediate junction after Dana explains she cannot reach the original starting point. They compare the junction with a later stop, choose the junction, and agree on a landmark and approximate arrival time while Dana arranges her own transport.",
+      "storyPattern": {
+        "goal": "Join a shared outing despite being unable to reach its original starting point",
+        "relationship": "Two adult friends planning the same guided day trip",
+        "interaction": "Explain a timing constraint, compare intermediate meeting options, and clarify which landmark offers enough time together",
+        "outcome": "Choose the junction as a practical joining point and coordinate transport, the landmark, and approximate arrival"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friends-plan-accessible-entrance-on-event-poster",
+      "domain": "community_activities",
+      "scenario": "neighbors_add_accessible_entrance_map_to_community_workshop_poster",
+      "lexicalThemes": [
+        "community events",
+        "giving design feedback",
+        "accessibility",
+        "suggesting a compact solution"
+      ],
+      "targetVocabulary": [
+        "מודעה",
+        "סדנה",
+        "כניסה",
+        "נגישה",
+        "מפה",
+        "חץ",
+        "לוח מודעות"
+      ],
+      "brief": "Noa and Eitan revise a community workshop poster by adding a compact map to the building’s accessible entrance, then display the finished poster.",
+      "storyPattern": {
+        "goal": "Make practical arrival information clear on a community event notice",
+        "relationship": "Two neighbors collaborating on publicity for a local workshop",
+        "interaction": "Point out a missing detail that could confuse visitors, explain its importance, and suggest a compact map when space is limited",
+        "outcome": "Add a readable entrance map to the poster and display the revised notice"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-benefit-letter-date",
+      "domain": "social_benefits",
+      "scenario": "resident_checks_which_date_in_benefits_letter_to_mention_in_reply",
+      "lexicalThemes": [
+        "letters",
+        "dates",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "date",
+        "paragraph",
+        "reply",
+        "write down"
+      ],
+      "brief": "A resident sees two dates in a benefits letter, asks an office worker which date belongs to the paragraph she is replying to, then writes that date down.",
+      "storyPattern": {
+        "goal": "Identify the relevant date in a benefits letter before replying",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Admit uncertainty about two dates and ask which one relates to the paragraph",
+        "outcome": "Identify the relevant date and write it down"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "traveler-checks-document-name-spelling",
+      "domain": "travel_documents",
+      "scenario": "traveler_flags_name_spelling_difference_between_travel_document_and_personal_note",
+      "lexicalThemes": [
+        "names",
+        "spelling",
+        "travel papers",
+        "checking a record"
+      ],
+      "targetVocabulary": [
+        "name",
+        "spelling",
+        "document",
+        "mark",
+        "record",
+        "clarify"
+      ],
+      "brief": "A traveler spots a difference between the spelling of her name on her travel document and in her personal note. She marks both versions and contacts the travel provider to ask which spelling is in its record. Since the answer is not yet available, she keeps both versions ready to clarify the discrepancy.",
+      "storyPattern": {
+        "goal": "Clarify a name spelling difference before relying on it",
+        "relationship": "Traveler reviewing her own travel papers and contacting a provider",
+        "interaction": "Point out the two spellings and ask which one appears in the provider's record",
+        "outcome": "The answer is not immediately available, so she keeps both spellings ready to clarify"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "policyholder-asks-about-claim-reference-number",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_distinguishes_claim_reference_numbers_on_two_messages",
+      "lexicalThemes": [
+        "insurance messages",
+        "reference numbers",
+        "notes"
+      ],
+      "targetVocabulary": [
+        "claim",
+        "message",
+        "number",
+        "use",
+        "note"
+      ],
+      "brief": "A policyholder receives two messages about the same claim with different reference numbers. She asks an insurance representative which number to use when she calls, learns that the newer message has the number to use, and writes it at the top of her notes.",
+      "storyPattern": {
+        "goal": "Use the correct reference number when discussing a claim",
+        "relationship": "Policyholder and insurance representative",
+        "interaction": "Explain that two messages show different numbers and ask which one to use",
+        "outcome": "Identify the number on the newer message and add it to her notes"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "tenant-asks-landlord-about-a-window-latch",
+      "domain": "housing_landlord",
+      "scenario": "tenant_stops_testing_a_stiff_window_latch_after_checking_with_landlord",
+      "lexicalThemes": [
+        "windows",
+        "small household issues",
+        "caution"
+      ],
+      "targetVocabulary": [
+        "window",
+        "latch",
+        "stiff",
+        "gently",
+        "force"
+      ],
+      "brief": "A tenant finds that a window latch feels stiff, asks her landlord whether to keep trying it, and follows his suggestion to leave it alone and close the window gently.",
+      "storyPattern": {
+        "goal": "Avoid forcing a stiff window latch",
+        "relationship": "Tenant and landlord discussing a minor household issue",
+        "interaction": "Describe how the latch feels and ask whether to keep trying it",
+        "outcome": "Leave the latch alone and close the window gently"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-benefits-call-back",
+      "domain": "social_benefits",
+      "scenario": "resident_misses_benefits_office_call_and_keeps_phone_available",
+      "lexicalThemes": [
+        "phone calls",
+        "missed calls",
+        "follow-up"
+      ],
+      "targetVocabulary": [
+        "missed call",
+        "phone",
+        "message",
+        "available",
+        "call back"
+      ],
+      "brief": "A resident misses a call from the benefits office, asks a worker what the call was about, and keeps her phone nearby when the worker cannot identify the purpose.",
+      "storyPattern": {
+        "goal": "Understand the purpose of a missed office call",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Explain that she missed the call and ask whether its purpose is known",
+        "outcome": "The purpose remains unclear, and she keeps her phone nearby for follow-up"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "customer-asks-groomer-about-a-dog-paw",
+      "domain": "pets_veterinary",
+      "scenario": "dog_owner_requests_sensitive_paw_be_done_last_at_groomer",
+      "lexicalThemes": [
+        "pet grooming",
+        "preferences",
+        "handling"
+      ],
+      "targetVocabulary": [
+        "paw",
+        "groomer",
+        "last",
+        "gentle",
+        "calm"
+      ],
+      "brief": "At the grooming shop, the owner tells the groomer that Lula pulls one paw away when it is touched and asks to leave that paw until last. The groomer agrees, and the owner calms Lula as they begin with the other paws.",
+      "storyPattern": {
+        "goal": "Make a grooming visit easier for a dog that resists handling one paw",
+        "relationship": "Dog owner and groomer working together",
+        "interaction": "Explain which paw the dog pulls away and request that it be handled last",
+        "outcome": "The groomer agrees, and they begin with the other paws"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "shopper-checks-for-a-single-replacement-part",
+      "domain": "shopping_returns",
+      "scenario": "shopper_seeks_single_replacement_lid_for_existing_container",
+      "lexicalThemes": [
+        "replacement parts",
+        "household goods",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "lid",
+        "container",
+        "replace",
+        "match",
+        "fit"
+      ],
+      "brief": "A shopper brings a broken lid to a household-goods shop and asks whether they can buy a replacement lid without replacing the whole container. The shop assistant finds a compatible lid, and the shopper checks that it fits before taking it.",
+      "storyPattern": {
+        "goal": "Replace one broken component instead of the whole item",
+        "relationship": "Shopper and household-goods shop assistant",
+        "interaction": "Show the broken lid and ask whether a single replacement is available",
+        "outcome": "The assistant finds a matching lid, and the shopper checks that it fits before taking it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "passenger-finds-return-bus-stop-side",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_locates_return_bus_stop_across_road",
+      "lexicalThemes": [
+        "bus stops",
+        "directions",
+        "return trips"
+      ],
+      "targetVocabulary": [
+        "return bus",
+        "stop",
+        "side of the road",
+        "across",
+        "walk"
+      ],
+      "brief": "A passenger gets off a bus, asks a nearby driver which side of the road the return bus stops on, then walks across to that stop.",
+      "storyPattern": {
+        "goal": "Find the correct stop for the return bus",
+        "relationship": "Passenger and nearby bus driver",
+        "interaction": "Ask which side of the road the return bus uses",
+        "outcome": "Learn that it stops across the street and walk there"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friend-offers-help-after-shopping-bag-spill",
+      "domain": "family_friends",
+      "scenario": "friends_pick_up_oranges_dropped_from_a_bag",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "small mishaps"
+      ],
+      "targetVocabulary": [
+        "להפיל",
+        "תפוז",
+        "להרים",
+        "לעזור",
+        "שקית"
+      ],
+      "brief": "Two friends leave a shop. One drops several oranges from her bag, and the other offers to help. They pick up the oranges together and put them back in the bag.",
+      "storyPattern": {
+        "goal": "Help a friend gather groceries that fell from a bag",
+        "relationship": "Two friends leaving a shop together",
+        "interaction": "Offer practical help after seeing the dropped groceries",
+        "outcome": "Pick up the oranges together and put them back in the bag"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "customer-chooses-a-subtler-hair-color",
+      "domain": "personal_services",
+      "scenario": "customer_explains_preference_for_subtle_hair_color",
+      "lexicalThemes": [
+        "salon",
+        "appearance preferences",
+        "describing shades"
+      ],
+      "targetVocabulary": [
+        "hair color",
+        "subtle",
+        "shade",
+        "softer",
+        "try"
+      ],
+      "brief": "At a salon, a customer says the displayed hair-color example is too strong and asks for a subtler shade. The stylist suggests a softer shade, and the customer agrees to try it.",
+      "storyPattern": {
+        "goal": "Choose a hair color that feels understated",
+        "relationship": "Customer and stylist discussing a salon service",
+        "interaction": "Explain that the displayed example is too strong and state a preference for a subtler shade",
+        "outcome": "Choose to try the stylist's softer shade"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "resident-asks-about-a-delayed-benefits-payment",
+      "domain": "social_benefits",
+      "scenario": "resident_records_expected_payment_date_when_status_cannot_be_checked",
+      "lexicalThemes": [
+        "payments",
+        "dates",
+        "keeping records"
+      ],
+      "targetVocabulary": [
+        "payment",
+        "account",
+        "date",
+        "check",
+        "message"
+      ],
+      "brief": "A resident notices that an expected benefits payment is not visible in her account. She asks an office worker to check its status; the worker cannot see the details during their brief conversation, so the resident records the expected date and keeps the message she received.",
+      "storyPattern": {
+        "goal": "Ask about an expected payment without assuming its status",
+        "relationship": "Resident and benefits-office worker",
+        "interaction": "Explain that the payment is not visible and ask whether its status can be checked",
+        "outcome": "Status remains unconfirmed, and the resident notes the expected date and keeps the message"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "learner-arranges-slower-music-practice",
+      "domain": "creative_hobbies",
+      "scenario": "adult_piano_learner_practices_a_melody_slowly_by_sections",
+      "lexicalThemes": [
+        "music lessons",
+        "tempo and repetition",
+        "describing difficulty",
+        "practice choices"
+      ],
+      "targetVocabulary": [
+        "passage",
+        "slower",
+        "section",
+        "both hands",
+        "lose my place",
+        "try again",
+        "practice at home"
+      ],
+      "brief": "At a neighborhood piano studio, an adult beginner asks her teacher to slow down a difficult melody, practices the transition between its sections, then plays it through and notes what to practice at home.",
+      "storyPattern": {
+        "goal": "Build confidence practicing a difficult musical passage at a manageable pace",
+        "relationship": "Adult learner and music teacher in a neighborhood lesson",
+        "interaction": "The learner admits she is losing her place, requests a slower demonstration, and identifies the transition that remains difficult.",
+        "outcome": "They practice the passage in sections at a workable pace; she plays it through and notes the section to practice at home."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "shopper-chooses-freezer-friendly-bread",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_unsliced_loaf_to_freeze_in_small_portions",
+      "lexicalThemes": [
+        "choosing groceries",
+        "bread and slices",
+        "expressing preferences",
+        "storing food"
+      ],
+      "targetVocabulary": [
+        "loaf",
+        "sliced",
+        "unsliced",
+        "portion",
+        "freeze",
+        "paper bag",
+        "basket"
+      ],
+      "brief": "During her weekly grocery shopping, a woman chooses an unsliced loaf after asking the bakery worker about slicing. She wants to cut it into small portions, freezes most of it at home, and leaves a few pieces out for breakfast.",
+      "storyPattern": {
+        "goal": "Choose bread that can be stored in convenient portions",
+        "relationship": "Shopper making a practical grocery choice with help from a bakery worker",
+        "interaction": "Explain the intended use, ask about the available options, and state a preference for controlling the portion size herself",
+        "outcome": "Choose an unsliced loaf, take it home safely, and freeze most of it in portions"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "neighbors-agree-to-water-balcony-plants",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_waters_balcony_herbs_during_resident_trip",
+      "lexicalThemes": [
+        "neighborly cooperation",
+        "asking a favor",
+        "plant care",
+        "clarifying instructions"
+      ],
+      "targetVocabulary": [
+        "balcony",
+        "pots",
+        "herbs",
+        "succulent",
+        "water",
+        "while away",
+        "watering can"
+      ],
+      "brief": "A neighbor waters the resident's balcony herbs while she is away for a few days, after clarifying which pots need water and leaving the succulent alone.",
+      "storyPattern": {
+        "goal": "Arrange simple care for household plants during a brief absence",
+        "relationship": "Neighbors who live in the same building",
+        "interaction": "The resident asks for help, explains which plants need water, and points out the succulent to leave alone",
+        "outcome": "The neighbor waters the herbs while the resident is away, and the plants are in good shape when she returns"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friends-choose-a-joining-point-for-a-day-tour",
+      "domain": "travel_day_trips",
+      "scenario": "friends_coordinate_joining_a_guided_day_tour_at_an_intermediate_stop",
+      "lexicalThemes": [
+        "day tours",
+        "meeting points",
+        "explaining a schedule conflict",
+        "comparing options",
+        "coordinating arrival"
+      ],
+      "targetVocabulary": [
+        "starting point",
+        "join the group",
+        "junction",
+        "next stop",
+        "route",
+        "landmark",
+        "arrival",
+        "message"
+      ],
+      "brief": "Dana and Amir coordinate joining a guided day tour at an intermediate public junction because Dana cannot reach the starting point on time. They compare the junction with a later stop, choose the junction to have more time together, identify a bus-stop landmark and approximate arrival window, and agree to message each other when they arrive.",
+      "storyPattern": {
+        "goal": "Join a shared outing despite being unable to reach its original starting point",
+        "relationship": "Two adult friends planning the same guided day trip",
+        "interaction": "Explain a timing constraint, compare intermediate meeting options, and clarify which landmark offers enough time together",
+        "outcome": "Choose a practical joining point and agree how to coordinate arrival"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-15",
+      "storyId": "friends-plan-accessible-entrance-on-event-poster",
+      "domain": "community_activities",
+      "scenario": "neighbors_add_accessible_entrance_map_to_community_workshop_poster",
+      "lexicalThemes": [
+        "community events",
+        "giving design feedback",
+        "accessibility",
+        "suggesting a compromise"
+      ],
+      "targetVocabulary": [
+        "poster",
+        "workshop",
+        "entrance",
+        "accessible",
+        "map",
+        "arrow",
+        "noticeboard"
+      ],
+      "brief": "At the neighborhood community center, Noa and Eitan revise a crowded workshop poster by adding a compact, readable map and arrow to the accessible entrance. They adjust the layout and place the updated poster on the noticeboard.",
+      "storyPattern": {
+        "goal": "Make practical arrival information clear on a community event notice",
+        "relationship": "Two neighbors collaborating on publicity for a local workshop",
+        "interaction": "Point out a missing detail that could confuse visitors, explain its importance, and propose a compact alternative when space is limited",
+        "outcome": "Add a readable entrance map to the poster and display the revised notice"
+      },
+      "edition": "bet"
     }
   ]
 }
