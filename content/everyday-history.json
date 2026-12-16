@@ -61338,6 +61338,1288 @@
         "outcome": "Add a readable entrance map to the poster and display the revised notice"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "customer-asks-bank-for-small-bills",
+      "domain": "banking_credit",
+      "scenario": "customer_withdraws_cash_in_a_mix_of_small_and_large_bills_for_family_event_envelopes",
+      "lexicalThemes": [
+        "cash",
+        "amounts",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "cash",
+        "small bills",
+        "large bills",
+        "count"
+      ],
+      "brief": "A customer withdraws cash at a bank counter, asking for small bills for envelopes for a family event and a few large bills as well. The teller gives her the requested mix, and she counts the cash before putting it in her bag.",
+      "storyPattern": {
+        "goal": "Withdraw cash in denominations suited to a practical need",
+        "relationship": "Customer and bank teller",
+        "interaction": "Explain a preference for smaller bills and request a particular mix",
+        "outcome": "Receive the requested bills and count them"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-sorts-pages-for-a-document-copy",
+      "domain": "government_documents",
+      "scenario": "resident_reorders_misplaced_pages_in_a_document_packet",
+      "lexicalThemes": [
+        "documents",
+        "page order",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "page",
+        "copy",
+        "order",
+        "number"
+      ],
+      "brief": "A resident preparing a copy of her documents notices that two pages are out of order, rearranges them, and checks that the page numbers follow one another.",
+      "storyPattern": {
+        "goal": "Put copied pages in a clear, usable order",
+        "relationship": "Resident preparing her own document packet",
+        "interaction": "Notice that two pages are out of order and rearrange them",
+        "outcome": "Check that the page numbers follow one another"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-sets-aside-a-household-bill-for-sharing",
+      "domain": "bills_taxes",
+      "scenario": "housemates_pause_to_compare_their_notes_before_dividing_a_household_bill",
+      "lexicalThemes": [
+        "household bills",
+        "shared expenses",
+        "making a plan"
+      ],
+      "targetVocabulary": [
+        "bill",
+        "amount",
+        "divide",
+        "compare"
+      ],
+      "brief": "Two housemates receive a household bill. One asks the other to compare it with their notes before deciding how to divide the amount. They leave it on the table for now.",
+      "storyPattern": {
+        "goal": "Discuss a shared household bill without guessing at each person's portion",
+        "relationship": "Housemates sharing household expenses",
+        "interaction": "Suggest comparing their notes before deciding how to divide the bill",
+        "outcome": "Set the bill aside until they can compare the details"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "coworker-explains-a-change-in-shift-coverage",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_divide_shift_coverage_after_one_can_stay_only_for_the_first_part",
+      "lexicalThemes": [
+        "work shifts",
+        "availability",
+        "handoffs"
+      ],
+      "targetVocabulary": [
+        "shift",
+        "cover",
+        "leave",
+        "handoff"
+      ],
+      "brief": "Two coworkers divide shift coverage: one can work the first part but must leave before closing, so the colleague takes over until closing. They record the handoff time on a note.",
+      "storyPattern": {
+        "goal": "Clarify who can cover each part of a work shift",
+        "relationship": "Coworkers sharing shift responsibilities",
+        "interaction": "One coworker states a limit on her availability, and they agree how to divide coverage",
+        "outcome": "The colleague handles the later part until closing, and the handoff time is written on a note"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-asks-about-a-utility-bill-credit",
+      "domain": "bills_taxes",
+      "scenario": "resident_clarifies_an_unrecognized_credit_on_an_electricity_bill",
+      "lexicalThemes": [
+        "billing",
+        "credits",
+        "asking for clarification"
+      ],
+      "targetVocabulary": [
+        "זיכוי",
+        "שורה",
+        "חשבון",
+        "מתייחס"
+      ],
+      "brief": "A resident sees an unfamiliar credit on her electricity bill and asks a service representative what it refers to. The representative cannot explain it during the brief call, so she circles the line and keeps the bill nearby.",
+      "storyPattern": {
+        "goal": "Find out what an unfamiliar credit on a household bill refers to",
+        "relationship": "Resident and utility-service representative",
+        "interaction": "Point to the credit and ask for its meaning",
+        "outcome": "Leave the meaning unresolved and mark the line for later reference"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "roommates-choose-a-shared-phone-plan-for-a-call",
+      "domain": "phone_internet",
+      "scenario": "roommates_move_to_a_quieter_spot_to_hear_a_shared_call",
+      "lexicalThemes": [
+        "phone calls",
+        "noise",
+        "suggestions"
+      ],
+      "targetVocabulary": [
+        "call",
+        "speakerphone",
+        "noise",
+        "hallway"
+      ],
+      "brief": "Two roommates hear a shared speakerphone call more clearly after moving from a noisy room into the hallway.",
+      "storyPattern": {
+        "goal": "Hear a phone call clearly despite nearby noise",
+        "relationship": "Roommates sharing a phone conversation",
+        "interaction": "One roommate suggests moving to a quieter spot rather than raising the volume",
+        "outcome": "They move into the hallway and hear the call more easily"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "driver-asks-passenger-to-read-a-parking-sign",
+      "domain": "driving_parking",
+      "scenario": "passenger_reads_parking_sign_aloud_while_driver_waits_safely",
+      "lexicalThemes": [
+        "parking signs",
+        "reading aloud",
+        "road safety"
+      ],
+      "targetVocabulary": [
+        "sign",
+        "small print",
+        "read aloud",
+        "park"
+      ],
+      "brief": "A driver stops beside a parking sign and asks her passenger to read it aloud while she keeps her eyes on the road. The passenger reads the sign aloud, and the driver continues without parking there.",
+      "storyPattern": {
+        "goal": "Understand a parking sign without taking attention from driving",
+        "relationship": "Driver and passenger traveling together",
+        "interaction": "Ask the passenger to read the sign aloud while the driver stays focused",
+        "outcome": "Hear the sign's wording and continue driving without parking there"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-fold-a-map-for-the-next-stop",
+      "domain": "travel_day_trips",
+      "scenario": "friends_hold_and_refold_a_windy_paper_map_to_show_their_next_stop",
+      "lexicalThemes": [
+        "day trips",
+        "maps",
+        "cooperation"
+      ],
+      "targetVocabulary": [
+        "map",
+        "wind",
+        "next stop",
+        "hold"
+      ],
+      "brief": "Two friends on a day trip keep the needed part of a paper map visible in the wind. One asks her friend to hold an edge while she points to the next stop; together they refold the map so that section stays open.",
+      "storyPattern": {
+        "goal": "Keep the relevant part of a paper map visible outdoors",
+        "relationship": "Two friends navigating a day trip together",
+        "interaction": "Ask a companion to hold one edge while pointing out the next stop",
+        "outcome": "Refold the map so the needed section stays visible"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "parent-asks-childcare-worker-to-pass-on-a-message",
+      "domain": "school_childcare",
+      "scenario": "mother_relays_where_childs_drawing_is_packed_at_pickup",
+      "lexicalThemes": [
+        "childcare pickup",
+        "passing on a message",
+        "belongings"
+      ],
+      "targetVocabulary": [
+        "message",
+        "drawing",
+        "pocket",
+        "bag",
+        "tell"
+      ],
+      "brief": "At childcare pickup, a mother asks the childcare worker to tell her child that the child's drawing is in the side pocket of the bag. The worker repeats the message, and the mother points to the pocket before they leave.",
+      "storyPattern": {
+        "goal": "Make sure a child knows where a packed drawing is",
+        "relationship": "Parent and childcare worker",
+        "interaction": "Ask the worker to pass on a short message and listen as it is repeated",
+        "outcome": "Point out the pocket where the drawing is packed"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friend-asks-to-use-a-different-cutting-board",
+      "domain": "food_cooking",
+      "scenario": "cook_requests_the_dry_cutting_board_instead_of_a_wet_one",
+      "lexicalThemes": [
+        "kitchen tasks",
+        "preferences",
+        "sharing tools"
+      ],
+      "targetVocabulary": [
+        "cutting board",
+        "wet",
+        "dry",
+        "instead"
+      ],
+      "brief": "While preparing vegetables with a friend, the cook asks to switch from a wet cutting board to a dry one. Her friend hands it over, and they continue chopping.",
+      "storyPattern": {
+        "goal": "Use a dry board while preparing vegetables",
+        "relationship": "Friends cooking together",
+        "interaction": "Explain that the wet board is inconvenient and request the other one",
+        "outcome": "Switch to the dry board and continue preparing the vegetables"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "customer-asks-where-to-return-a-rental-key",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_returns_a_rental_bicycle_key_to_a_designated_tray",
+      "lexicalThemes": [
+        "rentals",
+        "returning items",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "rental",
+        "key",
+        "return",
+        "tray"
+      ],
+      "brief": "At the end of a day trip, a traveler still has the key to a rented bicycle. She asks the rental attendant where to return it, then puts it in the tray beside the counter.",
+      "storyPattern": {
+        "goal": "Return a rental key before leaving the outing",
+        "relationship": "Traveler and rental attendant",
+        "interaction": "Admit she still has the key and ask where it belongs",
+        "outcome": "Learn the return spot and place the key in the tray"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "homeowner-asks-about-old-appliance-removal",
+      "domain": "home_repairs_utilities",
+      "scenario": "Yael asks about delivery and separate removal for a washing machine",
+      "lexicalThemes": [
+        "washing machine delivery",
+        "removal of an old appliance",
+        "asking what information is needed",
+        "measuring a doorway"
+      ],
+      "targetVocabulary": [
+        "washing machine",
+        "old machine",
+        "delivery",
+        "removal",
+        "separately",
+        "disconnected",
+        "address",
+        "doorway",
+        "measure"
+      ],
+      "brief": "Yael compares washing machines at a shop. She learns that the displayed option includes delivery only and that old-machine removal can be arranged separately. She explains that the old machine is disconnected, asks what information is needed, keeps the delivery day, and measures the doorway at home.",
+      "storyPattern": {
+        "goal": "Arrange delivery of a new washing machine and decide how to handle the old one",
+        "relationship": "A homeowner asks an appliance-shop salesperson about service options",
+        "interaction": "Ask whether delivery includes removal, clarify that removal is separate, and ask what information the removal service needs",
+        "outcome": "Keep the delivery day, plan separate removal, and measure the doorway at home"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "reader-asks-about-literal-translation",
+      "domain": "books_reading",
+      "scenario": "friends_clarify_a_literal_reading_of_an_expression_in_a_translated_novel",
+      "lexicalThemes": [
+        "reading and translation",
+        "clarifying meaning",
+        "admitting a misunderstanding",
+        "discussing a character"
+      ],
+      "targetVocabulary": [
+        "translated novel",
+        "expression",
+        "literal meaning",
+        "sentence",
+        "scene",
+        "character",
+        "reread"
+      ],
+      "brief": "At a neighborhood book discussion, Amir and Yael reread a translated novel's phrase לשבור את הקרח. Amir initially understands it literally, and Yael explains from the character's smile and the surrounding lines that it means starting a conversation easily. Amir restates the scene, and they continue discussing the translation.",
+      "storyPattern": {
+        "goal": "Understand a translated phrase whose literal wording caused confusion",
+        "relationship": "Two adult friends discussing a novel they are both reading",
+        "interaction": "Admit a possible misreading, point to the wording, and explain the phrase in context",
+        "outcome": "Restate the scene clearly and continue the discussion with the meaning clarified"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-discuss-film-without-spoilers",
+      "domain": "arts_events",
+      "scenario": "friends_discuss_film_impressions_without_spoiling_it_for_a_new_viewer",
+      "lexicalThemes": [
+        "film and cinema",
+        "sharing opinions",
+        "avoiding spoilers",
+        "including others in conversation"
+      ],
+      "targetVocabulary": [
+        "film",
+        "ending",
+        "spoiler",
+        "scene",
+        "acting",
+        "music",
+        "impression",
+        "safe to discuss"
+      ],
+      "brief": "After a film, Noa starts to describe a surprising moment but stops when Gil's sister joins them and says she has not seen it. They agree to discuss the setting, acting, and music, and save plot details for another time.",
+      "storyPattern": {
+        "goal": "Share reactions to a film without spoiling it for someone who has not seen it",
+        "relationship": "Two adult friends joined by one friend's sister, who is a new viewer",
+        "interaction": "Noa notices the sister has not seen the film and stops before revealing what happens later; Gil asks what is safe to discuss",
+        "outcome": "They discuss the acting and music together and save plot details for another conversation"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-help-stranger-find-trail-start",
+      "domain": "nature_outdoors",
+      "scenario": "hiker_clarifies_the_start_and_short_loop_of_a_marked_trail",
+      "lexicalThemes": [
+        "trail signs and maps",
+        "giving directions",
+        "checking route choices",
+        "outdoor plans"
+      ],
+      "targetVocabulary": [
+        "trail",
+        "map",
+        "route",
+        "entrance",
+        "stone wall",
+        "fork",
+        "parking area",
+        "uphill"
+      ],
+      "brief": "Dana helps Eitan locate the start of a marked trail, explains where the short fork goes, and points out the first turn. Eitan chooses the short route and sets off.",
+      "storyPattern": {
+        "goal": "Help a visitor identify a marked trailhead and choose a suitable route",
+        "relationship": "A local hiker helping a visitor who is reading the trail map",
+        "interaction": "Explain the trail entrance, clarify what a fork leads to, and check the visitor's preferred distance",
+        "outcome": "The visitor chooses the short loop and starts in the correct direction"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-choose-who-presents-project",
+      "domain": "work_pay",
+      "scenario": "coworkers_divide_presentation_roles_and_practice_a_transition",
+      "lexicalThemes": [
+        "presenting at work",
+        "dividing speaking roles",
+        "visual examples",
+        "practicing a transition"
+      ],
+      "targetVocabulary": [
+        "מצגת",
+        "התחלה",
+        "חלק",
+        "דוגמאות",
+        "תמונות",
+        "מידע",
+        "משפט",
+        "פתקים",
+        "מסך"
+      ],
+      "brief": "At work, Maya and Uri divide the speaking roles for a presentation they prepared together. Maya will present the opening and first section, and Uri will present the visual examples and conclusion. They agree on a transition sentence, practice it, and prepare their notes and slides.",
+      "storyPattern": {
+        "goal": "Divide speaking roles in a shared presentation so both coworkers can contribute comfortably",
+        "relationship": "Two coworkers who prepared a presentation together",
+        "interaction": "Maya offers Uri the opening, Uri explains that he prefers the visual examples, and they agree on a balanced division and transition sentence",
+        "outcome": "Maya presents the opening and first section, Uri presents the examples and conclusion, and they prepare their materials and practice the transition"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "customer-asks-bank-for-small-bills",
+      "domain": "banking_credit",
+      "scenario": "dana_requests_small_bills_for_family_event_envelopes",
+      "lexicalThemes": [
+        "cash",
+        "amounts",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "כסף מזומן",
+        "שטרות קטנים",
+        "שטרות גדולים",
+        "לספור"
+      ],
+      "brief": "Dana withdraws cash at a bank counter for envelopes she is preparing for a family event. She explains that she needs small bills, asks for a mix, receives the bills, and counts them before putting them away.",
+      "storyPattern": {
+        "goal": "Withdraw cash in denominations suited to a practical need",
+        "relationship": "Customer and bank teller",
+        "interaction": "Explain a preference for smaller bills and request a particular mix",
+        "outcome": "Receive the requested bills and count them"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-sorts-pages-for-a-document-copy",
+      "domain": "government_documents",
+      "scenario": "resident_reorders_misplaced_pages_in_a_document_packet",
+      "lexicalThemes": [
+        "documents",
+        "page order",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "page",
+        "copy",
+        "order",
+        "number"
+      ],
+      "brief": "A resident preparing her own document packet notices that two copied pages are out of order. She switches them and checks that the page numbers follow one another.",
+      "storyPattern": {
+        "goal": "Put copied pages in a clear, usable order",
+        "relationship": "Resident preparing her own document packet",
+        "interaction": "Notice that two pages are out of order and rearrange them",
+        "outcome": "Check that the page numbers follow one another"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-sets-aside-a-household-bill-for-sharing",
+      "domain": "bills_taxes",
+      "scenario": "housemates_pause_to_compare_notes_before_dividing_a_household_bill",
+      "lexicalThemes": [
+        "household bills",
+        "shared expenses",
+        "making a plan"
+      ],
+      "targetVocabulary": [
+        "חשבון",
+        "סכום",
+        "לחלק",
+        "להשוות"
+      ],
+      "brief": "A woman receives a household bill and asks her housemate to check it with her. Since she does not want to guess how much each should pay, they leave it on the table and plan to compare it with their notes before dividing the amount.",
+      "storyPattern": {
+        "goal": "Discuss a shared household bill without guessing at each person's portion",
+        "relationship": "Housemates sharing household expenses",
+        "interaction": "Suggest comparing their notes before deciding how to divide the bill",
+        "outcome": "Set the bill aside until they can compare the details"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "coworker-explains-a-change-in-shift-coverage",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_divide_shift_coverage_after_one_can_stay_only_for_the_first_part",
+      "lexicalThemes": [
+        "work shifts",
+        "availability",
+        "handoffs"
+      ],
+      "targetVocabulary": [
+        "shift",
+        "cover",
+        "leave",
+        "handoff"
+      ],
+      "brief": "Coworker Dana can cover the first part of a shift but must leave before closing. Her colleague agrees to handle the last part, and Dana writes the handoff time on a note.",
+      "storyPattern": {
+        "goal": "Clarify who can cover each part of a work shift",
+        "relationship": "Coworkers sharing shift responsibilities",
+        "interaction": "State a limit on availability and agree on how to divide coverage",
+        "outcome": "Assign the later part to the colleague and note the handoff time"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-asks-about-a-utility-bill-credit",
+      "domain": "bills_taxes",
+      "scenario": "resident_clarifies_an_unrecognized_credit_on_an_electricity_bill",
+      "lexicalThemes": [
+        "billing",
+        "credits",
+        "asking for clarification"
+      ],
+      "targetVocabulary": [
+        "זיכוי",
+        "שורה",
+        "חשבון",
+        "מתייחס"
+      ],
+      "brief": "A resident noticed an unfamiliar credit on her electricity bill, called customer service, and learned that the representative could not identify it during the call. She marked the line and kept the bill nearby.",
+      "storyPattern": {
+        "goal": "Find out what an unfamiliar credit on a household bill refers to",
+        "relationship": "Resident and utility-service representative",
+        "interaction": "Point to the credit and ask for its meaning",
+        "outcome": "Leave the meaning unresolved and mark the line for later reference"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "roommates-choose-a-shared-phone-plan-for-a-call",
+      "domain": "phone_internet",
+      "scenario": "roommates_move_to_a_quieter_spot_to_hear_a_shared_call",
+      "lexicalThemes": [
+        "phone calls",
+        "noise",
+        "suggestions"
+      ],
+      "targetVocabulary": [
+        "call",
+        "speakerphone",
+        "noise",
+        "hallway"
+      ],
+      "brief": "Two roommates made a phone call together in a noisy room, then moved into the hallway and heard the speakerphone conversation more clearly.",
+      "storyPattern": {
+        "goal": "Hear a phone call clearly despite nearby noise",
+        "relationship": "Roommates sharing a phone conversation",
+        "interaction": "Suggest moving to a quieter spot rather than raising the volume",
+        "outcome": "Move into the hallway and hear the call more easily"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "driver-asks-passenger-to-read-a-parking-sign",
+      "domain": "driving_parking",
+      "scenario": "Passenger reads small print on a parking sign",
+      "lexicalThemes": [
+        "parking signs",
+        "reading aloud",
+        "road safety"
+      ],
+      "targetVocabulary": [
+        "שלט",
+        "אותיות קטנות",
+        "לקרוא בקול",
+        "לחנות"
+      ],
+      "brief": "A driver stops safely beside a parking sign and asks her passenger to read the small print aloud. After hearing the sign, she continues driving without parking there.",
+      "storyPattern": {
+        "goal": "Understand a parking sign without taking attention from driving",
+        "relationship": "A driver and passenger traveling together",
+        "interaction": "The driver waits in a safe spot and asks the passenger to read the sign aloud",
+        "outcome": "The driver hears the sign and continues driving without parking there"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-fold-a-map-for-the-next-stop",
+      "domain": "travel_day_trips",
+      "scenario": "two_friends_hold_and_refold_a_windy_paper_map",
+      "lexicalThemes": [
+        "day trips",
+        "paper maps",
+        "wind",
+        "cooperation"
+      ],
+      "targetVocabulary": [
+        "מפה",
+        "רוח",
+        "תחנה הבאה",
+        "להחזיק",
+        "לקפל"
+      ],
+      "brief": "On a day trip, Noa opens a paper map, but the wind keeps folding it over. She asks her friend Dana to hold one edge while she points to their next stop. They refold the map so that the needed section stays visible.",
+      "storyPattern": {
+        "goal": "Keep the relevant part of a paper map visible outdoors",
+        "relationship": "Two friends navigating a day trip together",
+        "interaction": "Noa asks Dana to hold one edge while she points out their next stop",
+        "outcome": "They refold the map so the needed section stays visible"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "parent-asks-childcare-worker-to-pass-on-a-message",
+      "domain": "school_childcare",
+      "scenario": "parent_relays_message_about_drawing_in_bag_side_pocket",
+      "lexicalThemes": [
+        "childcare pickup",
+        "passing on a message",
+        "belongings"
+      ],
+      "targetVocabulary": [
+        "message",
+        "drawing",
+        "pocket",
+        "packed"
+      ],
+      "brief": "At pickup, a parent asks the childcare worker to tell Mia that her drawing is packed in the side pocket of her bag. The worker repeats the message, and the parent points to the pocket.",
+      "storyPattern": {
+        "goal": "Make sure Mia knows where her packed drawing is",
+        "relationship": "Parent and childcare worker",
+        "interaction": "Ask the worker to pass on a short message and listen as it is repeated",
+        "outcome": "Point out the pocket where the drawing is packed"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friend-asks-to-use-a-different-cutting-board",
+      "domain": "food_cooking",
+      "scenario": "friends_switch_to_a_dry_cutting_board_while_preparing_vegetables",
+      "lexicalThemes": [
+        "kitchen tasks",
+        "preferences",
+        "sharing tools"
+      ],
+      "targetVocabulary": [
+        "קרש חיתוך",
+        "רטוב",
+        "יבש",
+        "במקום"
+      ],
+      "brief": "While preparing vegetables with a friend, the cook finds that the cutting board is wet, asks for the dry board instead, and they continue chopping on it.",
+      "storyPattern": {
+        "goal": "Use a dry board while preparing vegetables",
+        "relationship": "Friends cooking together",
+        "interaction": "Explain that the board is wet and ask to use the dry one instead",
+        "outcome": "The friend hands over the dry board, and they continue preparing the vegetables on it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "customer-asks-where-to-return-a-rental-key",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_returns_a_rental_bicycle_key_to_a_designated_tray",
+      "lexicalThemes": [
+        "rentals",
+        "returning items",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "rental",
+        "key",
+        "return",
+        "tray"
+      ],
+      "brief": "At the end of a day trip, a traveler notices she still has the rented bicycle key. She asks the rental attendant where to return it, and he points to a tray beside the counter. She places the key there.",
+      "storyPattern": {
+        "goal": "Return a rental key before leaving the outing",
+        "relationship": "Traveler and rental attendant",
+        "interaction": "Admit she still has the key and ask where it belongs",
+        "outcome": "Learn the return spot and place the key in the tray"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "homeowner-asks-about-old-appliance-removal",
+      "domain": "home_repairs_utilities",
+      "scenario": "Clarifying delivery and separate removal of an old washing machine",
+      "lexicalThemes": [
+        "appliance delivery",
+        "removal and collection",
+        "clarifying service options",
+        "preparing a home"
+      ],
+      "targetVocabulary": [
+        "washing machine",
+        "old appliance",
+        "delivery",
+        "removal",
+        "separately",
+        "disconnected",
+        "doorway",
+        "measure"
+      ],
+      "brief": "A homeowner comparing washing machines learns that the displayed option includes delivery only. She asks about arranging removal of her disconnected old machine separately, keeps the new delivery date, and measures the doorway.",
+      "storyPattern": {
+        "goal": "Arrange a new household appliance delivery while deciding how to handle the old one",
+        "relationship": "Homeowner comparing options with an appliance-shop assistant",
+        "interaction": "Ask whether removal is included, clarify what the offered service covers, and explain the home's situation",
+        "outcome": "Keep the delivery arrangement, plan separate removal, and prepare the doorway"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "reader-asks-about-literal-translation",
+      "domain": "books_reading",
+      "scenario": "friends_clarify_a_literal_misreading_in_a_translated_novel",
+      "lexicalThemes": [
+        "reading and translation",
+        "clarifying meaning",
+        "admitting a misunderstanding",
+        "discussing a character"
+      ],
+      "targetVocabulary": [
+        "book",
+        "translation",
+        "sentence",
+        "phrase",
+        "literal meaning",
+        "character",
+        "scene",
+        "reaction"
+      ],
+      "brief": "At a book discussion, Amir takes a phrase in a translated novel literally. Yael explains its meaning in context; they reread the surrounding lines, notice the character's reaction, and clarify the scene before continuing their discussion.",
+      "storyPattern": {
+        "goal": "Understand a translated phrase whose literal wording caused confusion",
+        "relationship": "Two adult friends discussing a novel they are both reading",
+        "interaction": "Amir admits a possible misreading and shows the sentence; Yael explains the phrase in context, and they reread the surrounding lines",
+        "outcome": "Amir restates the scene clearly, and the friends continue discussing the translation"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-discuss-film-without-spoilers",
+      "domain": "arts_events",
+      "scenario": "friends_discuss_film_impressions_without_spoiling_it_for_a_new_viewer",
+      "lexicalThemes": [
+        "film and cinema",
+        "sharing opinions",
+        "avoiding spoilers",
+        "including others in conversation"
+      ],
+      "targetVocabulary": [
+        "film",
+        "ending",
+        "spoiler",
+        "scene",
+        "acting",
+        "music",
+        "impression",
+        "safe to discuss"
+      ],
+      "brief": "After a film, Noa begins describing a surprising moment but stops when Gil's sister Tamar, who has not seen it, joins them. They discuss the setting, acting, and music without revealing the ending, and Noa saves plot details for a later conversation with Gil.",
+      "storyPattern": {
+        "goal": "Share reactions to a film without spoiling it for someone who has not seen it",
+        "relationship": "Two adult friends joined by one friend's sister, who is a new viewer",
+        "interaction": "Notice the sister has not seen the film, pause a revealing description, and agree on spoiler-free topics",
+        "outcome": "Discuss performances and music together, while saving plot details for a later conversation"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-help-stranger-find-trail-start",
+      "domain": "nature_outdoors",
+      "scenario": "hiker_clarifies_the_start_and_short_loop_of_a_marked_trail",
+      "lexicalThemes": [
+        "trail signs and maps",
+        "giving directions",
+        "checking route choices",
+        "outdoor plans"
+      ],
+      "targetVocabulary": [
+        "trail",
+        "map",
+        "route",
+        "entrance",
+        "stone wall",
+        "fork",
+        "parking area",
+        "uphill"
+      ],
+      "brief": "Dana helps Eitan identify the blue trail's start beside a low stone wall, explains the short loop at the fork, and confirms the route so he can begin a short walk.",
+      "storyPattern": {
+        "goal": "Help a visitor identify a marked trailhead and choose a suitable route",
+        "relationship": "A local hiker helping a visitor who is reading the trail map",
+        "interaction": "Explain the trail entrance, clarify what a fork leads to, and check the visitor's preferred distance",
+        "outcome": "The visitor chooses the short loop and starts in the correct direction"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-choose-who-presents-project",
+      "domain": "work_pay",
+      "scenario": "coworkers_divide_presentation_roles_by_strength_and_agree_on_a_handoff",
+      "lexicalThemes": [
+        "presenting at work",
+        "dividing responsibilities",
+        "expressing comfort and preference",
+        "agreeing on transitions"
+      ],
+      "targetVocabulary": [
+        "presentation",
+        "opening",
+        "background information",
+        "visual examples",
+        "slide",
+        "section",
+        "handoff",
+        "practice"
+      ],
+      "brief": "Two coworkers who prepared a presentation together divide the speaking roles according to their strengths, agree on a transition sentence, practice it, and prepare their separate notes and slides.",
+      "storyPattern": {
+        "goal": "Divide speaking roles in a shared presentation so each person can contribute confidently",
+        "relationship": "Two coworkers who jointly prepared a presentation",
+        "interaction": "Offer a role, explain a preference and its reason, then negotiate a balanced division and clarify the transition",
+        "outcome": "Agree who presents each section, practice the handoff, and prepare separate notes"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "customer-asks-bank-for-small-bills",
+      "domain": "banking_credit",
+      "scenario": "customer_requests_a_mix_of_small_and_large_bills_for_cash_withdrawal",
+      "lexicalThemes": [
+        "cash",
+        "amounts",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "cash",
+        "small bills",
+        "large bills",
+        "count"
+      ],
+      "brief": "At a bank counter, a customer asks to withdraw cash in a mix of small and large bills because she is preparing envelopes for a family event. The teller gives her the bills, and she counts them before putting them in her bag.",
+      "storyPattern": {
+        "goal": "Withdraw cash in denominations suited to a practical need",
+        "relationship": "Customer and bank teller",
+        "interaction": "Explain a preference for smaller bills and request a particular mix",
+        "outcome": "Receive the requested bills and count them"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-sorts-pages-for-a-document-copy",
+      "domain": "government_documents",
+      "scenario": "resident_reorders_misplaced_pages_in_a_document_packet",
+      "lexicalThemes": [
+        "documents",
+        "page order",
+        "checking details"
+      ],
+      "targetVocabulary": [
+        "page",
+        "copy",
+        "order",
+        "number"
+      ],
+      "brief": "A resident preparing a packet of documents notices that two copied pages are out of order. She rearranges them and checks that the page numbers follow one another.",
+      "storyPattern": {
+        "goal": "Put copied pages in a clear, usable order",
+        "relationship": "Resident preparing her own document packet",
+        "interaction": "Notice that two pages are out of order and rearrange them",
+        "outcome": "Check that the page numbers follow one another"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-sets-aside-a-household-bill-for-sharing",
+      "domain": "bills_taxes",
+      "scenario": "roommates_set_a_household_bill_aside_to_compare_their_notes",
+      "lexicalThemes": [
+        "household bills",
+        "shared expenses",
+        "making a plan"
+      ],
+      "targetVocabulary": [
+        "bill",
+        "amount",
+        "divide",
+        "compare"
+      ],
+      "brief": "A resident receives a household bill and asks her roommate to compare it with their notes before they decide how to divide the amount. They put it on the table until they can check the details together.",
+      "storyPattern": {
+        "goal": "Discuss a shared household bill without guessing at each person's portion",
+        "relationship": "Housemates sharing household expenses",
+        "interaction": "Suggest comparing their notes before deciding how to divide the bill",
+        "outcome": "Set the bill aside until they can compare the details"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "coworker-explains-a-change-in-shift-coverage",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_divide_evening_shift_and_write_down_handoff_time",
+      "lexicalThemes": [
+        "work shifts",
+        "availability",
+        "handoffs"
+      ],
+      "targetVocabulary": [
+        "משמרת (shift)",
+        "לכסות (cover)",
+        "לצאת (leave)",
+        "החלפה (handoff)"
+      ],
+      "brief": "Two coworkers divide an evening shift: one can cover the beginning but must leave at six, before closing; Yael takes the last part, and the first coworker writes the handoff time on a note.",
+      "storyPattern": {
+        "goal": "Clarify who can cover each part of a work shift",
+        "relationship": "Coworkers sharing shift responsibilities",
+        "interaction": "State a limit on availability and agree on how to divide coverage",
+        "outcome": "Assign the later part to the colleague and note the handoff time"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "resident-asks-about-a-utility-bill-credit",
+      "domain": "bills_taxes",
+      "scenario": "resident_clarifies_an_unrecognized_credit_on_a_utility_bill",
+      "lexicalThemes": [
+        "billing",
+        "credits",
+        "asking for clarification"
+      ],
+      "targetVocabulary": [
+        "credit",
+        "line",
+        "bill",
+        "refer to"
+      ],
+      "brief": "A resident notices an unfamiliar credit on her electricity bill and calls customer service to ask what it refers to. The representative cannot identify it during the brief call, so the resident circles the line and keeps the bill nearby.",
+      "storyPattern": {
+        "goal": "Find out what an unfamiliar credit on a household bill refers to",
+        "relationship": "Resident and utility-service representative",
+        "interaction": "Point to the credit and ask for its meaning",
+        "outcome": "Leave the meaning unresolved and mark the line for later reference"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "roommates-choose-a-shared-phone-plan-for-a-call",
+      "domain": "phone_internet",
+      "scenario": "roommates_move_to_a_quieter_spot_to_hear_a_shared_call",
+      "lexicalThemes": [
+        "phone calls",
+        "noise",
+        "suggestions"
+      ],
+      "targetVocabulary": [
+        "call",
+        "speakerphone",
+        "noise",
+        "hallway"
+      ],
+      "brief": "Two roommates share a phone call in a noisy apartment, move into the hallway, and hear the speakerphone conversation more clearly.",
+      "storyPattern": {
+        "goal": "Hear a phone call clearly despite nearby noise",
+        "relationship": "Roommates sharing a phone conversation",
+        "interaction": "Suggest moving to a quieter spot rather than raising the volume",
+        "outcome": "Move into the hallway and hear the call more easily"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "driver-asks-passenger-to-read-a-parking-sign",
+      "domain": "driving_parking",
+      "scenario": "passenger_reads_parking_sign_aloud_while_driver_waits_safely",
+      "lexicalThemes": [
+        "parking signs",
+        "reading aloud",
+        "road safety"
+      ],
+      "targetVocabulary": [
+        "sign",
+        "small print",
+        "read aloud",
+        "park"
+      ],
+      "brief": "A woman driver stops beside a parking sign and asks her passenger to read the small print aloud while she keeps her eyes on the road. The passenger reads it, and the driver continues without parking there.",
+      "storyPattern": {
+        "goal": "Understand a parking sign without taking attention from driving",
+        "relationship": "Driver and passenger traveling together",
+        "interaction": "Ask the passenger to read the sign aloud while the driver stays focused",
+        "outcome": "Hear the sign's wording and continue driving"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-fold-a-map-for-the-next-stop",
+      "domain": "travel_day_trips",
+      "scenario": "Two friends hold and refold a paper map in the wind during a day trip.",
+      "lexicalThemes": [
+        "day trips",
+        "paper maps",
+        "wind",
+        "cooperation"
+      ],
+      "targetVocabulary": [
+        "map",
+        "wind",
+        "next stop",
+        "hold",
+        "fold"
+      ],
+      "brief": "On a day trip, one friend opens a paper map, but the wind keeps folding it over. Her companion holds one edge while she points out their next stop, and they refold the map so the needed section stays visible.",
+      "storyPattern": {
+        "goal": "Keep the relevant part of a paper map visible outdoors.",
+        "relationship": "Two friends navigating a day trip together.",
+        "interaction": "One friend asks the other to hold an edge while she points out their next stop.",
+        "outcome": "They refold the map so the needed section stays visible."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "parent-asks-childcare-worker-to-pass-on-a-message",
+      "domain": "school_childcare",
+      "scenario": "parent_relays_a_message_about_where_a_childs_drawing_is_packed",
+      "lexicalThemes": [
+        "childcare pickup",
+        "passing on a message",
+        "belongings"
+      ],
+      "targetVocabulary": [
+        "message",
+        "drawing",
+        "pocket",
+        "packed"
+      ],
+      "brief": "At pickup, a parent asks the childcare worker to tell her daughter that her drawing is packed in the side pocket of the bag. The worker repeats the message, and the parent points to the pocket before they leave.",
+      "storyPattern": {
+        "goal": "Make sure the child knows where her packed drawing is",
+        "relationship": "Parent and childcare worker",
+        "interaction": "Ask the worker to pass on a short message and listen as it is repeated",
+        "outcome": "Point out the pocket where the drawing is packed"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friend-asks-to-use-a-different-cutting-board",
+      "domain": "food_cooking",
+      "scenario": "friends_switch_to_a_dry_cutting_board_while_preparing_vegetables",
+      "lexicalThemes": [
+        "kitchen tasks",
+        "preferences",
+        "sharing tools"
+      ],
+      "targetVocabulary": [
+        "קרש חיתוך",
+        "רטוב",
+        "יבש",
+        "במקום"
+      ],
+      "brief": "Two friends prepare vegetables together. One notices that the cutting board is wet, asks to use the dry board instead, and they continue chopping on it.",
+      "storyPattern": {
+        "goal": "Use a dry board while preparing vegetables",
+        "relationship": "Friends cooking together",
+        "interaction": "Explain that the wet board is inconvenient and request the dry one",
+        "outcome": "Switch to the dry board and continue preparing the vegetables"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "customer-asks-where-to-return-a-rental-key",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_returns_a_rental_bicycle_key_to_a_designated_tray",
+      "lexicalThemes": [
+        "rentals",
+        "returning items",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "rental",
+        "key",
+        "return",
+        "tray"
+      ],
+      "brief": "At the end of a day trip, a traveler realizes she still has the key to a rented bicycle. She asks the attendant where to return it, and he points to a tray beside the counter. She puts the key in the tray before leaving.",
+      "storyPattern": {
+        "goal": "Return a rental key before leaving the outing",
+        "relationship": "Traveler and rental attendant",
+        "interaction": "Admit she still has the key and ask where it belongs",
+        "outcome": "Learn the return spot and place the key in the tray"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "homeowner-asks-about-old-appliance-removal",
+      "domain": "home_repairs_utilities",
+      "scenario": "homeowner_clarifies_washing_machine_delivery_and_old_appliance_removal",
+      "lexicalThemes": [
+        "appliance delivery",
+        "removal and collection",
+        "clarifying service options",
+        "preparing a home"
+      ],
+      "targetVocabulary": [
+        "washing machine",
+        "old appliance",
+        "delivery",
+        "removal",
+        "separately",
+        "disconnected",
+        "doorway",
+        "measure"
+      ],
+      "brief": "A homeowner comparing washing machines asks a shop assistant whether delivery includes taking away her old machine. She learns that delivery and removal are arranged separately, shares that the old machine is disconnected, and plans to keep the delivery date while arranging collection separately and measuring the doorway.",
+      "storyPattern": {
+        "goal": "Arrange a new household appliance delivery while deciding how to handle the old one",
+        "relationship": "Homeowner comparing options with an appliance-shop assistant",
+        "interaction": "Ask whether removal is included, clarify what the offered service covers, and explain the home's situation",
+        "outcome": "Keep the delivery arrangement, plan separate removal, and prepare the doorway"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "reader-asks-about-literal-translation",
+      "domain": "books_reading",
+      "scenario": "friends_clarify_an_idiom_in_a_translated_novel_during_a_book_discussion",
+      "lexicalThemes": [
+        "reading and translation",
+        "clarifying meaning",
+        "admitting a misunderstanding",
+        "discussing a character"
+      ],
+      "targetVocabulary": [
+        "translated novel",
+        "phrase",
+        "literal",
+        "meaning",
+        "sentence",
+        "scene",
+        "character",
+        "reread"
+      ],
+      "brief": "At a neighborhood book discussion, Amir and Yael clarify the idiom לקחה את הדברים ללב in a translated novel. They reread the surrounding lines, notice the character's reaction, and restate the scene before continuing their discussion.",
+      "storyPattern": {
+        "goal": "Understand a translated phrase whose literal wording caused confusion",
+        "relationship": "Two adult friends discussing a novel they are both reading",
+        "interaction": "Admit a possible misreading, point to the wording, and explain the phrase in context",
+        "outcome": "Restate the scene clearly and continue the discussion with the meaning clarified"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-discuss-film-without-spoilers",
+      "domain": "arts_events",
+      "scenario": "friends_discuss_film_impressions_without_spoiling_it_for_a_new_viewer",
+      "lexicalThemes": [
+        "film and cinema",
+        "sharing opinions",
+        "avoiding spoilers",
+        "including others in conversation"
+      ],
+      "targetVocabulary": [
+        "film",
+        "ending",
+        "spoiler",
+        "scene",
+        "acting",
+        "music",
+        "impression",
+        "safe to discuss"
+      ],
+      "brief": "After a film, Noa starts to describe a surprising moment, then realizes Gil's sister has not seen it and stops. The three discuss the setting, acting, and music without revealing the ending; Noa offers to discuss the plot with Gil another time, and his sister joins their walk.",
+      "storyPattern": {
+        "goal": "Share reactions to a film without spoiling it for someone who has not seen it",
+        "relationship": "Two adult friends joined by one friend's sister, who is a new viewer",
+        "interaction": "Notice the sister has not seen the film, pause a revealing description, and agree on spoiler-free topics",
+        "outcome": "Discuss performances and music together, while saving plot details for a later conversation"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-help-stranger-find-trail-start",
+      "domain": "nature_outdoors",
+      "scenario": "hiker_clarifies_the_start_and_short_loop_of_a_marked_trail",
+      "lexicalThemes": [
+        "trail signs and maps",
+        "giving directions",
+        "checking route choices",
+        "outdoor plans"
+      ],
+      "targetVocabulary": [
+        "trail",
+        "map",
+        "route",
+        "entrance",
+        "stone wall",
+        "fork",
+        "parking area",
+        "uphill"
+      ],
+      "brief": "At the start of a marked walking route, Dana helps Eitan find where the blue trail begins and explains what the short fork leads to. Eitan chooses the short walk and starts along the marked route.",
+      "storyPattern": {
+        "goal": "Help a visitor identify a marked trailhead and choose a suitable route",
+        "relationship": "A local hiker helping a visitor who is reading the trail map",
+        "interaction": "Explain the trail entrance, clarify what a fork leads to, and check the visitor's preferred distance",
+        "outcome": "The visitor chooses the short loop and starts in the correct direction"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-16",
+      "storyId": "friends-choose-who-presents-project",
+      "domain": "work_pay",
+      "scenario": "coworkers_divide_presentation_roles_by_strength_and_practice_the_handoff",
+      "lexicalThemes": [
+        "presenting at work",
+        "dividing speaking responsibilities",
+        "expressing comfort and preference",
+        "agreeing on a transition"
+      ],
+      "targetVocabulary": [
+        "presentation",
+        "opening",
+        "background information",
+        "visual examples",
+        "slide",
+        "section",
+        "transition",
+        "practice",
+        "notes"
+      ],
+      "brief": "Two coworkers who prepared a presentation together agree that Maya will present the opening and first section, while Uri will handle the visual examples and conclusion. They choose and practice a transition sentence, then prepare their notes and slides.",
+      "storyPattern": {
+        "goal": "Divide speaking roles in a shared presentation so each coworker can contribute confidently",
+        "relationship": "Two coworkers who jointly prepared a presentation",
+        "interaction": "Maya suggests a role for Uri; Uri explains his preference; they negotiate a balanced division and clarify the transition",
+        "outcome": "Maya presents the opening and first section, Uri presents the examples and conclusion, and they practice the transition and prepare their materials"
+      },
+      "edition": "bet"
     }
   ]
 }
