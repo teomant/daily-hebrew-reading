@@ -1,5 +1,21 @@
 # Implementation log
 
+## 2026-12-16
+
+- Pulled the December 15 and 16 issues. The December 15 EVERYDAY story about watering a neighbor's potted herbs repeats themes from November 21 and 28. It was outside the seven-day detailed comparison window and came from outside the supplied catalog.
+- Extended starter-first planning to EVERYDAY and DIALOG, keeping broad domain preferences for requests without catalog options. Consolidated guidance on recurring plots in the shared diversity prompt, so older motifs such as watering potted plants and setting aside unexplained bill entries get a break across formats. Useful fresh scenarios may still go off-catalog within the existing calls and acceptance checks.
+- Passed five focused generation tests, repository content validation, and offline prompt checks for full stories, appends, SHORTS, and retries.
+- Reviewed HISTORY published December 13–16. The Israel Film Archive appears among cited sources for seven of the twelve stories. Added a rotation for generals, politicians, journalists, landmarks, toys and games, modern technologies, music, and modern companies to the Israeli discovery passes.
+- Added verified archive entry points and an optional near-date anniversary angle. The existing discovery requests explore priority questions early and use evidence to identify subjects and dates.
+- Passed focused tests, repository content validation, and offline checks of the eight-topic rotation, anniversary guidance, and separate diaspora questions.
+- Explicitly allowed Wikipedia for discovering HISTORY subjects and citing well-sourced background. Both HISTORY stages use the shared guide to follow its footnotes and cite the underlying consulted sources for the facts they support.
+
+## 2026-12-14
+
+- Checked the December 13 and 14 issues after the topic-catalog release. December 13 used catalog activities including weighing nuts without the jar and matching a replacement button. A December 14 SHORTS item repeated the bill-entry plot from December 12 with different wording, which passed the existing similarity checks.
+- Made concrete suggestions the first choice for SHORTS and reserved the broad preferred-domain list for requests without catalog options. Updated the planner to give the recurrent unexplained-entry plot a break and prioritize a useful action with a visible result over pool balance. The prompts use the existing calls and acceptance checks.
+- Passed three focused generation tests, a prompt check, and repository content validation offline. Confirmed the published December 14 SHORTS page omits the reading-time label.
+
 ## 2026-12-13
 
 - Added an editable catalog of 320 practical situations for EVERYDAY, DIALOG, and SHORTS, including a personal services domain for hairdressing, manicures, tailoring, and dry cleaning. The existing planners receive up to three optional suggestions per item. A shared date-based rotation supplies fresh options to retries and replacements.

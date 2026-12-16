@@ -80,9 +80,10 @@ class ScenarioTopicRotation:
             return ""
         return (
             "OPTIONAL SCENARIO STARTERS\n"
-            "Each line offers alternatives for one story or short item. Prefer one when it fits the "
-            "format, novelty rules, and issue mix. Use a different fresh situation when it gives a better "
-            "scene. Vary what people need to say or do across the batch. For SHORTS, use only one exchange "
+            "Start each story or short item with one concrete activity from its line. If the options "
+            "repeat a recent plot or cannot support the format, choose a fresh practical goal and action. "
+            "Give concrete, fresh activities priority over pool balance. Vary what people need to say "
+            "or do across the batch. For SHORTS, use only one exchange "
             "or action and its immediate result. Return the usual brief and metadata for the actual scenario.\n"
             + "\n".join(lines)
         )
@@ -99,20 +100,35 @@ def history_search_guidance(
         return ""
     scope = "diaspora" if worldwide_fallback else "israel"
     groups = [questions for questions in catalog.get(scope, {}).values() if questions]
-    if not groups:
-        return ""
     Random(f"{target}:{scope}").shuffle(groups)
     # Reserve four positions per pass so a smaller retry still gets fresh questions.
     per_pass = 4
+    limit = min(per_pass, remaining + 1)
+    focus = []
+    if not worldwide_fallback:
+        focus_groups = [
+            (name, entries) for name, entries in catalog.get("israel_focus", {}).items() if entries
+        ]
+        first_group = target.toordinal() + 2 * attempt
+        for offset in range(min((limit + 1) // 2, len(focus_groups))):
+            name, entries = focus_groups[(first_group + offset) % len(focus_groups)]
+            focus.append(Random(f"{target}:{name}").choice(entries))
     start = 0 if worldwide_fallback else attempt * per_pass
-    questions = []
-    for index in range(start, start + min(per_pass, remaining + 1)):
-        cycle, group = divmod(index, len(groups))
-        entries = groups[group]
-        questions.append(entries[(target.toordinal() + cycle) % len(entries)])
+    questions = list(focus)
+    if groups:
+        for index in range(start, start + limit - len(focus)):
+            cycle, group = divmod(index, len(groups))
+            entries = groups[group]
+            questions.append(entries[(target.toordinal() + cycle) % len(entries)])
+    if not questions:
+        return ""
+    priority = f"Explore the first {len(focus)} of these early in the search. " if focus else ""
     return (
         "OPTIONAL HISTORY SEARCH QUESTIONS\n"
-        "Use these questions to vary HISTORY discovery queries within this pass's geographic scope. "
+        f"{priority}Use these questions to vary HISTORY discovery queries within this pass's geographic scope. "
+        "A documented anniversary near the issue date can suggest a lead, such as a founding, opening, "
+        "first release, or broadcast. Verify the original event date and give stronger subjects priority "
+        "wherever they fall on the calendar. "
         "Choose the named subject, place, and period from the evidence you find. Follow other promising "
         "leads when they offer a better documented and more distinctive story.\n- " + "\n- ".join(questions)
     )

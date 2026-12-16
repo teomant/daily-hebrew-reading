@@ -1,4 +1,54 @@
 {
+  "israel_focus": {
+    "generals": [
+      "What public or civic institution did an Israeli general help build after leaving military service?",
+      "How did an Israeli general's earlier work as a teacher, engineer, or organizer shape a later decision?",
+      "Which documented career turning point explains how an Israeli general took on a new public role?",
+      "What lasting change did an Israeli general make to education, public administration, or veterans' welfare?"
+    ],
+    "toys_and_games": [
+      "How did a toy or board game made in Israel go from an early design to something children could buy and play?",
+      "What did a designer change when adapting a familiar game for Israeli children or Hebrew-speaking families?",
+      "How did a small toy maker move from making individual pieces to distributing a game or toy widely?",
+      "What can two documented editions of an Israeli game tell us about how it changed over time?"
+    ],
+    "politicians": [
+      "What problem did a historical Israeli politician try to solve through a law or municipal project, and what came of it?",
+      "What trade-off did an Israeli minister or mayor face when putting a documented reform into practice?",
+      "What did a historical Israeli politician do to turn a public proposal into an institution people used?",
+      "How did an Israeli politician's work before holding office help explain one later public decision?"
+    ],
+    "modern_technology": [
+      "What problem made the earliest version of a familiar Israeli-made app or device worth trying?",
+      "How did an Israeli team turn a laboratory prototype into a tool that ordinary people used?",
+      "What did the first users of a technology developed in Israel struggle with, and how did the team respond?",
+      "How did a well-documented change in home computing, communication, or navigation reach Israeli users?"
+    ],
+    "journalists": [
+      "What reporting assignment or editorial decision changed an Israeli journalist's career?",
+      "How did a reporter establish a new beat or bring a neglected subject into an Israeli newsroom?",
+      "How did an Israeli editor reach readers who had previously been poorly served by the press?",
+      "What do surviving articles, interviews, or letters show about how a particular Israeli journalist worked?"
+    ],
+    "music": [
+      "What choices went into making a recognizable Israeli recording, and how did it first reach its audience?",
+      "How did a musician or band bring an unfamiliar style to Israeli listeners?",
+      "What did a documented collaboration between a songwriter, composer, or performer contribute to a particular work?",
+      "How did a record label, venue, festival, or broadcaster change how Israeli listeners encountered new music?"
+    ],
+    "landmarks": [
+      "What did a recognizable Israeli landmark originally do, and how did its use change?",
+      "Which design or building decision gave a well-known Israeli site a feature readers can still identify?",
+      "How did a historical public building, market, fortress, or station become a recognizable landmark?",
+      "What did a documented restoration of a well-known Israeli site reveal about its earlier use?"
+    ],
+    "modern_companies": [
+      "How did an Israeli company still in business find its first customers for a distinctive early product or service?",
+      "What documented decision changed how a modern Israeli company made or sold something people recognize?",
+      "How did an Israeli company adapt a product when it first tried to reach a different market?",
+      "What does an early company record, product, or independent account reveal about a turning point at a modern Israeli business?"
+    ]
+  },
   "israel": {
     "people_and_decisions": [
       "Who trained people for a profession that was unfamiliar locally?",

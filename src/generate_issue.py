@@ -986,15 +986,16 @@ def _sourced_discovery_request(
         "invention, or ordinary-life development—not as a reason to write about the page itself. Label every HISTORY "
         f"candidate with `{DISCOVERY_SOURCE_KEY}` = `{WORLDWIDE_HISTORY_SOURCE}`."
         if worldwide_fallback else
-        "- For HISTORY on this Israel-focused pass, search Israeli subjects and Israeli repositories in Hebrew as well as "
-        "English. HISTORY does not need a connection to the target date or current news. Use the source page as a lead to "
+        "- For HISTORY on this Israel-focused pass, search for Israeli subjects in Hebrew and English. Consult relevant "
+        "repositories in Israel and abroad. HISTORY does not need a connection to the target date or current news. Use the source page as a lead to "
         "a person, company, work, decision, event, institution, invention, or ordinary-life development—not as a reason "
         "to write about an article, photograph, archive record, museum object, or exhibition page.\n"
-        f"- Find up to {HISTORY_CANDIDATE_TARGET} Israel-focused HISTORY candidates within the budget. Search varied leads: "
+        f"- Find up to {HISTORY_CANDIDATE_TARGET} Israel-focused HISTORY candidates within the budget. "
+        "Use the source guide's routes for the supplied questions. Search varied leads, including "
         "Hebrew or English Wikipedia/Wikidata (`wikimedia`); the National Library of Israel or Historical Jewish Press "
         "(`nationalLibraryPress`); the Israel State Archives, National Photo Collection, or PikiWiki Israel "
         "(`stateVisualArchives`); the Israel Film Archive or Project Ben-Yehuda (`cultureArchives`); and suitable "
-        "official, municipal, educational, archival, cultural, and biographical sources (`otherArchive`). "
+        "official, municipal, press, scholarly, archival, and biographical sources in Israel and abroad (`otherArchive`). "
         f"Follow the attached HISTORY source guide for concrete collection URLs and evidence priorities; the label order is not a ranking. No discovery lane has a quota. Store the route in `{DISCOVERY_SOURCE_KEY}`; it is not proof of factual provenance."
     )
     retry = (
@@ -1015,8 +1016,8 @@ SEARCH PROCESS
 - For CURRENT, use fresh Hebrew local reporting as discovery leads: mynet city and regional editions; suitable local outlets such as Hai Po and Kolbo in Haifa; and Israeli consumer, food, culture, education, and community reporting such as relevant Calcalist sections. Also search municipal news and resident updates from cities across regions (for example Tel Aviv-Yafo, Haifa, Ashdod, and Be'er Sheva) and relevant gov.il ministry or public-service announcements. Search several independent publishers and regions, and verify every candidate on its canonical content page. These are leads, not quotas or an approved-source whitelist; an official announcement can support its own concrete facts, while independent reporting is preferred for disputed claims.
 {history_source_process}
 - Give every candidate a `historyFamily`. CURRENT uses `current`. HISTORY uses exactly one of `person`, `israeliIndustry`, `culture`, `event`, `place`, or `archaeology` according to its actual central subject, not the wording used to sell it.
-- Historical people (including historical politicians), culture, industry, places, holidays and customs, institutions, inventions, objects, and past events are all acceptable. No family has a quota or fixed daily slot. `person` covers a specific historical person's work, choices, and significance; a newly published obituary or current death report is CURRENT, not HISTORY. `israeliIndustry` covers the history of an Israeli company, manufacturer, brand, cooperative, factory, trade, product, or industrial development—not today's startup, high-tech unicorn, funding round, valuation, product launch, or executive profile. `culture` covers literature, music, theater, cinema, visual art, dance, design, architecture, food culture, publishing, broadcasting, or a cultural movement, work, or institution. A museum qualifies when its cultural creation, collection, or influence is the subject, not merely its building or visitor appeal. `event` covers concrete past events, customs, education, infrastructure, transport, institutions, or everyday objects.
-- `place` is optional, not a required family. Return at most two `place` candidates and reject generic park-preservation, tourist-guide, trail, viewpoint, fortress-visit, or “a place where nature and history meet” pitches. A place candidate needs distinctive, researched historical facts that could not be told by swapping in another location. Return at most one `archaeology` candidate.
+- Historical people, culture, industry, places, holidays and customs, institutions, inventions, objects, and past events are all acceptable. No family has a quota or fixed daily slot. `person` covers a specific historical person's work, choices, and significance, including those of generals, politicians, journalists, and editors. Frame the brief around an episode, decision, career turn, or contribution. A newly published obituary or current death report is CURRENT. `israeliIndustry` covers the history of an Israeli company, manufacturer, brand, cooperative, factory, trade, product, or industrial development—not today's startup, high-tech unicorn, funding round, valuation, product launch, or executive profile. `culture` covers literature, music, theater, cinema, visual art, dance, design, architecture, food culture, publishing, broadcasting, or a cultural movement, work, or institution. A museum qualifies when its cultural creation, collection, or influence is the subject, not merely its building or visitor appeal. `event` covers concrete past events, customs, education, infrastructure, transport, institutions, or everyday objects.
+- Return up to two `place` candidates. Look for recognizable landmarks, including fortresses, markets, historic buildings, and public sites, with distinctive evidence about why they were built, how people used them, or what changed over time. A place candidate needs facts specific to the site. Reject generic park-preservation and travel-guide pitches. Return at most one `archaeology` candidate.
 - Every HISTORY brief must establish an explicit Israeli or Jewish connection and a concrete historical hook. Order HISTORY candidates by evidence, interest, everyday-language usefulness, readability, and distinctness rather than by family or search order. The first surviving candidates are selected. Avoid returning several subjects with the same article shape even when their names differ.
 - Work within the supplied web-tool allowance. Stop once enough strong candidates and useful reserves are supported; fewer candidates, including zero, are valid.
 - Prefer well-documented historical developments in ordinary life, such as the growth of neighborhood grocery shops, over a single grocery poster or archive photograph. Use the poster as a lead to a precisely bounded underlying subject, not as the whole subject. Never broaden an already selected subject during research or reuse a forbidden subject under a broader label.
@@ -1213,6 +1214,9 @@ def _generated_planning_request(
 ) -> str:
     mode = "append new stories to the existing issue" if is_append else "complete the new issue after sourced discovery"
     retained_generated = retained_generated or []
+    topic_options = topic_guidance or _generated_topic_guidance(
+        ranked_domains, [*(existing_scenarios or []), *retained_generated],
+    )
     if is_append:
         pool_guidance = (
             "This is an append, so there is no fixed pool quota. Use the three topic pools below and "
@@ -1233,8 +1237,7 @@ def _generated_planning_request(
     )
     return f"""
 Task: {mode}.
-{_generated_topic_guidance(ranked_domains, [*(existing_scenarios or []), *retained_generated])}
-{topic_guidance}
+{topic_options}
 Generate exactly {target_count} new stories, using only EVERYDAY and DIALOG. {f'Return exactly {everyday_count} EVERYDAY and {dialog_count} DIALOG stories.' if not is_append else 'For this same-day append, either generated type may be used.'} Do not use web search and do not produce CURRENT or HISTORY stories.
 
 Create each scenario independently from a concrete situation in the life of someone living in Israel. Prioritize what a learner needs to say or understand in ordinary life. Give every story a goal or need, an interaction or shared action, useful questions or explanations, a meaningful development, and an outcome or next step. A reader should be able to reuse language from the story in a comparable situation. Return only English scenario briefs and metadata; do not write Hebrew adaptations.
@@ -1293,21 +1296,23 @@ def _short_planning_request(
         retained_shorts or [],
         target_count,
     )
+    topic_options = topic_guidance or _generated_topic_guidance(
+        ranked_domains, [*(retained_full_stories or []), *(retained_shorts or [])],
+    )
     retry = (
         "\nRETRY FEEDBACK\nDiscard rejected ideas and return unrelated replacements: "
         f"{json.dumps(feedback, ensure_ascii=False)}"
         if feedback else ""
     )
     return f"""
-{_generated_topic_guidance(ranked_domains, [*(retained_full_stories or []), *(retained_shorts or [])])}
-{topic_guidance}
+{topic_options}
 Generate up to {target_count} independent mini-situations for one SHORTS page. Return them as EVERYDAY planning records; Python will mark them as short items and adapt each one separately. Do not use web search or write Hebrew prose.
 
 - Use only these canonical `domain` values: {json.dumps(GENERATED_SCENARIO_DOMAINS)}.
 - Pool membership: {json.dumps(GENERATED_SCENARIO_POOLS)}. Across eleven planned items, target {json.dumps(SHORTS_POOL_TARGETS)}; for these {target_count} remaining items, aim for {json.dumps(requested_pools)}. This is an editorial target, not a reason to discard a useful short item.
 - Give each item one tiny interaction or action and its immediate result, suitable for one compact paragraph of exactly two or three complete sentences. Use speech from essential needs, ordinary routines, and worthwhile experiences. Experience topics are optional alternatives to the pool targets.
 - Skip context-free pleasant moments. Vary situations, relationships, useful wording, and outcomes. A broad domain may repeat when the scenario itself is different.
-- Do not invent current rules, fees, deadlines, diagnoses, or entitlements in these no-web items; ask how to check or clarify them.
+- Do not invent current rules, fees, deadlines, diagnoses, or entitlements in these no-web items. If an official detail needs confirmation, center the scene on an ordinary action with a visible result.
 - Include the `storyPattern` selected before expanding the brief under the shared diversity guide.
 - Set `dialogSpeakers` to an empty list. Use empty sources and a null image.
 - Do not repeat, rename, or lightly rewrite anything in the comparison records.

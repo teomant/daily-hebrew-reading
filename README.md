@@ -36,7 +36,7 @@ The repository contains a complete sample issue, so the site can be built and te
   The combined issue is ordered VERBS, SHORTS, EVERYDAY, DIALOG, CURRENT, HISTORY without changing story text.
 - Content validation, tests, daily/manual GitHub Actions, and GitHub Pages deployment.
 
-HISTORY discovery and research both receive the concrete [source guide](prompts/history-sources.md): collection URLs, search routes, evidence priorities, and observed access limitations. It prioritizes curated collections, documented original material, and scholarly context; useful explanations of everyday life and memorable supported details outrank generic biographies. MUZA, the Israel Film Archive, Project Ben-Yehuda, Posen, and NLI collections provide specific starting points. Wikipedia remains an orientation/reference route and NLI blog posts remain useful supplementary leads. Collection URLs guide navigation; only consulted content pages become citations. These are editorial priorities, not publisher quotas or new source-count gates. No additional model calls are introduced.
+HISTORY discovery and research both receive the [source guide](prompts/history-sources.md) with starting points for biographies, legislation, press, music, heritage sites, toys, technology, and company history. The guide supports relevant Israeli and international archives, museum collections, scholarship, and independent reporting. Wikipedia can provide leads and well-sourced background. Follow its references and cite the consulted sources that substantiate the historical details.
 
 The full English product requirements are in [docs/product-specification.md](docs/product-specification.md). The earlier design choices remain available in [design-previews/README.md](design-previews/README.md).
 
@@ -128,7 +128,7 @@ Newly generated and appended issues use EVERYDAY, DIALOG, CURRENT, HISTORY after
 - `config/site.json` — base path, enabled locales, defaults, flexible new-issue count range, and prompt lookback windows: fourteen days for HISTORY, seven for CURRENT and generated scenarios.
 - `config/common-verbs.json` — 50 ordered verbs with meanings and source attribution.
 - `config/scenario-topics.json` — 320 concrete scenario starters grouped by activity, domain, and eligible formats.
-- `config/history-search-topics.json` — 64 open HISTORY search questions grouped by geographic scope and angle.
+- `config/history-search-topics.json` — 96 open HISTORY search questions grouped by geographic scope and angle.
 - `config/reading-levels.json` — ordered level IDs, wording guidance, and reading speeds.
 - `i18n/*.json` — interface dictionaries. Adding a locale requires a matching dictionary and adding its code to `site.json`.
 - `prompts/*.md` — sourced editorial, selected-HISTORY research, deduplication, everyday, dialogue, adaptation, and curated frequent-Hebrew guidance.
@@ -173,10 +173,11 @@ EVERYDAY, DIALOG, and SHORTS receive ranked domains from the previous 28 calenda
 The ranking favors domains absent from the most recent issue, then domains used on fewer issue dates. Each domain counts once per date across editions and formats.
 Planning gives priority to domains unused in the current issue, including on retries and appends.
 Python rotates concrete starters by issue date and offers up to three per planned item, favoring varied domains and topic groups. All three formats share one rotation during a run, so retries and SHORTS replacements draw from fresh suggestions. Planners may choose another fresh situation and report the actual scenario in the existing metadata.
+EVERYDAY, DIALOG, and SHORTS use the concrete starters as their first choice and fall back to broad domain guidance when the catalog supplies no options. A fresh, useful activity takes precedence over a pool target. The shared guide sets aside overused plots across formats, including older examples outside the recent window.
 Planners choose a specific activity and a communicative purpose, such as declining an offer or proposing a compromise, before expanding `everydayMeta.storyPattern` into a brief.
 Seven days of detailed scenario history and same-issue context help planners give narrow activities and repeated plot patterns a break across formats.
 These preferences are editorial guidance within the existing planning calls.
-HISTORY discovery receives up to four open search questions per pass. The two Israeli passes get different questions, and the final pass uses questions about Jewish communities outside Israel. Evidence determines the actual subjects.
+HISTORY discovery receives up to four open search questions per pass. Each Israeli pass gives early attention to up to two rotating areas from generals, politicians, journalists, landmarks, toys and games, music, modern technology, and modern companies. The final pass uses questions about Jewish communities outside Israel. A verified anniversary near publication can suggest a lead. Evidence determines the names, places, and dates.
 HISTORY excludes fourteen days of recent subjects; CURRENT and generated scenarios use seven days.
 Older stored content without pattern metadata remains supported.
 

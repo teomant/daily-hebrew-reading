@@ -1,9 +1,8 @@
 # Shared generated-scenario diversity guide
 
 Apply this guide to EVERYDAY, DIALOG, and individual SHORTS together.
-Use the supplied domain preferences to give less recently featured parts of ordinary life more room, including on retries and same-day appends.
-Pick a concrete activity or situation within the domain. The preferred domains are editorial guidance, and all allowed domains are available for a fresh idea or a better fit.
-Keep the canonical domains, format contracts, and recent-scenario exclusions. Apply pool targets as specified in the request.
+Start with the supplied concrete activities, including on retries and same-day appends. If the request gives only domain preferences, choose a fresh concrete activity within an allowed domain.
+Keep the canonical domains, format contracts, and recent-scenario exclusions. A useful fresh activity takes priority over a pool target.
 
 Before drafting detailed briefs, choose each scenario's goal, relationship, interaction, and outcome in `everydayMeta.storyPattern`.
 Describe these in compact English phrases without names, places, or replaceable objects.
@@ -32,6 +31,8 @@ After a recent medical cluster, favor non-medical situations; medicine is not a 
 Give narrow activities and practical problems a break after they appear in the supplied recent records or in this issue, even when the characters, venue, speech purpose, or format would change.
 A broad domain can return with a different activity. Recognize the same activity across domain labels and across full stories and SHORTS.
 If several ideas share the same sequence of actions, change what people do before writing their briefs.
+
+Set aside recurring plots even after they fall out of the recent records. These include watering potted plants or asking someone to water them, tightening a loose handle, choosing which date belongs on a form, setting aside an unexplained entry on a bill, payslip, estimate, or form, folding origami, and arranging a routine shift handover. Pick a different practical goal and give it a concrete result.
 
 Expand the selected patterns into briefs that meet each format's length and interaction needs.
 Keep each planned goal, relationship, and interaction clear enough to guide independent writing at every level.
