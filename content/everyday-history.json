@@ -62620,6 +62620,1262 @@
         "outcome": "Maya presents the opening and first section, Uri presents the examples and conclusion, and they practice the transition and prepare their materials"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-gets-receipt-for-submitted-documents",
+      "domain": "government_documents",
+      "scenario": "A resident asks an office clerk for a note confirming the documents she just handed in were received, then keeps the note with her papers.",
+      "lexicalThemes": [
+        "documents",
+        "receipt",
+        "submission"
+      ],
+      "targetVocabulary": [
+        "confirm",
+        "received",
+        "receipt"
+      ],
+      "brief": "A resident hands in documents at an office and asks the clerk for a written note confirming receipt. She gets the note and keeps it with her papers.",
+      "storyPattern": {
+        "goal": "Keep a simple record that submitted documents were received",
+        "relationship": "Resident and office clerk",
+        "interaction": "Ask for a written acknowledgment after handing over documents",
+        "outcome": "Receive a note confirming receipt and keep it with her papers"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "friends-label-a-gift-before-passing-it-along",
+      "domain": "family_friends",
+      "scenario": "Maya asks Noa to identify her as the sender of a gift that Noa is taking to a gathering.",
+      "lexicalThemes": [
+        "gifts",
+        "friendship",
+        "giving messages"
+      ],
+      "targetVocabulary": [
+        "מתנה",
+        "ממני",
+        "פתק"
+      ],
+      "brief": "Maya gives her friend Noa a wrapped gift to take to a gathering. She asks Noa to tell the recipient that the gift is from Maya, and Noa writes Maya's name on the tag.",
+      "storyPattern": {
+        "goal": "Make sure a gift recipient knows who sent it",
+        "relationship": "Two friends passing a gift along",
+        "interaction": "Maya asks Noa to tell the recipient that the gift is from Maya",
+        "outcome": "Noa writes Maya's name on the tag"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "neighbors-agree-on-how-visitors-can-call-up",
+      "domain": "neighbors_building",
+      "scenario": "Two neighbors agree that visitors can call the upstairs resident from the building entrance.",
+      "lexicalThemes": [
+        "neighbors",
+        "visitors",
+        "building entrance",
+        "phone calls"
+      ],
+      "targetVocabulary": [
+        "visitor",
+        "call",
+        "entrance",
+        "phone number"
+      ],
+      "brief": "A resident asks her downstairs neighbor how visitors can let her know they have arrived. They agree that visitors can call her from the entrance, and she saves the neighbor's number in her phone.",
+      "storyPattern": {
+        "goal": "Set a clear way for visitors to get an upstairs resident’s attention",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Ask and agree how visitors should make contact from the entrance",
+        "outcome": "Choose a phone call as the signal and save the neighbor’s number"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "diner-packs-part-of-a-meal-to-take-home",
+      "domain": "food_service_orders",
+      "scenario": "A diner takes the uneaten part of her meal home from a restaurant.",
+      "lexicalThemes": [
+        "restaurant",
+        "leftovers",
+        "containers"
+      ],
+      "targetVocabulary": [
+        "pack",
+        "take home",
+        "portion"
+      ],
+      "brief": "A diner asks the server to pack only the food she did not eat, then puts it in the container the server brings.",
+      "storyPattern": {
+        "goal": "Take home the part of a meal she has not eaten",
+        "relationship": "Diner and server",
+        "interaction": "Specify that only the untouched portion should be packed",
+        "outcome": "Receive a container and pack the remaining food"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "volunteer-offers-a-seated-role-at-clothing-drive",
+      "domain": "community_activities",
+      "scenario": "A volunteer offers another helper a seated role sorting clothing labels at a donation event.",
+      "lexicalThemes": [
+        "volunteering",
+        "clothing donations",
+        "helping"
+      ],
+      "targetVocabulary": [
+        "מתנדבת",
+        "למיין",
+        "תוויות"
+      ],
+      "brief": "At a clothing drive, one volunteer sees another helper resting and offers her a seated task sorting clothing labels. The helper accepts and starts matching labels to the clothing piles.",
+      "storyPattern": {
+        "goal": "Keep a helper involved in the clothing drive with a manageable task",
+        "relationship": "Two volunteers working at a donation event",
+        "interaction": "Offer a seated task instead of assuming what the helper can do",
+        "outcome": "The helper accepts and begins matching labels to clothing piles"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "shopper-tests-the-weight-of-a-display-item",
+      "domain": "shopping_returns",
+      "scenario": "A shopper briefly handles a display kettle to check whether its weight is comfortable.",
+      "lexicalThemes": [
+        "shopping",
+        "weight",
+        "trying a product"
+      ],
+      "targetVocabulary": [
+        "display",
+        "hold",
+        "heavy"
+      ],
+      "brief": "A shopper asks a shop assistant to hold a display kettle briefly so she can check its weight and grip. She handles it and finds that it is not too heavy for her.",
+      "storyPattern": {
+        "goal": "Judge whether a household item feels comfortable to lift",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Ask to hold a display item briefly and explain what she wants to assess",
+        "outcome": "Handle the item and decide whether its weight feels manageable"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-checks-wardrobe-clearance-on-stair-turn",
+      "domain": "housing_landlord",
+      "scenario": "A resident and her neighbor use a tape measure to check whether a wardrobe can pass through a stairwell turn.",
+      "lexicalThemes": [
+        "housing",
+        "furniture",
+        "measuring"
+      ],
+      "targetVocabulary": [
+        "ארון",
+        "למדוד",
+        "פנייה"
+      ],
+      "brief": "A resident and her neighbor measure the stairwell turn together before she buys a wardrobe. The measurement shows it will not fit, so she does not order it.",
+      "storyPattern": {
+        "goal": "Check whether a large piece of furniture can pass through a stairwell turn",
+        "relationship": "Resident and neighbor",
+        "interaction": "Work together to measure the tight corner before making a purchase",
+        "outcome": "Discover the wardrobe will not fit through the turn and avoid ordering it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "driver-asks-where-to-unload-a-van",
+      "domain": "driving_parking",
+      "scenario": "A driver brings boxes to a hall and asks a staff member where to stop briefly to unload them.",
+      "lexicalThemes": [
+        "driving",
+        "unloading",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "van",
+        "unload",
+        "entrance"
+      ],
+      "brief": "A driver bringing boxes to a community hall asks a staff member where the van can stop briefly for unloading. The staff member points to an open space beside the entrance, and the driver stops there and unloads the boxes.",
+      "storyPattern": {
+        "goal": "Unload boxes without blocking the entrance",
+        "relationship": "Driver and hall staff member",
+        "interaction": "Ask for a suitable place to stop briefly",
+        "outcome": "The driver stops in the indicated open space beside the entrance and unloads the boxes"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-gets-a-copy-of-a-damaged-certificate",
+      "domain": "government_documents",
+      "scenario": "A resident asks an office clerk for a readable copy of her water-damaged certificate.",
+      "lexicalThemes": [
+        "documents",
+        "copies",
+        "damage"
+      ],
+      "targetVocabulary": [
+        "certificate",
+        "copy",
+        "clear"
+      ],
+      "brief": "A resident brings a water-damaged certificate to an office. The clerk gives her a copy, and she checks that the words are clear.",
+      "storyPattern": {
+        "goal": "Obtain a readable copy of a damaged personal document",
+        "relationship": "Resident and office clerk",
+        "interaction": "Show the damaged certificate and request a copy",
+        "outcome": "Receive a copy and check that its text is legible"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "friends-offer-one-task-to-a-struggling-friend",
+      "domain": "family_friends",
+      "scenario": "Lior offers to pick up two groceries for a friend having a difficult week.",
+      "lexicalThemes": [
+        "friendship",
+        "support",
+        "groceries"
+      ],
+      "targetVocabulary": [
+        "לקנות",
+        "אוכל",
+        "לחם",
+        "חלב",
+        "רשימה"
+      ],
+      "brief": "A friend tells Lior she is having a difficult week. He offers to pick up bread and milk for her on his way home and writes the items on his shopping list.",
+      "storyPattern": {
+        "goal": "Make one practical task easier for a friend",
+        "relationship": "Two friends, one offering support",
+        "interaction": "Offer a specific grocery errand and let the friend name what she needs",
+        "outcome": "Agree on bread and milk for Lior to pick up and add to his shopping list"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-arranges-a-bulk-item-for-collection",
+      "domain": "municipal_services",
+      "scenario": "A resident places two old chairs in the marked collection area beside her building.",
+      "lexicalThemes": [
+        "municipal services",
+        "discarded furniture",
+        "collection area"
+      ],
+      "targetVocabulary": [
+        "chair",
+        "marked space",
+        "move"
+      ],
+      "brief": "A resident asks a municipal worker where to put a worn chair while bringing out a second chair, then moves both into the marked collection space.",
+      "storyPattern": {
+        "goal": "Place unwanted furniture where it will not obstruct the shared walkway",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Ask where to leave bulky items while bringing out another piece",
+        "outcome": "Move both chairs into the marked collection space"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "adult-finishes-a-printmaking-trial-project",
+      "domain": "creative_hobbies",
+      "scenario": "finish_a_printmaking_postcard_during_a_trial_lesson",
+      "lexicalThemes": [
+        "trial lessons",
+        "printmaking",
+        "materials and tools",
+        "trying again",
+        "creative preferences"
+      ],
+      "targetVocabulary": [
+        "foam plate",
+        "ink",
+        "scrap paper",
+        "print",
+        "pattern",
+        "press",
+        "finished postcard"
+      ],
+      "brief": "At a neighborhood studio, a beginner makes a postcard during a printmaking lesson. She chooses balconies and laundry lines, asks how to improve a faint first print, follows the instructor's advice to apply a thin layer of ink and test it on scrap paper, then adds a small hand-drawn detail and takes home the finished postcard.",
+      "storyPattern": {
+        "goal": "Complete a small creative project during a single introductory lesson",
+        "relationship": "Adult beginner learning from a neighborhood studio instructor",
+        "interaction": "Explain a design preference, ask how to improve a weak first attempt, and respond to practical guidance",
+        "outcome": "Adjust the ink technique and take home a clear finished postcard"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "customer-requests-refund-after-class-cancellation",
+      "domain": "insurance_claims",
+      "scenario": "request_refund_for_a_canceled_ceramics_class",
+      "lexicalThemes": [
+        "canceled activities",
+        "refund requests",
+        "booking details",
+        "explaining availability",
+        "written confirmation"
+      ],
+      "targetVocabulary": [
+        "organizer",
+        "canceled",
+        "refund request",
+        "later session",
+        "booking reference",
+        "recorded",
+        "pending"
+      ],
+      "brief": "After the organizer cancels her weekend ceramics class, a participant reads that she can request a refund or attend a later session. Since she cannot attend later, she contacts the organizer, provides her booking name and reference, and saves the confirmation that her request was recorded while she waits for a decision.",
+      "storyPattern": {
+        "goal": "Request a refund after an organizer cancels a booked activity",
+        "relationship": "Class participant contacting the organizer about her own booking",
+        "interaction": "Explain why the alternative session will not work and clarify what information is needed to submit a request",
+        "outcome": "Send the booking details and receive confirmation that the request is recorded, without assuming its decision"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-collects-belongings-after-room-repair",
+      "domain": "municipal_services",
+      "scenario": "retrieve_personal_items_after_a_shared_building_room_repair",
+      "lexicalThemes": [
+        "shared spaces",
+        "repair work",
+        "describing belongings",
+        "checking labels",
+        "collecting items"
+      ],
+      "targetVocabulary": [
+        "shared room",
+        "folding chair",
+        "box of books",
+        "storage corner",
+        "label",
+        "shelf",
+        "collect"
+      ],
+      "brief": "After repairs in her apartment building's shared room, Mia finds the folding chair and box of books she moved aside by checking labels with the building worker, then carries them back to her apartment.",
+      "storyPattern": {
+        "goal": "Recover personal belongings moved during work on a shared space",
+        "relationship": "Resident retrieving her own items with help from a building worker",
+        "interaction": "Describe the belongings and clarify their location by checking labels rather than assuming ownership",
+        "outcome": "Identify the resident's items and carry them back home"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "reader-asks-for-a-surname-before-an-introduction",
+      "domain": "books_reading",
+      "scenario": "clarify_a_new_acquaintances_surname_before_an_introduction",
+      "lexicalThemes": [
+        "introductions",
+        "names and spelling",
+        "asking someone to repeat",
+        "pronunciation",
+        "reading groups"
+      ],
+      "targetVocabulary": [
+        "surname",
+        "introduce",
+        "repeat",
+        "slowly",
+        "spell",
+        "emphasize",
+        "full name"
+      ],
+      "brief": "At a neighborhood reading-group gathering, Tamar asks Uri to repeat and spell his surname, checks its pronunciation, then introduces him by his full name and they begin talking about the book they both brought.",
+      "storyPattern": {
+        "goal": "Learn and pronounce a new acquaintance's name correctly before introducing him",
+        "relationship": "Two new acquaintances meeting at a neighborhood reading group",
+        "interaction": "Ask for a slower repetition, clarify the spelling and pronunciation, and repeat the name for confirmation",
+        "outcome": "Make the introduction using the correct full name and start a shared conversation"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "passengers-clarify-two-similar-looking-buses",
+      "domain": "transport_fares_routes",
+      "scenario": "distinguish_similar_bus_numbers_by_destination_display",
+      "lexicalThemes": [
+        "bus stops",
+        "route numbers",
+        "destination displays",
+        "clarifying a misunderstanding",
+        "choosing a bus"
+      ],
+      "targetVocabulary": [
+        "route number",
+        "destination",
+        "display",
+        "neighborhood",
+        "landmark",
+        "approaching",
+        "board"
+      ],
+      "brief": "At a busy stop, Yael and Amir compare two similar-looking bus route numbers and destination displays, identify the neighborhood and park they need, wait for the bus displaying the correct destination, and board together.",
+      "storyPattern": {
+        "goal": "Choose the correct bus when two similar-looking routes serve different neighborhoods",
+        "relationship": "Two companions traveling together and checking route information",
+        "interaction": "Correct a mistaken assumption by comparing destination displays and checking which neighborhood and landmark they need",
+        "outcome": "Wait for the bus whose displayed destination matches their intended route and board together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-gets-receipt-for-submitted-documents",
+      "domain": "government_documents",
+      "scenario": "A resident asks an office clerk for a note confirming receipt of the documents she has just submitted.",
+      "lexicalThemes": [
+        "documents",
+        "receipt",
+        "submission"
+      ],
+      "targetVocabulary": [
+        "confirm",
+        "received",
+        "receipt"
+      ],
+      "brief": "A resident hands in her documents at an office, asks the clerk for written confirmation that they were received, and keeps the note with her papers.",
+      "storyPattern": {
+        "goal": "Keep a simple record that submitted documents were received",
+        "relationship": "Resident and office clerk",
+        "interaction": "Ask for written acknowledgment after handing over documents",
+        "outcome": "Receive a note confirming receipt and keep it with her papers"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "friends-label-a-gift-before-passing-it-along",
+      "domain": "family_friends",
+      "scenario": "Maya asks her friend to identify her as the sender of a gift being passed along.",
+      "lexicalThemes": [
+        "gifts",
+        "friendship",
+        "giving messages"
+      ],
+      "targetVocabulary": [
+        "from me",
+        "gift",
+        "tag"
+      ],
+      "brief": "Maya gives her friend a wrapped gift to take to a gathering, asks her to tell the recipient the gift is from Maya, and her friend writes Maya’s name on the tag.",
+      "storyPattern": {
+        "goal": "Make sure a gift recipient knows who sent it",
+        "relationship": "Two friends passing a gift along",
+        "interaction": "Ask a friend to relay who the gift is from",
+        "outcome": "The friend writes the sender’s name on the tag"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "neighbors-agree-on-how-visitors-can-call-up",
+      "domain": "neighbors_building",
+      "scenario": "Neighbors agree on a phone call as a signal for visitors arriving at the building entrance.",
+      "lexicalThemes": [
+        "neighbors",
+        "visitors",
+        "building entrance",
+        "phone calls"
+      ],
+      "targetVocabulary": [
+        "visitor",
+        "call",
+        "entrance",
+        "save a number"
+      ],
+      "brief": "A resident asked her ground-floor neighbor how visitors could let her know they had arrived. They agreed that visitors would call her from the entrance, and she saved the neighbor’s number in her phone.",
+      "storyPattern": {
+        "goal": "Set a clear way for visitors to get an upstairs resident’s attention",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Ask and agree how visitors should make contact from the entrance",
+        "outcome": "Choose a phone call as the signal and save the neighbor’s number"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "diner-packs-part-of-a-meal-to-take-home",
+      "domain": "food_service_orders",
+      "scenario": "A diner takes the uneaten part of her restaurant meal home.",
+      "lexicalThemes": [
+        "restaurant",
+        "leftovers",
+        "containers"
+      ],
+      "targetVocabulary": [
+        "לארוז",
+        "לקחת הביתה",
+        "החלק שלא אכלתי"
+      ],
+      "brief": "After finishing her meal at a restaurant, a diner asks the server to pack only the part she has not eaten. The server brings a container, and she puts the remaining food in it.",
+      "storyPattern": {
+        "goal": "Take home the part of a meal she has not eaten",
+        "relationship": "Diner and server",
+        "interaction": "Specify that only the untouched portion should be packed",
+        "outcome": "Receive a container and pack the remaining food"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "volunteer-offers-a-seated-role-at-clothing-drive",
+      "domain": "community_activities",
+      "scenario": "A volunteer offers a fellow volunteer who is resting a seated role sorting clothing labels at the table.",
+      "lexicalThemes": [
+        "volunteering",
+        "clothing donations",
+        "helping"
+      ],
+      "targetVocabulary": [
+        "volunteer",
+        "sort",
+        "label"
+      ],
+      "brief": "At a clothing drive, one volunteer offers a fellow volunteer who is resting a seated task sorting labels at the table. She accepts and matches the labels to the clothing piles.",
+      "storyPattern": {
+        "goal": "Keep a helper involved in the clothing drive with a manageable task",
+        "relationship": "Two volunteers working at a donation event",
+        "interaction": "Offer a seated task instead of assuming what the helper can do",
+        "outcome": "The helper accepts and sorts labels at the table"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "shopper-tests-the-weight-of-a-display-item",
+      "domain": "shopping_returns",
+      "scenario": "A shopper tests the weight of a display kettle in a shop.",
+      "lexicalThemes": [
+        "shopping",
+        "weight",
+        "trying a product"
+      ],
+      "targetVocabulary": [
+        "display",
+        "hold",
+        "heavy"
+      ],
+      "brief": "A shopper picked up a display kettle, asked the shop assistant to hold it briefly, tested whether its weight felt manageable, and returned it to the shelf.",
+      "storyPattern": {
+        "goal": "Judge whether a household item feels comfortable to lift",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Ask to hold a display item briefly and explain she wants to assess its weight",
+        "outcome": "Handle the kettle, check whether its weight feels manageable, and return it to the shelf"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-checks-wardrobe-clearance-on-stair-turn",
+      "domain": "housing_landlord",
+      "scenario": "A resident and her neighbor measure a stairwell corner before she decides whether to order a wardrobe.",
+      "lexicalThemes": [
+        "housing",
+        "furniture",
+        "measuring"
+      ],
+      "targetVocabulary": [
+        "ארון",
+        "למדוד",
+        "פנייה"
+      ],
+      "brief": "Before buying a wardrobe, a resident and her neighbor measure a stairwell turn together. They find the wardrobe will not fit, so she leaves the tape measure in place and does not order it.",
+      "storyPattern": {
+        "goal": "Check whether a large piece of furniture can pass through a stairwell turn",
+        "relationship": "Resident and neighbor",
+        "interaction": "Work together to measure the tight corner before making a purchase",
+        "outcome": "Discover the wardrobe will not fit through the turn and avoid ordering it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "driver-asks-where-to-unload-a-van",
+      "domain": "driving_parking",
+      "scenario": "A driver asks where to stop briefly while unloading boxes at a hall.",
+      "lexicalThemes": [
+        "driving",
+        "unloading",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "van",
+        "unload",
+        "entrance"
+      ],
+      "brief": "A driver brought boxes to a community hall, asked a staff member where the van could stop briefly, then pulled into the open space she indicated beside the entrance and unloaded the boxes.",
+      "storyPattern": {
+        "goal": "Unload boxes without blocking the entrance",
+        "relationship": "Driver and hall staff member",
+        "interaction": "Ask for a suitable place to stop briefly",
+        "outcome": "Pull into the indicated space and unload the boxes"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-gets-a-copy-of-a-damaged-certificate",
+      "domain": "government_documents",
+      "scenario": "A resident gets a readable copy of a water-damaged certificate.",
+      "lexicalThemes": [
+        "documents",
+        "copies",
+        "water damage"
+      ],
+      "targetVocabulary": [
+        "תעודה",
+        "עותק",
+        "ברור"
+      ],
+      "brief": "A resident brings a water-damaged certificate to an office, receives a copy from the clerk, and checks that the text is clear.",
+      "storyPattern": {
+        "goal": "Obtain a readable copy of a damaged personal document",
+        "relationship": "Resident and office clerk",
+        "interaction": "Show the damaged certificate and request a copy",
+        "outcome": "Receive a copy and check that its text is legible"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "friends-offer-one-task-to-a-struggling-friend",
+      "domain": "family_friends",
+      "scenario": "A friend offers to pick up two grocery items for a friend having a difficult week.",
+      "lexicalThemes": [
+        "friendship",
+        "support",
+        "grocery shopping"
+      ],
+      "targetVocabulary": [
+        "לקנות",
+        "קניות",
+        "צריך"
+      ],
+      "brief": "Dana tells her friend Lior that she has had a hard week. Lior offers to pick up groceries on his way home, and Dana asks for milk and bread, which he writes on his shopping list.",
+      "storyPattern": {
+        "goal": "Make one practical task easier for a friend",
+        "relationship": "Two friends, Lior offering support to Dana",
+        "interaction": "Lior offers to pick up groceries on his way home, and Dana names what would help",
+        "outcome": "They agree on milk and bread for Lior to pick up"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-arranges-a-bulk-item-for-collection",
+      "domain": "municipal_services",
+      "scenario": "A resident sets out two old chairs in the marked collection space.",
+      "lexicalThemes": [
+        "municipal services",
+        "discarded furniture",
+        "collection area"
+      ],
+      "targetVocabulary": [
+        "chair",
+        "marked space",
+        "move"
+      ],
+      "brief": "A resident brings out an old chair and asks a municipal worker whether it can stay there while she brings out a second one. The worker points to a marked collection space, and she moves both chairs into it.",
+      "storyPattern": {
+        "goal": "Place unwanted furniture where it will not obstruct the shared walkway",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Ask where to leave bulky items while bringing out another piece",
+        "outcome": "Move both chairs into the marked collection space"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "adult-finishes-a-printmaking-trial-project",
+      "domain": "creative_hobbies",
+      "scenario": "finish_a_printmaking_postcard_during_a_trial_lesson",
+      "lexicalThemes": [
+        "trial lessons",
+        "printmaking",
+        "materials and tools",
+        "trying again",
+        "creative preferences"
+      ],
+      "targetVocabulary": [
+        "foam plate",
+        "ink roller",
+        "scrap paper",
+        "print",
+        "pattern",
+        "press",
+        "finished"
+      ],
+      "brief": "At a neighborhood studio trial lesson, a woman makes a postcard print with a balcony-and-laundry design. After her first print comes out faint, she follows the instructor's advice to roll on a thin, even layer of ink and test it on spare paper, then adds a hand-drawn detail and takes the finished postcard home.",
+      "storyPattern": {
+        "goal": "Complete a small creative project during a single introductory lesson",
+        "relationship": "Adult beginner learning from a neighborhood studio instructor",
+        "interaction": "Explain a design preference, ask how to improve a weak first attempt, and respond to practical guidance",
+        "outcome": "Adjust the ink technique and take home a clear finished postcard"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "customer-requests-refund-after-class-cancellation",
+      "domain": "insurance_claims",
+      "scenario": "request_refund_for_a_canceled_ceramics_class",
+      "lexicalThemes": [
+        "canceled activities",
+        "refund requests",
+        "booking details",
+        "explaining availability",
+        "written confirmation"
+      ],
+      "targetVocabulary": [
+        "organizer",
+        "canceled",
+        "refund request",
+        "later session",
+        "booking reference",
+        "recorded",
+        "pending"
+      ],
+      "brief": "After the organizer canceled her weekend ceramics class, Michal asked for a refund because she could not attend the later session. She sent her booking details, received confirmation that the request was recorded, and saved the reply while the decision remained pending.",
+      "storyPattern": {
+        "goal": "Request a refund after an organizer cancels a booked activity",
+        "relationship": "Class participant contacting the organizer about her own booking",
+        "interaction": "Explain why the alternative session will not work and clarify what information is needed to submit a request",
+        "outcome": "Send the booking details and receive confirmation that the request is recorded, without assuming its decision"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-collects-belongings-after-room-repair",
+      "domain": "municipal_services",
+      "scenario": "retrieving_belongings_after_shared_room_repair",
+      "lexicalThemes": [
+        "shared spaces",
+        "repair work",
+        "describing belongings",
+        "checking labels",
+        "collecting items"
+      ],
+      "targetVocabulary": [
+        "shared room",
+        "folding chair",
+        "box of books",
+        "storage corner",
+        "label",
+        "shelf",
+        "collect"
+      ],
+      "brief": "A resident checks with the building worker after repairs to find her folding chair and box of books, compares labels to avoid taking another resident's box, and carries her belongings back to her apartment.",
+      "storyPattern": {
+        "goal": "Recover personal belongings moved during work on a shared space",
+        "relationship": "Resident retrieving her own items with help from a building worker",
+        "interaction": "Describe the belongings and clarify their location by checking labels rather than assuming ownership",
+        "outcome": "Identify the resident's items and carry them back home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "reader-asks-for-a-surname-before-an-introduction",
+      "domain": "books_reading",
+      "scenario": "clarify_a_new_acquaintances_surname_before_an_introduction",
+      "lexicalThemes": [
+        "introductions",
+        "names and spelling",
+        "asking someone to repeat",
+        "pronunciation",
+        "reading groups"
+      ],
+      "targetVocabulary": [
+        "surname",
+        "introduce",
+        "repeat",
+        "slowly",
+        "spell",
+        "emphasize",
+        "full name"
+      ],
+      "brief": "At a neighborhood reading-group gathering, Tamar asks Uri to repeat his surname slowly and spell it so she can pronounce it correctly. She repeats the name for confirmation, introduces him by his full name, and they start talking about the book they brought.",
+      "storyPattern": {
+        "goal": "Learn and pronounce a new acquaintance's name correctly before introducing him",
+        "relationship": "Two new acquaintances meeting at a neighborhood reading group",
+        "interaction": "Ask for a slower repetition, clarify the spelling and pronunciation, and repeat the name for confirmation",
+        "outcome": "Make the introduction using the correct full name and start a shared conversation"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "passengers-clarify-two-similar-looking-buses",
+      "domain": "transport_fares_routes",
+      "scenario": "distinguish_similar_bus_numbers_by_destination_display",
+      "lexicalThemes": [
+        "bus stops",
+        "route numbers",
+        "destination displays",
+        "clarifying a misunderstanding",
+        "choosing a bus"
+      ],
+      "targetVocabulary": [
+        "route number",
+        "destination",
+        "display",
+        "neighborhood",
+        "landmark",
+        "approaching",
+        "board"
+      ],
+      "brief": "At a busy stop, Yael and Amir compare two similar-looking bus route numbers, check the destination displays and the stop sign for their market landmark, then board the bus that displays the right destination.",
+      "storyPattern": {
+        "goal": "Choose the correct bus when two similar-looking routes serve different neighborhoods",
+        "relationship": "Two companions traveling together and checking route information",
+        "interaction": "Correct a mistaken assumption by comparing destination displays and asking which neighborhood and landmark they need",
+        "outcome": "Wait for the bus whose displayed destination matches their intended route and board together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-gets-receipt-for-submitted-documents",
+      "domain": "government_documents",
+      "scenario": "A resident asks for a written note confirming that the office clerk received the documents she just handed in.",
+      "lexicalThemes": [
+        "documents",
+        "receipt",
+        "submission"
+      ],
+      "targetVocabulary": [
+        "confirm",
+        "received",
+        "receipt"
+      ],
+      "brief": "A resident hands in documents at an office, asks the clerk for written confirmation that they were received, then keeps the note with her papers.",
+      "storyPattern": {
+        "goal": "Keep a simple record that submitted documents were received",
+        "relationship": "Resident and office clerk",
+        "interaction": "Ask for written acknowledgment after handing over documents",
+        "outcome": "Receive a note confirming receipt and keep it with her papers"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "friends-label-a-gift-before-passing-it-along",
+      "domain": "family_friends",
+      "scenario": "Two friends pass along a wrapped gift for a gathering; the sender asks her friend to identify her on the tag.",
+      "lexicalThemes": [
+        "gifts",
+        "friendship",
+        "passing along a message"
+      ],
+      "targetVocabulary": [
+        "מתנה (gift)",
+        "ממאיה (from Maya)",
+        "תג (tag)"
+      ],
+      "brief": "Maya gives her friend a wrapped gift to take to a gathering and asks her to tell the recipient that it is from Maya. The friend repeats the message and writes Maya’s name on the tag.",
+      "storyPattern": {
+        "goal": "Make sure the gift recipient knows who sent it",
+        "relationship": "Two friends passing a gift along",
+        "interaction": "Maya asks her friend to tell the recipient who sent the gift",
+        "outcome": "The friend repeats the message and writes Maya’s name on the tag"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "neighbors-agree-on-how-visitors-can-call-up",
+      "domain": "neighbors_building",
+      "scenario": "An upstairs resident agrees with her ground-floor neighbor that visitors will call her from the entrance, then saves the neighbor’s number.",
+      "lexicalThemes": [
+        "neighbors",
+        "visitors",
+        "building entrance",
+        "phone calls"
+      ],
+      "targetVocabulary": [
+        "אורחים",
+        "להתקשר",
+        "כניסה"
+      ],
+      "brief": "A resident asks her ground-floor neighbor how visitors should let her know they have arrived. They agree visitors can call the resident from the entrance, and she saves the neighbor’s number in her phone.",
+      "storyPattern": {
+        "goal": "Set a clear way for visitors to get an upstairs resident’s attention",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Ask and agree how visitors should make contact from the entrance",
+        "outcome": "Choose a phone call as the signal and save the neighbor’s number"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "diner-packs-part-of-a-meal-to-take-home",
+      "domain": "food_service_orders",
+      "scenario": "A diner asks a server to pack the untouched portion of her meal to take home.",
+      "lexicalThemes": [
+        "restaurant",
+        "leftovers",
+        "containers"
+      ],
+      "targetVocabulary": [
+        "לארוז (pack)",
+        "לקחת הביתה (take home)",
+        "מנה (portion)"
+      ],
+      "brief": "After finishing her meal, the diner asks the server to pack only the untouched portion. The server brings a container, and she puts the remaining food in it to take home.",
+      "storyPattern": {
+        "goal": "Take home the part of a meal she has not eaten",
+        "relationship": "Diner and server",
+        "interaction": "Specify that only the untouched portion should be packed",
+        "outcome": "Receive a container and pack the remaining food"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "volunteer-offers-a-seated-role-at-clothing-drive",
+      "domain": "community_activities",
+      "scenario": "A volunteer offers another helper a seated role sorting labels at a clothing drive.",
+      "lexicalThemes": [
+        "volunteering",
+        "clothing donations",
+        "helping"
+      ],
+      "targetVocabulary": [
+        "volunteer",
+        "sort",
+        "label"
+      ],
+      "brief": "At a clothing drive, one volunteer notices another helper resting and offers her a seated task sorting labels at the table. The helper accepts and starts matching the labels to the clothing piles.",
+      "storyPattern": {
+        "goal": "Keep a helper involved in the clothing drive with a manageable task",
+        "relationship": "Two volunteers working at a donation event",
+        "interaction": "Offer a seated task instead of assuming what the helper can do",
+        "outcome": "The helper accepts and sorts labels at the table"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "shopper-tests-the-weight-of-a-display-item",
+      "domain": "shopping_returns",
+      "scenario": "A shopper tests the weight and handle of a display kettle in a shop.",
+      "lexicalThemes": [
+        "shopping",
+        "weight",
+        "trying a product"
+      ],
+      "targetVocabulary": [
+        "בתצוגה (on display)",
+        "להחזיק (to hold)",
+        "כבד (heavy)",
+        "ידית (handle)"
+      ],
+      "brief": "A shopper asks a shop assistant to hold a display kettle briefly so she can judge its weight and grip, then returns it after deciding it feels manageable.",
+      "storyPattern": {
+        "goal": "Judge whether a household item feels comfortable to lift",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Ask to hold a display item briefly and explain what she wants to assess",
+        "outcome": "Handle the item and decide whether its weight feels manageable"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-checks-wardrobe-clearance-on-stair-turn",
+      "domain": "housing_landlord",
+      "scenario": "A resident and her neighbor measure a stairwell turn together before she orders a wardrobe.",
+      "lexicalThemes": [
+        "housing",
+        "furniture",
+        "measuring"
+      ],
+      "targetVocabulary": [
+        "wardrobe",
+        "measure",
+        "turn"
+      ],
+      "brief": "Before ordering a wardrobe, a resident and her neighbor measure the stairwell turn. The measurement shows it will not fit, so she leaves the tape measure in place and does not order it.",
+      "storyPattern": {
+        "goal": "Check whether a large piece of furniture can pass through a stairwell turn",
+        "relationship": "Resident and neighbor",
+        "interaction": "Work together to measure the tight corner before making a purchase",
+        "outcome": "Discover the wardrobe will not fit through the turn and avoid ordering it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "driver-asks-where-to-unload-a-van",
+      "domain": "driving_parking",
+      "scenario": "A driver asks a hall employee where to stop briefly while unloading boxes.",
+      "lexicalThemes": [
+        "driving",
+        "unloading",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "van",
+        "unload",
+        "entrance"
+      ],
+      "brief": "A driver arrives at a community hall with boxes, asks a staff member where the van can stop briefly for unloading, then pulls into the open space beside the entrance and unloads without blocking it.",
+      "storyPattern": {
+        "goal": "Unload boxes without blocking the entrance",
+        "relationship": "Driver and hall staff member",
+        "interaction": "Ask for a suitable place to stop briefly",
+        "outcome": "Pull into the indicated space and unload the boxes"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-gets-a-copy-of-a-damaged-certificate",
+      "domain": "government_documents",
+      "scenario": "A resident brings a water-damaged certificate to an office, asks a clerk for a copy, and checks that the printed text is readable.",
+      "lexicalThemes": [
+        "documents",
+        "copies",
+        "water damage",
+        "readability"
+      ],
+      "targetVocabulary": [
+        "תעודה",
+        "עותק",
+        "ברור",
+        "קריא"
+      ],
+      "brief": "A resident brings a water-damaged certificate to an office and asks the clerk for a copy she can read. The clerk makes a copy, and the resident checks that the printed text is clear.",
+      "storyPattern": {
+        "goal": "Obtain a readable copy of a damaged personal document",
+        "relationship": "Resident and office clerk",
+        "interaction": "Show the damaged certificate and request a copy",
+        "outcome": "Receive a copy and check that its text is legible"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "friends-offer-one-task-to-a-struggling-friend",
+      "domain": "family_friends",
+      "scenario": "A friend offers to pick up two grocery items for a friend having a difficult week.",
+      "lexicalThemes": [
+        "friendship",
+        "support",
+        "grocery shopping"
+      ],
+      "targetVocabulary": [
+        "לקנות",
+        "לחם",
+        "חלב",
+        "רשימת קניות"
+      ],
+      "brief": "Maya tells her friend Lior that she is having a difficult week. He offers to pick up groceries on his way home, and she asks him to get bread and milk. He writes the items on his shopping list.",
+      "storyPattern": {
+        "goal": "Make one practical task easier for a friend",
+        "relationship": "Maya and Lior are friends; Lior offers support",
+        "interaction": "Lior offers a specific grocery errand, and Maya says what she needs",
+        "outcome": "They agree on bread and milk for Lior to pick up on his way home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-arranges-a-bulk-item-for-collection",
+      "domain": "municipal_services",
+      "scenario": "A resident and a municipal worker arrange two old chairs in the marked collection space.",
+      "lexicalThemes": [
+        "municipal services",
+        "discarded furniture",
+        "shared walkway",
+        "collection area"
+      ],
+      "targetVocabulary": [
+        "כיסא",
+        "מעבר משותף",
+        "עובד עירוני",
+        "מקום מסומן",
+        "להעביר"
+      ],
+      "brief": "A resident brings out an old chair, asks a municipal worker where she can leave it while bringing out a second chair, and moves both chairs into the marked collection space.",
+      "storyPattern": {
+        "goal": "Place unwanted furniture where it will not obstruct the shared walkway",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Ask where to leave bulky items while bringing out another piece",
+        "outcome": "Move both chairs into the marked collection space"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "adult-finishes-a-printmaking-trial-project",
+      "domain": "creative_hobbies",
+      "scenario": "finish_a_printmaking_postcard_during_a_trial_lesson",
+      "lexicalThemes": [
+        "trial lessons",
+        "printmaking",
+        "materials and tools",
+        "trying again",
+        "creative preferences"
+      ],
+      "targetVocabulary": [
+        "foam plate",
+        "ink roller",
+        "scrap paper",
+        "print",
+        "pattern",
+        "press",
+        "finished"
+      ],
+      "brief": "At a neighborhood studio, an adult beginner completes a printed postcard during a trial lesson. After her first print is faint, she asks the instructor for advice, adjusts the ink, adds a hand-drawn detail, and takes the postcard home.",
+      "storyPattern": {
+        "goal": "Complete a small creative project during a single introductory lesson",
+        "relationship": "Adult beginner learning from a neighborhood studio instructor",
+        "interaction": "Explain a design preference, ask how to improve a weak first attempt, and respond to practical guidance",
+        "outcome": "Adjust the ink technique and take home a clear finished postcard"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "customer-requests-refund-after-class-cancellation",
+      "domain": "insurance_claims",
+      "scenario": "request_refund_for_a_canceled_ceramics_class",
+      "lexicalThemes": [
+        "canceled activities",
+        "refund requests",
+        "booking details",
+        "explaining availability",
+        "written confirmation"
+      ],
+      "targetVocabulary": [
+        "organizer",
+        "canceled",
+        "refund request",
+        "later session",
+        "booking reference",
+        "recorded",
+        "pending"
+      ],
+      "brief": "After the organizer cancels Noa's weekend ceramics class, she explains that she cannot attend the alternative session and asks how to request a refund. She sends her booking name and reference, receives confirmation that her request was recorded, and saves the reply while the decision is pending.",
+      "storyPattern": {
+        "goal": "Request a refund after an organizer cancels a booked activity",
+        "relationship": "Class participant contacting the organizer about her own booking",
+        "interaction": "Explain why the alternative session will not work and clarify what information is needed to submit a request",
+        "outcome": "Send the booking details and receive confirmation that the request is recorded, without assuming its decision"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "resident-collects-belongings-after-room-repair",
+      "domain": "municipal_services",
+      "scenario": "resident_retrieves_belongings_after_shared_room_repair",
+      "lexicalThemes": [
+        "shared building spaces",
+        "repairs",
+        "personal belongings",
+        "labels",
+        "collecting items"
+      ],
+      "targetVocabulary": [
+        "חדר משותף",
+        "כיסא מתקפל",
+        "ארגז ספרים",
+        "פינת אחסון",
+        "תווית",
+        "מדף",
+        "לאסוף"
+      ],
+      "brief": "After repairs in her apartment building's shared room, a resident works with the building worker to identify her folding chair and book box by checking labels, then carries them home.",
+      "storyPattern": {
+        "goal": "Recover personal belongings moved during repairs to a shared space",
+        "relationship": "A resident retrieves her belongings with help from a building worker",
+        "interaction": "The resident describes her items and checks labels with the worker instead of assuming ownership",
+        "outcome": "They identify her chair and book box on a nearby shelf, and she carries them to her apartment"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "reader-asks-for-a-surname-before-an-introduction",
+      "domain": "books_reading",
+      "scenario": "clarify_a_new_acquaintances_surname_before_an_introduction",
+      "lexicalThemes": [
+        "introductions",
+        "names and spelling",
+        "asking someone to repeat",
+        "pronunciation",
+        "reading groups"
+      ],
+      "targetVocabulary": [
+        "surname",
+        "introduce",
+        "repeat",
+        "slowly",
+        "spell",
+        "stress",
+        "full name"
+      ],
+      "brief": "At a neighborhood reading group, Tamar asks Ori to repeat and spell his surname and explain where the stress falls. She repeats it correctly, introduces him to Michal by his full name, and the group begins talking about the book they brought.",
+      "storyPattern": {
+        "goal": "Learn and pronounce a new acquaintance's name correctly before introducing him",
+        "relationship": "Two new acquaintances meeting at a neighborhood reading group",
+        "interaction": "Ask for a slower repetition, clarify the spelling and pronunciation, and repeat the name for confirmation",
+        "outcome": "Introduce Ori using his correct full name and begin a conversation about their books"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-17",
+      "storyId": "passengers-clarify-two-similar-looking-buses",
+      "domain": "transport_fares_routes",
+      "scenario": "distinguish_similar_bus_numbers_by_destination_display",
+      "lexicalThemes": [
+        "bus stops",
+        "route numbers",
+        "destination displays",
+        "clarifying a misunderstanding",
+        "choosing a bus"
+      ],
+      "targetVocabulary": [
+        "route number",
+        "destination",
+        "display",
+        "neighborhood",
+        "landmark",
+        "approaching",
+        "board"
+      ],
+      "brief": "At a busy stop, Yael and Amir compare the destination displays on two approaching buses with similar numbers. They identify the neighborhood and nearby library they need, wait for the correct display, and board together.",
+      "storyPattern": {
+        "goal": "Choose the correct bus when two similar-looking routes serve different neighborhoods",
+        "relationship": "Two companions traveling together and checking the route information",
+        "interaction": "Correct a mistaken assumption by comparing destination displays and asking which neighborhood and landmark they need",
+        "outcome": "Wait for the bus whose displayed destination matches their intended route and board together"
+      },
+      "edition": "bet"
     }
   ]
 }
