@@ -63876,6 +63876,1239 @@
         "outcome": "Wait for the bus whose displayed destination matches their intended route and board together"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "customer-gets-transfer-confirmation-to-send",
+      "domain": "banking_credit",
+      "scenario": "customer_requests_a_shareable_confirmation_of_a_completed_transfer",
+      "lexicalThemes": [
+        "bank transfer",
+        "confirmation",
+        "recipient"
+      ],
+      "targetVocabulary": [
+        "transfer",
+        "confirmation",
+        "send",
+        "recipient"
+      ],
+      "brief": "A woman has transferred money to Ori and asks a bank teller for a printed confirmation she can send him. The teller prints it, and she checks that the amount appears on it.",
+      "storyPattern": {
+        "goal": "Give a recipient clear confirmation that a transfer was sent",
+        "relationship": "Bank customer and teller",
+        "interaction": "Ask for a shareable confirmation and explain who needs it",
+        "outcome": "Receive a printed confirmation and check that the amount is visible"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-shows-worker-uneven-paving-stone",
+      "domain": "municipal_services",
+      "scenario": "resident_shows_photo_of_raised_paving_stone",
+      "lexicalThemes": [
+        "sidewalk",
+        "photo",
+        "location"
+      ],
+      "targetVocabulary": [
+        "אבן במדרכה",
+        "בולטת",
+        "תמונה",
+        "מקום"
+      ],
+      "brief": "A resident shows a municipal worker a photo of a raised paving stone on her walking route. The worker recognizes the spot and notes its location.",
+      "storyPattern": {
+        "goal": "Make a specific sidewalk hazard easy to locate",
+        "relationship": "Resident and municipal worker",
+        "interaction": "The resident uses a photo to point out exactly where a paving stone sticks up",
+        "outcome": "The worker identifies the spot and notes its location"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "driver-describes-noise-when-turning",
+      "domain": "driving_parking",
+      "scenario": "driver_describes_a_brief_car_noise_only_when_turning_left",
+      "lexicalThemes": [
+        "car noise",
+        "turning",
+        "description"
+      ],
+      "targetVocabulary": [
+        "רעש קצר",
+        "פונה שמאלה",
+        "רק כש",
+        "לתאר"
+      ],
+      "brief": "A driver tells a mechanic that her car makes a brief noise only when she turns left. The mechanic listens and writes down when it happens for the inspection.",
+      "storyPattern": {
+        "goal": "Give a mechanic a precise description of an intermittent car sound",
+        "relationship": "Driver explaining an observation to a mechanic",
+        "interaction": "Describe when the noise occurs without guessing at its cause",
+        "outcome": "The mechanic notes the detail for the inspection"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-replaces-batteries-in-a-remote",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_replaces_remote_control_batteries_after_delayed_response",
+      "lexicalThemes": [
+        "remote control",
+        "batteries",
+        "buttons"
+      ],
+      "targetVocabulary": [
+        "remote",
+        "battery",
+        "press",
+        "respond"
+      ],
+      "brief": "A resident notices that the television remote responds only after several presses. She replaces its batteries, and it responds to one press.",
+      "storyPattern": {
+        "goal": "Restore a remote control's normal response",
+        "relationship": "Resident handling a small household task independently",
+        "interaction": "Notice the delayed response and replace the batteries",
+        "outcome": "The remote responds to one press"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "traveler-distinguishes-similar-suitcases",
+      "domain": "travel_documents",
+      "scenario": "traveler_identifies_her_suitcase_by_its_red_ribbon",
+      "lexicalThemes": [
+        "luggage",
+        "description",
+        "identification"
+      ],
+      "targetVocabulary": [
+        "מזוודה",
+        "סרט",
+        "דומות",
+        "לזהות"
+      ],
+      "brief": "At a hotel, a traveler describes the red ribbon tied to her suitcase. The receptionist spots it and points to the right suitcase.",
+      "storyPattern": {
+        "goal": "Identify personal luggage among similar-looking bags",
+        "relationship": "Traveler and hotel receptionist",
+        "interaction": "Describe a distinctive feature rather than relying on a general description",
+        "outcome": "The receptionist spots the ribbon and identifies the correct suitcase"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "shopper-chooses-fruit-to-ripen-at-home",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_firmer_pears_to_ripen_at_home",
+      "lexicalThemes": [
+        "fruit",
+        "ripeness",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "ripe",
+        "firm",
+        "pear",
+        "in a few days"
+      ],
+      "brief": "At a market stall, a shopper says she wants pears that will be ready to eat in a few days, not today. She chooses the firmer pears and puts them in her basket.",
+      "storyPattern": {
+        "goal": "Choose fruit for eating later in the week",
+        "relationship": "Shopper making a practical grocery choice",
+        "interaction": "State when she wants the fruit to be ready and compare firmness",
+        "outcome": "Choose firmer pears to ripen at home"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "shopper-tries-shoes-with-own-insoles",
+      "domain": "shopping_returns",
+      "scenario": "shopper_tests_shoes_with_her_own_insoles",
+      "lexicalThemes": [
+        "shoes",
+        "fit",
+        "comfort"
+      ],
+      "targetVocabulary": [
+        "insole",
+        "try on",
+        "fit",
+        "comfortable"
+      ],
+      "brief": "At a shoe shop, a shopper asks to try shoes with her own insoles, walks a few steps, and finds them comfortable.",
+      "storyPattern": {
+        "goal": "Check whether a pair of shoes feels right with personal insoles",
+        "relationship": "Shopper and shoe-shop assistant",
+        "interaction": "Ask to test the shoes with her own insoles",
+        "outcome": "Walk in the shoes and find them comfortable"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "parent-asks-for-childs-dish-first",
+      "domain": "food_service_orders",
+      "scenario": "Mother asks for her hungry child's dish first at a restaurant",
+      "lexicalThemes": [
+        "restaurant order",
+        "child",
+        "timing"
+      ],
+      "targetVocabulary": [
+        "dish",
+        "come first",
+        "hungry",
+        "meal"
+      ],
+      "brief": "At a restaurant, a mother asks the server to bring her hungry child's dish before the adults' meals. The server agrees, and the child's dish arrives first.",
+      "storyPattern": {
+        "goal": "Help a hungry child eat while the adults' meals are still being prepared",
+        "relationship": "Parent dining with a child and speaking to a server",
+        "interaction": "Politely request that the child's dish be served first and give a reason",
+        "outcome": "The server agrees, and the child's dish arrives first"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "parent-asks-host-to-keep-child-photo-offline",
+      "domain": "family_friends",
+      "scenario": "A mother asks a photographer at a family gathering to keep her daughter's photo offline.",
+      "lexicalThemes": [
+        "family gathering",
+        "photography",
+        "privacy"
+      ],
+      "targetVocabulary": [
+        "photo",
+        "post online",
+        "private",
+        "agree"
+      ],
+      "brief": "At a family gathering, a mother asks the photographer not to post her daughter's photo online. The photographer agrees to keep it private and shows the photo to the mother on the camera.",
+      "storyPattern": {
+        "goal": "Keep a child's photograph off public social media",
+        "relationship": "Parent and photographer at a family gathering",
+        "interaction": "The parent makes a clear privacy request about a photograph",
+        "outcome": "The photographer agrees to keep it private and shows the image only to the parent"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "neighbors-move-bicycles-for-stroller-space",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_move_bicycles_to_make_room_for_a_stroller",
+      "lexicalThemes": [
+        "shared hallway",
+        "bicycles",
+        "stroller",
+        "clear passage"
+      ],
+      "targetVocabulary": [
+        "אופניים",
+        "עגלה",
+        "להזיז",
+        "מקום לעבור"
+      ],
+      "brief": "A neighbor says it is hard to pass through the shared hallway with a stroller. The residents move the bicycles toward the wall, leaving room to pass.",
+      "storyPattern": {
+        "goal": "Make enough room for a stroller to pass through a shared hallway",
+        "relationship": "Neighbors sharing a building's common space",
+        "interaction": "A neighbor explains that the bicycles make it hard to pass with a stroller; the residents move the bicycles toward the wall",
+        "outcome": "The bicycles are moved toward the wall, leaving room to pass"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "user-hides-online-status-from-a-contact",
+      "domain": "digital_accounts",
+      "scenario": "woman_hides_online_status_from_one_contact",
+      "lexicalThemes": [
+        "privacy settings",
+        "online status",
+        "contact"
+      ],
+      "targetVocabulary": [
+        "privacy",
+        "status",
+        "contact",
+        "visibility"
+      ],
+      "brief": "A woman changes her phone privacy settings so one contact cannot see when she is online, then checks that the contact can no longer view her status.",
+      "storyPattern": {
+        "goal": "Limit one contact's access to online-status information",
+        "relationship": "Phone user managing her own account settings",
+        "interaction": "Change the visibility setting for a specific contact",
+        "outcome": "Check that the contact is no longer allowed to view the status"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "customer-requests-removal-of-old-nail-polish-only",
+      "domain": "personal_services",
+      "scenario": "customer_requests_polish_removal_without_new_coat",
+      "lexicalThemes": [
+        "salon services",
+        "expressing a preference",
+        "clarifying a request",
+        "finishing options"
+      ],
+      "targetVocabulary": [
+        "old polish",
+        "remove",
+        "without another coat",
+        "bare nails",
+        "clear oil"
+      ],
+      "brief": "A customer at a neighborhood nail salon politely clarifies that she wants only her old polish removed, chooses clear oil as the finish, and leaves without a new color.",
+      "storyPattern": {
+        "goal": "Leave a service with the simple result she prefers rather than accept an unnecessary add-on",
+        "relationship": "Customer and nail technician",
+        "interaction": "Politely correct an assumption, explain the preference, and clarify the available finish",
+        "outcome": "Choose polish removal with clear oil and leave without a new color"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-describes-water-under-the-sink-to-a-plumber",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_traces_under_sink_water_to_use_of_kitchen_tap",
+      "lexicalThemes": [
+        "describing a household issue",
+        "when a problem occurs",
+        "temporary precautions",
+        "arranging a repair"
+      ],
+      "targetVocabulary": [
+        "under the sink",
+        "damp patch",
+        "after I run the tap",
+        "drain",
+        "bowl underneath"
+      ],
+      "brief": "A resident notices a damp patch under the kitchen sink, explains that water appears after she runs the tap, and answers the plumber's question about its source. She keeps a bowl underneath, stops using the sink, and the plumber comes to inspect the connection.",
+      "storyPattern": {
+        "goal": "Give a repair worker a useful description of an intermittent household problem",
+        "relationship": "Resident and plumber",
+        "interaction": "Explain when and where the water appears, then answer a question that narrows down its source",
+        "outcome": "Keep the area contained, avoid using the sink, and arrange an inspection"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "visitor-chooses-a-performance-with-subtitles-in-her-language",
+      "domain": "arts_events",
+      "scenario": "visitor_selects_screening_by_subtitle_language",
+      "lexicalThemes": [
+        "film events",
+        "ticket choices",
+        "asking for clarification",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "subtitles",
+        "screening",
+        "which language",
+        "later showing",
+        "ticket"
+      ],
+      "brief": "A visitor asks which language the film subtitles will be in, learns that a later screening of the same film has English subtitles, and buys a ticket for it.",
+      "storyPattern": {
+        "goal": "Choose an event session that matches a practical language preference",
+        "relationship": "Visitor and box-office clerk",
+        "interaction": "Ask for the subtitle language, explain the preference, and check whether another screening is the same film",
+        "outcome": "Choose the later screening with English subtitles and buy a ticket"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "employee-asks-supervisor-for-a-model-of-the-finished-task",
+      "domain": "work_pay",
+      "scenario": "employee_requests_example_to_understand_expected_work_result",
+      "lexicalThemes": [
+        "work tasks",
+        "asking for an example",
+        "checking understanding",
+        "describing a finished result"
+      ],
+      "targetVocabulary": [
+        "one example",
+        "finished result",
+        "labels face outward",
+        "same size",
+        "matches"
+      ],
+      "brief": "At work, Yael asks her supervisor Amir to show her a finished example of a shop display. She checks whether the labels face outward and whether the example is the right size, then arranges the items to match it. Amir confirms that the result is on track.",
+      "storyPattern": {
+        "goal": "Understand an expected work outcome by seeing a concrete example",
+        "relationship": "Employee Yael prepares a display and her supervisor Amir explains the expected standard",
+        "interaction": "Yael asks to see an example, checks a detail and restates her plan; Amir answers and confirms the result",
+        "outcome": "Yael arranges the display to match the example, and Amir confirms it is on track"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "swimmers-clarify-where-to-enter-the-water-today",
+      "domain": "nature_outdoors",
+      "scenario": "friends_choose_open_beach_water_entry_after_shoreline_closure",
+      "lexicalThemes": [
+        "beach outing",
+        "asking for directions",
+        "clarifying landmarks",
+        "changing course"
+      ],
+      "targetVocabulary": [
+        "lifeguard",
+        "enter the water",
+        "marked area",
+        "farther along",
+        "closed section"
+      ],
+      "brief": "Noa and Gil clarify the lifeguard's directions to a marked beach entrance, then walk along the open sand route and enter the water there.",
+      "storyPattern": {
+        "goal": "Find a usable way to reach a shared outdoor activity when the familiar access point is unavailable",
+        "relationship": "Two friends at the beach; Gil has heard the lifeguard's directions and Noa needs them clarified",
+        "interaction": "Ask what the directions refer to, clarify the landmark, and weigh a preferred route against a safer practical alternative",
+        "outcome": "Take the open route along the sand and enter the water at the marked spot"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "customer-gets-transfer-confirmation-to-send",
+      "domain": "banking_credit",
+      "scenario": "customer_requests_a_shareable_confirmation_of_a_completed_transfer",
+      "lexicalThemes": [
+        "bank transfer",
+        "confirmation",
+        "recipient"
+      ],
+      "targetVocabulary": [
+        "transfer",
+        "confirmation",
+        "send",
+        "recipient"
+      ],
+      "brief": "After transferring money to Noa, a customer asks a bank teller for confirmation she can send her. She checks that the amount appears on the confirmation and sends it to Noa.",
+      "storyPattern": {
+        "goal": "Give Noa clear confirmation that a transfer was sent",
+        "relationship": "Bank customer and teller",
+        "interaction": "Ask the teller for confirmation that can be shared with the recipient",
+        "outcome": "Receive confirmation, check that the amount appears on it, and send it to Noa"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-shows-worker-uneven-paving-stone",
+      "domain": "municipal_services",
+      "scenario": "resident_shows_worker_photo_of_raised_paving_stone",
+      "lexicalThemes": [
+        "sidewalk",
+        "photo",
+        "location"
+      ],
+      "targetVocabulary": [
+        "אבן מדרכה (paving stone)",
+        "בולטת (sticks up)",
+        "תמונה (photo)",
+        "מקום (spot)"
+      ],
+      "brief": "A resident showed a municipal worker a photo of a raised paving stone on her walking route. The worker recognized the spot and noted its location.",
+      "storyPattern": {
+        "goal": "Make a specific sidewalk hazard easy to locate",
+        "relationship": "Resident and municipal worker",
+        "interaction": "The resident uses a photo to point out exactly where a paving stone sticks up",
+        "outcome": "The worker identifies the spot and notes its location"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "driver-describes-noise-when-turning",
+      "domain": "driving_parking",
+      "scenario": "driver_describes_a_car_noise_that_occurs_only_during_left_turns",
+      "lexicalThemes": [
+        "car noise",
+        "turning",
+        "description"
+      ],
+      "targetVocabulary": [
+        "scraping sound",
+        "turn left",
+        "only when",
+        "describe"
+      ],
+      "brief": "At a repair shop, a driver explains that her car makes a brief scraping sound only when she turns left. The mechanic listens as she describes when it happens and writes down the detail for the inspection.",
+      "storyPattern": {
+        "goal": "Give a mechanic a precise description of an intermittent car sound",
+        "relationship": "Driver explaining an observation to a mechanic",
+        "interaction": "Describe when the noise occurs without guessing at its cause",
+        "outcome": "The mechanic notes the detail for the inspection"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-replaces-batteries-in-a-remote",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_replaces_remote_control_batteries_after_delayed_response",
+      "lexicalThemes": [
+        "remote control",
+        "batteries",
+        "buttons"
+      ],
+      "targetVocabulary": [
+        "remote",
+        "battery",
+        "press",
+        "respond"
+      ],
+      "brief": "A resident noticed that her television remote responded only after several button presses. She replaced the batteries, and now it responds to one press.",
+      "storyPattern": {
+        "goal": "Restore a remote control's normal response",
+        "relationship": "Resident handling a small household task independently",
+        "interaction": "Notice the delayed response and replace the batteries",
+        "outcome": "The remote responds to one press"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "traveler-distinguishes-similar-suitcases",
+      "domain": "travel_documents",
+      "scenario": "traveler_identifies_her_suitcase_by_its_red_ribbon_at_hotel_reception",
+      "lexicalThemes": [
+        "luggage",
+        "description",
+        "identification"
+      ],
+      "targetVocabulary": [
+        "מזוודה",
+        "סרט בד",
+        "דומה",
+        "לזהות"
+      ],
+      "brief": "At a hotel reception, a traveler describes the bright red fabric ribbon tied to her suitcase handle. The receptionist spots it and points her to the right suitcase among similar bags.",
+      "storyPattern": {
+        "goal": "Identify personal luggage among similar-looking bags",
+        "relationship": "Traveler and hotel receptionist",
+        "interaction": "The traveler describes a distinctive feature rather than relying on a general description",
+        "outcome": "The receptionist spots the ribbon and points out the correct suitcase"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "shopper-chooses-fruit-to-ripen-at-home",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_firmer_pears_to_ripen_at_home",
+      "lexicalThemes": [
+        "fruit",
+        "ripeness",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "ripe",
+        "firm",
+        "pear",
+        "in a few days"
+      ],
+      "brief": "At a fruit stall, a shopper asks for pears that will be ready to eat in a few days, compares their firmness, and chooses firmer pears to ripen at home.",
+      "storyPattern": {
+        "goal": "Choose fruit for eating later in the week",
+        "relationship": "Shopper making a practical grocery choice",
+        "interaction": "State when she wants the fruit to be ready and compare firmness",
+        "outcome": "Choose firmer pears to ripen at home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "shopper-tries-shoes-with-own-insoles",
+      "domain": "shopping_returns",
+      "scenario": "shopper_tests_shoes_with_her_own_insoles",
+      "lexicalThemes": [
+        "shoes",
+        "fit",
+        "comfort"
+      ],
+      "targetVocabulary": [
+        "insole",
+        "try on",
+        "fit",
+        "comfortable"
+      ],
+      "brief": "A shopper brings her own insoles to a shoe shop, asks to try a pair of shoes with them, walks a few steps, and finds the shoes comfortable.",
+      "storyPattern": {
+        "goal": "Check whether a pair of shoes feels right with personal insoles",
+        "relationship": "Shopper and shoe-shop assistant",
+        "interaction": "Ask to try the shoes with her own insoles",
+        "outcome": "Walk in the shoes and find them comfortable"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "parent-asks-for-childs-dish-first",
+      "domain": "food_service_orders",
+      "scenario": "mother_requests_daughters_dish_first_at_restaurant",
+      "lexicalThemes": [
+        "restaurant order",
+        "child",
+        "timing"
+      ],
+      "targetVocabulary": [
+        "dish",
+        "come first",
+        "hungry",
+        "meal"
+      ],
+      "brief": "At a restaurant, a mother asked the server to bring her hungry daughter's dish before the adults' meals. The server agreed, and the daughter's dish arrived first.",
+      "storyPattern": {
+        "goal": "Help a hungry child eat while the adults' meals are still being prepared",
+        "relationship": "A mother dining with her daughter and speaking to a server",
+        "interaction": "Politely ask the server to bring the child's dish first and explain that she is hungry",
+        "outcome": "The server agrees, and the child's dish arrives before the adults' meals"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "parent-asks-host-to-keep-child-photo-offline",
+      "domain": "family_friends",
+      "scenario": "mother_requests_privacy_for_daughters_photo_at_family_gathering",
+      "lexicalThemes": [
+        "family gathering",
+        "photography",
+        "privacy"
+      ],
+      "targetVocabulary": [
+        "photo",
+        "post online",
+        "private",
+        "agree"
+      ],
+      "brief": "At a family gathering, a mother asks the photographer not to post a picture of her daughter online. He agrees to keep the photo private and shows it to her on his camera.",
+      "storyPattern": {
+        "goal": "Keep a child's photograph off public social media",
+        "relationship": "A mother and photographer at a family gathering",
+        "interaction": "The mother clearly asks the photographer not to post her daughter's photo online",
+        "outcome": "The photographer agrees to keep it private and shows the image only to the mother"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "neighbors-move-bicycles-for-stroller-space",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_move_bicycles_to_make_room_for_a_stroller",
+      "lexicalThemes": [
+        "shared hallway",
+        "bicycles",
+        "stroller",
+        "clear passage"
+      ],
+      "targetVocabulary": [
+        "אופניים",
+        "עגלה",
+        "להזיז",
+        "מעבר פתוח"
+      ],
+      "brief": "In a shared building hallway, a neighbor explains that the bicycles leave too little room for a stroller to pass. The residents move the bicycles closer to the wall, leaving a clear path.",
+      "storyPattern": {
+        "goal": "Make enough room for a stroller to pass through a shared hallway",
+        "relationship": "Neighbors sharing a building's common space",
+        "interaction": "A neighbor explains the obstruction, and the residents move the bicycles closer to the wall",
+        "outcome": "The bicycles are moved and a clear path is left for the stroller"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "user-hides-online-status-from-a-contact",
+      "domain": "digital_accounts",
+      "scenario": "changing_online_status_visibility_for_Roni",
+      "lexicalThemes": [
+        "privacy settings",
+        "online status",
+        "contact"
+      ],
+      "targetVocabulary": [
+        "הגדרות הפרטיות",
+        "סטטוס",
+        "אשת קשר",
+        "מחוברת"
+      ],
+      "brief": "A phone user wanted to stop Roni from seeing when she was online. She changed the status privacy setting and checked that Roni could no longer view it.",
+      "storyPattern": {
+        "goal": "Limit one contact's access to online-status information",
+        "relationship": "Phone user managing her own account settings",
+        "interaction": "Change the visibility setting for a specific contact",
+        "outcome": "Check that the contact is no longer allowed to view the status"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "customer-requests-removal-of-old-nail-polish-only",
+      "domain": "personal_services",
+      "scenario": "customer_requests_polish_removal_without_new_coat",
+      "lexicalThemes": [
+        "salon services",
+        "expressing a preference",
+        "clarifying a request",
+        "finishing options"
+      ],
+      "targetVocabulary": [
+        "old polish",
+        "remove",
+        "without another coat",
+        "bare nails",
+        "clear oil"
+      ],
+      "brief": "A customer at a neighborhood nail salon politely clarifies that she wants only her old polish removed, because she is giving her nails a break. The technician offers clear oil as a finish; the customer confirms that she does not want a new color and leaves with clean, bare nails.",
+      "storyPattern": {
+        "goal": "Leave a service with the simple result she prefers rather than accept an unnecessary add-on",
+        "relationship": "Customer and nail technician",
+        "interaction": "Politely correct an assumption, explain the preference, and clarify the available finish",
+        "outcome": "Choose polish removal with clear oil and leave without a new color"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-describes-water-under-the-sink-to-a-plumber",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_traces_under_sink_water_to_use_of_kitchen_tap",
+      "lexicalThemes": [
+        "describing a household issue",
+        "when a problem occurs",
+        "temporary precautions",
+        "arranging a repair"
+      ],
+      "targetVocabulary": [
+        "under the sink",
+        "damp patch",
+        "after I run the tap",
+        "drain connection",
+        "bowl underneath"
+      ],
+      "brief": "A resident notices intermittent water under the kitchen sink after running the tap, describes its location to a plumber, and arranges an inspection while keeping a bowl underneath and avoiding the sink.",
+      "storyPattern": {
+        "goal": "Give a repair worker a useful description of an intermittent household problem",
+        "relationship": "Resident and plumber",
+        "interaction": "Explain when and where the water appears, then answer a question that narrows down its source",
+        "outcome": "Keep the area contained, avoid using the sink, and arrange an inspection"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "visitor-chooses-a-performance-with-subtitles-in-her-language",
+      "domain": "arts_events",
+      "scenario": "visitor_selects_screening_by_subtitle_language",
+      "lexicalThemes": [
+        "film events",
+        "ticket choices",
+        "asking for clarification",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "subtitles",
+        "screening",
+        "which language",
+        "later showing",
+        "ticket"
+      ],
+      "brief": "A visitor checks which language the subtitles will be in, learns that a later screening of the same film has English subtitles, and buys a ticket for it.",
+      "storyPattern": {
+        "goal": "Choose an event session that matches a practical language preference",
+        "relationship": "Visitor and box-office clerk",
+        "interaction": "Ask which language the subtitles will be in, explain the preference, and check whether another screening is the same film",
+        "outcome": "Select and buy a ticket for the later screening with English subtitles"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "employee-asks-supervisor-for-a-model-of-the-finished-task",
+      "domain": "work_pay",
+      "scenario": "employee_requests_example_to_understand_expected_work_result",
+      "lexicalThemes": [
+        "work tasks",
+        "asking for an example",
+        "checking understanding",
+        "describing a finished result"
+      ],
+      "targetVocabulary": [
+        "one example",
+        "finished result",
+        "labels face outward",
+        "same size",
+        "matches"
+      ],
+      "brief": "At work, Yael asks supervisor Amir to show her a completed example of a shop display. She checks whether the labels face outward and whether the sample is the right size, then arranges the first row to match it. Amir confirms that it is on track, and Yael continues with the remaining products.",
+      "storyPattern": {
+        "goal": "Understand an expected work outcome by seeing a concrete example",
+        "relationship": "Employee Yael prepares a neighborhood shop display, and her supervisor Amir can show the expected standard",
+        "interaction": "Yael asks Amir to show a completed example, checks the labels and size, and says how she will arrange the display; Amir answers and checks her first row",
+        "outcome": "Yael arranges the first row to match the example, Amir confirms it is correct, and Yael continues with the remaining products"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "swimmers-clarify-where-to-enter-the-water-today",
+      "domain": "nature_outdoors",
+      "scenario": "friends_clarify_directions_to_marked_water_entrance",
+      "lexicalThemes": [
+        "beach outing",
+        "asking for directions",
+        "clarifying landmarks",
+        "choosing an open route"
+      ],
+      "targetVocabulary": [
+        "lifeguard",
+        "enter the water",
+        "marked area",
+        "closed section",
+        "walk along the beach"
+      ],
+      "brief": "At the beach, Noa asks Gil to clarify the lifeguard's directions after part of the shoreline is closed. They identify the marked water entrance, take the open route along the sand, and enter the water there.",
+      "storyPattern": {
+        "goal": "Find a usable way to reach a shared outdoor activity when the familiar access point is unavailable",
+        "relationship": "Two friends at the beach; Gil has spoken with the lifeguard and Noa needs the directions clarified",
+        "interaction": "Noa asks what the directions refer to, clarifies the landmark, and considers a nearer route against the practical alternative",
+        "outcome": "They walk along the sand by the open route and enter the water at the marked spot"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "customer-gets-transfer-confirmation-to-send",
+      "domain": "banking_credit",
+      "scenario": "customer_requests_a_shareable_confirmation_of_a_completed_transfer",
+      "lexicalThemes": [
+        "bank transfer",
+        "confirmation",
+        "recipient"
+      ],
+      "targetVocabulary": [
+        "transfer",
+        "confirmation",
+        "send",
+        "recipient"
+      ],
+      "brief": "After transferring money from her account, a customer asks a bank teller for a printed confirmation she can share with the recipient. She checks that the amount is visible on it before sending it.",
+      "storyPattern": {
+        "goal": "Give a recipient clear confirmation that a transfer was sent",
+        "relationship": "Bank customer and teller",
+        "interaction": "Ask for a shareable confirmation and explain who needs it",
+        "outcome": "Receive a printed confirmation and check that the amount is visible"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-shows-worker-uneven-paving-stone",
+      "domain": "municipal_services",
+      "scenario": "resident_uses_a_photo_to_show_a_worker_a_raised_paving_stone",
+      "lexicalThemes": [
+        "sidewalk",
+        "photo",
+        "location"
+      ],
+      "targetVocabulary": [
+        "paving stone",
+        "raised",
+        "photo",
+        "spot"
+      ],
+      "brief": "A resident shows a municipal worker a photo of a paving stone sticking up on her walking route. The worker recognizes the spot and notes its location.",
+      "storyPattern": {
+        "goal": "Make a specific sidewalk hazard easy to locate",
+        "relationship": "Resident and municipal worker",
+        "interaction": "The resident uses a photo to point out exactly where a paving stone sticks up",
+        "outcome": "The worker identifies the spot in the photo and notes its location"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "driver-describes-noise-when-turning",
+      "domain": "driving_parking",
+      "scenario": "driver_describes_scraping_sound_only_when_turning_left",
+      "lexicalThemes": [
+        "car noise",
+        "turning",
+        "description",
+        "repair inspection"
+      ],
+      "targetVocabulary": [
+        "רעש של שפשוף",
+        "לפנות שמאלה",
+        "רק כש",
+        "לתאר"
+      ],
+      "brief": "A driver tells a mechanic that her car makes a brief scraping sound only when she turns left. The mechanic listens and records this detail for the inspection.",
+      "storyPattern": {
+        "goal": "Give a mechanic a precise description of an intermittent car sound",
+        "relationship": "A driver explaining an observation to a mechanic",
+        "interaction": "Describe when the noise occurs without guessing at its cause",
+        "outcome": "The mechanic notes the detail for the inspection"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-replaces-batteries-in-a-remote",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_replaces_remote_control_batteries_after_delayed_response",
+      "lexicalThemes": [
+        "remote control",
+        "batteries",
+        "buttons"
+      ],
+      "targetVocabulary": [
+        "remote",
+        "battery",
+        "press",
+        "respond"
+      ],
+      "brief": "At home, a resident notices that the television remote responds only after she presses its buttons several times. She replaces the batteries, and one press is enough.",
+      "storyPattern": {
+        "goal": "Restore a remote control's normal response",
+        "relationship": "Resident handling a small household task independently",
+        "interaction": "Notice the delayed response and replace the batteries",
+        "outcome": "The remote responds to one press"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "traveler-distinguishes-similar-suitcases",
+      "domain": "travel_documents",
+      "scenario": "traveler_uses_a_distinctive_ribbon_to_identify_her_suitcase",
+      "lexicalThemes": [
+        "luggage",
+        "description",
+        "identification"
+      ],
+      "targetVocabulary": [
+        "suitcase",
+        "ribbon",
+        "similar",
+        "identify"
+      ],
+      "brief": "At a hotel reception, a traveler describes the bright ribbon tied around her suitcase. The receptionist spots it and points her to the correct suitcase among similar bags.",
+      "storyPattern": {
+        "goal": "Identify personal luggage among similar-looking bags",
+        "relationship": "Traveler and hotel receptionist",
+        "interaction": "Describe the distinctive ribbon tied to the suitcase",
+        "outcome": "The receptionist spots the ribbon and points out the correct suitcase"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "shopper-chooses-fruit-to-ripen-at-home",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_firmer_pears_to_ripen_at_home",
+      "lexicalThemes": [
+        "fruit",
+        "ripeness",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "ripe",
+        "firm",
+        "pear",
+        "in a few days"
+      ],
+      "brief": "At a market stall, a shopper says she wants pears that will be ready to eat in a few days, not today. She compares their firmness and chooses the firmer pears to ripen at home.",
+      "storyPattern": {
+        "goal": "Choose fruit for eating later in the week",
+        "relationship": "Shopper making a practical grocery choice",
+        "interaction": "State when she wants the fruit to be ready and compare firmness",
+        "outcome": "Choose firmer pears to ripen at home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "shopper-tries-shoes-with-own-insoles",
+      "domain": "shopping_returns",
+      "scenario": "shopper_tests_shoes_with_her_own_insoles",
+      "lexicalThemes": [
+        "shoes",
+        "fit",
+        "comfort"
+      ],
+      "targetVocabulary": [
+        "insole",
+        "try on",
+        "fit",
+        "comfortable"
+      ],
+      "brief": "A shopper brings her own insoles to a shoe shop, asks to try them inside a pair of shoes, walks a few steps, and finds the shoes comfortable.",
+      "storyPattern": {
+        "goal": "Check whether a pair of shoes feels right with personal insoles",
+        "relationship": "Shopper and shoe-shop assistant",
+        "interaction": "Ask to test the shoes with her own insoles",
+        "outcome": "Walk in the shoes and find them comfortable"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "parent-asks-for-childs-dish-first",
+      "domain": "food_service_orders",
+      "scenario": "A mother requests that her hungry son's dish arrive before the adults' meals at a restaurant.",
+      "lexicalThemes": [
+        "restaurant order",
+        "child",
+        "timing"
+      ],
+      "targetVocabulary": [
+        "מנה (dish)",
+        "קודם (first)",
+        "רעב (hungry)",
+        "ארוחה (meal)"
+      ],
+      "brief": "At a restaurant, a mother asks the server to bring her hungry child's simple dish before the adults' meals. The server agrees, and the child's dish arrives first.",
+      "storyPattern": {
+        "goal": "Help a hungry child eat while the adults' meals are still being prepared",
+        "relationship": "A mother dining with her child and speaking to a server",
+        "interaction": "Politely request that the child's dish be served first and give a reason",
+        "outcome": "The server agrees, and the child's dish arrives first"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "parent-asks-host-to-keep-child-photo-offline",
+      "domain": "family_friends",
+      "scenario": "mother_requests_privacy_for_her_sons_photo_at_a_family_gathering",
+      "lexicalThemes": [
+        "family gathering",
+        "photography",
+        "privacy"
+      ],
+      "targetVocabulary": [
+        "photo",
+        "post online",
+        "private",
+        "agree"
+      ],
+      "brief": "At a family gathering, a mother asks the photographer not to post a picture of her son online. The photographer agrees to keep it private and shows the picture to her on the camera.",
+      "storyPattern": {
+        "goal": "Keep a child's photograph off public social media",
+        "relationship": "A mother and a photographer at a family gathering",
+        "interaction": "The mother makes a clear privacy request about a photograph",
+        "outcome": "The photographer agrees to keep the picture private and shows it only to the mother"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "user-hides-online-status-from-a-contact",
+      "domain": "digital_accounts",
+      "scenario": "user_changes_online_status_visibility_for_one_contact",
+      "lexicalThemes": [
+        "privacy settings",
+        "online status",
+        "contact"
+      ],
+      "targetVocabulary": [
+        "privacy",
+        "status",
+        "contact",
+        "visibility"
+      ],
+      "brief": "A phone user changes a privacy setting so one contact cannot see when she is online, then checks that contact's access.",
+      "storyPattern": {
+        "goal": "Limit one contact's access to online-status information",
+        "relationship": "Phone user managing her own account settings",
+        "interaction": "Change the visibility setting for a specific contact",
+        "outcome": "Check that the contact is no longer allowed to view the status"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-asks-whether-sister-can-collect-finished-document",
+      "domain": "government_documents",
+      "scenario": "resident_asks_if_sister_can_collect_finished_document_and_records_question_when_clerk_cannot_confirm",
+      "lexicalThemes": [
+        "collecting a document",
+        "asking about permission",
+        "leaving a clear note"
+      ],
+      "targetVocabulary": [
+        "finished document",
+        "collect",
+        "confirm",
+        "write down"
+      ],
+      "brief": "At an office, a resident asks whether her sister can collect her finished document. The clerk says she needs to check before confirming. The resident writes down her sister’s name and the question so she can follow up next time.",
+      "storyPattern": {
+        "goal": "Find out whether a family member can collect a finished document",
+        "relationship": "Resident asking an office clerk about her own document",
+        "interaction": "Ask whether her sister can collect the document and hear that the answer needs to be checked",
+        "outcome": "Record her sister’s name and the question for follow-up"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "customer-requests-removal-of-old-nail-polish-only",
+      "domain": "personal_services",
+      "scenario": "customer_requests_polish_removal_without_new_coat",
+      "lexicalThemes": [
+        "salon services",
+        "expressing a preference",
+        "clarifying a request",
+        "finishing options"
+      ],
+      "targetVocabulary": [
+        "old polish",
+        "remove",
+        "without another coat",
+        "bare nails",
+        "clear oil"
+      ],
+      "brief": "A customer at a nail salon politely clarifies that she wants only her old polish removed. She agrees to a clear-oil finish and leaves without a new color.",
+      "storyPattern": {
+        "goal": "Leave a service with the simple result she prefers rather than accept an unnecessary add-on",
+        "relationship": "Customer and nail technician",
+        "interaction": "Politely correct an assumption, explain the preference, and clarify the available finish",
+        "outcome": "Choose polish removal with clear oil and leave without a new color"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "resident-describes-water-under-the-sink-to-a-plumber",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_traces_under_sink_water_to_use_of_kitchen_tap",
+      "lexicalThemes": [
+        "describing a household issue",
+        "when a problem occurs",
+        "temporary precautions",
+        "arranging a repair"
+      ],
+      "targetVocabulary": [
+        "כתם לח מתחת לכיור",
+        "אחרי שאני פותחת את הברז",
+        "צינור הניקוז",
+        "קערה מתחת",
+        "לבדוק את החיבור"
+      ],
+      "brief": "A resident notices a small damp patch under the kitchen sink. She explains to a plumber that water appears near the drain pipe connection only after she runs the tap for a while. She places a bowl underneath, avoids taking anything apart, stops using the sink, and arranges for the plumber to inspect the connection.",
+      "storyPattern": {
+        "goal": "Give a repair worker a useful description of an intermittent household problem",
+        "relationship": "Resident and plumber",
+        "interaction": "Explain when and where the water appears, then answer a question that narrows down its source",
+        "outcome": "Keep the area contained, avoid using the sink, and arrange an inspection"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "visitor-chooses-a-performance-with-subtitles-in-her-language",
+      "domain": "arts_events",
+      "scenario": "visitor_selects_screening_by_subtitle_language",
+      "lexicalThemes": [
+        "film events",
+        "ticket choices",
+        "asking for clarification",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "subtitles",
+        "screening",
+        "which language",
+        "later showing",
+        "ticket"
+      ],
+      "brief": "Mia checks the subtitle language for a small film event, confirms that a later screening is the same film and has English subtitles, then buys a ticket for it.",
+      "storyPattern": {
+        "goal": "Choose an event session that matches a practical language preference",
+        "relationship": "Visitor and box-office clerk",
+        "interaction": "Ask for a missing detail, explain why it matters, and clarify whether another option offers the same event",
+        "outcome": "Select and buy a ticket for the screening with preferred subtitles"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "employee-asks-supervisor-for-a-model-of-the-finished-task",
+      "domain": "work_pay",
+      "scenario": "employee_requests_example_to_understand_expected_work_result",
+      "lexicalThemes": [
+        "work tasks",
+        "asking for an example",
+        "checking understanding",
+        "describing a finished result"
+      ],
+      "targetVocabulary": [
+        "one example",
+        "finished result",
+        "labels face outward",
+        "same size",
+        "matches"
+      ],
+      "brief": "At work, Yael asks her supervisor Amir to show her a finished example for a neighborhood shop display. She checks whether the labels should face outward, confirms the size and arrangement, and sets up the remaining items to match the sample. Amir confirms that her display is on track.",
+      "storyPattern": {
+        "goal": "Understand an expected work outcome by seeing a concrete example",
+        "relationship": "Employee Yael is responsible for preparing the display, and her supervisor Amir can explain the expected standard",
+        "interaction": "Yael asks to see an example, checks whether the labels should face outward, and explains how she will arrange the display; Amir answers and confirms the result",
+        "outcome": "Yael arranges the display to match the example, and Amir confirms it is on track"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-18",
+      "storyId": "swimmers-clarify-where-to-enter-the-water-today",
+      "domain": "nature_outdoors",
+      "scenario": "friends_follow_open_sand_route_to_marked_beach_water_entrance",
+      "lexicalThemes": [
+        "beach outing",
+        "asking for directions",
+        "clarifying landmarks",
+        "choosing an open route"
+      ],
+      "targetVocabulary": [
+        "lifeguard",
+        "enter the water",
+        "marked area",
+        "farther along",
+        "closed section"
+      ],
+      "brief": "At an Israeli beach, Noa and Gil clarify the lifeguard's directions to an open water entrance, walk along the sand past a closed shoreline section, and enter at the marked spot.",
+      "storyPattern": {
+        "goal": "Find a usable way to reach a shared outdoor activity when the familiar access point is unavailable",
+        "relationship": "Two friends at the beach; Gil has heard the lifeguard's directions and Noa needs them clarified",
+        "interaction": "Ask what the directions refer to, clarify the landmark, and weigh a preferred route against a safer practical alternative",
+        "outcome": "Take the open route along the sand and enter the water at the marked spot"
+      },
+      "edition": "bet"
     }
   ]
 }
