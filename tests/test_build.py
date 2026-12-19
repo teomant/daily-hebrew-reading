@@ -188,6 +188,8 @@ class BuildTests(unittest.TestCase):
                 "2024-01-26/baird-first-television-demo/index.html",
                 "assets/styles.css",
                 "assets/app.js",
+                "assets/fonts/GveretLevin-Regular.ttf",
+                "assets/fonts/GveretLevin-OFL.txt",
             ]
             for relative in expected:
                 self.assertTrue((output / relative).is_file(), relative)
@@ -196,6 +198,9 @@ class BuildTests(unittest.TestCase):
             styles = (output / "assets/styles.css").read_text(encoding="utf-8")
             self.assertIn('/daily-hebrew-reading/assets/styles.css', home)
             self.assertIn('id="interface-locale"', home)
+            self.assertIn('id="hebrew-font"', article)
+            self.assertIn('value="handwriting" data-i18n="font.handwriting">Прописной', article)
+            self.assertIn('url("fonts/GveretLevin-Regular.ttf")', styles)
             self.assertIn('class="lexeme"', article)
             self.assertIn('.article-heading h1,.article-dek{text-align:right}', styles)
             self.assertIn('.lexeme{text-align:inherit;direction:inherit}', styles)

@@ -97,6 +97,10 @@ def shell(
     locale_options = "".join(
         f'<option value="{esc(code)}">{esc(code.upper())}</option>' for code in site["interfaceLocales"]
     )
+    font_options = "".join(
+        f'<option value="{font}" data-i18n="font.{font}">{esc(copy[f"font.{font}"])}</option>'
+        for font in ("print", "handwriting")
+    )
     runtime = {
         "site": site,
         "levels": levels,
@@ -117,7 +121,11 @@ def shell(
   <a class="skip-link" href="#main" data-i18n="accessibility.skipContent">{esc(copy['accessibility.skipContent'])}</a>
   <header class="site-header">
     <a class="brand" href="{esc(edition_url('', site))}"><span class="brand-mark">א</span><span><strong>{esc(site['siteName'])}</strong><small data-i18n="siteTagline">{esc(copy['siteTagline'])}</small></span></a>
-    <nav class="site-nav" aria-label="{esc(copy['accessibility.primaryNavigation'])}"><a href="{esc(edition_url('', site))}" data-i18n="nav.today">{esc(copy['nav.today'])}</a><a href="{esc(edition_url('archive/', site))}" data-i18n="nav.archive">{esc(copy['nav.archive'])}</a><label class="locale-control"><span class="sr-only" data-i18n="accessibility.interfaceLanguage">{esc(copy['accessibility.interfaceLanguage'])}</span><select id="interface-locale">{locale_options}</select></label></nav>
+    <nav class="site-nav" aria-label="{esc(copy['accessibility.primaryNavigation'])}">
+      <a href="{esc(edition_url('', site))}" data-i18n="nav.today">{esc(copy['nav.today'])}</a><a href="{esc(edition_url('archive/', site))}" data-i18n="nav.archive">{esc(copy['nav.archive'])}</a>
+      <label class="locale-control"><span class="sr-only" data-i18n="font.label">{esc(copy['font.label'])}</span><select id="hebrew-font">{font_options}</select></label>
+      <label class="locale-control"><span class="sr-only" data-i18n="accessibility.interfaceLanguage">{esc(copy['accessibility.interfaceLanguage'])}</span><select id="interface-locale">{locale_options}</select></label>
+    </nav>
   </header>
   <main id="main">{body}</main>
   <footer class="site-footer"><strong>{esc(site['siteName'])}</strong><a href="{esc(edition_url('archive/', site))}" data-i18n="nav.archive">{esc(copy['nav.archive'])}</a></footer>

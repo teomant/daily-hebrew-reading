@@ -99,3 +99,19 @@ body{font-size:16px;line-height:1.5}
   .day-heading{grid-template-columns:1fr}
   .article-tools{grid-template-columns:1fr 1fr}
 }
+
+@font-face{
+  font-family:"Gveret Levin";
+  src:url("fonts/GveretLevin-Regular.ttf") format("truetype");
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+  unicode-range:U+0590-05FF,U+FB1D-FB4F;
+}
+:root[data-hebrew-font="handwriting"] :is(.story-card,.article-heading,.hebrew-article,.article-pagination){
+  --hebrew:"Gveret Levin",Arial,sans-serif;
+}
+@media(max-width:480px){
+  .site-header{flex-wrap:wrap;gap:8px;padding-block:10px}
+  .site-nav{margin-left:auto}
+}

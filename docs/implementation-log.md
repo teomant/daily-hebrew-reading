@@ -1,5 +1,11 @@
 # Implementation log
 
+## 2026-12-19
+
+- Added a shared print/handwriting selector in the site header with Russian and English labels. The browser remembers the choice across articles and reading editions.
+- Bundled Gveret Levin from Google Fonts under the SIL Open Font License 1.1. The selected typeface applies to Hebrew story cards, article text, and adjacent story titles. Translation popovers show the original word in print for reference.
+- Passed all 150 unit tests, repository content validation, JavaScript syntax, the static build, and local Firefox checks of font loading, translations, language changes, saved preferences, and the 320-pixel layout.
+
 ## 2026-12-16
 
 - Pulled the December 15 and 16 issues. The December 15 EVERYDAY story about watering a neighbor's potted herbs repeats themes from November 21 and 28. It was outside the seven-day detailed comparison window and came from outside the supplied catalog.

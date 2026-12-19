@@ -4,7 +4,7 @@
   if (!runtimeNode) return;
   const runtime = JSON.parse(runtimeNode.textContent);
   const {site, levels, locales, payload, page} = runtime;
-  const keys = {interface: "dhr.interfaceLocale", translation: "dhr.translationLocale", level: "dhr.readingLevel"};
+  const keys = {interface: "dhr.interfaceLocale", translation: "dhr.translationLocale", level: "dhr.readingLevel", font: "dhr.hebrewFont"};
   const saved = key => { try { return localStorage.getItem(key); } catch { return null; } };
   const save = (key, value) => { try { localStorage.setItem(key, value); } catch { /* Reading works without storage. */ } };
   const allowed = (values, saved, fallback) => values.includes(saved) ? saved : (values.includes(fallback) ? fallback : values[0]);
@@ -21,6 +21,16 @@
   const availableLevels = issue ? issue.availableLevels : levels.map(level => level.id);
   const readingLevel = allowed(availableLevels, payload.readingLevel, site.defaultReadingLevel);
   save(keys.level, readingLevel);
+
+  const fontSelect = document.getElementById("hebrew-font");
+  if (fontSelect) {
+    fontSelect.value = allowed(["print", "handwriting"], saved(keys.font), "print");
+    document.documentElement.dataset.hebrewFont = fontSelect.value;
+    fontSelect.addEventListener("change", () => {
+      document.documentElement.dataset.hebrewFont = fontSelect.value;
+      save(keys.font, fontSelect.value);
+    });
+  }
 
   const copy = key => (locales[interfaceLocale] || {})[key] || key;
   const unitsNeedSpace = (previous, current) => {

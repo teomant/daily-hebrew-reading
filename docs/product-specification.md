@@ -342,6 +342,8 @@ On desktop, hover reveals a translation and keyboard focus must provide the same
 
 The site interface itself also has an independent language selector, initially with Russian and English options. Interface language changes navigation, labels, categories, dates, source labels, and accessibility text; it does not translate the Hebrew article content. Interface strings live in locale dictionaries keyed by locale code, and UI components must not contain language-specific branching. Persist the selected interface language in `localStorage`.
 
+The shared header includes a Hebrew font selector with print (Arial, the default) and handwriting (Gveret Levin) options. Apply the selected font to story card titles and teasers, article titles, teasers and body text, and adjacent article titles. The Hebrew word in the translation popover uses the print font as a reading aid. Persist the choice in `localStorage` across pages and editions. The handwriting font and its SIL Open Font License are bundled with the site.
+
 ## 19. Site structure and URLs
 
 The site is fully static.

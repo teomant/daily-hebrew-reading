@@ -12,7 +12,7 @@ The repository contains a complete sample issue, so the site can be built and te
 - Offline archive migration with preserved text and translations, plus compatibility for old links.
   See [Separate reading editions](docs/editions.md) for the format, routes, language profiles, and migration commands.
 - Configurable reading levels (`א`, `א+`, `ב` initially) and interface/translation locale registries (`ru`, `en` initially).
-- Persisted reading level, translation language, and interface language preferences.
+- Persisted reading level, translation language, interface language, and Hebrew font (print or handwriting) preferences.
 - Keyboard, hover, and tap translation popovers.
 - Source links and optional externally hosted, attributed source images with graceful failure.
 - Staged OpenAI Responses API generation: web-enabled CURRENT/HISTORY discovery returns compact screening records, strict duplicate review and deterministic selection choose publishable subjects, batched web-enabled requests deeply research only selected HISTORY stories, separate no-web planners create the full generated stories and SHORTS items, and writing handles each full story or short item separately for each level with lexical units and contextual translations.
