@@ -65109,6 +65109,1348 @@
         "outcome": "Take the open route along the sand and enter the water at the marked spot"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "arts-event-seat-with-clear-view-of-translations",
+      "domain": "arts_events",
+      "scenario": "A theatergoer changes seats to see the translated captions",
+      "lexicalThemes": [
+        "theater seating",
+        "captions",
+        "visibility",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "seat",
+        "stage",
+        "captions",
+        "visible",
+        "move"
+      ],
+      "brief": "At a small theater, a woman cannot see the translated captions because the person in front of her blocks them. She asks the usher which nearby seat has a clear view, moves to the seat he points out, and can see the captions.",
+      "storyPattern": {
+        "goal": "Find a seat with a clear view of translated captions",
+        "relationship": "Visitor and theater usher",
+        "interaction": "Explain that the captions are blocked and ask which nearby seat has a clearer view",
+        "outcome": "Move to a seat with an unobstructed view of the captions"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "shopper-requests-thick-cheese-for-frying",
+      "domain": "supermarket_queues",
+      "scenario": "A shopper requests a thick slice of cheese for frying at the deli counter",
+      "lexicalThemes": [
+        "deli counter",
+        "food texture",
+        "cooking",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "slice",
+        "thick",
+        "cheese",
+        "fry",
+        "fall apart"
+      ],
+      "brief": "At the deli counter, a shopper asks for a thick slice of cheese that will hold together when fried. The worker cuts a thicker slice, and she takes it for her meal.",
+      "storyPattern": {
+        "goal": "Get cheese cut to a thickness that works for frying",
+        "relationship": "Shopper and deli worker",
+        "interaction": "The shopper explains she plans to fry the cheese and asks for a thick slice that will not fall apart",
+        "outcome": "The worker cuts a thick slice, which the shopper takes for her meal"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "resident-drops-used-batteries-at-collection-point",
+      "domain": "municipal_services",
+      "scenario": "Resident asks where to leave used batteries and puts them in a nearby collection box",
+      "lexicalThemes": [
+        "recycling",
+        "batteries",
+        "public facilities",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "used batteries",
+        "collection box",
+        "drop off",
+        "nearby",
+        "where"
+      ],
+      "brief": "A resident asks a municipal worker where to leave a small bag of used batteries. The worker points to a nearby collection box, and she puts the batteries inside.",
+      "storyPattern": {
+        "goal": "Dispose of spent batteries in a designated collection point",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Ask where to leave used batteries and follow the worker's direction",
+        "outcome": "Place the batteries in a nearby collection box"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "diner-requests-a-milder-dish-and-explains-her-preference",
+      "domain": "food_service_orders",
+      "scenario": "A diner chooses a milder version of a dish",
+      "lexicalThemes": [
+        "food preferences",
+        "spice",
+        "restaurant orders",
+        "giving reasons"
+      ],
+      "targetVocabulary": [
+        "mild",
+        "spicy",
+        "herbs",
+        "flavor",
+        "prefer"
+      ],
+      "brief": "At a restaurant, a diner asks for a milder version of a dish because she wants to enjoy its herbs and taste the other flavors. The server suggests a milder dish, and she chooses it.",
+      "storyPattern": {
+        "goal": "Choose a dish with less heat while keeping the flavors she enjoys",
+        "relationship": "Diner and server",
+        "interaction": "State a preference and explain why she wants less chili",
+        "outcome": "Choose the milder version"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "friends-offer-a-portion-for-an-absent-guest",
+      "domain": "family_friends",
+      "scenario": "A host packs part of a family meal for a guest's absent partner",
+      "lexicalThemes": [
+        "family meals",
+        "sharing food",
+        "polite requests",
+        "taking food home"
+      ],
+      "targetVocabulary": [
+        "portion",
+        "container",
+        "take home",
+        "missed",
+        "pack"
+      ],
+      "brief": "After a family meal, a guest asks to take a portion home for her partner, who could not attend. The host packs food in a container for her.",
+      "storyPattern": {
+        "goal": "Share part of a meal with someone who could not attend",
+        "relationship": "Host and guest at a family gathering",
+        "interaction": "The guest asks politely to take a portion for her absent partner",
+        "outcome": "The host packs a container for the guest to take home"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "neighbor-returns-a-misdelivered-letter",
+      "domain": "neighbors_building",
+      "scenario": "A neighbor hand-delivers a misdelivered letter",
+      "lexicalThemes": [
+        "mail",
+        "building neighbors",
+        "checking names",
+        "courtesy"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "mailbox",
+        "envelope",
+        "addressed to",
+        "next door"
+      ],
+      "brief": "A neighbor brings a letter she found in her mailbox to the correct apartment. The recipient checks the name on the envelope and takes the letter.",
+      "storyPattern": {
+        "goal": "Get a misdelivered letter to its intended recipient",
+        "relationship": "Two neighbors in the same building",
+        "interaction": "The neighbor explains where she found the letter, and the recipient checks the name on the envelope",
+        "outcome": "The intended recipient takes the letter"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "reader-rephrases-a-request-more-politely",
+      "domain": "books_reading",
+      "scenario": "Two friends practice a polite request during a conversation about a book",
+      "lexicalThemes": [
+        "polite language",
+        "conversation",
+        "rephrasing",
+        "reading group"
+      ],
+      "targetVocabulary": [
+        "request",
+        "polite",
+        "phrase",
+        "sound",
+        "repeat"
+      ],
+      "brief": "During a conversation about a book, Noa asks her friend Dana how to make a request sound less abrupt. Dana suggests a gentler phrase, and Noa repeats the request in her own words.",
+      "storyPattern": {
+        "goal": "Find a courteous way to make a request",
+        "relationship": "Two friends discussing language during a book conversation",
+        "interaction": "Admit that a phrase may sound abrupt and ask for a gentler alternative",
+        "outcome": "Receive a polite wording and repeat it in her own words"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "driver-checks-where-residents-parking-zone-ends",
+      "domain": "driving_parking",
+      "scenario": "A driver checks the boundary of a residents-only parking zone",
+      "lexicalThemes": [
+        "parking signs",
+        "boundaries",
+        "directions",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "parking zone",
+        "residents",
+        "sign",
+        "end",
+        "row"
+      ],
+      "brief": "A driver sees a residents-only parking sign and asks a nearby attendant whether it applies to the next row. The attendant points to the sign at the far end, showing where the zone ends.",
+      "storyPattern": {
+        "goal": "Identify where a marked parking zone ends before choosing a space",
+        "relationship": "Driver and nearby parking attendant",
+        "interaction": "The driver explains which spaces are unclear and asks where the zone ends",
+        "outcome": "The driver follows the attendant's indication to the boundary sign"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "traveler-saves-ticket-for-offline-access",
+      "domain": "digital_accounts",
+      "scenario": "Traveler saves and tests her event ticket for offline access",
+      "lexicalThemes": [
+        "digital tickets",
+        "phone use",
+        "offline access",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "ticket",
+        "save",
+        "offline",
+        "connection",
+        "open"
+      ],
+      "brief": "Before leaving home, a traveler opens her event ticket and saves it to her phone for offline use. She briefly turns off the internet connection and confirms that the ticket still opens.",
+      "storyPattern": {
+        "goal": "Keep an event ticket accessible without internet",
+        "relationship": "Traveler managing her own phone",
+        "interaction": "Save the ticket for offline access and test whether it opens without a connection",
+        "outcome": "Confirm that the saved ticket opens offline"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "customer-shows-mechanic-part-before-replacement",
+      "domain": "driving_parking",
+      "scenario": "Driver asks to see the car part proposed for replacement",
+      "lexicalThemes": [
+        "car repairs",
+        "explaining choices",
+        "asking to see",
+        "mechanic"
+      ],
+      "targetVocabulary": [
+        "part",
+        "replace",
+        "show",
+        "worn",
+        "repair"
+      ],
+      "brief": "At a repair shop, a driver asks to see the worn car part the mechanic proposes replacing. He points it out, so she can see which part the repair discussion is about.",
+      "storyPattern": {
+        "goal": "Understand which car part is being proposed for replacement",
+        "relationship": "Driver and mechanic discussing a repair",
+        "interaction": "Ask the mechanic to point out the specific part before proceeding",
+        "outcome": "See the part and understand what the repair discussion refers to"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "friends-give-a-bicycle-to-another-family",
+      "domain": "community_activities",
+      "scenario": "Two families exchange a child's bicycle at a neighborhood gathering",
+      "lexicalThemes": [
+        "community exchange",
+        "giving items",
+        "families",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "אופניים",
+        "לתת",
+        "לקחת",
+        "משפחה",
+        "מוכן"
+      ],
+      "brief": "At a neighborhood exchange, one family offers a small bicycle to another family's child, who is ready to learn to ride. The other family accepts, and the parent rolls the bicycle home.",
+      "storyPattern": {
+        "goal": "Pass a usable bicycle to a family that can use it",
+        "relationship": "Two families meeting at a neighborhood exchange",
+        "interaction": "Offer the bicycle and confirm that the other family wants to take it",
+        "outcome": "The receiving family accepts the bicycle and takes it home"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "cyclist-borrows-a-pump-by-the-bike-path",
+      "domain": "sports_recreation",
+      "scenario": "Borrow_a_pump_and_adjust_it_to_fit_a_bicycle_valve",
+      "lexicalThemes": [
+        "cycling",
+        "borrowing equipment",
+        "checking and adjusting",
+        "thanking someone"
+      ],
+      "targetVocabulary": [
+        "bike path",
+        "tire",
+        "pump",
+        "valve",
+        "borrow",
+        "fit",
+        "inflate",
+        "steady"
+      ],
+      "brief": "On a neighborhood bike path, Noa notices her front tire is soft. She borrows a pump from another cyclist, adjusts the pump head to fit the valve, inflates the tire, and rides a little to check that it feels steady.",
+      "storyPattern": {
+        "goal": "Get a bicycle ready to ride by borrowing and correctly using a pump",
+        "relationship": "Two adult cyclists who do not know each other",
+        "interaction": "Explain the soft tire, ask to borrow a pump, and clarify why the pump head does not fit at first",
+        "outcome": "Switch the pump setting, inflate the tire, and test the bicycle before continuing"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "participant-checks-whether-she-can-bring-her-own-fabric",
+      "domain": "creative_hobbies",
+      "scenario": "adapt_a_sewing_class_project_to_the_amount_of_fabric_available",
+      "lexicalThemes": [
+        "sewing class",
+        "materials",
+        "explaining a preference",
+        "adjusting a project"
+      ],
+      "targetVocabulary": [
+        "fabric",
+        "pattern",
+        "amount",
+        "suitable",
+        "project",
+        "tools",
+        "cut",
+        "instead"
+      ],
+      "brief": "Michal brings her limited amount of fabric to a neighborhood sewing class. After the instructor explains that it is not enough for the planned shirt and suggests a loose tote bag, Michal chooses the bag, checks which tools are available, and plans to cut the fabric at home before the next class.",
+      "storyPattern": {
+        "goal": "Use fabric already on hand for a feasible class project",
+        "relationship": "Adult class participant and sewing instructor",
+        "interaction": "Explain the fabric constraint, ask whether the material will work, and consider a suggested alternative",
+        "outcome": "Choose a smaller project that fits the available fabric and clarify the preparation needed"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "traveler-leaves-luggage-at-reception-after-checkout",
+      "domain": "travel_day_trips",
+      "scenario": "leave_luggage_at_hotel_reception_after_checkout_for_an_afternoon_outing",
+      "lexicalThemes": [
+        "hotel checkout",
+        "luggage storage",
+        "asking about arrangements",
+        "returning to collect belongings"
+      ],
+      "targetVocabulary": [
+        "check out",
+        "suitcase",
+        "leave",
+        "reception",
+        "numbered tag",
+        "stub",
+        "return",
+        "collect"
+      ],
+      "brief": "After checking out of a small hotel, a traveler leaves her suitcase at reception with a numbered tag and its matching stub, spends the afternoon in town without her luggage, and returns to collect it before leaving.",
+      "storyPattern": {
+        "goal": "Spend time in town after checkout without carrying luggage",
+        "relationship": "Traveler and hotel receptionist",
+        "interaction": "Explain the gap before departure, ask to leave the suitcase, and clarify the return time and collection point",
+        "outcome": "Tag and store the suitcase, keep the matching stub, and collect it before leaving"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "coworkers-reschedule-interview-to-a-quieter-place",
+      "domain": "employment_jobs",
+      "scenario": "move_a_job_interview_to_a_quieter_room_when_the_candidate_cannot_hear",
+      "lexicalThemes": [
+        "job interview",
+        "explaining a difficulty",
+        "suggesting an alternative",
+        "confirming a next step"
+      ],
+      "targetVocabulary": [
+        "interview",
+        "hear",
+        "question",
+        "nearby",
+        "quieter",
+        "room",
+        "available",
+        "continue"
+      ],
+      "brief": "During Gil's job interview, he has trouble hearing Maya over people talking nearby. They check that an empty room at the end of the hallway is available, move there without changing the time, and continue the interview.",
+      "storyPattern": {
+        "goal": "Make an interview easy to hear without postponing it",
+        "relationship": "Job candidate and interviewer",
+        "interaction": "Candidate explains the hearing difficulty, requests a quieter setting, and proposes another available room when the first option is occupied",
+        "outcome": "Confirm an empty room and continue the interview there at the planned time"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "neighbors-identify-key-for-shared-storage-room",
+      "domain": "housing_landlord",
+      "scenario": "Neighbors identify which of two similar keys opens the shared storage room",
+      "lexicalThemes": [
+        "shared building space",
+        "keys and locks",
+        "describing uncertainty",
+        "identifying and labeling"
+      ],
+      "targetVocabulary": [
+        "shared storage room",
+        "key",
+        "lock",
+        "similar",
+        "label",
+        "try",
+        "open",
+        "return"
+      ],
+      "brief": "Two neighbors check the labels on two similar keys, test the unlabeled key in the shared storage-room lock, put away a box, and agree to label the key clearly.",
+      "storyPattern": {
+        "goal": "Open a shared storage room without confusing two similar keys",
+        "relationship": "Neighbors in the same apartment building; Omer needs access and Rina is familiar with the room",
+        "interaction": "Explain the two-key confusion, check an existing label together, and test the remaining key in the correct lock",
+        "outcome": "Open the room, put away the box, and agree to label the key clearly"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "arts-event-seat-with-clear-view-of-translations",
+      "domain": "arts_events",
+      "scenario": "A theater visitor moves to a nearby seat with a clear view of the translated captions",
+      "lexicalThemes": [
+        "theater seating",
+        "translated captions",
+        "visibility",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "מושב",
+        "במה",
+        "כתוביות",
+        "מוסתרות",
+        "לעבור"
+      ],
+      "brief": "At a small theater, a visitor found that the translated captions above the stage were partly hidden from her seat. She told the usher and asked which nearby seat had a clearer view. He pointed out an open seat, and she moved there.",
+      "storyPattern": {
+        "goal": "Find a seat with a clear view of the translated captions",
+        "relationship": "Visitor and theater usher",
+        "interaction": "Explain that the captions are partly hidden and ask which nearby seat has a clearer view",
+        "outcome": "Move to an open seat with an unobstructed view of the captions"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "shopper-requests-thick-cheese-for-frying",
+      "domain": "supermarket_queues",
+      "scenario": "Shopper requests a thick slice of cheese suitable for frying",
+      "lexicalThemes": [
+        "deli counter",
+        "food texture",
+        "cooking",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "slice",
+        "thick",
+        "cheese",
+        "fry",
+        "fall apart"
+      ],
+      "brief": "A shopper asks for cheese cut thick enough to fry without falling apart. The deli worker cuts a thicker slice, and she takes it for her meal.",
+      "storyPattern": {
+        "goal": "Get cheese cut to a thickness that works for frying",
+        "relationship": "Shopper and deli worker",
+        "interaction": "Describe how she plans to cook the cheese and specify the desired thickness",
+        "outcome": "Receive a thicker slice for her meal"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "resident-drops-used-batteries-at-collection-point",
+      "domain": "municipal_services",
+      "scenario": "Resident leaves used batteries in a nearby collection box",
+      "lexicalThemes": [
+        "recycling",
+        "batteries",
+        "public facilities",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "used batteries",
+        "collection box",
+        "drop off",
+        "nearby",
+        "where"
+      ],
+      "brief": "A resident asked a municipal worker where to leave used batteries, followed his direction to a nearby collection box, and placed the batteries inside.",
+      "storyPattern": {
+        "goal": "Dispose of spent household batteries in a designated collection point",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Ask where to leave used batteries and follow the worker's direction",
+        "outcome": "Place the batteries in a nearby collection box"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "diner-requests-a-milder-dish-and-explains-her-preference",
+      "domain": "food_service_orders",
+      "scenario": "Diner chooses a milder version of a dish and gives a reason",
+      "lexicalThemes": [
+        "food preferences",
+        "spice",
+        "restaurant orders",
+        "giving reasons"
+      ],
+      "targetVocabulary": [
+        "mild",
+        "spicy",
+        "herbs",
+        "flavor",
+        "prefer"
+      ],
+      "brief": "At a restaurant, a diner who enjoys the herbs in a dish asks for less chili so she can taste the other flavors. The server suggests a milder version, and she chooses it.",
+      "storyPattern": {
+        "goal": "Choose a dish with less heat while keeping the flavors she enjoys",
+        "relationship": "Diner and server",
+        "interaction": "State a preference and explain why she wants less chili",
+        "outcome": "Choose the milder version"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "friends-offer-a-portion-for-an-absent-guest",
+      "domain": "family_friends",
+      "scenario": "A host packs food for a guest's absent partner after a family meal",
+      "lexicalThemes": [
+        "family meals",
+        "sharing food",
+        "polite requests",
+        "taking food home"
+      ],
+      "targetVocabulary": [
+        "מנה",
+        "קופסה",
+        "לקחת הביתה",
+        "לא הגיע",
+        "לארוז"
+      ],
+      "brief": "At the end of a family meal, a guest asks to take a portion for her partner who missed the gathering. The host agrees and packs the food in a container for her to take home.",
+      "storyPattern": {
+        "goal": "Share part of a meal with someone who could not attend",
+        "relationship": "Host and guest at a family gathering",
+        "interaction": "The guest politely asks to take a portion for her absent partner",
+        "outcome": "The host packs a portion in a container for the guest to take home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "neighbor-returns-a-misdelivered-letter",
+      "domain": "neighbors_building",
+      "scenario": "A neighbor returns a letter placed in the wrong mailbox",
+      "lexicalThemes": [
+        "mail",
+        "building neighbors",
+        "checking names",
+        "courtesy"
+      ],
+      "targetVocabulary": [
+        "מכתב",
+        "תיבת דואר",
+        "מעטפה",
+        "שם",
+        "השכנה בדלת ליד"
+      ],
+      "brief": "A neighbor finds a letter addressed to the apartment next door in her mailbox. She brings it to the correct door, and the recipient checks the name on the envelope before taking it.",
+      "storyPattern": {
+        "goal": "Get a misdelivered letter to its intended recipient",
+        "relationship": "Two neighbors in the same building",
+        "interaction": "Explain where the letter was found and check the recipient's name together",
+        "outcome": "The neighbor receives the letter addressed to her"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "reader-rephrases-a-request-more-politely",
+      "domain": "books_reading",
+      "scenario": "Friends practice a polite request during a conversation about a book",
+      "lexicalThemes": [
+        "polite language",
+        "conversation",
+        "rephrasing",
+        "reading"
+      ],
+      "targetVocabulary": [
+        "request",
+        "polite",
+        "phrase",
+        "sound",
+        "repeat"
+      ],
+      "brief": "During a conversation about a book, a reader asks her friend whether her direct request sounds too abrupt. Her friend suggests a gentler phrasing, and the reader repeats the request in her own words.",
+      "storyPattern": {
+        "goal": "Find a courteous way to make a request",
+        "relationship": "Two friends discussing language during a book conversation",
+        "interaction": "One friend admits that her phrase may sound abrupt and asks for a gentler alternative",
+        "outcome": "Her friend offers a polite wording, and she repeats the request in her own words"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "driver-checks-where-residents-parking-zone-ends",
+      "domain": "driving_parking",
+      "scenario": "Driver checks the boundary of a residents' parking zone",
+      "lexicalThemes": [
+        "parking signs",
+        "boundaries",
+        "directions",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "parking zone",
+        "residents",
+        "sign",
+        "end",
+        "row"
+      ],
+      "brief": "A driver sees a residents-only parking sign, is unsure whether the next row is included, asks a nearby attendant where the zone ends, and follows the attendant's indication to the boundary sign.",
+      "storyPattern": {
+        "goal": "Identify where a marked parking zone ends before choosing a space",
+        "relationship": "Driver and nearby parking attendant",
+        "interaction": "Explain which spaces are unclear and ask where the zone ends",
+        "outcome": "Follow the attendant's indication to the boundary sign"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "traveler-saves-ticket-for-offline-access",
+      "domain": "digital_accounts",
+      "scenario": "Traveler saves an event ticket to her phone and tests offline access",
+      "lexicalThemes": [
+        "digital tickets",
+        "phone use",
+        "offline access",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "ticket",
+        "save",
+        "offline",
+        "connection",
+        "open"
+      ],
+      "brief": "Before leaving home, a traveler saves her event ticket to her phone, briefly turns off the connection, and confirms that the ticket still opens.",
+      "storyPattern": {
+        "goal": "Keep an event ticket accessible without internet",
+        "relationship": "Traveler managing her own phone",
+        "interaction": "Save the ticket for offline access and test whether it opens without a connection",
+        "outcome": "Confirm that the saved ticket opens offline"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "customer-shows-mechanic-part-before-replacement",
+      "domain": "driving_parking",
+      "scenario": "Driver looks at a worn car part before discussing its replacement",
+      "lexicalThemes": [
+        "car repairs",
+        "explaining choices",
+        "asking to see",
+        "mechanic"
+      ],
+      "targetVocabulary": [
+        "part",
+        "replace",
+        "show",
+        "worn",
+        "repair"
+      ],
+      "brief": "A driver asks a mechanic to show her the worn car part he proposes replacing, then looks at it before discussing the repair.",
+      "storyPattern": {
+        "goal": "Understand which car part is being proposed for replacement",
+        "relationship": "Driver and mechanic discussing a repair",
+        "interaction": "The driver asks the mechanic to point out the specific part before proceeding",
+        "outcome": "She sees the worn part and understands what the repair discussion refers to"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "friends-give-a-bicycle-to-another-family",
+      "domain": "community_activities",
+      "scenario": "Two families pass on a child's bicycle at a neighborhood exchange",
+      "lexicalThemes": [
+        "neighborhood exchange",
+        "giving items",
+        "families",
+        "learning to ride",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "אופניים",
+        "לתת",
+        "לקחת",
+        "משפחה",
+        "מוכן"
+      ],
+      "brief": "At a neighborhood exchange, the Levi family offered a child-sized bicycle to Noa's family. Noa said her son was ready to learn to ride, they agreed that her family could take the bicycle, and her father rolled it home.",
+      "storyPattern": {
+        "goal": "Pass a usable bicycle to a family that can use it",
+        "relationship": "Two families meeting at a neighborhood exchange",
+        "interaction": "Offer the bicycle and confirm that the other family wants to take it",
+        "outcome": "Noa's family accepts the bicycle and her father rolls it home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "cyclist-borrows-a-pump-by-the-bike-path",
+      "domain": "sports_recreation",
+      "scenario": "borrow_a_bike_pump_and_adjust_it_to_fit_the_tire_valve",
+      "lexicalThemes": [
+        "cycling",
+        "asking to borrow equipment",
+        "checking and adjusting",
+        "thanking someone"
+      ],
+      "targetVocabulary": [
+        "bike path",
+        "tire",
+        "pump",
+        "valve",
+        "borrow",
+        "fit",
+        "inflate",
+        "steady"
+      ],
+      "brief": "A cyclist on a neighborhood bike path borrows a pump from another rider, switches the pump head to fit her tire valve, inflates the tire, and tests the bicycle before continuing.",
+      "storyPattern": {
+        "goal": "Get a bicycle ready to ride by borrowing and correctly using a pump",
+        "relationship": "Two adult cyclists who do not know each other",
+        "interaction": "Explain the soft tire, ask to borrow a pump, and clarify why the pump head does not fit at first",
+        "outcome": "Switch the pump setting, inflate the tire, and test the bicycle before continuing"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "participant-checks-whether-she-can-bring-her-own-fabric",
+      "domain": "creative_hobbies",
+      "scenario": "adapt_a_sewing_class_project_to_the_amount_of_fabric_available",
+      "lexicalThemes": [
+        "sewing class",
+        "fabric and patterns",
+        "explaining a material limit",
+        "choosing an adjusted project",
+        "tools and preparation"
+      ],
+      "targetVocabulary": [
+        "בד",
+        "גזרה",
+        "כמות",
+        "מתאים",
+        "פרויקט",
+        "כלים",
+        "לחתוך",
+        "במקום"
+      ],
+      "brief": "A neighborhood sewing-class participant brings her limited amount of fabric and asks the instructor whether it will work for a summer shirt. After the instructor explains that the shirt pattern needs more fabric, the participant chooses a loose tote bag, checks what tools are available in class, and plans to cut the pieces at home before the next session.",
+      "storyPattern": {
+        "goal": "Use fabric already on hand for a feasible class project",
+        "relationship": "Adult class participant and sewing instructor",
+        "interaction": "Explain the fabric constraint, ask whether the material will work, and consider a suggested alternative",
+        "outcome": "Choose a smaller project that fits the available fabric and clarify the preparation needed"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "traveler-leaves-luggage-at-reception-after-checkout",
+      "domain": "travel_day_trips",
+      "scenario": "leave_luggage_at_hotel_reception_after_checkout_for_an_afternoon_outing",
+      "lexicalThemes": [
+        "hotel checkout",
+        "luggage storage",
+        "asking about arrangements",
+        "returning to collect belongings"
+      ],
+      "targetVocabulary": [
+        "check out",
+        "suitcase",
+        "leave",
+        "reception",
+        "numbered tag",
+        "stub",
+        "return",
+        "collect"
+      ],
+      "brief": "After checking out of a small hotel, a traveler leaves her suitcase at reception, spends the afternoon in town without it, and returns to collect it before leaving.",
+      "storyPattern": {
+        "goal": "Spend time in town after checkout without carrying luggage",
+        "relationship": "Traveler and hotel receptionist",
+        "interaction": "Explain the gap before departure, ask to leave the suitcase, and clarify the return time and collection point",
+        "outcome": "Tag and store the suitcase, keep the matching stub, and collect it before leaving"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "coworkers-reschedule-interview-to-a-quieter-place",
+      "domain": "employment_jobs",
+      "scenario": "move_interview_to_an_available_quieter_room",
+      "lexicalThemes": [
+        "job interview",
+        "explaining a difficulty",
+        "suggesting another room",
+        "confirming availability and next step"
+      ],
+      "targetVocabulary": [
+        "ראיון",
+        "לשמוע",
+        "שאלות",
+        "שיחה",
+        "חדר",
+        "פנוי",
+        "להמשיך",
+        "מסדרון"
+      ],
+      "brief": "During a job interview, Gil has trouble hearing Maya over a nearby conversation. They confirm that another room is free and continue the interview there at the planned time.",
+      "storyPattern": {
+        "goal": "Make the interview easy to hear without postponing it",
+        "relationship": "Job candidate and interviewer",
+        "interaction": "The candidate explains that nearby conversation makes it hard to hear and suggests an available alternative room after the small meeting room is found to be occupied",
+        "outcome": "They confirm the room at the end of the hall is free and continue the interview there at the planned time"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "neighbors-identify-key-for-shared-storage-room",
+      "domain": "housing_landlord",
+      "scenario": "neighbors_test_and_label_the_shared_storage_room_key",
+      "lexicalThemes": [
+        "shared building space",
+        "keys and locks",
+        "describing uncertainty",
+        "identifying and labeling"
+      ],
+      "targetVocabulary": [
+        "shared storage room",
+        "key",
+        "lock",
+        "similar",
+        "label",
+        "try",
+        "open",
+        "return"
+      ],
+      "brief": "Two neighbors check the markings on two similar keys, try the remaining key in the shared storage-room lock, put away a box, and agree to label the key clearly.",
+      "storyPattern": {
+        "goal": "Open a shared storage room without confusing two similar keys",
+        "relationship": "Rina and Omer are neighbors in the same apartment building; Omer needs access and Rina knows the room",
+        "interaction": "They discuss the two similar keys, check the existing marking, and carefully try the other key in the storage-room lock",
+        "outcome": "Omer opens the room, puts away the box, returns the key to his ring, and plans to add a clear label"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "arts-event-seat-with-clear-view-of-translations",
+      "domain": "arts_events",
+      "scenario": "A theatergoer asks an usher for a nearby seat with a clear view of the translated captions and moves to the seat he points out.",
+      "lexicalThemes": [
+        "theater seating",
+        "translated captions",
+        "visibility",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "seat",
+        "stage",
+        "captions",
+        "visible",
+        "move"
+      ],
+      "brief": "At a small theater, a visitor notices that translated captions above the stage are partly hidden from her seat. She asks an usher which nearby available seat has a clear view, then moves to the seat he points out.",
+      "storyPattern": {
+        "goal": "Find a seat with a clear view of translated captions",
+        "relationship": "Visitor and theater usher",
+        "interaction": "Explain that the captions are partly blocked and ask which nearby available seat offers a clearer view",
+        "outcome": "Move to the seat the usher points out and see all the captions"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "shopper-requests-thick-cheese-for-frying",
+      "domain": "supermarket_queues",
+      "scenario": "Shopper requests a thicker slice of cheese for frying",
+      "lexicalThemes": [
+        "deli counter",
+        "food texture",
+        "cooking",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "slice",
+        "thick",
+        "cheese",
+        "fry",
+        "fall apart"
+      ],
+      "brief": "A shopper explains that she wants cheese thick enough to fry without falling apart. The deli worker cuts a thicker slice, and she takes it for her meal.",
+      "storyPattern": {
+        "goal": "Get cheese cut to a thickness that works for frying",
+        "relationship": "Shopper and deli worker",
+        "interaction": "Explain how she plans to cook the cheese and request a thicker slice",
+        "outcome": "Receive a thicker slice and take it for her meal"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "resident-drops-used-batteries-at-collection-point",
+      "domain": "municipal_services",
+      "scenario": "A resident asks where to leave used batteries and places them in a nearby collection box.",
+      "lexicalThemes": [
+        "recycling",
+        "batteries",
+        "public facilities",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "used batteries",
+        "collection box",
+        "drop off",
+        "nearby",
+        "where"
+      ],
+      "brief": "A resident carries a small bag of used batteries, asks a municipal worker where to leave them, and puts them in a nearby collection box after the worker points it out.",
+      "storyPattern": {
+        "goal": "Dispose of spent batteries in a designated collection point.",
+        "relationship": "Resident and municipal worker.",
+        "interaction": "Ask where to leave used batteries and follow the worker's direction.",
+        "outcome": "Place the batteries in a nearby collection box."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "diner-requests-a-milder-dish-and-explains-her-preference",
+      "domain": "food_service_orders",
+      "scenario": "Diner chooses a milder version of a dish and gives a reason",
+      "lexicalThemes": [
+        "food preferences",
+        "spice",
+        "restaurant orders",
+        "giving reasons"
+      ],
+      "targetVocabulary": [
+        "mild",
+        "spicy",
+        "herbs",
+        "flavor",
+        "prefer"
+      ],
+      "brief": "At a restaurant, a diner enjoys the herbs in a dish but asks for less chili so she can taste the other flavors. The server offers a milder version, and she chooses it.",
+      "storyPattern": {
+        "goal": "Choose a dish with less heat while keeping the flavors she enjoys",
+        "relationship": "Diner and server",
+        "interaction": "State a preference and explain why she wants less chili",
+        "outcome": "Choose the milder version"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "friends-offer-a-portion-for-an-absent-guest",
+      "domain": "family_friends",
+      "scenario": "A guest asks to take a portion of a family meal home for her absent partner, and the host packs it for her.",
+      "lexicalThemes": [
+        "family meals",
+        "sharing food",
+        "polite requests",
+        "taking food home"
+      ],
+      "targetVocabulary": [
+        "portion",
+        "container",
+        "take home",
+        "missed",
+        "pack"
+      ],
+      "brief": "After a family meal, Yael cannot stay and asks to take a portion home for her partner, who missed the gathering. The host packs a small container for her.",
+      "storyPattern": {
+        "goal": "Share part of a meal with someone who could not attend",
+        "relationship": "Host and guest at a family gathering",
+        "interaction": "Ask politely to take a portion for an absent partner",
+        "outcome": "The host packs a container for the guest to take home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "neighbor-returns-a-misdelivered-letter",
+      "domain": "neighbors_building",
+      "scenario": "A neighbor returns a misdelivered letter to the recipient next door",
+      "lexicalThemes": [
+        "mail",
+        "building neighbors",
+        "checking names",
+        "courtesy"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "mailbox",
+        "envelope",
+        "addressed to",
+        "next door"
+      ],
+      "brief": "A neighbor finds a letter in her mailbox that was meant for the apartment next door. She brings it to Yoav, who checks the name on the envelope and accepts it.",
+      "storyPattern": {
+        "goal": "Get a misdelivered letter to its intended recipient",
+        "relationship": "Two neighbors in the same building",
+        "interaction": "Explain where the letter was found and check the recipient's name together",
+        "outcome": "The neighbor receives the letter addressed to him"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "reader-rephrases-a-request-more-politely",
+      "domain": "books_reading",
+      "scenario": "A reader practices a more polite way to ask a friend for a book during a reading-group conversation.",
+      "lexicalThemes": [
+        "polite language",
+        "conversation",
+        "rephrasing",
+        "reading group"
+      ],
+      "targetVocabulary": [
+        "request",
+        "polite",
+        "phrase",
+        "sound",
+        "repeat"
+      ],
+      "brief": "During a book conversation, a reader asks her friend how to make a request sound less abrupt. Her friend suggests a gentler phrasing, and the reader repeats it in her own words.",
+      "storyPattern": {
+        "goal": "Find a courteous way to make a request",
+        "relationship": "Two friends discussing language during a book conversation",
+        "interaction": "The reader admits that her phrase may sound abrupt and hears a gentler alternative",
+        "outcome": "The reader repeats a polite request in her own words"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "driver-checks-where-residents-parking-zone-ends",
+      "domain": "driving_parking",
+      "scenario": "Driver checks the boundary of a residents-only parking zone",
+      "lexicalThemes": [
+        "parking signs",
+        "boundaries",
+        "directions",
+        "clarification"
+      ],
+      "targetVocabulary": [
+        "parking zone",
+        "residents",
+        "sign",
+        "end",
+        "row"
+      ],
+      "brief": "A driver checks whether the residents-only parking sign applies to the next row of spaces. A nearby attendant points out the sign at the far end, showing where the marked zone ends.",
+      "storyPattern": {
+        "goal": "Identify where a marked parking zone ends before choosing a space",
+        "relationship": "Driver and nearby parking attendant",
+        "interaction": "Explain which spaces are unclear and ask where the zone ends",
+        "outcome": "Follow the attendant's indication to the boundary sign"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "traveler-saves-ticket-for-offline-access",
+      "domain": "digital_accounts",
+      "scenario": "A traveler saves an event ticket on her phone and tests that it opens without internet",
+      "lexicalThemes": [
+        "digital tickets",
+        "phone use",
+        "offline access",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "ticket",
+        "save",
+        "offline",
+        "connection",
+        "open"
+      ],
+      "brief": "Before leaving home, a traveler saves her event ticket to her phone, briefly turns off the internet connection, and confirms that the ticket still opens.",
+      "storyPattern": {
+        "goal": "Keep an event ticket accessible without internet",
+        "relationship": "Traveler managing her own phone",
+        "interaction": "Save the ticket for offline access and test whether it opens without a connection",
+        "outcome": "Confirm that the saved ticket opens offline"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "customer-shows-mechanic-part-before-replacement",
+      "domain": "driving_parking",
+      "scenario": "A driver asks to see the car part proposed for replacement",
+      "lexicalThemes": [
+        "car repairs",
+        "explaining choices",
+        "asking to see",
+        "mechanic"
+      ],
+      "targetVocabulary": [
+        "part",
+        "replace",
+        "show",
+        "worn",
+        "repair"
+      ],
+      "brief": "At a repair shop, a driver asks the mechanic to show her the worn part he proposes replacing. He points it out, and she looks at it before they discuss the repair.",
+      "storyPattern": {
+        "goal": "Understand which car part is being proposed for replacement",
+        "relationship": "Driver and mechanic discussing a repair",
+        "interaction": "The driver asks the mechanic to point out the specific part before proceeding",
+        "outcome": "She sees the part and understands what the repair discussion refers to"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "friends-give-a-bicycle-to-another-family",
+      "domain": "community_activities",
+      "scenario": "Two families pass on and accept a child-sized bicycle at a neighborhood exchange",
+      "lexicalThemes": [
+        "community exchange",
+        "giving items",
+        "families",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "bicycle",
+        "offer",
+        "take",
+        "family",
+        "ready"
+      ],
+      "brief": "At a neighborhood exchange, one family offers a child-sized bicycle to another family whose child is ready to learn. The receiving parent confirms that they want it and rolls it home.",
+      "storyPattern": {
+        "goal": "Pass a usable bicycle to a family that can use it",
+        "relationship": "Two families meeting at a neighborhood exchange",
+        "interaction": "Offer the bicycle and confirm that the other family wants to take it",
+        "outcome": "The receiving family accepts the bicycle and takes it home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "cyclist-borrows-a-pump-by-the-bike-path",
+      "domain": "sports_recreation",
+      "scenario": "Borrowing and adjusting a bicycle pump on a neighborhood path",
+      "lexicalThemes": [
+        "cycling",
+        "asking to borrow equipment",
+        "checking and adjusting",
+        "thanking someone"
+      ],
+      "targetVocabulary": [
+        "bike path",
+        "tire",
+        "pump",
+        "valve",
+        "borrow",
+        "fit",
+        "inflate",
+        "steady"
+      ],
+      "brief": "A cyclist on a neighborhood bike path borrows a pump from another rider, adjusts the pump head to fit her tire valve, inflates the tire, and rides a short distance to check that it feels steady.",
+      "storyPattern": {
+        "goal": "Get a bicycle ready to ride by borrowing and correctly using a pump",
+        "relationship": "Two adult cyclists who do not know each other",
+        "interaction": "Explain the soft tire, ask to borrow a pump, and clarify why the pump head does not fit at first",
+        "outcome": "Switch the pump setting, inflate the tire, and test the bicycle before continuing"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "participant-checks-whether-she-can-bring-her-own-fabric",
+      "domain": "creative_hobbies",
+      "scenario": "adapt_a_sewing_class_project_to_the_amount_of_fabric_available",
+      "lexicalThemes": [
+        "sewing class",
+        "fabric and pattern",
+        "explaining a material limit",
+        "choosing an adapted project",
+        "tools and preparation"
+      ],
+      "targetVocabulary": [
+        "בד",
+        "גזרה",
+        "כמות",
+        "מתאים",
+        "פרויקט",
+        "כלים",
+        "לחתוך",
+        "במקום"
+      ],
+      "brief": "Roni brings a limited amount of fabric she already owns to a neighborhood sewing class, asks whether it is enough for a summer shirt, and accepts the instructor's suggestion to make a loose tote bag instead. She checks which tools the class provides and plans to mark and cut the fabric at home before the next session.",
+      "storyPattern": {
+        "goal": "Use fabric already on hand for a feasible class project",
+        "relationship": "Adult class participant and sewing instructor",
+        "interaction": "Explain the limited fabric, ask whether it will work, and consider an alternative project",
+        "outcome": "Choose a loose tote bag that fits the available fabric, check which tools are provided, and plan to mark and cut the fabric at home before the next session"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "traveler-leaves-luggage-at-reception-after-checkout",
+      "domain": "travel_day_trips",
+      "scenario": "leaving_a_numbered_suitcase_tag_at_reception_after_checkout",
+      "lexicalThemes": [
+        "hotel checkout",
+        "luggage storage",
+        "asking about arrangements",
+        "returning to collect belongings"
+      ],
+      "targetVocabulary": [
+        "צ'ק-אאוט",
+        "מזוודה",
+        "קבלה",
+        "תג עם מספר",
+        "לאסוף",
+        "לחזור"
+      ],
+      "brief": "After checking out of a small hotel during a day trip, a traveler leaves her suitcase at reception, spends the afternoon in town without it, and returns to collect it before leaving.",
+      "storyPattern": {
+        "goal": "Spend time in town after checkout without carrying luggage",
+        "relationship": "Traveler and hotel receptionist",
+        "interaction": "Explain the time before departure, ask to leave the suitcase, and clarify the collection place and return time",
+        "outcome": "Attach the numbered tag, keep its matching stub, enjoy the afternoon without the suitcase, and collect it before leaving"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "coworkers-reschedule-interview-to-a-quieter-place",
+      "domain": "employment_jobs",
+      "scenario": "move_a_job_interview_to_a_quieter_room_when_the_candidate_cannot_hear",
+      "lexicalThemes": [
+        "job interview",
+        "explaining a difficulty",
+        "suggesting an alternative",
+        "confirming a next step"
+      ],
+      "targetVocabulary": [
+        "interview",
+        "hear",
+        "question",
+        "nearby",
+        "quieter",
+        "room",
+        "available",
+        "continue"
+      ],
+      "brief": "During a job interview in a busy shared office, Gil has trouble hearing Maya's questions and asks to move somewhere quieter. The small meeting room is occupied, so Gil suggests an empty room at the end of the hall. Maya confirms it is available, and they continue the interview there at the planned time.",
+      "storyPattern": {
+        "goal": "Make an interview easy to hear without postponing it",
+        "relationship": "Job candidate and interviewer",
+        "interaction": "The candidate explains that nearby conversation makes it hard to hear, requests a quieter setting, and suggests another room when the first option is occupied",
+        "outcome": "They confirm an empty room and continue the interview there at the planned time"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-19",
+      "storyId": "neighbors-identify-key-for-shared-storage-room",
+      "domain": "housing_landlord",
+      "scenario": "identify_which_of_two_similar_keys_opens_the_shared_storage_room",
+      "lexicalThemes": [
+        "shared building space",
+        "keys and locks",
+        "describing uncertainty",
+        "identifying and labeling"
+      ],
+      "targetVocabulary": [
+        "shared storage room",
+        "key",
+        "lock",
+        "similar",
+        "label",
+        "try",
+        "open",
+        "return"
+      ],
+      "brief": "Neighbors Rina and Omer check the labels on two similar keys, test the remaining key in the shared storage-room lock, put Omer's box away, and agree to label the key clearly.",
+      "storyPattern": {
+        "goal": "Open a shared storage room without confusing two similar keys",
+        "relationship": "Neighbors in the same apartment building; Omer needs access and Rina is familiar with the room",
+        "interaction": "Explain the two-key confusion, check an existing label together, and test the remaining key in the correct lock",
+        "outcome": "Open the room, put away the box, and agree to label the key clearly"
+      },
+      "edition": "bet"
     }
   ]
 }
