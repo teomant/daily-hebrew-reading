@@ -1,5 +1,10 @@
 # Implementation log
 
+## 2026-12-20
+
+- Added print and handwriting buttons to the article settings panel, synchronized with the shared header selector and its saved preference. The button labels follow the chosen interface language.
+- Passed 20 build and edition tests, repository content validation, JavaScript syntax, and local Firefox checks of two-way synchronization, translations, persistence, and the 320-pixel layout.
+
 ## 2026-12-19
 
 - Added a shared print/handwriting selector in the site header with Russian and English labels. The browser remembers the choice across articles and reading editions.

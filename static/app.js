@@ -23,14 +23,20 @@
   save(keys.level, readingLevel);
 
   const fontSelect = document.getElementById("hebrew-font");
-  if (fontSelect) {
-    fontSelect.value = allowed(["print", "handwriting"], saved(keys.font), "print");
-    document.documentElement.dataset.hebrewFont = fontSelect.value;
-    fontSelect.addEventListener("change", () => {
-      document.documentElement.dataset.hebrewFont = fontSelect.value;
-      save(keys.font, fontSelect.value);
+  const fontButtons = document.querySelectorAll("[data-font-choice]");
+  function setHebrewFont(font) {
+    document.documentElement.dataset.hebrewFont = font;
+    if (fontSelect) fontSelect.value = font;
+    fontButtons.forEach(button => {
+      button.setAttribute("aria-pressed", String(button.dataset.fontChoice === font));
     });
+    save(keys.font, font);
   }
+  setHebrewFont(allowed(["print", "handwriting"], saved(keys.font), "print"));
+  fontSelect?.addEventListener("change", () => setHebrewFont(fontSelect.value));
+  fontButtons.forEach(button => {
+    button.addEventListener("click", () => setHebrewFont(button.dataset.fontChoice));
+  });
 
   const copy = key => (locales[interfaceLocale] || {})[key] || key;
   const unitsNeedSpace = (previous, current) => {
