@@ -66451,6 +66451,1327 @@
         "outcome": "Open the room, put away the box, and agree to label the key clearly"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "tenant-packs-first-night-box-for-a-move",
+      "domain": "housing_landlord",
+      "scenario": "tenant_packs_and_labels_a_first_night_box",
+      "lexicalThemes": [
+        "moving home",
+        "packing",
+        "household essentials"
+      ],
+      "targetVocabulary": [
+        "box",
+        "mug",
+        "towel",
+        "phone charger",
+        "label"
+      ],
+      "brief": "A tenant packs a mug, a towel, and a phone charger in one box for her first night in a new home. She labels it and keeps it within reach instead of stacking it with the other boxes.",
+      "storyPattern": {
+        "goal": "Keep a few essentials easy to find on the first night after moving",
+        "relationship": "Tenant preparing her own belongings for a move",
+        "interaction": "Choose a few useful items and label their box clearly",
+        "outcome": "Set the labeled box aside where it is easy to reach"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "shopper-finds-belt-for-an-old-buckle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_belt_widths_to_find_a_replacement_for_an_old_buckle",
+      "lexicalThemes": [
+        "clothing",
+        "accessories",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "belt",
+        "buckle",
+        "width",
+        "plain",
+        "fit"
+      ],
+      "brief": "A shopper brings an old buckle to a shop, explains that she wants a plain belt to use with it, compares two belt widths, and chooses one that fits through the buckle.",
+      "storyPattern": {
+        "goal": "Find a replacement belt that works with a buckle she already owns",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Explain that she wants to reuse her old buckle and compare belt widths",
+        "outcome": "Choose a belt that fits through the buckle"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "late-arriver-enters-a-small-show",
+      "domain": "arts_events",
+      "scenario": "visitor_arrives_late_to_a_performance_and_enters_between_scenes",
+      "lexicalThemes": [
+        "live performance",
+        "arrival",
+        "quiet entry"
+      ],
+      "targetVocabulary": [
+        "late",
+        "usher",
+        "scene",
+        "side entrance",
+        "quietly"
+      ],
+      "brief": "A visitor arrives late to a small performance, asks the usher if she can enter quietly between scenes, and follows his direction to the side entrance without disturbing the audience.",
+      "storyPattern": {
+        "goal": "Join a performance after arriving late without disturbing the audience",
+        "relationship": "Visitor and usher at a performance",
+        "interaction": "Ask whether there is a quiet moment to enter",
+        "outcome": "Use the side entrance between scenes"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "user-shows-a-redacted-screen-error",
+      "domain": "digital_accounts",
+      "scenario": "showing_a_friend_an_account_error_while_covering_private_details",
+      "lexicalThemes": [
+        "online account",
+        "privacy",
+        "screen message"
+      ],
+      "targetVocabulary": [
+        "error",
+        "screen",
+        "cover",
+        "details",
+        "message"
+      ],
+      "brief": "A woman covers her name and account details before showing an account error on her screen to a trusted friend. The friend reads the message and helps her identify the next step on the screen.",
+      "storyPattern": {
+        "goal": "Get help understanding an account error without exposing personal details",
+        "relationship": "Account user and trusted friend",
+        "interaction": "Cover private information while showing the error message",
+        "outcome": "The friend can read the error and help identify the next on-screen step"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "resident-reuses-a-large-cardboard-box",
+      "domain": "municipal_services",
+      "scenario": "resident_finds_a_collection_place_for_large_cardboard_packaging",
+      "lexicalThemes": [
+        "recycling",
+        "packaging",
+        "shared spaces"
+      ],
+      "targetVocabulary": [
+        "cardboard",
+        "box",
+        "recycling bin",
+        "collection cage",
+        "nearby"
+      ],
+      "brief": "A resident has a large cardboard box that will not fit in the usual recycling bin. She asks a municipal worker where to put it, and he shows her the separate collection cage nearby.",
+      "storyPattern": {
+        "goal": "Put oversized cardboard in a suitable collection place",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Explain that the box does not fit in the usual recycling bin and ask where it can go",
+        "outcome": "Find the separate collection cage"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "shopper-checks-for-a-seasonal-product",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_locates_a_seasonal_product_that_has_arrived_in_store",
+      "lexicalThemes": [
+        "seasonal food",
+        "shopping",
+        "store displays"
+      ],
+      "targetVocabulary": [
+        "fresh figs",
+        "arrive",
+        "display",
+        "entrance",
+        "choose"
+      ],
+      "brief": "At a supermarket, a shopper asks a worker whether fresh figs have arrived. The worker points to a small display near the entrance, and the shopper chooses a few figs.",
+      "storyPattern": {
+        "goal": "Find a seasonal ingredient for a meal",
+        "relationship": "Shopper and supermarket worker",
+        "interaction": "Ask whether the seasonal item has arrived",
+        "outcome": "Find it on a nearby display and choose some"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "friend-leaves-before-dessert",
+      "domain": "family_friends",
+      "scenario": "guest_leaves_before_dessert_and_takes_a_wrapped_piece",
+      "lexicalThemes": [
+        "dinner with friends",
+        "leaving politely",
+        "dessert"
+      ],
+      "targetVocabulary": [
+        "host",
+        "leave",
+        "before dessert",
+        "ride",
+        "wrap"
+      ],
+      "brief": "At dinner with friends, Yael tells her host she needs to leave before dessert to catch her ride. The host wraps a piece of dessert for her, and Yael thanks everyone before leaving.",
+      "storyPattern": {
+        "goal": "Leave a gathering at a particular time without seeming abrupt",
+        "relationship": "Guest and host at a dinner with friends",
+        "interaction": "Explain the need to leave before dessert and respond to the host’s offer",
+        "outcome": "Take a wrapped piece of dessert and say goodbye"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "employee-clarifies-a-short-task-instruction",
+      "domain": "employment_jobs",
+      "scenario": "employee_admits_a_misunderstanding_about_which_shelf_to_restock",
+      "lexicalThemes": [
+        "work instructions",
+        "admitting a mistake",
+        "stocking shelves"
+      ],
+      "targetVocabulary": [
+        "misunderstood",
+        "shelf",
+        "restock",
+        "correct",
+        "start"
+      ],
+      "brief": "At work, an employee realizes she has misunderstood which shelf to restock. She tells her coworker and asks which shelf is intended; they identify the correct shelf, and she begins there.",
+      "storyPattern": {
+        "goal": "Avoid restocking the wrong shelf",
+        "relationship": "Coworkers handling a shared shop task",
+        "interaction": "Admit a misunderstanding and ask the coworker to clarify the intended shelf",
+        "outcome": "Identify the correct shelf and begin the task there"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "policyholder-sends-a-photo-of-a-torn-bag",
+      "domain": "insurance_claims",
+      "scenario": "photographing_and_reporting_a_tear_in_a_bag_lining",
+      "lexicalThemes": [
+        "insurance",
+        "visible damage",
+        "photos",
+        "short messages"
+      ],
+      "targetVocabulary": [
+        "קרע",
+        "בטנה",
+        "תמונה",
+        "לצלם",
+        "לצרף"
+      ],
+      "brief": "A woman notices a tear in the lining of her everyday bag, takes a clear close-up photo, and attaches it to a short message to her insurer. She describes only what she can see and does not guess how the tear happened.",
+      "storyPattern": {
+        "goal": "Share a clear record of visible damage without guessing its cause",
+        "relationship": "Policyholder preparing a message about her own belongings",
+        "interaction": "Photograph the damage and describe only what is visible",
+        "outcome": "Attach the photo to a concise message"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "visitor-asks-about-entry-after-the-doors-close",
+      "domain": "arts_events",
+      "scenario": "visitor_asks_to_join_guided_talk_after_room_doors_close_and_enters_quietly",
+      "lexicalThemes": [
+        "exhibition",
+        "guided talk",
+        "late arrival"
+      ],
+      "targetVocabulary": [
+        "exhibition",
+        "guided talk",
+        "doorway",
+        "join",
+        "quietly"
+      ],
+      "brief": "A visitor arrives after the doors to a small exhibition room have closed, asks a staff member if she can join the guided talk, and enters quietly when the staff member points toward the open doorway.",
+      "storyPattern": {
+        "goal": "Join an ongoing public talk without interrupting it",
+        "relationship": "Visitor and exhibition staff member",
+        "interaction": "Ask whether it is possible to enter after the doors have closed",
+        "outcome": "The staff member points toward the open doorway, and the visitor enters quietly"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "cook-saves-her-place-in-a-shared-recipe",
+      "domain": "food_cooking",
+      "scenario": "cook_marks_the_last_completed_step_in_a_printed_recipe",
+      "lexicalThemes": [
+        "cooking",
+        "recipes",
+        "following instructions"
+      ],
+      "targetVocabulary": [
+        "recipe",
+        "step",
+        "instruction",
+        "mark",
+        "pencil"
+      ],
+      "brief": "A cook making soup checks the last instruction she completed, marks it with a pencil, and continues to the next step.",
+      "storyPattern": {
+        "goal": "Keep track of progress while following a recipe",
+        "relationship": "Cook managing her own meal preparation",
+        "interaction": "Reread the last instruction and mark the completed step",
+        "outcome": "Continue confidently with the next step"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "customer-asks-tailor-to-adjust-shirt-for-overhead-movement",
+      "domain": "personal_services",
+      "scenario": "customer_requests_more_room_across_shirt_back_for_overhead_movement",
+      "lexicalThemes": [
+        "clothing fit",
+        "body movement",
+        "explaining a preference",
+        "tailoring adjustments"
+      ],
+      "targetVocabulary": [
+        "shirt",
+        "shoulders",
+        "back",
+        "sleeves",
+        "seam",
+        "pull tight",
+        "raise my arms",
+        "more room",
+        "try it on again"
+      ],
+      "brief": "Mira tries on her shirt at a neighborhood tailor’s shop. It feels tight across her back when she raises her arms, so she explains that she needs to move comfortably at work. The tailor checks the shirt, confirms the sleeves are fine, and agrees to widen the back seams. Mira tries it on again and can raise her arms more easily.",
+      "storyPattern": {
+        "goal": "Get a garment adjusted so it allows comfortable movement",
+        "relationship": "Customer and tailor discussing the customer's own shirt",
+        "interaction": "Show where the shirt pulls, explain when it restricts movement, and clarify which area needs adjustment",
+        "outcome": "Agree on an adjustment to the back seams, then try the shirt again and find movement easier"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "resident-reports-smudged-parcel-barcode-at-post-office",
+      "domain": "postal_parcels",
+      "scenario": "resident_replaces_smudged_barcode_on_outgoing_parcel_label",
+      "lexicalThemes": [
+        "sending a parcel",
+        "labels and barcodes",
+        "checking address details",
+        "clarifying what to do"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "label",
+        "barcode",
+        "smudged",
+        "address",
+        "print again",
+        "confirm the details",
+        "stick it on",
+        "hand it over"
+      ],
+      "brief": "At a neighborhood post office, a resident notices that the barcode on her parcel label is smudged. She confirms the readable destination address with the clerk, receives a newly printed label, attaches it flat to the parcel, and hands the parcel over.",
+      "storyPattern": {
+        "goal": "Send a parcel with a readable, usable label",
+        "relationship": "Resident sending her own parcel and a post-office clerk",
+        "interaction": "Explain that the barcode is smudged while the address remains readable, then ask whether any action is needed",
+        "outcome": "Confirm the destination details, get a replacement label, attach it before handing over the parcel"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "dog-owner-briefs-pet-sitter-on-reactive-dog",
+      "domain": "pets_veterinary",
+      "scenario": "owner_briefs_pet_sitter_about_dog_and_quieter_walk",
+      "lexicalThemes": [
+        "pet care",
+        "explaining a dog's behavior",
+        "walking routines",
+        "agreeing on a practical approach"
+      ],
+      "targetVocabulary": [
+        "pet sitter",
+        "leash",
+        "unfamiliar dogs",
+        "gets tense",
+        "cross to the other side",
+        "give space",
+        "quieter route",
+        "walking pouch"
+      ],
+      "brief": "Before going out for the evening, Noa meets Dana, the pet sitter, in the building courtyard. Noa explains that her dog is comfortable with people but gets tense when unfamiliar dogs approach. She describes crossing to the other side of the street, and they agree that Dana will take a quieter route, hold the leash short, and give other dogs space. Noa hands over the leash and walking pouch, and Dana takes the dog along the agreed route.",
+      "storyPattern": {
+        "goal": "Help a caregiver handle a pet comfortably around unfamiliar dogs",
+        "relationship": "Dog owner and pet sitter preparing for a short handover",
+        "interaction": "The owner explains how the dog reacts to people and unfamiliar dogs and describes her usual response",
+        "outcome": "They agree on a quieter route and giving other dogs space; the owner hands over the leash and walking supplies"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "customer-asks-bank-about-unrecognized-card-transaction",
+      "domain": "banking_credit",
+      "scenario": "customer_matches_unrecognized_card_transaction_to_receipt_before_reporting",
+      "lexicalThemes": [
+        "banking conversation",
+        "describing an unfamiliar transaction",
+        "checking a receipt",
+        "correcting a mistaken impression"
+      ],
+      "targetVocabulary": [
+        "card transaction",
+        "account",
+        "recognize",
+        "shop name",
+        "date",
+        "amount",
+        "receipt",
+        "match",
+        "I’m not sure"
+      ],
+      "brief": "At a bank branch, Maya asks teller Amir about a card purchase she does not recognize. They compare the account details with her receipt and identify her purchase under a different shop name.",
+      "storyPattern": {
+        "goal": "Determine whether an unfamiliar card transaction is actually the customer's purchase",
+        "relationship": "Maya is the bank customer and owns the account and receipt; Amir is the teller who helps compare the displayed details",
+        "interaction": "Maya describes her uncertainty without claiming to know what happened; Amir asks about the date and helps compare the transaction with her receipt",
+        "outcome": "Maya recognizes her own purchase under a different shop name, confirms it is hers, and ends the inquiry without assumptions about bank policy"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "coworkers-make-space-for-a-speaker-to-finish-a-point",
+      "domain": "work_pay",
+      "scenario": "coworkers_reorder_tasks_after_one_explains_a_dependency",
+      "lexicalThemes": [
+        "work meetings",
+        "holding the floor politely",
+        "explaining task dependencies",
+        "agreeing on a revised plan"
+      ],
+      "targetVocabulary": [
+        "meeting",
+        "finish my point",
+        "interrupt",
+        "task order",
+        "depends on",
+        "sample",
+        "start with",
+        "revise the plan"
+      ],
+      "brief": "During a small team meeting, Dana asks to finish explaining the task order after Uri interrupts. She explains that one task needs a sample first, so they agree to start with an independent task; Dana will prepare that part today, and Uri will change the order on their paper plan.",
+      "storyPattern": {
+        "goal": "Explain why a proposed work sequence could cause unnecessary repeated effort",
+        "relationship": "Dana and Uri are coworkers jointly planning a team's tasks",
+        "interaction": "Dana politely asks to finish after being interrupted, explains the dependency, and confirms Uri's understanding of her suggested alternative",
+        "outcome": "They agree to start with the independent task; Dana will prepare that part today, and Uri will revise the team's paper plan"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "tenant-packs-first-night-box-for-a-move",
+      "domain": "housing_landlord",
+      "scenario": "tenant_packs_and_labels_a_small_box_of_essentials_for_the_first_night_in_a_new_home",
+      "lexicalThemes": [
+        "moving home",
+        "packing",
+        "household essentials"
+      ],
+      "targetVocabulary": [
+        "box",
+        "mug",
+        "towel",
+        "charger",
+        "label"
+      ],
+      "brief": "While preparing to move, a tenant packs a mug, towel, and phone charger in a small box, labels it for the first night, and leaves it by the door so it is easy to reach.",
+      "storyPattern": {
+        "goal": "Keep a few essentials easy to find on the first night after moving",
+        "relationship": "Tenant preparing her own belongings for a move",
+        "interaction": "Choose a few useful items and label their box clearly",
+        "outcome": "Set the labeled box aside where it is easy to reach"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "shopper-finds-belt-for-an-old-buckle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_belt_widths_to_find_a_replacement_for_an_old_buckle",
+      "lexicalThemes": [
+        "clothing",
+        "accessories",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "belt",
+        "buckle",
+        "width",
+        "plain",
+        "fit"
+      ],
+      "brief": "A shopper brings an old buckle to a shop, explains that she wants a plain belt to use with it, compares belt widths, and chooses one that fits through the buckle.",
+      "storyPattern": {
+        "goal": "Find a replacement belt that works with a buckle she already owns",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "The shopper explains that she wants to reuse her old buckle and compares belt widths",
+        "outcome": "She chooses a plain belt that fits through the buckle"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "late-arriver-enters-a-small-show",
+      "domain": "arts_events",
+      "scenario": "visitor_arrives_late_to_a_performance_and_enters_between_scenes",
+      "lexicalThemes": [
+        "live performance",
+        "arrival",
+        "quiet entry"
+      ],
+      "targetVocabulary": [
+        "late",
+        "usher",
+        "scene",
+        "side entrance",
+        "quietly"
+      ],
+      "brief": "A woman arrives late to a small performance, asks the usher whether she can enter quietly between scenes, and follows his direction to the side entrance without disturbing the audience.",
+      "storyPattern": {
+        "goal": "Join a performance after arriving late without disturbing the audience",
+        "relationship": "Visitor and usher at a performance",
+        "interaction": "Ask whether there is a quiet moment to enter",
+        "outcome": "Use the side entrance between scenes"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "user-shows-a-redacted-screen-error",
+      "domain": "digital_accounts",
+      "scenario": "hiding_account_details_before_showing_a_friend_an_error_screen",
+      "lexicalThemes": [
+        "online account",
+        "privacy",
+        "screen message"
+      ],
+      "targetVocabulary": [
+        "error",
+        "screen",
+        "cover",
+        "details",
+        "message"
+      ],
+      "brief": "A user hides her name and account details before showing an account error screen to a trusted friend. The friend reads the error and helps her identify the next on-screen step.",
+      "storyPattern": {
+        "goal": "Get help understanding an account error without exposing personal details",
+        "relationship": "Account user and trusted friend",
+        "interaction": "Cover private information while showing the error message",
+        "outcome": "The friend reads the error and helps identify the next on-screen step"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "resident-reuses-a-large-cardboard-box",
+      "domain": "municipal_services",
+      "scenario": "resident_finds_a_collection_place_for_large_cardboard_packaging",
+      "lexicalThemes": [
+        "recycling",
+        "packaging",
+        "shared spaces"
+      ],
+      "targetVocabulary": [
+        "cardboard",
+        "box",
+        "recycling bin",
+        "collection cage",
+        "nearby"
+      ],
+      "brief": "A resident's large cardboard box does not fit in the usual recycling bin. She asks a municipal worker where it can go, and he shows her a separate collection cage near the building.",
+      "storyPattern": {
+        "goal": "Put oversized cardboard in a suitable collection place",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Explain that the box does not fit in the usual recycling bin and ask where it can go",
+        "outcome": "Find the separate collection cage near the building"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "shopper-checks-for-a-seasonal-product",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_locates_fresh_figs_for_a_home_meal",
+      "lexicalThemes": [
+        "seasonal food",
+        "shopping",
+        "store displays"
+      ],
+      "targetVocabulary": [
+        "fresh figs",
+        "arrive",
+        "display",
+        "entrance",
+        "choose"
+      ],
+      "brief": "Dana asks a supermarket worker whether fresh figs have arrived for a meal she is preparing at home. The worker points out a small display near the entrance, and Dana chooses a few figs.",
+      "storyPattern": {
+        "goal": "Find fresh figs for a meal at home",
+        "relationship": "Shopper and supermarket worker",
+        "interaction": "Ask whether fresh figs have arrived",
+        "outcome": "Find figs on a small display near the entrance and choose a few"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "friend-leaves-before-dessert",
+      "domain": "family_friends",
+      "scenario": "guest_leaves_dinner_before_dessert_with_wrapped_cake",
+      "lexicalThemes": [
+        "dinner with friends",
+        "leaving politely",
+        "dessert"
+      ],
+      "targetVocabulary": [
+        "host",
+        "leave",
+        "before dessert",
+        "ride",
+        "wrap"
+      ],
+      "brief": "At dinner with friends, Yael needs to leave before dessert to catch her ride. The host wraps a piece of cake for her, and Yael thanks everyone before leaving.",
+      "storyPattern": {
+        "goal": "Leave a gathering at a particular time without seeming abrupt",
+        "relationship": "Guest and host at a dinner with friends",
+        "interaction": "Explain the need to leave before dessert and accept the host’s offer of a wrapped piece",
+        "outcome": "Take a wrapped piece of dessert and say goodbye"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "employee-clarifies-a-short-task-instruction",
+      "domain": "employment_jobs",
+      "scenario": "coworkers_clarify_which_shop_shelf_to_restock",
+      "lexicalThemes": [
+        "work instructions",
+        "admitting a misunderstanding",
+        "stocking shelves"
+      ],
+      "targetVocabulary": [
+        "חשבתי",
+        "התבלבלתי",
+        "מדף",
+        "למלא",
+        "הנכון",
+        "מתחילה"
+      ],
+      "brief": "At work, an employee is unsure which shelf to restock, admits she misunderstood, and asks her coworker to clarify. He points out the correct shelf, and she begins restocking it.",
+      "storyPattern": {
+        "goal": "Avoid restocking the wrong shelf",
+        "relationship": "Coworkers handling a shared shop task",
+        "interaction": "The employee admits she misunderstood and asks her coworker to clarify which shelf to restock",
+        "outcome": "The coworker identifies the correct shelf, and she begins restocking it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "policyholder-sends-a-photo-of-a-torn-bag",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_photographs_and_reports_a_tear_in_her_bag_lining",
+      "lexicalThemes": [
+        "insurance",
+        "visible damage",
+        "photos"
+      ],
+      "targetVocabulary": [
+        "קרע",
+        "בטנה",
+        "צילום",
+        "לתאר",
+        "לצרף"
+      ],
+      "brief": "A policyholder notices a tear in the lining of her everyday bag, takes a clear close-up photo, and attaches it to a short message to her insurer describing only what she can see.",
+      "storyPattern": {
+        "goal": "Share a clear record of visible damage without guessing its cause",
+        "relationship": "Policyholder preparing a message about her own belongings",
+        "interaction": "Photograph the damage and describe only what is visible",
+        "outcome": "Attach the photo to a concise message"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "visitor-asks-about-entry-after-the-doors-close",
+      "domain": "arts_events",
+      "scenario": "visitor_joins_guided_talk_after_room_doors_close",
+      "lexicalThemes": [
+        "exhibition",
+        "guided talk",
+        "late arrival"
+      ],
+      "targetVocabulary": [
+        "תערוכה",
+        "שיחה מודרכת",
+        "פתח",
+        "להצטרף",
+        "בשקט"
+      ],
+      "brief": "A visitor arrives late at an exhibition, finds the door to a small room closed, and learns from a staff member that she can quietly join the guided talk through the open doorway.",
+      "storyPattern": {
+        "goal": "Join an ongoing public talk without interrupting it",
+        "relationship": "Visitor and exhibition staff member",
+        "interaction": "The visitor asks whether she can enter after the room doors have closed",
+        "outcome": "The staff member indicates that she can enter quietly"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "cook-saves-her-place-in-a-shared-recipe",
+      "domain": "food_cooking",
+      "scenario": "cook_marks_the_last_completed_step_in_a_printed_recipe",
+      "lexicalThemes": [
+        "cooking",
+        "recipes",
+        "following instructions"
+      ],
+      "targetVocabulary": [
+        "recipe",
+        "step",
+        "instruction",
+        "mark",
+        "pencil"
+      ],
+      "brief": "A cook following a printed recipe in a busy kitchen loses track of which step she has finished. She rereads the last instruction, marks the completed step with a pencil, and continues with the next step.",
+      "storyPattern": {
+        "goal": "Keep track of progress while following a recipe",
+        "relationship": "Cook managing her own meal preparation",
+        "interaction": "Reread the last instruction and mark the completed step",
+        "outcome": "Continue confidently with the next step"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "customer-asks-tailor-to-adjust-shirt-for-overhead-movement",
+      "domain": "personal_services",
+      "scenario": "customer_requests_more_room_across_shirt_back_for_overhead_movement",
+      "lexicalThemes": [
+        "clothing fit",
+        "body movement",
+        "explaining a preference",
+        "tailoring adjustments"
+      ],
+      "targetVocabulary": [
+        "shirt",
+        "shoulders",
+        "back",
+        "sleeves",
+        "seams",
+        "pull tight",
+        "raise my arms",
+        "more room",
+        "try it on again"
+      ],
+      "brief": "A woman tries on her shirt at a neighborhood tailor's shop. The shirt pulls across her shoulders and back when she raises her arms, so she explains that she needs to move comfortably at work. The tailor checks the seams and asks whether she needs more room at the back or sleeves. She clarifies that the sleeves are fine. They agree to let out the back seams; after trying the shirt on again, she can raise her arms more easily.",
+      "storyPattern": {
+        "goal": "Get a garment adjusted so it allows comfortable movement",
+        "relationship": "Customer and tailor discussing the customer's own shirt",
+        "interaction": "Show where the shirt pulls, explain when it restricts movement, and clarify which area needs adjustment",
+        "outcome": "Agree to let out the back seams, then try the shirt again and find movement easier"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "resident-reports-smudged-parcel-barcode-at-post-office",
+      "domain": "postal_parcels",
+      "scenario": "resident_replaces_smudged_barcode_on_outgoing_parcel_label",
+      "lexicalThemes": [
+        "sending a parcel",
+        "labels and barcodes",
+        "checking address details",
+        "clarifying what to do"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "label",
+        "barcode",
+        "smudged",
+        "address",
+        "print again",
+        "confirm the details",
+        "stick it on",
+        "hand it over"
+      ],
+      "brief": "A resident at a neighborhood post office notices that the barcode on her parcel label is smudged, asks the clerk what to do, confirms the destination address, and attaches a freshly printed label before handing over the parcel.",
+      "storyPattern": {
+        "goal": "Send a parcel with a readable, usable label",
+        "relationship": "A resident sending her own parcel and a post-office clerk",
+        "interaction": "Explain that the barcode is smudged while the address remains readable, then ask whether any action is needed",
+        "outcome": "Confirm the destination details, get a replacement label, and attach it before handing over the parcel"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "dog-owner-briefs-pet-sitter-on-reactive-dog",
+      "domain": "pets_veterinary",
+      "scenario": "owner_explains_dogs_reaction_to_unfamiliar_dogs_before_pet_sitting",
+      "lexicalThemes": [
+        "pet care",
+        "explaining an animal's behavior",
+        "walking routines",
+        "agreeing on a practical approach"
+      ],
+      "targetVocabulary": [
+        "pet sitter",
+        "leash",
+        "unfamiliar dogs",
+        "gets tense",
+        "cross to the other side",
+        "give space",
+        "usual route",
+        "walking pouch"
+      ],
+      "brief": "In the building courtyard before an evening out, Yael explains to Dana, the pet sitter, that her dog is comfortable with people but gets tense when unfamiliar dogs approach. She describes crossing the street during walks. They agree on a quieter nearby route, a short leash, and giving other dogs space; Yael hands over the leash and the dog's walking pouch, and Dana sets out with him.",
+      "storyPattern": {
+        "goal": "Help a caregiver handle a pet comfortably around a known trigger",
+        "relationship": "Dog owner and pet sitter preparing for a short handover",
+        "interaction": "Describe how the dog reacts to other dogs, distinguish that from his behavior with people, and explain the owner's usual response",
+        "outcome": "Agree on a quieter route and a way to give other dogs space, then hand over the leash and walking supplies"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "customer-asks-bank-about-unrecognized-card-transaction",
+      "domain": "banking_credit",
+      "scenario": "customer_matches_unrecognized_card_transaction_to_receipt_before_reporting",
+      "lexicalThemes": [
+        "banking conversation",
+        "describing an unfamiliar transaction",
+        "checking a receipt",
+        "correcting a mistaken impression"
+      ],
+      "targetVocabulary": [
+        "card transaction",
+        "account",
+        "recognize",
+        "shop name",
+        "date",
+        "amount",
+        "receipt",
+        "match",
+        "I’m not sure"
+      ],
+      "brief": "At a bank branch, Maya is unsure about a card charge but does not claim to know what happened. Amir asks what details she recognizes, and they compare the date and amount with her receipt. Maya recognizes her own purchase under a different shop name, confirms it is hers, thanks Amir, and puts the receipt away.",
+      "storyPattern": {
+        "goal": "Determine whether an unfamiliar card transaction is actually the customer's purchase",
+        "relationship": "Maya is the bank customer and owns the account and receipt; Amir is the teller who helps compare the displayed details",
+        "interaction": "Maya describes her uncertainty without asserting fraud; Amir asks what details she recognizes, and they compare the transaction with her receipt",
+        "outcome": "The amount and date match Maya's purchase under a different shop name; she confirms it is hers and ends the inquiry without assuming anything about bank policy"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "coworkers-make-space-for-a-speaker-to-finish-a-point",
+      "domain": "work_pay",
+      "scenario": "coworkers_reorder_tasks_after_one_explains_a_dependency",
+      "lexicalThemes": [
+        "work meetings",
+        "holding the floor politely",
+        "explaining task dependencies",
+        "agreeing on a revised plan"
+      ],
+      "targetVocabulary": [
+        "meeting",
+        "finish my point",
+        "interrupt",
+        "task order",
+        "depends on",
+        "sample",
+        "start with",
+        "revise the plan"
+      ],
+      "brief": "During a team meeting, Dana asks to finish explaining a task dependency after Uri interrupts. She explains that one task depends on a sample and starting too soon could mean repeating work. Uri checks his understanding; they agree to begin with an independent task and update the paper plan.",
+      "storyPattern": {
+        "goal": "Explain why a proposed work sequence could cause unnecessary repeated effort",
+        "relationship": "Dana and Uri are coworkers jointly planning a team's tasks",
+        "interaction": "Dana politely asks to finish after being interrupted, explains the dependency, and confirms Uri's understanding of her suggested alternative",
+        "outcome": "They agree to start with an independent task, and Uri revises the team's paper plan"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "tenant-packs-first-night-box-for-a-move",
+      "domain": "housing_landlord",
+      "scenario": "tenant_labels_and_sets_aside_a_first_night_box_before_moving",
+      "lexicalThemes": [
+        "moving home",
+        "packing",
+        "household essentials"
+      ],
+      "targetVocabulary": [
+        "box",
+        "mug",
+        "towel",
+        "charger",
+        "label"
+      ],
+      "brief": "Before moving, Michal packs a mug, a towel, and a phone charger in one box, labels it “For the first night,” and leaves it by the door so it stays easy to reach.",
+      "storyPattern": {
+        "goal": "Keep a few essentials easy to find on the first night after moving",
+        "relationship": "Tenant preparing her own belongings for a move",
+        "interaction": "Choose a few useful items and label their box clearly",
+        "outcome": "Set the labeled box aside where it is easy to reach"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "shopper-finds-belt-for-an-old-buckle",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_belt_widths_to_find_a_replacement_for_an_old_buckle",
+      "lexicalThemes": [
+        "clothing",
+        "accessories",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "belt",
+        "buckle",
+        "width",
+        "plain",
+        "fit"
+      ],
+      "brief": "A shopper brings an old buckle to a shop, explains that she wants a plain belt to use with it, compares belt widths, and chooses one that fits through the buckle.",
+      "storyPattern": {
+        "goal": "Find a replacement belt that works with a buckle she already owns",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Explain that she wants to reuse her old buckle and compare belt widths",
+        "outcome": "Choose a belt that fits through the buckle"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "late-arriver-enters-a-small-show",
+      "domain": "arts_events",
+      "scenario": "late_arrival_and_quiet_entry_between_scenes",
+      "lexicalThemes": [
+        "live performance",
+        "arrival",
+        "quiet entry"
+      ],
+      "targetVocabulary": [
+        "late",
+        "usher",
+        "scene",
+        "side entrance",
+        "quietly"
+      ],
+      "brief": "A visitor arrives late to a small performance, asks the usher if she can enter quietly between scenes, and follows the usher's directions to the side entrance without disturbing the audience.",
+      "storyPattern": {
+        "goal": "Join a performance after arriving late without disturbing the audience",
+        "relationship": "Visitor and usher at a performance",
+        "interaction": "Ask whether there is a quiet moment to enter",
+        "outcome": "Use the side entrance between scenes"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "user-shows-a-redacted-screen-error",
+      "domain": "digital_accounts",
+      "scenario": "covering_account_details_to_get_help_with_an_error",
+      "lexicalThemes": [
+        "online account",
+        "privacy",
+        "screen message"
+      ],
+      "targetVocabulary": [
+        "error",
+        "screen",
+        "cover",
+        "details",
+        "message"
+      ],
+      "brief": "A woman covers her name and account details before showing a friend an account error. Her friend reads the message, and they identify the next step shown on the screen.",
+      "storyPattern": {
+        "goal": "Get help understanding an account error without exposing personal details",
+        "relationship": "Account user and trusted friend",
+        "interaction": "Cover private information while showing the error message",
+        "outcome": "The friend can read the error and help identify the next on-screen step"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "resident-reuses-a-large-cardboard-box",
+      "domain": "municipal_services",
+      "scenario": "resident_finds_nearby_separate_cage_for_large_cardboard",
+      "lexicalThemes": [
+        "recycling",
+        "cardboard packaging",
+        "shared collection spaces"
+      ],
+      "targetVocabulary": [
+        "קרטון",
+        "ארגז",
+        "פח מחזור",
+        "כלוב איסוף",
+        "ליד"
+      ],
+      "brief": "Maya has a large cardboard box that will not fit in the usual recycling bin. She asks a municipal worker where to put it, and he points out a nearby separate collection cage.",
+      "storyPattern": {
+        "goal": "Put oversized cardboard in a suitable collection place",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Explain that the box does not fit in the usual recycling bin and ask where it can go",
+        "outcome": "Find the separate collection cage nearby"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "shopper-checks-for-a-seasonal-product",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_finds_fresh_figs_on_a_small_display_by_the_entrance",
+      "lexicalThemes": [
+        "seasonal food",
+        "shopping",
+        "store displays"
+      ],
+      "targetVocabulary": [
+        "fresh figs",
+        "arrive",
+        "display",
+        "entrance",
+        "choose"
+      ],
+      "brief": "At the supermarket, a shopper asks a worker whether fresh figs have arrived. The worker points to a small display by the entrance, and the shopper chooses a few for a meal.",
+      "storyPattern": {
+        "goal": "Find a seasonal ingredient for a meal",
+        "relationship": "Shopper and supermarket worker",
+        "interaction": "Ask whether the seasonal item has arrived",
+        "outcome": "Find it on a nearby display and choose some"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "friend-leaves-before-dessert",
+      "domain": "family_friends",
+      "scenario": "guest_leaves_before_dessert_and_takes_a_wrapped_piece",
+      "lexicalThemes": [
+        "dinner with friends",
+        "leaving politely",
+        "dessert",
+        "getting a ride"
+      ],
+      "targetVocabulary": [
+        "host",
+        "leave",
+        "before dessert",
+        "ride",
+        "wrap"
+      ],
+      "brief": "At dinner with friends, Yael tells the host she needs to leave before dessert because her ride will arrive soon. The host wraps a piece of cake for her, and Yael thanks everyone and says goodbye.",
+      "storyPattern": {
+        "goal": "Leave a gathering at a particular time without seeming abrupt",
+        "relationship": "Guest and host at a dinner with friends",
+        "interaction": "Explain the need to leave before dessert and respond to the host’s offer",
+        "outcome": "Take a wrapped piece of dessert and say goodbye"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "employee-clarifies-a-short-task-instruction",
+      "domain": "employment_jobs",
+      "scenario": "employee_clarifies_which_shelf_to_restock",
+      "lexicalThemes": [
+        "work instructions",
+        "admitting a misunderstanding",
+        "restocking shelves"
+      ],
+      "targetVocabulary": [
+        "misunderstood",
+        "shelf",
+        "restock",
+        "correct",
+        "start"
+      ],
+      "brief": "At work, an employee realizes she misunderstood which shelf to restock. She tells her coworker and asks which shelf is correct; he points it out, and she starts restocking it.",
+      "storyPattern": {
+        "goal": "Avoid restocking the wrong shelf",
+        "relationship": "Coworkers handling a shared shop task",
+        "interaction": "Admit a misunderstanding and ask the coworker to clarify the intended shelf",
+        "outcome": "Identify the correct shelf and begin the task there"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "policyholder-sends-a-photo-of-a-torn-bag",
+      "domain": "insurance_claims",
+      "scenario": "policyholder_photographs_and_describes_a_tear_in_her_bag_lining",
+      "lexicalThemes": [
+        "insurance",
+        "visible damage",
+        "photos",
+        "describing damage"
+      ],
+      "targetVocabulary": [
+        "tear",
+        "lining",
+        "photo",
+        "describe",
+        "attach"
+      ],
+      "brief": "A woman notices a tear in the lining of her everyday bag, takes a clear close-up photo, and attaches it to a short message to her insurer describing only what she can see.",
+      "storyPattern": {
+        "goal": "Share a clear record of visible damage without guessing its cause",
+        "relationship": "Policyholder preparing a message about her own belongings",
+        "interaction": "Photograph the damage and describe only what is visible",
+        "outcome": "Attach the photo to a concise message"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "visitor-asks-about-entry-after-the-doors-close",
+      "domain": "arts_events",
+      "scenario": "visitor_joins_guided_talk_after_arriving_late",
+      "lexicalThemes": [
+        "exhibition",
+        "guided talk",
+        "late arrival"
+      ],
+      "targetVocabulary": [
+        "exhibition",
+        "guided talk",
+        "doorway",
+        "join",
+        "quietly"
+      ],
+      "brief": "A visitor arrives just after the doors to a small exhibition room have closed and asks a staff member whether she can still join the guided talk. The staff member nods toward the open doorway, and she enters quietly.",
+      "storyPattern": {
+        "goal": "Join an ongoing public talk without interrupting it",
+        "relationship": "Visitor and exhibition staff member",
+        "interaction": "Ask whether it is possible to enter after the doors have closed",
+        "outcome": "Receive an indication that she can enter quietly"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "cook-saves-her-place-in-a-shared-recipe",
+      "domain": "food_cooking",
+      "scenario": "cook_marks_the_last_completed_step_in_a_printed_recipe",
+      "lexicalThemes": [
+        "cooking",
+        "recipes",
+        "following instructions"
+      ],
+      "targetVocabulary": [
+        "recipe",
+        "step",
+        "instruction",
+        "mark",
+        "pencil"
+      ],
+      "brief": "While cooking in a busy kitchen, I briefly lose track of which recipe step I have completed. I reread the last instruction, mark it with a pencil, and continue with the next step.",
+      "storyPattern": {
+        "goal": "Keep track of progress while following a recipe",
+        "relationship": "Cook managing her own meal preparation",
+        "interaction": "Reread the last instruction and mark the completed step",
+        "outcome": "Continue confidently with the next step"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "customer-asks-tailor-to-adjust-shirt-for-overhead-movement",
+      "domain": "personal_services",
+      "scenario": "customer_requests_more_room_across_shirt_back_for_overhead_movement",
+      "lexicalThemes": [
+        "clothing fit",
+        "body movement",
+        "explaining a preference",
+        "tailoring adjustments"
+      ],
+      "targetVocabulary": [
+        "shirt",
+        "shoulders",
+        "back",
+        "sleeves",
+        "seam",
+        "pull tight",
+        "raise my arms",
+        "more room",
+        "try it on again"
+      ],
+      "brief": "Yael tries on a shirt at a neighborhood tailor’s shop, explains that it pulls across her back when she raises her arms at work, clarifies that the sleeves fit well, and agrees with the tailor to adjust the back seams. Afterward she tries it on again and can lift her arms more easily.",
+      "storyPattern": {
+        "goal": "Get a garment adjusted so it allows comfortable movement",
+        "relationship": "Customer and tailor discussing the customer's own shirt",
+        "interaction": "Show where the shirt pulls, explain when it restricts movement, and clarify which area needs adjustment",
+        "outcome": "Agree on an adjustment to the back seams, then try the shirt again and find movement easier"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "resident-reports-smudged-parcel-barcode-at-post-office",
+      "domain": "postal_parcels",
+      "scenario": "resident_replaces_smudged_barcode_on_outgoing_parcel_label",
+      "lexicalThemes": [
+        "sending a parcel",
+        "labels and barcodes",
+        "checking address details",
+        "clarifying what to do"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "label",
+        "barcode",
+        "smudged",
+        "address",
+        "print again",
+        "confirm the details",
+        "stick it on",
+        "hand it over"
+      ],
+      "brief": "A resident sending a parcel notices that its barcode is smudged, confirms the readable destination address with the clerk, receives a reprinted label, attaches it flat, and hands over the parcel.",
+      "storyPattern": {
+        "goal": "Send a parcel with a readable, usable label",
+        "relationship": "Resident sending her own parcel and a post-office clerk",
+        "interaction": "Explain that the barcode is smudged while the address remains readable, then ask whether any action is needed",
+        "outcome": "Confirm the destination details, get a replacement label, and attach it before handing over the parcel"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "dog-owner-briefs-pet-sitter-on-reactive-dog",
+      "domain": "pets_veterinary",
+      "scenario": "owner_briefs_pet_sitter_on_reactive_dog_before_evening_walk",
+      "lexicalThemes": [
+        "pet care",
+        "explaining an animal's behavior",
+        "walking routines",
+        "agreeing on a practical approach"
+      ],
+      "targetVocabulary": [
+        "pet sitter",
+        "leash",
+        "unfamiliar dogs",
+        "gets tense",
+        "cross to the other side",
+        "give space",
+        "quieter route",
+        "walking pouch"
+      ],
+      "brief": "In the evening, a dog owner meets Dana in the building courtyard and explains that her dog is comfortable with people but gets tense when unfamiliar dogs approach. She describes crossing to the other side of the street rather than letting the dogs meet, and suggests a quieter route near the garden. They agree Dana will keep the leash short and give other dogs space. The owner hands over the leash and the dog's usual walking pouch, and Dana takes him along the agreed route without an uncomfortable encounter.",
+      "storyPattern": {
+        "goal": "Help a caregiver handle a pet comfortably around a known trigger",
+        "relationship": "Dog owner and pet sitter preparing for a short handover",
+        "interaction": "The owner explains the dog's reaction to unfamiliar dogs, distinguishes it from his behavior with people, and describes her usual response; the sitter asks about the walking routine",
+        "outcome": "They agree on a quieter route and a way to give other dogs space, then the owner hands over the leash and walking supplies"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "customer-asks-bank-about-unrecognized-card-transaction",
+      "domain": "banking_credit",
+      "scenario": "customer_matches_unrecognized_card_transaction_to_receipt_before_reporting",
+      "lexicalThemes": [
+        "banking conversation",
+        "describing an unfamiliar transaction",
+        "checking a receipt",
+        "correcting a mistaken impression"
+      ],
+      "targetVocabulary": [
+        "card transaction",
+        "account",
+        "recognize",
+        "shop name",
+        "date",
+        "amount",
+        "receipt",
+        "match",
+        "I’m not sure"
+      ],
+      "brief": "At a bank branch, Maya is unsure about a card charge. She and teller Amir compare its date and amount with a receipt, recognize her purchase under a different shop name, and end the inquiry.",
+      "storyPattern": {
+        "goal": "Determine whether an unfamiliar card transaction is actually the customer's purchase",
+        "relationship": "Maya is the bank customer and owns the account and receipt; Amir is the teller who helps compare the displayed details",
+        "interaction": "Maya describes her uncertainty without claiming to know what happened; Amir asks about the shop name and date, then they compare the transaction with her receipt",
+        "outcome": "They match the amount and date to Maya's purchase under a different shop name; she confirms it is hers and ends the inquiry without assuming anything about bank policy"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-20",
+      "storyId": "coworkers-make-space-for-a-speaker-to-finish-a-point",
+      "domain": "work_pay",
+      "scenario": "coworkers_reorder_tasks_after_one_explains_a_dependency",
+      "lexicalThemes": [
+        "work meetings",
+        "holding the floor politely",
+        "explaining task dependencies",
+        "agreeing on a revised plan"
+      ],
+      "targetVocabulary": [
+        "meeting",
+        "finish my point",
+        "interrupt",
+        "task order",
+        "depends on",
+        "sample",
+        "start with",
+        "revise the plan"
+      ],
+      "brief": "During a team meeting, Dana asks to finish her point after Uri interrupts. She explains that one task depends on receiving a sample, so the team agrees to begin with the independent task. Dana will prepare it today, and Uri will revise the shared paper plan.",
+      "storyPattern": {
+        "goal": "Explain why starting a dependent work task now could mean repeating it",
+        "relationship": "Dana and Uri are coworkers planning the team's tasks together",
+        "interaction": "Dana politely asks to finish after Uri interrupts, explains the dependency, and confirms Uri's understanding of her suggestion",
+        "outcome": "They agree to start with the independent task; Dana prepares it today and Uri revises the shared paper plan"
+      },
+      "edition": "bet"
     }
   ]
 }
