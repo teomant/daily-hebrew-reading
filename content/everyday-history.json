@@ -67772,6 +67772,1355 @@
         "outcome": "They agree to start with the independent task; Dana prepares it today and Uri revises the shared paper plan"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-checks-rental-drill-bit",
+      "domain": "shopping_returns",
+      "scenario": "customer_identifies_included_drill_bit_before_renting_tool",
+      "lexicalThemes": [
+        "tool rental",
+        "drill bits",
+        "size",
+        "checking an item"
+      ],
+      "targetVocabulary": [
+        "drill",
+        "bit",
+        "included",
+        "size",
+        "match"
+      ],
+      "brief": "At a tool-rental counter, a customer asks which drill bit comes with the rented drill for making a small hole in a wooden board. The assistant shows her the bit, and she checks its size.",
+      "storyPattern": {
+        "goal": "Identify the included accessory that suits a small task",
+        "relationship": "Customer and tool-rental assistant",
+        "interaction": "Explain the intended task and ask which accessory comes with the rental",
+        "outcome": "See the included bit and check that its size suits the task"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "traveler-reattaches-torn-luggage-tag",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_reattaches_torn_luggage_tag_at_information_desk",
+      "lexicalThemes": [
+        "luggage tag",
+        "torn strap",
+        "fastening",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "tag",
+        "strap",
+        "torn",
+        "reattach",
+        "stay attached"
+      ],
+      "brief": "At a day-trip information desk, a traveler shows a staff member the torn strap on her luggage tag. The staff member reattaches it, and the traveler checks that it stays on the bag.",
+      "storyPattern": {
+        "goal": "Keep a luggage tag attached after its strap tears",
+        "relationship": "Traveler and information-desk staff member",
+        "interaction": "Show the loose tag and ask for a quick way to fasten it",
+        "outcome": "The staff member reattaches the strap, and the traveler checks that the tag stays in place"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "friends-choose-a-shaded-rest-stop",
+      "domain": "nature_outdoors",
+      "scenario": "family_group_moves_from_sunny_bench_to_nearby_shade",
+      "lexicalThemes": [
+        "outdoor walk",
+        "shade",
+        "resting place",
+        "group choice"
+      ],
+      "targetVocabulary": [
+        "shade",
+        "bench",
+        "sunny",
+        "rest",
+        "nearby"
+      ],
+      "brief": "During a walk with the children, a parent points out that the sunny bench is too hot and suggests resting in the shade under a nearby tree. The group moves together and rests there.",
+      "storyPattern": {
+        "goal": "Find a comfortable place for a brief group rest",
+        "relationship": "Adults and children walking together",
+        "interaction": "Explain why the sunny spot is uncomfortable and suggest a shaded alternative",
+        "outcome": "Move together to a nearby shaded resting place"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "friend-asks-what-kind-of-help-is-wanted",
+      "domain": "family_friends",
+      "scenario": "friend_offers_a_choice_between_shopping_help_and_a_ride",
+      "lexicalThemes": [
+        "offering help",
+        "preferences",
+        "errands",
+        "choosing"
+      ],
+      "targetVocabulary": [
+        "help",
+        "shopping",
+        "ride",
+        "more useful",
+        "choose"
+      ],
+      "brief": "Noa has several errands today. Her friend asks whether help with shopping or a ride would be more useful. Noa chooses a ride, and they go together.",
+      "storyPattern": {
+        "goal": "Offer practical support in a way that matches a friend's preference",
+        "relationship": "Two friends discussing errands",
+        "interaction": "Offer help with shopping or a ride and let the friend choose what would be useful",
+        "outcome": "Agree on the preferred kind of help and go together"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-finds-duvet-sized-washing-machine",
+      "domain": "personal_services",
+      "scenario": "customer_checks_large_duvet_in_laundromat_machine",
+      "lexicalThemes": [
+        "laundromat",
+        "duvet",
+        "machine size",
+        "checking fit"
+      ],
+      "targetVocabulary": [
+        "שמיכת פוך",
+        "מכונה",
+        "גדולה",
+        "תוף",
+        "מתאימה"
+      ],
+      "brief": "A customer at a neighborhood laundromat asks which machine has room for her large duvet. The attendant points out a larger machine, and she puts the duvet inside to check that it fits.",
+      "storyPattern": {
+        "goal": "Find a machine that can accommodate a bulky household item",
+        "relationship": "Customer and laundromat attendant",
+        "interaction": "Describe the item and ask which machine has enough room",
+        "outcome": "Identify a larger machine and check that the duvet fits"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "traveler-orders-early-breakfast-to-go",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_takes_a_simple_breakfast_for_an_early_departure",
+      "lexicalThemes": [
+        "breakfast",
+        "early departure",
+        "takeaway food",
+        "travel"
+      ],
+      "targetVocabulary": [
+        "breakfast",
+        "early",
+        "take away",
+        "roll",
+        "fruit"
+      ],
+      "brief": "A traveler setting out early asks a hotel attendant for a simple breakfast to take along. The attendant packs a roll and fruit, and she takes the bag with her.",
+      "storyPattern": {
+        "goal": "Have a simple breakfast ready to carry on an early outing",
+        "relationship": "Traveler and hotel attendant",
+        "interaction": "Explain the early departure and ask for breakfast to take away",
+        "outcome": "Receive a small packed breakfast and take it along"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-weighs-nuts-without-her-jar",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_weighs_nuts_after_worker_places_empty_jar_on_scale",
+      "lexicalThemes": [
+        "bulk foods",
+        "reusable jar",
+        "weighing",
+        "weight"
+      ],
+      "targetVocabulary": [
+        "jar",
+        "empty",
+        "scale",
+        "weigh",
+        "weight"
+      ],
+      "brief": "At a supermarket bulk-food counter, a shopper asks the worker to weigh her empty reusable jar before filling it with nuts, so the jar's weight is not counted. The worker weighs the empty jar first, fills it with nuts, and tells the shopper the displayed weight.",
+      "storyPattern": {
+        "goal": "Weigh loose food without counting the container's weight",
+        "relationship": "Shopper and bulk-food counter worker",
+        "interaction": "The shopper asks to weigh the empty jar first, before the worker adds nuts",
+        "outcome": "The worker places the empty jar on the scale, fills it with nuts, and tells the shopper the weight"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "teammate-offers-beginner-a-different-game-role",
+      "domain": "sports_recreation",
+      "scenario": "teammate_offers_beginner_a_simple_alternative_role_in_a_game",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "roles",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "rules",
+        "score",
+        "role",
+        "turn",
+        "join"
+      ],
+      "brief": "During a casual team game, Maya is unsure how to keep score. Noa offers her the manageable role of announcing whose turn it is, and Maya joins in by announcing Dani's turn.",
+      "storyPattern": {
+        "goal": "Include a beginner in a game through a role that feels manageable",
+        "relationship": "Two adults playing a casual team game",
+        "interaction": "The beginner admits uncertainty, and a teammate suggests a different role",
+        "outcome": "The beginner accepts the role and participates by announcing turns"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-chooses-accessible-route-map",
+      "domain": "municipal_services",
+      "scenario": "visitor_asks_for_and_follows_a_large_printed_route_map_at_a_neighborhood_event",
+      "lexicalThemes": [
+        "neighborhood event",
+        "printed map",
+        "route",
+        "readability"
+      ],
+      "targetVocabulary": [
+        "map",
+        "route",
+        "larger",
+        "read",
+        "follow"
+      ],
+      "brief": "At a neighborhood event, a visitor finds the small printed route map hard to read, asks the organizer for a larger copy, and follows the route on the unfolded map with a finger.",
+      "storyPattern": {
+        "goal": "Read a route map clearly enough to follow it",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain that the small map is hard to read and ask for a larger copy",
+        "outcome": "The organizer unfolds a larger map, and the visitor traces the route with a finger"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-takes-a-shaded-break-with-children",
+      "domain": "nature_outdoors",
+      "scenario": "adult_pauses_walk_and_sets_out_water_for_children_in_shade",
+      "lexicalThemes": [
+        "outdoor walk",
+        "children",
+        "water break",
+        "shade"
+      ],
+      "targetVocabulary": [
+        "pause",
+        "sit",
+        "water bottle",
+        "drink",
+        "shaded"
+      ],
+      "brief": "During an outdoor walk, an adult suggests that the children sit on a low wall in the shade, opens their water bottles, and they drink before continuing.",
+      "storyPattern": {
+        "goal": "Give children a brief, comfortable water break during a walk",
+        "relationship": "Adult and children walking together",
+        "interaction": "Suggest a short stop in the shade and take out the water bottles",
+        "outcome": "Children sit down and drink before the walk continues"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "neighbors-agree-on-sofa-collection-location",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_neighbor_choose_unobstructive_spot_for_sofa_collection",
+      "lexicalThemes": [
+        "sofa collection",
+        "shared entrance",
+        "making room",
+        "neighbors"
+      ],
+      "targetVocabulary": [
+        "sofa",
+        "collect",
+        "entrance",
+        "block",
+        "corner"
+      ],
+      "brief": "A tenant takes an old sofa out of her home for collection. She asks her neighbor whether its place beside the building entrance blocks access. The neighbor points out an open corner by the wall, and the tenant moves the sofa there.",
+      "storyPattern": {
+        "goal": "Leave a bulky item ready for collection without blocking a shared entrance",
+        "relationship": "Tenant and neighbor sharing a building entrance",
+        "interaction": "Ask whether the sofa's current spot blocks access and consider a nearby alternative",
+        "outcome": "Move the sofa to an open corner beside the wall"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "adult-jewelry-maker-compares-fasteners",
+      "domain": "creative_hobbies",
+      "scenario": "jewelry_maker_compares_fasteners_for_easy_one_hand_use",
+      "lexicalThemes": [
+        "jewelry making",
+        "comparing options",
+        "describing ease of use",
+        "trying and choosing"
+      ],
+      "targetVocabulary": [
+        "clasp",
+        "fastener",
+        "hook",
+        "stiff",
+        "easy to open",
+        "try",
+        "choose",
+        "one hand"
+      ],
+      "brief": "At a neighborhood craft table, a necklace maker compares two fasteners with a fellow maker, chooses a small hook clasp that she can open with one hand, and tests that it stays closed while remaining easy to open.",
+      "storyPattern": {
+        "goal": "Choose a fastening method that is comfortable to use",
+        "relationship": "Two adults sharing a creative workspace",
+        "interaction": "Explain a practical preference and compare how two options work",
+        "outcome": "Choose and test the easier fastener on the finished piece"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-asks-about-report-abbreviation",
+      "domain": "health_appointments",
+      "scenario": "Michal asks her doctor to explain a report abbreviation",
+      "lexicalThemes": [
+        "medical appointment conversation",
+        "asking for plain language",
+        "clarifying written information",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "דוח",
+        "קיצור",
+        "מילים פשוטות",
+        "מדידה",
+        "משפט",
+        "להסביר",
+        "להבין",
+        "לרשום"
+      ],
+      "brief": "At the end of a routine appointment, Michal asks her doctor to explain an unfamiliar abbreviation in her report in plain language. He says it names a measurement and points to the accompanying value; Michal restates what she understood and notes the term in case she wants to ask again at a future appointment.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar abbreviation in a personal report without guessing",
+        "relationship": "Adult patient and clinician at a routine appointment",
+        "interaction": "Point to the unclear term, ask for an everyday explanation, and restate it to confirm understanding",
+        "outcome": "Understand that the abbreviation refers to a measurement in the report, see its accompanying value, and note the term to ask about again if needed"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-compares-tile-samples-in-daylight",
+      "domain": "home_repairs_utilities",
+      "scenario": "housemates_compare_kitchen_tile_samples_by_the_window_and_choose_one",
+      "lexicalThemes": [
+        "home improvement",
+        "comparing colors",
+        "giving an opinion",
+        "making a practical choice"
+      ],
+      "targetVocabulary": [
+        "tile sample",
+        "daylight",
+        "shade",
+        "counter",
+        "cabinet",
+        "brighter",
+        "darker",
+        "prefer",
+        "choose"
+      ],
+      "brief": "Michal brings two tile samples home and compares them with her housemate Itai in daylight. She chooses the second sample and takes it back to the shop to confirm the selection before ordering.",
+      "storyPattern": {
+        "goal": "Choose a finish that works with the existing room",
+        "relationship": "Housemates considering a home improvement together",
+        "interaction": "Compare options in the actual setting, express a concern, and offer a reasoned perspective",
+        "outcome": "Select the preferred sample and take it back to confirm the purchase choice"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "library-volunteer-checks-language-for-book-donations",
+      "domain": "community_activities",
+      "scenario": "resident_and_library_volunteer_sort_donated_books_together",
+      "lexicalThemes": [
+        "library donations",
+        "asking what is useful",
+        "describing book condition",
+        "sorting and agreeing on next steps"
+      ],
+      "targetVocabulary": [
+        "book",
+        "library",
+        "language",
+        "children’s book",
+        "novel",
+        "notes",
+        "condition",
+        "separate",
+        "sort"
+      ],
+      "brief": "Noa brings children’s books and novels to a neighborhood library. She and Eitan, the volunteer receiving donations, check their condition and language together, separate books with notes from clean copies, and leave only suitable books at the library.",
+      "storyPattern": {
+        "goal": "Offer books to a community resource while respecting its needs",
+        "relationship": "Resident donating books and library volunteer receiving them",
+        "interaction": "Describe the books, ask whether they are useful, and clarify how their condition affects acceptance",
+        "outcome": "Sort the books together and leave suitable clean copies at the library"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "driver-and-attendant-recover-parking-ticket",
+      "domain": "driving_parking",
+      "scenario": "driver_recovers_parking_ticket_kept_by_exit_machine",
+      "lexicalThemes": [
+        "parking garage",
+        "explaining a machine problem",
+        "giving identifying details",
+        "clarifying directions and resolving an issue"
+      ],
+      "targetVocabulary": [
+        "parking ticket",
+        "machine",
+        "kept",
+        "payment receipt",
+        "level",
+        "approximately",
+        "side space",
+        "replacement ticket",
+        "exit barrier"
+      ],
+      "brief": "At a parking garage exit, Yael tells Amir that the payment machine kept her parking ticket. After she gives the level and approximate arrival time, Amir asks her to move to a side space, checks the entry details, and brings a replacement ticket. He explains where to use it, and Yael confirms that it opens the exit barrier and drives out.",
+      "storyPattern": {
+        "goal": "Leave a parking garage after the payment machine keeps the ticket",
+        "relationship": "Driver seeking help from the garage attendant responsible for the exit",
+        "interaction": "Describe what happened, answer identifying questions, and clarify where to wait without blocking traffic",
+        "outcome": "Receive a replacement ticket, use it at the exit, and drive away"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-checks-rental-drill-bit",
+      "domain": "shopping_returns",
+      "scenario": "customer_identifies_included_drill_bit_before_renting_tool",
+      "lexicalThemes": [
+        "tool rental",
+        "drill bits",
+        "size",
+        "checking an item"
+      ],
+      "targetVocabulary": [
+        "מקדחה",
+        "מקדח",
+        "מקבלת",
+        "גודל",
+        "מתאים"
+      ],
+      "brief": "A customer rented a drill to make a small hole in a wooden board. She asked which drill bit came with it, the employee pointed it out, and she checked that its size suited her task.",
+      "storyPattern": {
+        "goal": "Identify the included accessory that suits a small task",
+        "relationship": "Customer and tool-rental assistant",
+        "interaction": "The customer explained her intended task and asked which drill bit came with the rental; the employee pointed it out.",
+        "outcome": "The customer checked the bit's size and found that it suited the hole she wanted to make."
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "traveler-reattaches-torn-luggage-tag",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_reattaches_torn_luggage_tag_at_information_desk",
+      "lexicalThemes": [
+        "luggage tag",
+        "torn strap",
+        "fastening",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "תג",
+        "רצועה",
+        "נקרע",
+        "לחבר",
+        "נשאר מחובר"
+      ],
+      "brief": "On a day trip, a traveler asks an information-desk worker to reattach the torn strap of her luggage tag. The worker threads it through the tag, and the traveler checks that it stays attached.",
+      "storyPattern": {
+        "goal": "Keep a luggage tag attached after its strap tears",
+        "relationship": "Traveler and information-desk staff member",
+        "interaction": "Show the loose tag and ask for a quick way to fasten it",
+        "outcome": "Reattach the strap and check that the tag stays in place"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "friends-choose-a-shaded-rest-stop",
+      "domain": "nature_outdoors",
+      "scenario": "family_group_moves_from_sunny_bench_to_nearby_tree_shade",
+      "lexicalThemes": [
+        "outdoor walk",
+        "shade",
+        "resting place",
+        "group choice"
+      ],
+      "targetVocabulary": [
+        "shade",
+        "bench",
+        "sunny",
+        "rest",
+        "nearby"
+      ],
+      "brief": "During a walk in a park with the children, the group stopped by a sunny bench. It was too hot, so one adult suggested resting in the nearby shade, and everyone moved there together.",
+      "storyPattern": {
+        "goal": "Find a comfortable place for a brief group rest",
+        "relationship": "An adult and children walking together",
+        "interaction": "Explain that the sunny bench is too hot and suggest sitting in nearby shade",
+        "outcome": "Move together to rest in the shade of a nearby tree"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "friend-asks-what-kind-of-help-is-wanted",
+      "domain": "family_friends",
+      "scenario": "friend_chooses_a_ride_for_errands",
+      "lexicalThemes": [
+        "offering help",
+        "preferences",
+        "errands",
+        "choosing"
+      ],
+      "targetVocabulary": [
+        "עזרה",
+        "קניות",
+        "נסיעה",
+        "עדיף",
+        "לבחור"
+      ],
+      "brief": "Two friends discuss several errands. One friend offers either help with shopping or a ride; the other chooses a ride, and they go together.",
+      "storyPattern": {
+        "goal": "Offer practical support in a way that matches a friend's preference",
+        "relationship": "Two friends discussing errands",
+        "interaction": "Offer help with shopping or a ride and let the friend choose what would be useful",
+        "outcome": "The friend chooses a ride, and they go together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-finds-duvet-sized-washing-machine",
+      "domain": "personal_services",
+      "scenario": "customer_checks_machine_for_large_duvet",
+      "lexicalThemes": [
+        "laundromat",
+        "duvet",
+        "machine size",
+        "checking fit"
+      ],
+      "targetVocabulary": [
+        "שמיכת פוך",
+        "מכונה",
+        "גדול",
+        "תוף",
+        "להתאים"
+      ],
+      "brief": "A customer brings a large duvet to a neighborhood laundromat, asks the attendant which machine has a bigger drum, and checks that the duvet fits inside.",
+      "storyPattern": {
+        "goal": "Find a machine that can accommodate a bulky household item",
+        "relationship": "Customer and laundromat attendant",
+        "interaction": "Describe the item and ask which machine has enough room",
+        "outcome": "Identify a larger machine and check that the duvet fits"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "traveler-orders-early-breakfast-to-go",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_takes_a_simple_breakfast_for_an_early_departure",
+      "lexicalThemes": [
+        "breakfast",
+        "early departure",
+        "takeaway food",
+        "travel"
+      ],
+      "targetVocabulary": [
+        "breakfast",
+        "early",
+        "take away",
+        "roll",
+        "fruit"
+      ],
+      "brief": "Before leaving early for a trip, the traveler asks the hotel attendant for a simple breakfast to take along. The attendant packs a roll and fruit, and the traveler takes the bag.",
+      "storyPattern": {
+        "goal": "Have a simple breakfast ready to carry on an early outing",
+        "relationship": "Traveler and hotel attendant",
+        "interaction": "Explain the early departure and ask for breakfast to take away",
+        "outcome": "Receive a small packed breakfast and take it along"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-weighs-nuts-without-her-jar",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_has_reusable_jar_weight_removed_before_nuts_are_weighed",
+      "lexicalThemes": [
+        "bulk foods",
+        "reusable jar",
+        "weighing",
+        "weight"
+      ],
+      "targetVocabulary": [
+        "jar",
+        "empty",
+        "scale",
+        "weigh",
+        "weight"
+      ],
+      "brief": "A shopper asks a bulk-food counter worker to exclude her reusable jar's weight when weighing nuts. The worker weighs the empty jar first, then fills it with nuts.",
+      "storyPattern": {
+        "goal": "Weigh loose food without counting the container's weight",
+        "relationship": "Shopper and bulk-food counter worker",
+        "interaction": "Explain that the jar should not count toward the food weight and request that it be weighed empty first",
+        "outcome": "Set the empty jar on the scale before filling it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "teammate-offers-beginner-a-different-game-role",
+      "domain": "sports_recreation",
+      "scenario": "new_player_chooses_and_announces_the_next_turn_in_a_team_game",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "roles",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "rules",
+        "score",
+        "role",
+        "turn",
+        "join"
+      ],
+      "brief": "During a casual team game, a newcomer is unsure how to keep score. A teammate offers her the manageable role of choosing and announcing whose turn comes next, and she joins the game.",
+      "storyPattern": {
+        "goal": "Include a beginner in a game through a role that feels manageable",
+        "relationship": "Two adults playing a casual team game",
+        "interaction": "The beginner admits uncertainty, and a teammate suggests a different role",
+        "outcome": "The beginner accepts the role and participates by announcing turns"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-chooses-accessible-route-map",
+      "domain": "municipal_services",
+      "scenario": "visitor_reads_and_traces_route_on_large_printed_map_at_neighborhood_event",
+      "lexicalThemes": [
+        "neighborhood event",
+        "printed map",
+        "route",
+        "readability"
+      ],
+      "targetVocabulary": [
+        "מפה",
+        "מסלול",
+        "גדולה",
+        "לקרוא",
+        "לעקוב"
+      ],
+      "brief": "At a neighborhood event, a visitor finds the small printed route map hard to read, asks the organizer for a larger copy, and traces the route on the unfolded map.",
+      "storyPattern": {
+        "goal": "Read a route map clearly enough to follow it",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain that the small map is hard to read and ask for a larger copy",
+        "outcome": "The organizer unfolds a larger map on the table, and the visitor traces the route with a finger"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-takes-a-shaded-break-with-children",
+      "domain": "nature_outdoors",
+      "scenario": "adult_pauses_walk_and_sets_out_water_for_children_in_shade",
+      "lexicalThemes": [
+        "outdoor walk",
+        "children",
+        "water break",
+        "shade"
+      ],
+      "targetVocabulary": [
+        "pause",
+        "sit",
+        "water bottle",
+        "drink",
+        "shaded"
+      ],
+      "brief": "During a walk with the children, an adult suggests sitting in the shade on a low wall, opens their water bottles, and the children drink before the group continues walking.",
+      "storyPattern": {
+        "goal": "Give children a brief, comfortable water break during a walk",
+        "relationship": "Adult and children walking together",
+        "interaction": "Suggest a short stop in the shade and take out the water bottles",
+        "outcome": "Children sit down and drink before the walk continues"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "neighbors-agree-on-sofa-collection-location",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_neighbor_choose_unobstructive_spot_for_sofa_collection",
+      "lexicalThemes": [
+        "sofa collection",
+        "shared entrance",
+        "making room",
+        "neighbors"
+      ],
+      "targetVocabulary": [
+        "sofa",
+        "collect",
+        "entrance",
+        "block",
+        "corner"
+      ],
+      "brief": "A tenant asks her neighbor whether an old sofa by the shared entrance blocks the way. The neighbor suggests an open corner beside the wall, and the tenant moves the sofa there.",
+      "storyPattern": {
+        "goal": "Leave a bulky item ready for collection without blocking a shared entrance",
+        "relationship": "Tenant and neighbor sharing a building entrance",
+        "interaction": "Ask whether the sofa's current spot blocks access and consider a nearby alternative",
+        "outcome": "Move the sofa to an open corner beside the wall"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "adult-jewelry-maker-compares-fasteners",
+      "domain": "creative_hobbies",
+      "scenario": "necklace_maker_tests_a_hook_clasp_at_a_shared_craft_table",
+      "lexicalThemes": [
+        "jewelry making",
+        "comparing fasteners",
+        "describing ease of use",
+        "trying and choosing"
+      ],
+      "targetVocabulary": [
+        "clasp",
+        "fastener",
+        "hook",
+        "stiff",
+        "easy to open",
+        "try",
+        "choose",
+        "one hand"
+      ],
+      "brief": "At a shared craft table, a necklace maker explains that her current clasp is difficult to open with one hand. She and a fellow maker compare two fasteners; the first is too stiff, so she chooses a simple hook clasp, attaches it, and tests that it stays closed while opening easily.",
+      "storyPattern": {
+        "goal": "Choose a fastening method that is comfortable to use",
+        "relationship": "Two adults sharing a creative workspace",
+        "interaction": "Explain a practical preference and compare how two options work",
+        "outcome": "Choose and test the easier fastener on the finished piece"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-asks-about-report-abbreviation",
+      "domain": "health_appointments",
+      "scenario": "patient_clarifies_report_abbreviation_at_routine_appointment",
+      "lexicalThemes": [
+        "medical appointment conversation",
+        "asking for plain language",
+        "clarifying written information",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "report",
+        "abbreviation",
+        "plain language",
+        "measurement",
+        "sentence",
+        "explain",
+        "understand",
+        "repeat in my own words"
+      ],
+      "brief": "At the end of a routine appointment, Yael asks her doctor to explain an unfamiliar abbreviation in her report in plain language. The doctor explains that it refers to a recorded measurement, not a conclusion by itself, and points out the accompanying value. Yael restates the explanation to check her understanding and writes down the abbreviation for a possible follow-up.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar abbreviation in a personal report without guessing",
+        "relationship": "Adult patient and clinician at a routine appointment",
+        "interaction": "Point to the unclear term, ask for an everyday explanation, and restate it to confirm understanding",
+        "outcome": "Understand what the abbreviation refers to in the report and leave knowing what to follow up"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-compares-tile-samples-in-daylight",
+      "domain": "home_repairs_utilities",
+      "scenario": "housemates_compare_kitchen_tile_samples_by_the_window_and_choose_one",
+      "lexicalThemes": [
+        "home improvement",
+        "comparing colors",
+        "giving an opinion",
+        "making a practical choice"
+      ],
+      "targetVocabulary": [
+        "tile sample",
+        "daylight",
+        "shade",
+        "counter",
+        "cabinet",
+        "brighter",
+        "darker",
+        "prefer",
+        "choose"
+      ],
+      "brief": "A resident and her housemate compare two kitchen tile samples beside the counter in daylight. After discussing whether the preferred darker-looking sample will suit the room, the resident chooses it and takes it back to the shop to confirm before ordering.",
+      "storyPattern": {
+        "goal": "Choose a finish that works with the existing room",
+        "relationship": "Housemates considering a home improvement together",
+        "interaction": "Compare options in the actual setting, express a concern, and offer a reasoned perspective",
+        "outcome": "Select the preferred sample and take it back to confirm the purchase choice"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "library-volunteer-checks-language-for-book-donations",
+      "domain": "community_activities",
+      "scenario": "noa_and_eitan_sort_russian_book_donations_at_a_neighborhood_library",
+      "lexicalThemes": [
+        "library donations",
+        "asking what is useful",
+        "book condition",
+        "sorting books together"
+      ],
+      "targetVocabulary": [
+        "ספרים",
+        "ברוסית",
+        "ספרי ילדים",
+        "רומנים",
+        "במצב טוב",
+        "הערות בשוליים",
+        "למיין",
+        "הספרים הנקיים"
+      ],
+      "brief": "At a neighborhood library, Noa brings Russian children’s books and novels. She and Eitan, the volunteer receiving donations, check their condition, separate clean books from copies with notes in the margins, and leave only the clean books at the library.",
+      "storyPattern": {
+        "goal": "Offer books to a community resource while respecting its needs",
+        "relationship": "Noa is a resident donating books; Eitan is the library volunteer receiving them",
+        "interaction": "Noa describes the books and asks if they are useful; Eitan clarifies how their condition affects acceptance and offers a table to sort them together",
+        "outcome": "They sort the books, leave the clean copies at the library, and Noa takes the marked copies home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "driver-and-attendant-recover-parking-ticket",
+      "domain": "driving_parking",
+      "scenario": "driver_recovers_parking_ticket_kept_by_exit_machine",
+      "lexicalThemes": [
+        "parking garage",
+        "explaining a machine problem",
+        "giving identifying details",
+        "clarifying directions and resolving an issue"
+      ],
+      "targetVocabulary": [
+        "parking ticket",
+        "machine",
+        "kept",
+        "payment receipt",
+        "level",
+        "approximately",
+        "side space",
+        "replacement ticket",
+        "exit barrier"
+      ],
+      "brief": "Yael tries to pay at a parking garage exit, but the machine keeps her ticket. She gives attendant Amir identifying details, moves to a marked side space, receives a replacement ticket, and uses it to leave.",
+      "storyPattern": {
+        "goal": "Leave a parking garage after the payment machine keeps the ticket",
+        "relationship": "Driver seeking help from the garage attendant responsible for the exit",
+        "interaction": "Describe what happened, answer identifying questions, and clarify where to wait without blocking traffic",
+        "outcome": "Receive a replacement ticket, use it at the exit, and drive away"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-checks-rental-drill-bit",
+      "domain": "shopping_returns",
+      "scenario": "customer_checks_included_drill_bit_size_for_small_woodworking_task",
+      "lexicalThemes": [
+        "tool rental",
+        "drill bits",
+        "size",
+        "checking an item"
+      ],
+      "targetVocabulary": [
+        "מקדחה",
+        "מקדח",
+        "כלול",
+        "גודל",
+        "מתאים"
+      ],
+      "brief": "At a tool-rental counter, a customer explains that she needs to drill a small hole in a wooden board. She asks which drill bit is included with the rental; the employee points it out, and she checks that its size suits her task.",
+      "storyPattern": {
+        "goal": "Identify the included accessory that suits a small task",
+        "relationship": "Customer and tool-rental assistant",
+        "interaction": "Explain the intended task and ask which accessory comes with the rental",
+        "outcome": "See the included bit and check that its size suits the task"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "traveler-reattaches-torn-luggage-tag",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_reattaches_torn_luggage_tag_at_information_desk",
+      "lexicalThemes": [
+        "luggage tag",
+        "torn strap",
+        "fastening",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "tag",
+        "strap",
+        "torn",
+        "fasten",
+        "stay attached"
+      ],
+      "brief": "During a day trip, a traveler notices that the strap on her luggage tag has torn. She shows it to an information-desk staff member and asks if it can be fastened again. The staff member threads the strap through the tag, and the traveler checks that it stays attached.",
+      "storyPattern": {
+        "goal": "Keep a luggage tag attached after its strap tears",
+        "relationship": "Traveler and information-desk staff member",
+        "interaction": "Show the loose tag and ask for a quick way to fasten it",
+        "outcome": "Reattach the strap and check that the tag stays in place"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "friends-choose-a-shaded-rest-stop",
+      "domain": "nature_outdoors",
+      "scenario": "family_group_moves_from_sunny_bench_to_nearby_shade",
+      "lexicalThemes": [
+        "outdoor walk",
+        "shade",
+        "resting place",
+        "group choice"
+      ],
+      "targetVocabulary": [
+        "shade",
+        "bench",
+        "sunny",
+        "rest",
+        "nearby"
+      ],
+      "brief": "During a walk with the children, the group finds a sunny bench that is too hot for a short rest. One adult suggests the nearby shade under a tree, and everyone moves there and sits together.",
+      "storyPattern": {
+        "goal": "Find a comfortable place for a brief group rest",
+        "relationship": "Adults and children walking together",
+        "interaction": "Explain why the sunny spot is uncomfortable and suggest a shaded alternative",
+        "outcome": "Move together to a nearby shaded resting place"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "friend-asks-what-kind-of-help-is-wanted",
+      "domain": "family_friends",
+      "scenario": "friend_offers_a_choice_between_shopping_help_and_a_ride",
+      "lexicalThemes": [
+        "offering help",
+        "preferences",
+        "errands",
+        "choosing"
+      ],
+      "targetVocabulary": [
+        "help",
+        "shopping",
+        "ride",
+        "more useful",
+        "choose"
+      ],
+      "brief": "Roni has several errands, and her friend asks whether help with shopping or a ride would be more useful. Roni chooses a ride so she can pick up a package and buy a few things, and they go together.",
+      "storyPattern": {
+        "goal": "Offer practical support in a way that matches a friend's preference",
+        "relationship": "Two friends discussing errands",
+        "interaction": "Offer two kinds of help and let the friend choose what would be useful",
+        "outcome": "Agree on the preferred kind of help and do it together"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-finds-duvet-sized-washing-machine",
+      "domain": "personal_services",
+      "scenario": "customer_selects_laundromat_machine_for_large_duvet",
+      "lexicalThemes": [
+        "laundromat",
+        "duvet",
+        "machine size",
+        "checking fit"
+      ],
+      "targetVocabulary": [
+        "duvet",
+        "machine",
+        "large",
+        "drum",
+        "fit"
+      ],
+      "brief": "At a neighborhood laundromat, a customer asks which machine can fit her large duvet, then checks that it fits in the larger machine.",
+      "storyPattern": {
+        "goal": "Find a machine that can accommodate a bulky household item",
+        "relationship": "Customer and laundromat attendant",
+        "interaction": "Describe the item and ask which machine has enough room",
+        "outcome": "Identify a larger machine and check that the duvet fits"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "traveler-orders-early-breakfast-to-go",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_takes_a_simple_breakfast_for_an_early_departure",
+      "lexicalThemes": [
+        "breakfast",
+        "early departure",
+        "takeaway food",
+        "travel"
+      ],
+      "targetVocabulary": [
+        "breakfast",
+        "early",
+        "take away",
+        "roll",
+        "fruit"
+      ],
+      "brief": "A traveler leaving early for a day trip asks a hotel attendant for a simple breakfast to take along. The attendant packs a roll and fruit, and she takes the bag as she leaves.",
+      "storyPattern": {
+        "goal": "Have a simple breakfast ready to carry on an early outing",
+        "relationship": "Traveler and hotel attendant",
+        "interaction": "Explain the early departure and ask for breakfast to take away",
+        "outcome": "Receive a small packed breakfast and take it along"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "shopper-weighs-nuts-without-her-jar",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_has_reusable_jar_weight_removed_before_nuts_are_weighed",
+      "lexicalThemes": [
+        "bulk foods",
+        "reusable jar",
+        "weighing",
+        "weight"
+      ],
+      "targetVocabulary": [
+        "jar",
+        "empty",
+        "scale",
+        "weigh",
+        "weight"
+      ],
+      "brief": "At a supermarket bulk-food counter, a shopper asks the worker to weigh her empty reusable jar first so its weight will not be counted with the nuts. The worker places it on the scale, fills it with nuts, and gives the shopper the displayed weight.",
+      "storyPattern": {
+        "goal": "Weigh loose food without counting the container's weight",
+        "relationship": "Shopper and bulk-food counter worker",
+        "interaction": "The shopper asks the worker to weigh the empty jar first so its weight is not included with the nuts",
+        "outcome": "The worker sets the empty jar on the scale before filling it and gives the shopper the displayed weight"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "teammate-offers-beginner-a-different-game-role",
+      "domain": "sports_recreation",
+      "scenario": "A newcomer takes charge of announcing turns in a casual team game",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "game roles",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "rules",
+        "score",
+        "role",
+        "turn",
+        "join"
+      ],
+      "brief": "During a casual team game, a newcomer is unsure how to keep score. A teammate offers her the manageable role of choosing the next player, and she joins by announcing whose turn it is.",
+      "storyPattern": {
+        "goal": "Include a beginner in a game through a role that feels manageable",
+        "relationship": "Two adults playing a casual team game",
+        "interaction": "The beginner admits uncertainty, and a teammate suggests a different role",
+        "outcome": "The beginner accepts the role and participates by announcing turns"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-chooses-accessible-route-map",
+      "domain": "municipal_services",
+      "scenario": "visitor_uses_large_printed_route_map_at_neighborhood_event",
+      "lexicalThemes": [
+        "neighborhood event",
+        "printed map",
+        "route",
+        "readability"
+      ],
+      "targetVocabulary": [
+        "map",
+        "route",
+        "larger",
+        "read",
+        "follow"
+      ],
+      "brief": "At a neighborhood event, a visitor finds the small route map hard to read, asks the organizer for a larger printed copy, and traces the route on it with a finger.",
+      "storyPattern": {
+        "goal": "Read a route map clearly enough to follow it",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain that the small map is hard to read and ask for a larger copy",
+        "outcome": "The organizer unfolds a larger map on the table, and the visitor traces the route with a finger"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-takes-a-shaded-break-with-children",
+      "domain": "nature_outdoors",
+      "scenario": "family_walk_water_break_beside_shaded_low_wall",
+      "lexicalThemes": [
+        "outdoor walk",
+        "children",
+        "water break",
+        "shade"
+      ],
+      "targetVocabulary": [
+        "pause",
+        "sit",
+        "water bottle",
+        "drink",
+        "shaded"
+      ],
+      "brief": "During an outdoor walk, an adult stops with the children beside a low wall in the shade, asks them to sit, opens their water bottles, and they drink before continuing the walk.",
+      "storyPattern": {
+        "goal": "Give children a brief, comfortable water break during a walk",
+        "relationship": "Adult and children walking together",
+        "interaction": "Suggest a short stop in the shade and take out the water bottles",
+        "outcome": "Children sit down and drink before the walk continues"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "neighbors-agree-on-sofa-collection-location",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_neighbor_choose_unobstructive_spot_for_sofa_collection",
+      "lexicalThemes": [
+        "sofa collection",
+        "shared entrance",
+        "making room",
+        "neighbors"
+      ],
+      "targetVocabulary": [
+        "sofa",
+        "collect",
+        "entrance",
+        "block",
+        "corner"
+      ],
+      "brief": "A tenant arranging collection of her old sofa asks her neighbor whether it can wait beside the shared entrance. He suggests an open corner beside the wall so the doorway stays clear, and she moves the sofa there.",
+      "storyPattern": {
+        "goal": "Leave a bulky item ready for collection without blocking a shared entrance",
+        "relationship": "Tenant and neighbor sharing a building entrance",
+        "interaction": "Ask whether the sofa's current spot blocks access and consider a nearby alternative",
+        "outcome": "Move the sofa to an open corner beside the wall"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "adult-jewelry-maker-compares-fasteners",
+      "domain": "creative_hobbies",
+      "scenario": "jewelry_maker_compares_fasteners_for_easy_one_hand_use",
+      "lexicalThemes": [
+        "jewelry making",
+        "comparing options",
+        "describing ease of use",
+        "trying and choosing"
+      ],
+      "targetVocabulary": [
+        "clasp",
+        "fastener",
+        "hook",
+        "stiff",
+        "easy to open",
+        "try",
+        "choose",
+        "one hand"
+      ],
+      "brief": "At a shared neighborhood craft table, a woman making a necklace compares two clasps with a fellow maker. She chooses a simple hook clasp that she can open with one hand, attaches it, and tests that it stays closed while still opening easily.",
+      "storyPattern": {
+        "goal": "Choose a fastening method that is comfortable to use",
+        "relationship": "Two adults sharing a creative workspace",
+        "interaction": "Explain a practical preference and compare how two options work",
+        "outcome": "Choose and test the easier fastener on the finished piece"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-asks-about-report-abbreviation",
+      "domain": "health_appointments",
+      "scenario": "resident_requests_plain_language_explanation_of_report_abbreviation",
+      "lexicalThemes": [
+        "medical appointment conversation",
+        "asking for plain language",
+        "clarifying written information",
+        "checking understanding"
+      ],
+      "targetVocabulary": [
+        "report",
+        "abbreviation",
+        "plain language",
+        "measurement",
+        "sentence",
+        "explain",
+        "understand",
+        "repeat in my own words"
+      ],
+      "brief": "At the end of a routine appointment, Maya asks her clinician to explain an unfamiliar abbreviation in her report in plain language. The clinician says it refers to a recorded measurement, not a conclusion by itself, and points out the accompanying value. Maya restates the explanation and notes the term for a possible follow-up at her next appointment.",
+      "storyPattern": {
+        "goal": "Understand an unfamiliar abbreviation in a personal report without guessing",
+        "relationship": "Adult patient and clinician at a routine appointment",
+        "interaction": "Point to the unclear term, ask for an everyday explanation, and restate it to confirm understanding",
+        "outcome": "Understand what the abbreviation refers to in the report and leave knowing what to follow up"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "resident-compares-tile-samples-in-daylight",
+      "domain": "home_repairs_utilities",
+      "scenario": "housemates_compare_kitchen_tile_samples_in_daylight_and_confirm_choice",
+      "lexicalThemes": [
+        "home improvement",
+        "comparing colors",
+        "giving an opinion",
+        "making a practical choice"
+      ],
+      "targetVocabulary": [
+        "tile sample",
+        "daylight",
+        "shade",
+        "counter",
+        "cabinet",
+        "brighter",
+        "darker",
+        "prefer",
+        "choose"
+      ],
+      "brief": "Two housemates compare kitchen tile samples beside the counter in daylight. One worries that her preferred sample may make the kitchen too dark; the other points out that the counter and walls are light. They choose the second sample, which the resident takes back to the shop to confirm before ordering.",
+      "storyPattern": {
+        "goal": "Choose a finish that works with the existing room",
+        "relationship": "Housemates considering a home improvement together",
+        "interaction": "Compare options in the actual setting, express a concern, and offer a reasoned perspective",
+        "outcome": "Select the preferred sample and take it back to confirm the purchase choice"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "library-volunteer-checks-language-for-book-donations",
+      "domain": "community_activities",
+      "scenario": "resident_checks_library_acceptance_of_arabic_books_and_sorts_donation",
+      "lexicalThemes": [
+        "library donations",
+        "asking what is useful",
+        "describing book condition",
+        "sorting and agreeing on next steps"
+      ],
+      "targetVocabulary": [
+        "donate",
+        "book",
+        "Arabic",
+        "children’s book",
+        "novel",
+        "condition",
+        "notes in the margins",
+        "sort",
+        "useful"
+      ],
+      "brief": "At a neighborhood library, Noa asks Eitan, the volunteer receiving donations, whether the library can use books in Arabic. She describes the children’s books and novels and explains that most are in good condition, though a few have notes in the margins. Eitan says the clean copies are useful and offers a table so they can sort the books together. Noa leaves the unmarked books in a neat stack and takes the marked copies home.",
+      "storyPattern": {
+        "goal": "Offer books to a community resource while respecting its needs",
+        "relationship": "Resident donating books and library volunteer receiving them",
+        "interaction": "Describe the books, ask whether they are useful, and clarify how condition affects the choice",
+        "outcome": "Sort acceptable books together and leave only the usable copies"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-21",
+      "storyId": "driver-and-attendant-recover-parking-ticket",
+      "domain": "driving_parking",
+      "scenario": "driver_gets_replacement_ticket_after_exit_machine_keeps_ticket",
+      "lexicalThemes": [
+        "parking garage",
+        "explaining a machine problem",
+        "giving identifying details",
+        "clarifying where to wait",
+        "using a replacement ticket"
+      ],
+      "targetVocabulary": [
+        "parking ticket",
+        "payment machine",
+        "receipt",
+        "level",
+        "approximately",
+        "marked side space",
+        "replacement ticket",
+        "exit barrier"
+      ],
+      "brief": "At a parking garage exit, Yael tells Amir, the attendant, that the payment machine kept her ticket. She has no receipt and remembers parking on level three at about six. Amir checks the entry details and asks her to move to a marked side space so she will not block the car behind her. He returns with a replacement ticket, explains that she should use it at the exit machine, and she confirms that it will open the barrier before thanking him.",
+      "storyPattern": {
+        "goal": "Leave a parking garage after the payment machine keeps the ticket",
+        "relationship": "Driver seeking help from the garage attendant responsible for the exit",
+        "interaction": "Describe what happened, answer identifying questions, and clarify where to wait without blocking traffic",
+        "outcome": "Receive a replacement ticket, use it at the exit, and drive away"
+      },
+      "edition": "bet"
     }
   ]
 }
