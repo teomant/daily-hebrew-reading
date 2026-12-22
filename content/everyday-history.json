@@ -69121,6 +69121,1289 @@
         "outcome": "Receive a replacement ticket, use it at the exit, and drive away"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "friends-split-shared-expenses",
+      "domain": "banking_credit",
+      "scenario": "friends_agree_on_a_fair_split_of_shared_picnic_costs",
+      "lexicalThemes": [
+        "shared expenses",
+        "receipt",
+        "fairness",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "split the cost",
+        "equally",
+        "receipt",
+        "agree"
+      ],
+      "brief": "After sharing a picnic, two friends review the grocery receipt and agree to split the drinks equally while the friend who brought most of the food pays for it.",
+      "storyPattern": {
+        "goal": "Agree on a fair way to divide the cost of a shared outing",
+        "relationship": "Two friends who shared a picnic",
+        "interaction": "Disagree with an even split and suggest a compromise based on who provided what",
+        "outcome": "Split the drinks evenly and leave the food cost with the person who bought it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "visitor-finds-public-restroom",
+      "domain": "municipal_services",
+      "scenario": "visitor_follows_signs_to_a_restroom_in_a_public_building",
+      "lexicalThemes": [
+        "public building",
+        "restroom",
+        "directions",
+        "signs"
+      ],
+      "targetVocabulary": [
+        "restroom",
+        "down the hall",
+        "sign",
+        "follow"
+      ],
+      "brief": "A visitor asks a staff member in a public building where the restroom is. The staff member points down the hall, and the visitor follows the signs to it.",
+      "storyPattern": {
+        "goal": "Find a restroom in a public building",
+        "relationship": "Visitor and building staff member",
+        "interaction": "Ask for the nearest restroom",
+        "outcome": "Follow the signs down the hall to the restroom"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "tenant-chooses-picture-hanging-method",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_landlady_choose_a_freestanding_shelf_for_a_picture_instead_of_drilling_into_a_tiled_wall",
+      "lexicalThemes": [
+        "home",
+        "picture",
+        "wall",
+        "preference",
+        "alternative"
+      ],
+      "targetVocabulary": [
+        "תמונה",
+        "אריחים",
+        "לקדוח",
+        "מדף עומד"
+      ],
+      "brief": "A tenant wants to display a picture on a tiled wall without drilling into it, so she and her landlady choose a freestanding shelf instead.",
+      "storyPattern": {
+        "goal": "Display a picture without drilling into a tiled wall",
+        "relationship": "Tenant and landlord discussing a small home choice",
+        "interaction": "Explain a preference against drilling and choose an alternative",
+        "outcome": "Choose a freestanding shelf for the picture"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "coworker-declines-an-extra-task",
+      "domain": "employment_jobs",
+      "scenario": "employee_politely_declines_an_extra_task_to_finish_current_work",
+      "lexicalThemes": [
+        "workload",
+        "priorities",
+        "polite refusal",
+        "report"
+      ],
+      "targetVocabulary": [
+        "I can't right now",
+        "finish",
+        "first",
+        "ask someone else"
+      ],
+      "brief": "At work, a coworker asks Dana to take on an extra task. She politely declines for now because she needs to finish her report first. The coworker agrees to ask someone else, and Dana returns to her report.",
+      "storyPattern": {
+        "goal": "Protect time to finish an active work task",
+        "relationship": "Coworkers working on separate tasks",
+        "interaction": "Politely decline an extra request and explain the immediate priority",
+        "outcome": "The coworker asks someone else, and Dana continues her report"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "user-enlarges-phone-text",
+      "domain": "digital_accounts",
+      "scenario": "phone_user_increases_display_text_size_to_read_a_recipe",
+      "lexicalThemes": [
+        "phone settings",
+        "text size",
+        "reading",
+        "accessibility"
+      ],
+      "targetVocabulary": [
+        "text size",
+        "settings",
+        "increase",
+        "easier to read"
+      ],
+      "brief": "A woman finds the text in a recipe app too small to read comfortably. She increases the phone’s text size in the display settings, and the recipe becomes easier to read.",
+      "storyPattern": {
+        "goal": "Make recipe text easier to read on a phone",
+        "relationship": "Phone user managing her own device",
+        "interaction": "Notice that the text is too small and adjust its display size",
+        "outcome": "The recipe appears larger and is easier to read"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "friends-choose-shareable-dishes",
+      "domain": "food_service_orders",
+      "scenario": "three_friends_order_salad_and_two_small_plates_to_share",
+      "lexicalThemes": [
+        "restaurant",
+        "sharing food",
+        "group choice",
+        "small plates"
+      ],
+      "targetVocabulary": [
+        "share",
+        "small plates",
+        "salad",
+        "order"
+      ],
+      "brief": "Three friends at a restaurant choose a salad and two small plates because they are easy to share, and agree to order them.",
+      "storyPattern": {
+        "goal": "Choose a meal that is easy for three friends to share",
+        "relationship": "Three friends dining together",
+        "interaction": "One friend suggests a combination of dishes suited to sharing, and the others agree",
+        "outcome": "They order a salad and two small plates"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "hikers-take-turns-watching-bags",
+      "domain": "nature_outdoors",
+      "scenario": "friends_take_turns_staying_with_bags_at_a_viewpoint",
+      "lexicalThemes": [
+        "day outing",
+        "bags",
+        "taking turns",
+        "water"
+      ],
+      "targetVocabulary": [
+        "stay with the bags",
+        "take turns",
+        "fill the bottles",
+        "switch"
+      ],
+      "brief": "Two friends stop at a viewpoint and take turns staying with their bags while each fills a water bottle at a nearby fountain.",
+      "storyPattern": {
+        "goal": "Keep their bags watched while both friends refill water",
+        "relationship": "Two friends on an outdoor outing",
+        "interaction": "Suggest taking turns staying with the bags",
+        "outcome": "One friend watches the bags while the other fills bottles, then they switch"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-requests-deeper-pocket",
+      "domain": "personal_services",
+      "scenario": "customer_requests_a_deeper_jacket_pocket_to_keep_phone_in_place",
+      "lexicalThemes": [
+        "clothing alteration",
+        "pocket",
+        "practical request",
+        "phone"
+      ],
+      "targetVocabulary": [
+        "pocket",
+        "deeper",
+        "slips out",
+        "mark"
+      ],
+      "brief": "A customer tells a tailor that her phone slips out of her jacket pocket, asks for a deeper pocket, and the tailor marks the pocket to show the proposed adjustment.",
+      "storyPattern": {
+        "goal": "Keep a phone from slipping out of a jacket pocket",
+        "relationship": "Customer and tailor discussing an alteration",
+        "interaction": "Explain the problem and ask for a deeper pocket",
+        "outcome": "The tailor marks the pocket to show the proposed adjustment"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "shopper-checks-folding-stool-lock",
+      "domain": "shopping_returns",
+      "scenario": "shopper_learns_how_to_lock_a_folding_stool_open",
+      "lexicalThemes": [
+        "shopping",
+        "folding stool",
+        "latch",
+        "demonstration"
+      ],
+      "targetVocabulary": [
+        "folding stool",
+        "latch",
+        "lock open",
+        "steady"
+      ],
+      "brief": "A shopper opens a folding stool in a shop, asks how to lock it open, and follows the shop assistant's demonstration until the stool stands steady.",
+      "storyPattern": {
+        "goal": "Make sure a folding stool stays open and stable",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "The shopper admits uncertainty and asks how the stool locks open",
+        "outcome": "The shopper uses the latch and confirms the stool stays steady"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "driver-asks-to-clear-blocked-gate",
+      "domain": "driving_parking",
+      "scenario": "driver_requests_that_a_car_blocking_an_apartment_gate_be_moved",
+      "lexicalThemes": [
+        "driving",
+        "entrance",
+        "blocked gate",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "blocking",
+        "gate",
+        "move the car",
+        "pull in"
+      ],
+      "brief": "A driver arrives at her apartment gate and finds a car blocking the entrance. She asks the nearby driver to move it, then pulls into the parking area.",
+      "storyPattern": {
+        "goal": "Get through an apartment entrance blocked by a parked car",
+        "relationship": "Driver and the nearby car's driver",
+        "interaction": "Point out the obstruction and ask the driver to move the car",
+        "outcome": "The entrance is cleared, and she pulls in"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "shopper-asks-fishmonger-to-clean-whole-fish",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_a_cleaned_whole_fish_for_roasting",
+      "lexicalThemes": [
+        "fish counter",
+        "food preparation",
+        "cooking preference",
+        "whole fish"
+      ],
+      "targetVocabulary": [
+        "clean the fish",
+        "leave it whole",
+        "roast",
+        "fishmonger"
+      ],
+      "brief": "At the fish counter, a shopper asks the fishmonger to clean a whole fish but leave it whole because she plans to roast it. The fishmonger agrees and prepares it that way.",
+      "storyPattern": {
+        "goal": "Get a fish prepared in a way that suits roasting it whole",
+        "relationship": "Shopper and fishmonger",
+        "interaction": "Specify how the fish should be prepared and give the reason",
+        "outcome": "The fishmonger cleans it while leaving it whole"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "reader-asks-for-hebrew-spelling-of-unfamiliar-word",
+      "domain": "books_reading",
+      "scenario": "dana_records_and_understands_a_new_word_at_a_neighborhood_book_group",
+      "lexicalThemes": [
+        "reading",
+        "spelling",
+        "clarifying pronunciation",
+        "meaning in context"
+      ],
+      "targetVocabulary": [
+        "מילה לא מוכרת",
+        "לכתוב את המילה",
+        "אותיות",
+        "לקרוא בקול",
+        "דוגמה",
+        "בשולי הספר"
+      ],
+      "brief": "At a neighborhood book group, Dana asks another participant to write down the unfamiliar word מהסס. She checks its spelling, hears a simple example, copies it into her book, reads it aloud, and continues reading.",
+      "storyPattern": {
+        "goal": "Record and understand an unfamiliar word encountered while reading",
+        "relationship": "Two adults at a neighborhood book group",
+        "interaction": "Dana admits she does not know a word, asks Ori to write it down, and checks its spelling and meaning",
+        "outcome": "Dana copies מהסס into her book, reads it aloud, understands its meaning, and continues reading"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-requests-extra-protection-for-fragile-parcel",
+      "domain": "postal_parcels",
+      "scenario": "sender_pads_fragile_ceramic_bowl_inside_parcel_before_mailing",
+      "lexicalThemes": [
+        "mailing a parcel",
+        "fragile items",
+        "packing materials",
+        "checking fit"
+      ],
+      "targetVocabulary": [
+        "fragile",
+        "packing material",
+        "padding",
+        "inside the box",
+        "move around",
+        "seal the box"
+      ],
+      "brief": "Lior sends a small ceramic bowl to his sister. At the post office, he asks for packing paper because the bowl shifts inside the box. He adds paper around it, checks that it no longer moves, seals the box, and hands it over.",
+      "storyPattern": {
+        "goal": "Pack a fragile item so it stays secure in a parcel",
+        "relationship": "Customer sending a parcel and post-office clerk",
+        "interaction": "Explain that the item shifts, ask about extra packing, and clarify where the padding is needed",
+        "outcome": "Add padding, check that the item no longer moves, and hand over the sealed parcel"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "resident-corrects-swapped-names-on-document",
+      "domain": "government_documents",
+      "scenario": "resident_corrects_swapped_names_on_document_at_office_counter",
+      "lexicalThemes": [
+        "personal documents",
+        "name fields",
+        "correcting an error",
+        "checking spelling"
+      ],
+      "targetVocabulary": [
+        "first name",
+        "surname",
+        "field",
+        "swapped",
+        "correct the entry",
+        "review the document"
+      ],
+      "brief": "Yael notices that her first name and surname are reversed on a document at an office counter. She clarifies the correct fields, checks the spelling against her ID, and reviews the corrected document before leaving with it.",
+      "storyPattern": {
+        "goal": "Have a name-order error corrected on a personal document",
+        "relationship": "Resident and office clerk reviewing the resident's document",
+        "interaction": "Point out that two names are swapped, clarify their proper order, and verify the spelling",
+        "outcome": "Review the corrected document and leave with the names in the right fields"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "pet-owner-checks-carrier-fit-for-a-trip",
+      "domain": "pets_veterinary",
+      "scenario": "noa_compares_carrier_opening_and_takes_larger_model_home_to_test",
+      "lexicalThemes": [
+        "pet travel",
+        "carrier size",
+        "fit and comfort",
+        "comparing carrier shapes"
+      ],
+      "targetVocabulary": [
+        "תיק נשיאה",
+        "קטן",
+        "פתח צר",
+        "פתח רחב",
+        "מתאים",
+        "להחליף",
+        "לנסות בבית"
+      ],
+      "brief": "Noa compares the carrier she brought with a larger model at a pet-supply shop, asks how to test the fit at home and about exchanging it, then takes the larger model home to try before the car trip.",
+      "storyPattern": {
+        "goal": "Choose a carrier that is practical and comfortable for a pet’s trip",
+        "relationship": "Cat owner and pet-supply shop assistant",
+        "interaction": "Explain the planned use, compare fit and opening options, and clarify how to test the choice",
+        "outcome": "Take a larger carrier home to try before the trip"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-and-technician-record-device-sound",
+      "domain": "digital_accounts",
+      "scenario": "customer_records_tablet_buzzing_sound_for_repair_technician",
+      "lexicalThemes": [
+        "device troubleshooting",
+        "recording a sound",
+        "describing when something happens",
+        "repair visit"
+      ],
+      "targetVocabulary": [
+        "הקלטה",
+        "זמזום",
+        "בטעינה",
+        "רחוק מדי",
+        "להקליט שוב",
+        "להביא למעבדה"
+      ],
+      "brief": "Roni shows repair technician Eitan a short recording of a buzzing sound from her tablet. They establish that it happens only while charging, improve the recording by placing the phone nearby without covering the tablet, and agree that she will bring the tablet and recording to the workshop for inspection.",
+      "storyPattern": {
+        "goal": "Capture the tablet’s unusual sound clearly enough to explain it to a repair technician",
+        "relationship": "Tablet owner and repair technician",
+        "interaction": "Describe when the sound occurs, listen to an unclear recording, and agree on a better way to capture it",
+        "outcome": "Make a clearer recording and agree to bring the tablet and recording to the workshop for inspection"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "friends-split-shared-expenses",
+      "domain": "banking_credit",
+      "scenario": "friends_agree_on_a_fair_split_of_shared_picnic_costs",
+      "lexicalThemes": [
+        "shared expenses",
+        "receipt",
+        "fairness",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "split the cost",
+        "equally",
+        "receipt",
+        "agree"
+      ],
+      "brief": "After a picnic, Dana and Uri look at the grocery receipt. Because Dana brought most of the food, they agree to split the drinks evenly and have Dana pay for the food she bought.",
+      "storyPattern": {
+        "goal": "Agree on a fair way to divide the cost of a shared outing",
+        "relationship": "Two friends who shared a picnic",
+        "interaction": "Disagree with an even split and suggest a compromise based on who provided what",
+        "outcome": "Split the drinks evenly and leave the food cost with the person who bought it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "visitor-finds-public-restroom",
+      "domain": "municipal_services",
+      "scenario": "visitor_follows_signs_to_a_restroom_in_a_public_building",
+      "lexicalThemes": [
+        "public building",
+        "restroom",
+        "directions",
+        "signs"
+      ],
+      "targetVocabulary": [
+        "restroom",
+        "down the hall",
+        "sign",
+        "follow"
+      ],
+      "brief": "A visitor asks a staff member where the nearest restroom is in a public building. The staff member points down the hall and tells her to follow the signs; she reaches the restroom.",
+      "storyPattern": {
+        "goal": "Find a restroom in a public building",
+        "relationship": "Visitor and building staff member",
+        "interaction": "Ask for the nearest restroom",
+        "outcome": "Follow the signs down the hall to the restroom"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "tenant-chooses-picture-hanging-method",
+      "domain": "housing_landlord",
+      "scenario": "tenant_and_landlord_choose_a_freestanding_shelf_for_a_picture",
+      "lexicalThemes": [
+        "home",
+        "picture",
+        "tiled wall",
+        "preference",
+        "alternative display"
+      ],
+      "targetVocabulary": [
+        "לתלות תמונה",
+        "אריחים",
+        "לקדוח",
+        "מדף",
+        "במקום"
+      ],
+      "brief": "A tenant wanted to display a picture on a tiled wall without drilling, so she explained her preference to the landlord and they chose a freestanding shelf instead.",
+      "storyPattern": {
+        "goal": "Display a picture without drilling into a tiled wall",
+        "relationship": "Tenant and landlord discussing a small home choice",
+        "interaction": "Explain a preference against drilling and suggest an alternative",
+        "outcome": "Choose a freestanding shelf for the picture"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "user-enlarges-phone-text",
+      "domain": "digital_accounts",
+      "scenario": "phone_user_increases_display_text_size_to_read_a_recipe",
+      "lexicalThemes": [
+        "phone settings",
+        "text size",
+        "reading",
+        "accessibility"
+      ],
+      "targetVocabulary": [
+        "text size",
+        "settings",
+        "increase",
+        "easier to read"
+      ],
+      "brief": "A woman finds the text in a recipe app too small to read comfortably. She increases the phone’s text size in the display settings, and the recipe becomes easier to read.",
+      "storyPattern": {
+        "goal": "Make recipe text easier to read on a phone",
+        "relationship": "Phone user managing her own device",
+        "interaction": "Notice that the text is too small and adjust its display size",
+        "outcome": "The recipe appears larger and is easier to read"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "friends-choose-shareable-dishes",
+      "domain": "food_service_orders",
+      "scenario": "three_friends_choose_a_shared_restaurant_meal",
+      "lexicalThemes": [
+        "restaurant",
+        "sharing food",
+        "group choice",
+        "small plates"
+      ],
+      "targetVocabulary": [
+        "share",
+        "small plates",
+        "salad",
+        "order"
+      ],
+      "brief": "Three friends at a restaurant want to order dishes they can share. Noa suggests a salad and two small plates, and the friends agree to order them together.",
+      "storyPattern": {
+        "goal": "Choose a meal that is easy for three friends to share",
+        "relationship": "Three friends dining together",
+        "interaction": "One friend suggests a salad and two small plates for sharing",
+        "outcome": "The friends agree to order that combination"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "hikers-take-turns-watching-bags",
+      "domain": "nature_outdoors",
+      "scenario": "friends_take_turns_staying_with_bags_at_a_viewpoint",
+      "lexicalThemes": [
+        "day outing",
+        "bags",
+        "taking turns",
+        "water"
+      ],
+      "targetVocabulary": [
+        "stay with the bags",
+        "take turns",
+        "fill the bottles",
+        "switch"
+      ],
+      "brief": "Two friends stop at a viewpoint to refill their water bottles. They take turns staying with their bags while the other fills the bottles.",
+      "storyPattern": {
+        "goal": "Keep their bags watched while both friends refill water",
+        "relationship": "Two friends on an outdoor outing",
+        "interaction": "Suggest taking turns staying with the bags",
+        "outcome": "One friend watches the bags while the other fills bottles, then they switch"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-requests-deeper-pocket",
+      "domain": "personal_services",
+      "scenario": "customer_requests_a_deeper_jacket_pocket_to_keep_phone_in_place",
+      "lexicalThemes": [
+        "clothing alteration",
+        "pocket",
+        "practical request",
+        "phone"
+      ],
+      "targetVocabulary": [
+        "כיס",
+        "עמוק יותר",
+        "נפל מהכיס",
+        "סימנה"
+      ],
+      "brief": "A customer tells a tailor that her phone fell out of her jacket pocket and asks to have the pocket made deeper. The tailor marks the pocket to show where she will add fabric.",
+      "storyPattern": {
+        "goal": "Keep a phone from slipping out of a jacket pocket",
+        "relationship": "Customer and tailor discussing an alteration",
+        "interaction": "Explain the problem and ask for a deeper pocket",
+        "outcome": "The tailor marks the pocket to show the proposed adjustment"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "shopper-checks-folding-stool-lock",
+      "domain": "shopping_returns",
+      "scenario": "shopper_learns_how_to_lock_a_folding_stool_open",
+      "lexicalThemes": [
+        "shopping",
+        "folding stool",
+        "latch",
+        "demonstration"
+      ],
+      "targetVocabulary": [
+        "שרפרף מתקפל",
+        "לשונית",
+        "לנעול פתוח",
+        "יציב"
+      ],
+      "brief": "A shopper asks a shop assistant how to lock a folding stool open, then presses the latch and confirms that it stays steady.",
+      "storyPattern": {
+        "goal": "Make sure a folding stool stays open and stable",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Admit uncertainty and ask how the stool locks open",
+        "outcome": "Use the latch and confirm the stool stays steady"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "driver-asks-to-clear-blocked-gate",
+      "domain": "driving_parking",
+      "scenario": "woman_requests_a_nearby_driver_move_a_car_blocking_her_apartment_gate",
+      "lexicalThemes": [
+        "driving",
+        "apartment entrance",
+        "blocked gate",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "שער",
+        "כניסה",
+        "לחסום",
+        "להזיז מכונית",
+        "להיכנס לחניה"
+      ],
+      "brief": "In the evening, a woman arrives at her apartment building gate and finds a car blocking the entrance. She asks the nearby driver to move it, and then drives into the parking area.",
+      "storyPattern": {
+        "goal": "Get through an apartment entrance blocked by a parked car",
+        "relationship": "A driver and the nearby car's driver",
+        "interaction": "Point out the obstruction and ask the driver to move the car",
+        "outcome": "The entrance is cleared, and she pulls into the parking area"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "shopper-asks-fishmonger-to-clean-whole-fish",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_a_cleaned_whole_fish_for_roasting",
+      "lexicalThemes": [
+        "fish counter",
+        "food preparation",
+        "cooking preference",
+        "whole fish"
+      ],
+      "targetVocabulary": [
+        "clean the fish",
+        "leave it whole",
+        "roast",
+        "fishmonger"
+      ],
+      "brief": "A shopper asks the fishmonger to clean a whole fish while leaving it intact because she plans to roast it; the fishmonger prepares it that way.",
+      "storyPattern": {
+        "goal": "Get a fish prepared in a way that suits roasting it whole",
+        "relationship": "Shopper and fishmonger",
+        "interaction": "Specify how the fish should be prepared and give the reason",
+        "outcome": "The fishmonger cleans it while leaving it whole"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "family-friends-return-borrowed-book",
+      "domain": "family_friends",
+      "scenario": "sisters_return_a_borrowed_book_before_one_leaves",
+      "lexicalThemes": [
+        "borrowing and returning",
+        "family requests",
+        "personal belongings"
+      ],
+      "targetVocabulary": [
+        "borrowed book",
+        "take it home",
+        "tote bag",
+        "thanks"
+      ],
+      "brief": "Before her sister leaves, a woman remembers that she borrowed her book and asks her to take it home. Her sister puts the book in her tote, and the woman thanks her.",
+      "storyPattern": {
+        "goal": "Return a borrowed book before the lender leaves",
+        "relationship": "Two sisters at home",
+        "interaction": "Admit the book was borrowed and ask the sister to take it with her",
+        "outcome": "The sister puts the book in her tote and takes it home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "reader-asks-for-hebrew-spelling-of-unfamiliar-word",
+      "domain": "books_reading",
+      "scenario": "Dana asks a book-group participant to write down and explain an unfamiliar word",
+      "lexicalThemes": [
+        "reading",
+        "spelling",
+        "clarifying pronunciation",
+        "meaning in context"
+      ],
+      "targetVocabulary": [
+        "מילה שלא מכירים",
+        "לכתוב את המילה",
+        "צליל באמצע",
+        "דוגמה",
+        "בשוליים",
+        "לקרוא בקול"
+      ],
+      "brief": "At a neighborhood book group, Dana comes across an unfamiliar Hebrew word in a short story. She asks Michal to write it down and checks the middle sound. Michal gives a simple example from the story, and Dana copies the word into the margin, reads it aloud, understands it more clearly, and continues reading.",
+      "storyPattern": {
+        "goal": "Record and understand an unfamiliar word encountered while reading",
+        "relationship": "Two adults at a neighborhood book group",
+        "interaction": "Dana admits uncertainty, asks Michal to write down the word, and checks a sound and its meaning with an example",
+        "outcome": "Dana copies and says the word with a clearer understanding, then continues reading"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-requests-extra-protection-for-fragile-parcel",
+      "domain": "postal_parcels",
+      "scenario": "sender_pads_fragile_ceramic_bowl_inside_parcel_before_mailing",
+      "lexicalThemes": [
+        "mailing a parcel",
+        "fragile items",
+        "packing materials",
+        "checking fit"
+      ],
+      "targetVocabulary": [
+        "קערה שבירה",
+        "חומר אריזה",
+        "נייר",
+        "בתוך הקופסה",
+        "לזוז",
+        "לסגור את הקופסה"
+      ],
+      "brief": "Lior mails a small ceramic bowl to his sister. When he notices it shifting in the box, he asks a post-office clerk for extra packing material, fills the empty space with paper, checks that the bowl no longer moves, and hands over the sealed parcel.",
+      "storyPattern": {
+        "goal": "Pack a fragile item so it stays secure in a parcel",
+        "relationship": "Customer sending a parcel and post-office clerk",
+        "interaction": "Explain that the item shifts, ask about extra packing, and clarify where the padding is needed",
+        "outcome": "Add padding, check that the item no longer moves, and hand over the sealed parcel"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "resident-corrects-swapped-names-on-document",
+      "domain": "government_documents",
+      "scenario": "resident_corrects_swapped_names_on_document_at_office_counter",
+      "lexicalThemes": [
+        "personal documents",
+        "name fields",
+        "correcting an error",
+        "checking spelling"
+      ],
+      "targetVocabulary": [
+        "first name",
+        "surname",
+        "field",
+        "wrong order",
+        "correct the entry",
+        "review the document"
+      ],
+      "brief": "At an office counter, Yael notices that her first name and surname are in the wrong fields on a document. She points out the error, confirms the name order and spelling against her ID, and checks the corrected document before leaving with it.",
+      "storyPattern": {
+        "goal": "Have a name-order error corrected on a personal document",
+        "relationship": "Resident and office clerk reviewing the resident's document",
+        "interaction": "Point out that the two names are in the wrong fields, clarify their proper order, and verify the spelling against identification",
+        "outcome": "Review the corrected document and leave with the names in the right fields"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "pet-owner-checks-carrier-fit-for-a-trip",
+      "domain": "pets_veterinary",
+      "scenario": "cat_owner_compares_carrier_shapes_for_comfortable_car_trip",
+      "lexicalThemes": [
+        "pet travel",
+        "carrier size",
+        "fit and comfort",
+        "comparing options"
+      ],
+      "targetVocabulary": [
+        "carrier",
+        "roomy",
+        "opening",
+        "fit",
+        "try it at home",
+        "different shape"
+      ],
+      "brief": "Noa brought her cat's carrier to a pet-supply shop before a car trip. She and assistant Amir compared its fit and narrow opening with a roomier model. Amir explained that Noa could try the larger carrier at home and exchange it at the shop if it did not suit the cat; Noa took it home to test.",
+      "storyPattern": {
+        "goal": "Choose a carrier that is practical and comfortable for a pet’s trip",
+        "relationship": "Cat owner and pet-supply shop assistant",
+        "interaction": "Explain the planned use, compare fit and opening options, and clarify how to test the choice",
+        "outcome": "Take a more suitable carrier home to try before the trip"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-and-technician-record-device-sound",
+      "domain": "digital_accounts",
+      "scenario": "customer_records_tablet_buzzing_sound_for_repair_technician",
+      "lexicalThemes": [
+        "device troubleshooting",
+        "recording a sound",
+        "describing when something happens",
+        "repair visit"
+      ],
+      "targetVocabulary": [
+        "recording",
+        "buzzing sound",
+        "while charging",
+        "too far away",
+        "record another clip",
+        "bring it in"
+      ],
+      "brief": "At a repair counter, Roni and technician Eitan discuss a buzzing sound from Roni’s tablet. They establish that it happens while charging, improve an unclear phone recording, and agree that Roni will bring the tablet and recording to the workshop for inspection.",
+      "storyPattern": {
+        "goal": "Capture the tablet’s unusual sound clearly enough to explain it to a repair technician",
+        "relationship": "Tablet owner and repair technician",
+        "interaction": "Roni describes when the sound occurs; Eitan listens to an unclear recording and suggests a better way to record it",
+        "outcome": "They make a clearer recording and agree that Roni will bring the tablet and recording to the workshop for inspection"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "friends-split-shared-expenses",
+      "domain": "banking_credit",
+      "scenario": "yael_and_amir_agree_on_a_fair_split_of_picnic_costs",
+      "lexicalThemes": [
+        "shared expenses",
+        "receipt",
+        "fairness",
+        "agreement"
+      ],
+      "targetVocabulary": [
+        "split the cost",
+        "equally",
+        "receipt",
+        "agree"
+      ],
+      "brief": "After a picnic, Yael and Amir review the grocery receipt. Amir brought most of the food, so they agree to split the cost of the drinks equally while Amir pays for the food he bought.",
+      "storyPattern": {
+        "goal": "Agree on a fair way to divide the cost of a shared outing",
+        "relationship": "Two friends who shared a picnic",
+        "interaction": "Disagree with an even split and suggest a compromise based on who provided what",
+        "outcome": "Split the drinks evenly and leave the food cost with the person who bought it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "visitor-finds-public-restroom",
+      "domain": "municipal_services",
+      "scenario": "visitor_follows_signs_to_a_restroom_in_a_public_building",
+      "lexicalThemes": [
+        "public building",
+        "restroom",
+        "directions",
+        "signs"
+      ],
+      "targetVocabulary": [
+        "restroom",
+        "down the hall",
+        "sign",
+        "follow"
+      ],
+      "brief": "A visitor asks a staff member where the nearest restroom is in a public building. The staff member points down the hall, and the visitor follows the signs to it.",
+      "storyPattern": {
+        "goal": "Find a restroom in a public building",
+        "relationship": "Visitor and building staff member",
+        "interaction": "Ask for the nearest restroom",
+        "outcome": "Follow the signs down the hall to the restroom"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "tenant-chooses-picture-hanging-method",
+      "domain": "housing_landlord",
+      "scenario": "tenant_chooses_a_freestanding_shelf_for_a_picture_instead_of_drilling_into_a_tiled_wall",
+      "lexicalThemes": [
+        "home",
+        "picture",
+        "wall",
+        "preference",
+        "alternative display"
+      ],
+      "targetVocabulary": [
+        "לתלות תמונה",
+        "אריחים",
+        "לקדוח",
+        "במקום",
+        "מדף עומד"
+      ],
+      "brief": "A tenant wants to display a picture without drilling into a tiled wall. She explains her preference to her landlord, and they choose a freestanding shelf instead.",
+      "storyPattern": {
+        "goal": "Display a picture without drilling into a tiled wall",
+        "relationship": "Tenant and landlord discussing a small home choice",
+        "interaction": "The tenant explains that she prefers not to drill, and the landlord suggests an alternative",
+        "outcome": "They choose a freestanding shelf for the picture"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "coworker-declines-an-extra-task",
+      "domain": "employment_jobs",
+      "scenario": "employee_politely_declines_an_extra_task_to_finish_current_work",
+      "lexicalThemes": [
+        "workload",
+        "priorities",
+        "polite refusal",
+        "report"
+      ],
+      "targetVocabulary": [
+        "I can't right now",
+        "finish",
+        "first",
+        "ask someone else"
+      ],
+      "brief": "Dana is working on a report when a coworker asks her to take on another task. She politely says she cannot do it right now because she needs to finish the report first. The coworker agrees to ask someone else, and Dana returns to her report.",
+      "storyPattern": {
+        "goal": "Protect time to finish an active work task",
+        "relationship": "Coworkers working on separate tasks",
+        "interaction": "Politely decline an extra request and explain the immediate priority",
+        "outcome": "The coworker asks someone else, and Dana continues her report"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "user-enlarges-phone-text",
+      "domain": "digital_accounts",
+      "scenario": "phone_user_increases_display_text_size_to_read_a_recipe",
+      "lexicalThemes": [
+        "phone settings",
+        "text size",
+        "reading",
+        "accessibility"
+      ],
+      "targetVocabulary": [
+        "text size",
+        "settings",
+        "increase",
+        "easier to read"
+      ],
+      "brief": "Michal notices that the recipe text on her phone is too small, increases the text size in the display settings, and can read the recipe more comfortably.",
+      "storyPattern": {
+        "goal": "Make recipe text easier to read on a phone",
+        "relationship": "Phone user managing her own device",
+        "interaction": "Notice that the text is too small and adjust its display size",
+        "outcome": "The recipe appears larger and is easier to read"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "friends-choose-shareable-dishes",
+      "domain": "food_service_orders",
+      "scenario": "three_friends_choose_a_salad_and_two_small_plates_to_share",
+      "lexicalThemes": [
+        "restaurant",
+        "sharing food",
+        "group choice",
+        "small plates"
+      ],
+      "targetVocabulary": [
+        "share",
+        "small plates",
+        "salad",
+        "order"
+      ],
+      "brief": "Three friends dining together choose dishes that are easy to share. One suggests a salad and two small plates, and the others agree to order them.",
+      "storyPattern": {
+        "goal": "Choose a meal that is easy for three friends to share",
+        "relationship": "Three friends dining together",
+        "interaction": "One friend suggests a salad and two small plates suited to sharing",
+        "outcome": "The friends agree to order a salad and two small plates"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "hikers-take-turns-watching-bags",
+      "domain": "nature_outdoors",
+      "scenario": "friends_take_turns_staying_with_bags_at_a_viewpoint",
+      "lexicalThemes": [
+        "day outing",
+        "bags",
+        "taking turns",
+        "water"
+      ],
+      "targetVocabulary": [
+        "stay with the bags",
+        "take turns",
+        "fill the bottles",
+        "switch"
+      ],
+      "brief": "Two friends stop at a viewpoint during an outing. They take turns watching their bags while filling their bottles at a nearby water tap.",
+      "storyPattern": {
+        "goal": "Keep their bags watched while both friends refill water",
+        "relationship": "Two friends on an outdoor outing",
+        "interaction": "Suggest taking turns staying with the bags",
+        "outcome": "One friend watches the bags while the other fills bottles, then they switch"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-requests-deeper-pocket",
+      "domain": "personal_services",
+      "scenario": "customer_requests_a_deeper_jacket_pocket_to_keep_phone_in_place",
+      "lexicalThemes": [
+        "clothing alteration",
+        "pocket",
+        "practical request",
+        "phone"
+      ],
+      "targetVocabulary": [
+        "pocket",
+        "deeper",
+        "slips out",
+        "mark"
+      ],
+      "brief": "A customer’s phone slips out of her jacket pocket when she walks. She asks the tailor to make the pocket deeper, and he marks where he plans to add fabric.",
+      "storyPattern": {
+        "goal": "Keep a phone from slipping out of a jacket pocket",
+        "relationship": "Customer and tailor discussing an alteration",
+        "interaction": "Explain the problem and ask for a deeper pocket",
+        "outcome": "The tailor marks the pocket to show the proposed adjustment"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "shopper-checks-folding-stool-lock",
+      "domain": "shopping_returns",
+      "scenario": "shopper_learns_how_to_lock_a_folding_stool_open",
+      "lexicalThemes": [
+        "shopping",
+        "folding stool",
+        "latch",
+        "demonstration"
+      ],
+      "targetVocabulary": [
+        "folding stool",
+        "latch",
+        "lock open",
+        "steady"
+      ],
+      "brief": "A shopper unfolds a display stool, asks the shop assistant how to lock it open, and presses the latch until the stool stays steady.",
+      "storyPattern": {
+        "goal": "Make sure a folding stool stays open and stable",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Admit uncertainty and ask how the stool locks open",
+        "outcome": "Use the latch and confirm the stool stays steady"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "driver-asks-to-clear-blocked-gate",
+      "domain": "driving_parking",
+      "scenario": "driver_requests_that_a_car_blocking_an_apartment_gate_be_moved",
+      "lexicalThemes": [
+        "driving",
+        "entrance",
+        "blocked gate",
+        "polite request"
+      ],
+      "targetVocabulary": [
+        "blocking",
+        "gate",
+        "move the car",
+        "pull in"
+      ],
+      "brief": "A driver arrives at her apartment gate and finds a car blocking the entrance. She asks the nearby driver to move it, and then pulls in.",
+      "storyPattern": {
+        "goal": "Get through an apartment entrance blocked by a parked car",
+        "relationship": "Driver and the nearby car's driver",
+        "interaction": "Point out the obstruction and ask the driver to move the car",
+        "outcome": "The entrance is cleared, and she pulls in"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "family-friends-return-borrowed-book",
+      "domain": "family_friends",
+      "scenario": "sisters_return_a_borrowed_book_before_one_leaves",
+      "lexicalThemes": [
+        "borrowing and returning",
+        "family requests",
+        "personal belongings"
+      ],
+      "targetVocabulary": [
+        "borrowed book",
+        "take it home",
+        "tote bag",
+        "thanks"
+      ],
+      "brief": "Before her sister leaves home, a woman remembers that she borrowed her sister's book. She asks her sister to take it home; her sister puts it in her tote, and the woman thanks her.",
+      "storyPattern": {
+        "goal": "Return a borrowed book before the lender leaves",
+        "relationship": "Two sisters at home",
+        "interaction": "Admit the book was borrowed and ask the sister to take it with her",
+        "outcome": "The sister puts the book in her tote and takes it home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "reader-asks-for-hebrew-spelling-of-unfamiliar-word",
+      "domain": "books_reading",
+      "scenario": "Dana asks another book-group participant to spell an unfamiliar word",
+      "lexicalThemes": [
+        "reading",
+        "spelling",
+        "clarifying pronunciation",
+        "meaning in context"
+      ],
+      "targetVocabulary": [
+        "מילה לא מוכרת",
+        "לכתוב את המילה",
+        "איך מאייתים",
+        "לקרוא בקול",
+        "דוגמה",
+        "בשולי הספר"
+      ],
+      "brief": "At a neighborhood book group, Dana comes across the unfamiliar Hebrew word נמוג in a short story. Ori writes it down, checks the sound with her, and gives an example. Dana copies it into her book's margin, reads it aloud, and continues reading with a clearer understanding.",
+      "storyPattern": {
+        "goal": "Record and understand an unfamiliar word encountered while reading",
+        "relationship": "Two adults at a neighborhood book group",
+        "interaction": "Dana admits uncertainty about a word, asks Ori to write it down, and checks its sound and meaning",
+        "outcome": "Dana copies and says the word with a clearer understanding, then continues reading"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-requests-extra-protection-for-fragile-parcel",
+      "domain": "postal_parcels",
+      "scenario": "sender_pads_fragile_ceramic_bowl_inside_parcel_before_mailing",
+      "lexicalThemes": [
+        "mailing a parcel",
+        "fragile items",
+        "packing materials",
+        "checking fit"
+      ],
+      "targetVocabulary": [
+        "fragile",
+        "packing material",
+        "padding",
+        "inside the box",
+        "move around",
+        "seal the box"
+      ],
+      "brief": "Lior sends a small ceramic bowl to his sister. When he notices that it shifts inside the box, he asks the post-office clerk for extra packing material. The clerk offers paper padding and points out the empty space around the bowl. Lior fills the space, asks the clerk to check that the bowl no longer moves, then seals and hands over the parcel.",
+      "storyPattern": {
+        "goal": "Pack a fragile item so it stays secure in a parcel",
+        "relationship": "Customer sending a parcel and post-office clerk",
+        "interaction": "Explain that the item shifts, ask about extra packing, and clarify where the padding is needed",
+        "outcome": "Add padding, check that the item no longer moves, and hand over the sealed parcel"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "resident-corrects-swapped-names-on-document",
+      "domain": "government_documents",
+      "scenario": "resident_requests_correction_after_first_and_last_names_are_swapped_on_document",
+      "lexicalThemes": [
+        "personal documents",
+        "name fields",
+        "correcting an error",
+        "checking spelling"
+      ],
+      "targetVocabulary": [
+        "first name",
+        "surname",
+        "field",
+        "swapped",
+        "correct the entry",
+        "review the document"
+      ],
+      "brief": "Yael reviews a document at an office counter, points out that her first name and surname are swapped, confirms the correct fields and spelling against her identity card, and leaves after checking the corrected document.",
+      "storyPattern": {
+        "goal": "Have a name-order error corrected on a personal document",
+        "relationship": "Resident and office clerk reviewing the resident's document",
+        "interaction": "Point out that two names are swapped, clarify their proper order, and verify the spelling",
+        "outcome": "Review the corrected document and leave with the names in the right fields"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "pet-owner-checks-carrier-fit-for-a-trip",
+      "domain": "pets_veterinary",
+      "scenario": "cat_owner_compares_carrier_shapes_for_comfortable_car_trip",
+      "lexicalThemes": [
+        "pet travel",
+        "carrier size",
+        "fit and comfort",
+        "comparing options"
+      ],
+      "targetVocabulary": [
+        "מנשא",
+        "מרווח",
+        "פתח",
+        "מתאים",
+        "לנסות בבית",
+        "צורה אחרת"
+      ],
+      "brief": "At a pet-supply shop, Noa compares the carrier she brought with a roomier model for her cat's planned car trip. She notices the first carrier's narrow opening, asks how to test the fit at home and whether an exchange is possible, then takes the larger model home to try.",
+      "storyPattern": {
+        "goal": "Choose a carrier that is practical and comfortable for a pet’s trip",
+        "relationship": "Cat owner and pet-supply shop assistant",
+        "interaction": "Explain the planned use, compare fit and opening options, and clarify how to test the choice",
+        "outcome": "Take a more suitable carrier home to try before the trip"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-22",
+      "storyId": "customer-and-technician-record-device-sound",
+      "domain": "digital_accounts",
+      "scenario": "customer_records_tablet_buzzing_sound_for_repair_technician",
+      "lexicalThemes": [
+        "device troubleshooting",
+        "recording a sound",
+        "describing when something happens",
+        "repair visit"
+      ],
+      "targetVocabulary": [
+        "recording",
+        "buzzing sound",
+        "while charging",
+        "too far away",
+        "record another clip",
+        "bring it in"
+      ],
+      "brief": "At a repair counter, Roni shows technician Eitan a recording of a buzzing sound from her tablet. They establish that it happens only while charging, find that the first recording is unclear because the phone was too far away, then make a clearer recording with the phone nearby but not covering the tablet. Roni will bring both the tablet and recording to the workshop for inspection.",
+      "storyPattern": {
+        "goal": "Capture a device’s unusual sound clearly enough to explain it to a repair technician",
+        "relationship": "Tablet owner and repair technician",
+        "interaction": "Describe when the sound occurs, review an unclear recording, and agree on a better way to capture it",
+        "outcome": "Make a clearer recording and arrange to bring the device in for inspection"
+      },
+      "edition": "bet"
     }
   ]
 }
