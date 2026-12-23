@@ -70404,6 +70404,1243 @@
         "outcome": "Make a clearer recording and arrange to bring the device in for inspection"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "language-partners-switch-to-voice-messages",
+      "domain": "books_reading",
+      "scenario": "language_exchange_partners_choose_voice_messages_and_send_a_first_greeting",
+      "lexicalThemes": [
+        "language exchange",
+        "voice messages",
+        "speaking practice"
+      ],
+      "targetVocabulary": [
+        "voice message",
+        "practice speaking",
+        "send a greeting"
+      ],
+      "brief": "Two adults who exchange language practice want to practice speaking, not only writing. They agree to use short voice messages and send each other a first greeting.",
+      "storyPattern": {
+        "goal": "Choose a simple format for practicing spoken language between meetings",
+        "relationship": "Two adults who exchange language practice",
+        "interaction": "Explain a preference for speaking practice and agree on a format",
+        "outcome": "Send each other a short voice greeting"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "dog-owner-identifies-untouchable-paw-for-groomer",
+      "domain": "pets_veterinary",
+      "scenario": "owner_identifies_dog_sensitive_left_front_paw_at_grooming_appointment",
+      "lexicalThemes": [
+        "pet grooming",
+        "body parts",
+        "giving a helpful detail"
+      ],
+      "targetVocabulary": [
+        "left front paw",
+        "pull away",
+        "point out"
+      ],
+      "brief": "At a dog-grooming appointment, the owner explains that her dog pulls away when his left front paw is touched, then points it out so the groomer can handle him carefully.",
+      "storyPattern": {
+        "goal": "Help a groomer handle a pet with care by identifying a sensitive area",
+        "relationship": "Pet owner and groomer at an appointment",
+        "interaction": "Describe a specific reaction and point out the relevant paw",
+        "outcome": "The groomer understands which paw needs extra care"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "resident-checks-legibility-of-digital-document-copy",
+      "domain": "government_documents",
+      "scenario": "resident_rescans_a_blurry_page_in_a_digital_document_copy",
+      "lexicalThemes": [
+        "digital documents",
+        "scanning",
+        "checking readability"
+      ],
+      "targetVocabulary": [
+        "עותק דיגיטלי",
+        "מטושטש",
+        "לסרוק שוב",
+        "לקרוא בבירור"
+      ],
+      "brief": "A resident opens a digital copy of a document on her phone, notices that one page is blurry, scans that page again, and reads the text clearly in the replacement copy.",
+      "storyPattern": {
+        "goal": "Make a digital document copy readable before using it",
+        "relationship": "A resident preparing her own application attachment",
+        "interaction": "Notice an unclear page and rescan it",
+        "outcome": "Open a clear replacement copy and read the text"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "hiker-asks-about-water-refill-points",
+      "domain": "nature_outdoors",
+      "scenario": "hiker_fills_bottle_at_fountain_by_trail",
+      "lexicalThemes": [
+        "walking route",
+        "water",
+        "giving directions"
+      ],
+      "targetVocabulary": [
+        "למלא בקבוק מים",
+        "ברזייה",
+        "ליד השביל"
+      ],
+      "brief": "During a walk, a hiker asks another walker where to refill a water bottle before the next turn. She points out a fountain beside the trail, and the hiker fills the bottle there.",
+      "storyPattern": {
+        "goal": "Refill a water bottle during an outdoor walk",
+        "relationship": "Two walkers who do not know each other",
+        "interaction": "Ask where water can be refilled and receive a landmark-based direction",
+        "outcome": "Find the fountain and fill the bottle"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "phone-user-removes-location-tag-before-sharing-photo",
+      "domain": "digital_accounts",
+      "scenario": "removing_a_place_label_from_a_photo_before_sending_it_to_a_friend",
+      "lexicalThemes": [
+        "sharing a photo",
+        "privacy",
+        "checking a photo before sending"
+      ],
+      "targetVocabulary": [
+        "שם המקום",
+        "למחוק",
+        "לבדוק",
+        "לשלוח"
+      ],
+      "brief": "A woman wants to send a photo to a friend without showing where it was taken. She notices the place name, removes it, and checks the photo again to make sure the place is no longer visible.",
+      "storyPattern": {
+        "goal": "Send a photo without revealing where it was taken",
+        "relationship": "A woman managing her own photo before sending it to a friend",
+        "interaction": "She notices the place name in the photo, removes it, and checks the photo again",
+        "outcome": "The place is no longer visible in the photo"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "customer-chooses-slip-resistant-work-shoes",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_two_pairs_of_work_shoes_by_sole_grip",
+      "lexicalThemes": [
+        "work footwear",
+        "shoe soles",
+        "comparing products"
+      ],
+      "targetVocabulary": [
+        "נעליים",
+        "רצפה חלקה",
+        "סוליה",
+        "דורכת",
+        "יציבות"
+      ],
+      "brief": "A worker shops for shoes for her job on a smooth floor. She tries two pairs and chooses the pair whose sole feels steadier.",
+      "storyPattern": {
+        "goal": "Choose work shoes that feel steady on a smooth floor",
+        "relationship": "Shopper selecting footwear for everyday work",
+        "interaction": "Compare how two pairs of soles feel underfoot",
+        "outcome": "Choose the pair with the steadier-feeling sole"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "server-corrects-similar-looking-food-order",
+      "domain": "food_service_orders",
+      "scenario": "diner_points_out_a_similar_looking_plate_with_the_wrong_topping",
+      "lexicalThemes": [
+        "restaurant orders",
+        "polite correction",
+        "similar items"
+      ],
+      "targetVocabulary": [
+        "looks similar",
+        "different topping",
+        "may belong to",
+        "check the order"
+      ],
+      "brief": "At a café, a diner notices that a delivered plate resembles her order but has a different topping. She tells the server it may be for another table, and the server takes it back to check the order.",
+      "storyPattern": {
+        "goal": "Prevent a mix-up when a delivered dish looks like the diner’s order",
+        "relationship": "Diner and server",
+        "interaction": "Point out a visible difference without assuming whose dish it is",
+        "outcome": "The server takes the plate back to check the order"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "driver-drops-passenger-at-convenient-curb",
+      "domain": "driving_parking",
+      "scenario": "driver_and_passenger_choose_a_clear_curb_for_a_quick_drop_off",
+      "lexicalThemes": [
+        "dropping someone off",
+        "curbside",
+        "choosing a spot"
+      ],
+      "targetVocabulary": [
+        "get out",
+        "clear curb",
+        "pull over",
+        "drop off"
+      ],
+      "brief": "A driver asks her passenger where it would be easiest to get out near the entrance. The passenger points to a clear curb just ahead, and the driver pulls over there for the drop-off.",
+      "storyPattern": {
+        "goal": "Let a passenger get out close to an entrance without stopping in the way",
+        "relationship": "Driver and passenger traveling together",
+        "interaction": "Ask the passenger to choose a convenient safe spot",
+        "outcome": "Pull over at the clear curb for the drop-off"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "friend-helps-pick-up-dropped-shopping",
+      "domain": "family_friends",
+      "scenario": "A passerby helps a shopper gather groceries after her bag falls outside a shop",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "thanking someone"
+      ],
+      "targetVocabulary": [
+        "drop a bag",
+        "pick up",
+        "groceries",
+        "thank you"
+      ],
+      "brief": "Outside a shop, one woman drops her grocery bag. Another woman offers to help, and they gather the groceries and return them to the bag.",
+      "storyPattern": {
+        "goal": "Help someone recover groceries that have fallen from a bag",
+        "relationship": "Two strangers briefly helping each other",
+        "interaction": "Offer practical help and accept it",
+        "outcome": "Gather the groceries and return them to the bag"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "neighbors-help-open-building-door",
+      "domain": "municipal_services",
+      "scenario": "resident_holds_a_heavy_building_door_for_a_neighbor_with_a_walking_stick",
+      "lexicalThemes": [
+        "offering assistance",
+        "building entrance",
+        "polite thanks"
+      ],
+      "targetVocabulary": [
+        "מקל הליכה",
+        "להחזיק את הדלת",
+        "לעבור",
+        "תודה"
+      ],
+      "brief": "At their shared apartment entrance, Dana sees her neighbor approaching the heavy door with a walking stick. Dana holds the door open, and the neighbor passes through comfortably and thanks her.",
+      "storyPattern": {
+        "goal": "Make it easier for someone using a walking stick to pass through a heavy door",
+        "relationship": "Two residents at a shared entrance",
+        "interaction": "Notice the difficulty and offer immediate physical help",
+        "outcome": "Hold the door while the neighbor passes through"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "student-chooses-seat-nearer-board",
+      "domain": "school_childcare",
+      "scenario": "student_moves_to_empty_front_seat_to_see_board_clearly",
+      "lexicalThemes": [
+        "classroom",
+        "seating",
+        "visibility",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "board",
+        "seat",
+        "closer",
+        "see clearly",
+        "move"
+      ],
+      "brief": "During class, a student cannot see the writing on the board clearly from her seat. She asks the teacher to move closer, moves to an empty seat near the front, and can see the board well.",
+      "storyPattern": {
+        "goal": "See classroom writing clearly from a more suitable seat",
+        "relationship": "Student and teacher in a class",
+        "interaction": "Explain that the board is hard to see and ask to move closer",
+        "outcome": "Move to an empty seat near the front and see the board well"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "adult-asks-music-teacher-to-slow-a-passage",
+      "domain": "creative_hobbies",
+      "scenario": "adult_learner_practices_a_difficult_piano_transition",
+      "lexicalThemes": [
+        "music lessons",
+        "tempo and practice",
+        "explaining difficulty",
+        "asking for repetition"
+      ],
+      "targetVocabulary": [
+        "קטע",
+        "תיבה",
+        "לאט",
+        "מהר",
+        "לתרגל"
+      ],
+      "brief": "At an evening piano lesson, an adult learner loses her place when her teacher plays a short passage quickly. The teacher plays it slowly, asks where the learner struggles, and focuses on the transition between two measures, counting aloud. The learner tries it slowly, asks to go a little faster, manages the transition, and marks the measures to practice at home.",
+      "storyPattern": {
+        "goal": "Work through a difficult part of a practiced skill by identifying the exact point of difficulty",
+        "relationship": "Adult learner and instructor in a one-to-one lesson",
+        "interaction": "Explain where progress breaks down, ask for a slower demonstration, and identify the transition that needs attention",
+        "outcome": "Practice the troublesome transition at a manageable pace and mark it for later practice"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "resident-and-neighbor-clear-access-to-a-meter",
+      "domain": "home_repairs_utilities",
+      "scenario": "neighbors_move_boxes_along_wall_to_clear_meter_access",
+      "lexicalThemes": [
+        "shared building spaces",
+        "access and obstruction",
+        "making a request",
+        "finding a workable arrangement"
+      ],
+      "targetVocabulary": [
+        "meter",
+        "access",
+        "in the way",
+        "move",
+        "clear"
+      ],
+      "brief": "A resident asks her neighbor to move boxes from the shared service nook so the meter can be reached. They try a corner, find the meter door still cannot open fully, then move the boxes along the wall and check that the door opens and the passage is clear.",
+      "storyPattern": {
+        "goal": "Make the shared utility area accessible without blocking the common passage",
+        "relationship": "Neighbors sharing a building service area",
+        "interaction": "The resident explains what is blocked, the neighbor raises a concern about the heavy box, and they find a workable place together",
+        "outcome": "They move the boxes along the wall, check that the meter door opens, and leave the passage clear"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "driver-returns-for-a-scarf-left-in-a-taxi",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_recovers_yellow_flower_scarf_from_staffed_kiosk",
+      "lexicalThemes": [
+        "taxi rides",
+        "forgotten belongings",
+        "describing a scarf",
+        "arranging a handoff"
+      ],
+      "targetVocabulary": [
+        "left behind",
+        "back seat",
+        "pattern",
+        "leave it",
+        "pick up"
+      ],
+      "brief": "A passenger realizes she left her yellow-flower scarf in a taxi, calls the driver, and later collects it from a nearby staffed kiosk after identifying it.",
+      "storyPattern": {
+        "goal": "Recover a personal item forgotten during a taxi ride without interrupting the driver's current trip",
+        "relationship": "Passenger and taxi driver arranging a handoff, followed by pickup from a kiosk worker",
+        "interaction": "Describe the scarf, learn that the driver found it, agree on a staffed nearby pickup point, and identify it there",
+        "outcome": "The passenger identifies and collects the scarf from the kiosk worker"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "coworkers-plan-a-safe-first-use-of-an-unfamiliar-tool",
+      "domain": "work_pay",
+      "scenario": "yael_checks_and_uses_an_unfamiliar_cutting_tool_with_her_supervisor",
+      "lexicalThemes": [
+        "workplace instructions",
+        "admitting inexperience",
+        "clarifying equipment",
+        "checking before use"
+      ],
+      "targetVocabulary": [
+        "cutting tool",
+        "model",
+        "button",
+        "guard",
+        "blade attachment",
+        "test"
+      ],
+      "brief": "At work, Yael tells her supervisor Amir she has not used a cutting tool model before. She asks how it differs, repeats the checks, and joins Amir in securing the blade attachment. After Amir demonstrates a short test, Yael makes her first cut under his supervision and agrees to ask before using a new attachment.",
+      "storyPattern": {
+        "goal": "Use unfamiliar workplace equipment without pretending to know how it works",
+        "relationship": "Employee responsible for a task and supervisor able to demonstrate the equipment",
+        "interaction": "Admit limited experience, ask what is different, repeat the checks, and raise a concern for a joint check",
+        "outcome": "Secure the attachment, watch a demonstration, and complete a supervised first use"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "friends-discuss-returning-to-an-exhibit",
+      "domain": "arts_events",
+      "scenario": "friends_plan_a_slow_return_visit_to_an_art_exhibition",
+      "lexicalThemes": [
+        "art exhibitions",
+        "landscape paintings",
+        "looking at an installation from different viewpoints",
+        "sharing observations",
+        "making a relaxed plan"
+      ],
+      "targetVocabulary": [
+        "תערוכה",
+        "חדר",
+        "מלא אנשים",
+        "ציורים",
+        "עבודה גדולה",
+        "כניסה",
+        "מקומות שונים",
+        "פרט",
+        "לא למהר"
+      ],
+      "brief": "Noa and Gil, friends who have visited a small art exhibition, agree to return another afternoon. They plan to begin by looking at the large installation near the entrance from different viewpoints, each choose a detail, compare what they noticed, and take their time with the rest of the exhibition.",
+      "storyPattern": {
+        "goal": "Make a return visit more rewarding by sharing what each friend wants to notice.",
+        "relationship": "Noa and Gil are friends who have visited the same exhibition.",
+        "interaction": "Noa explains why she wants to return; Gil shares his interest in the installation; they agree to look closely, compare details, and take their time.",
+        "outcome": "They plan to return together another afternoon, start at the installation, and meet by the entrance afterward."
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "language-partners-switch-to-voice-messages",
+      "domain": "books_reading",
+      "scenario": "language_exchange_partners_choose_voice_messages_and_send_first_greetings",
+      "lexicalThemes": [
+        "language exchange",
+        "voice messages",
+        "speaking practice"
+      ],
+      "targetVocabulary": [
+        "הודעה קולית",
+        "לתרגל דיבור",
+        "לשלוח ברכה"
+      ],
+      "brief": "Two adult language-exchange partners chose short voice messages to practice speaking, then sent each other a first spoken greeting.",
+      "storyPattern": {
+        "goal": "Choose a simple format for practicing spoken language between meetings",
+        "relationship": "Two adults who exchange language practice",
+        "interaction": "Explain a preference for speaking practice and agree on a format",
+        "outcome": "Send each other a short voice greeting"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "dog-owner-identifies-untouchable-paw-for-groomer",
+      "domain": "pets_veterinary",
+      "scenario": "owner_identifies_sensitive_paw_at_grooming_appointment",
+      "lexicalThemes": [
+        "pet grooming",
+        "body parts",
+        "giving a helpful detail"
+      ],
+      "targetVocabulary": [
+        "רגל קדמית שמאלית",
+        "מושך",
+        "להצביע"
+      ],
+      "brief": "At a dog-grooming appointment, the owner tells the groomer that her dog pulls away when anyone touches his left front paw. The groomer checks which paw she means, and the owner points it out as the dog settles beside her.",
+      "storyPattern": {
+        "goal": "Help a groomer handle a pet with care by identifying a sensitive area",
+        "relationship": "Pet owner and groomer at an appointment",
+        "interaction": "Describe a specific reaction and point out the relevant paw",
+        "outcome": "The groomer understands which paw needs extra care"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "resident-checks-legibility-of-digital-document-copy",
+      "domain": "government_documents",
+      "scenario": "resident_rescans_a_blurry_page_in_a_digital_document_copy",
+      "lexicalThemes": [
+        "digital documents",
+        "scanning",
+        "checking readability"
+      ],
+      "targetVocabulary": [
+        "digital copy",
+        "blurry",
+        "rescan",
+        "read clearly"
+      ],
+      "brief": "A resident opens a digital copy of a document on her phone before attaching it to an application and notices that one page is blurry. She rescans that page, then opens the new copy and can read the text clearly.",
+      "storyPattern": {
+        "goal": "Make a digital document copy readable before using it",
+        "relationship": "Resident preparing her own application attachment",
+        "interaction": "Notice an unclear page and rescan it",
+        "outcome": "Open a clear replacement copy and read the text"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "hiker-asks-about-water-refill-points",
+      "domain": "nature_outdoors",
+      "scenario": "A hiker asks another walker for directions to a fountain on the trail and fills a bottle there.",
+      "lexicalThemes": [
+        "walking route",
+        "water",
+        "giving directions"
+      ],
+      "targetVocabulary": [
+        "למלא בקבוק (refill a bottle)",
+        "ברזייה (fountain)",
+        "ליד השביל (beside the trail)"
+      ],
+      "brief": "During a walk on a trail, a hiker asks another walker where to refill a water bottle before the next turn. The other walker points out a fountain beside the trail, and the hiker fills the bottle there.",
+      "storyPattern": {
+        "goal": "Refill a water bottle during an outdoor walk",
+        "relationship": "Two walkers who do not know each other",
+        "interaction": "Ask where water can be refilled and receive a landmark-based direction",
+        "outcome": "Find the fountain and fill the bottle"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "phone-user-removes-location-tag-before-sharing-photo",
+      "domain": "digital_accounts",
+      "scenario": "Removing a location tag from a photo before sending it to a friend",
+      "lexicalThemes": [
+        "photo sharing",
+        "privacy",
+        "checking a preview"
+      ],
+      "targetVocabulary": [
+        "תג מיקום",
+        "להסיר",
+        "תצוגה מקדימה",
+        "לשתף"
+      ],
+      "brief": "A woman notices that a photo she is about to share displays where it was taken. She removes the location tag, checks the preview, and confirms that the place is no longer shown.",
+      "storyPattern": {
+        "goal": "Share a photo without revealing where it was taken",
+        "relationship": "Phone user managing her own photo",
+        "interaction": "Notice the location label and remove it before sharing",
+        "outcome": "Check that the preview no longer shows the place"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "customer-chooses-slip-resistant-work-shoes",
+      "domain": "shopping_returns",
+      "scenario": "worker_compares_two_pairs_of_work_shoes_and_chooses_the_steadier_pair",
+      "lexicalThemes": [
+        "work footwear",
+        "preference",
+        "comparing products"
+      ],
+      "targetVocabulary": [
+        "sole",
+        "grip",
+        "smooth floor",
+        "compare"
+      ],
+      "brief": "A worker compares two pairs of work shoes by how steady their soles feel on a smooth floor, then chooses the pair that feels less slippery.",
+      "storyPattern": {
+        "goal": "Choose work shoes that feel steady on a smooth floor",
+        "relationship": "Shopper selecting footwear for everyday work",
+        "interaction": "Explain a practical preference and compare how two soles feel",
+        "outcome": "Choose the pair with the steadier-feeling sole"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "server-corrects-similar-looking-food-order",
+      "domain": "food_service_orders",
+      "scenario": "diner_flags_similar_pasta_plate_with_different_sauce",
+      "lexicalThemes": [
+        "restaurant orders",
+        "polite correction",
+        "similar dishes"
+      ],
+      "targetVocabulary": [
+        "דומה",
+        "רוטב אחר",
+        "אולי שייכת",
+        "לבדוק את ההזמנה"
+      ],
+      "brief": "At a café, a diner notices that the pasta plate brought to her looks similar to her order but has a different sauce. She says it may belong to another table, and the server takes it back to check the order.",
+      "storyPattern": {
+        "goal": "Prevent a mix-up when a delivered dish looks like the diner's order",
+        "relationship": "Diner and server",
+        "interaction": "Point out a visible difference without assuming whose dish it is",
+        "outcome": "The server takes the plate back to check the order"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "driver-drops-passenger-at-convenient-curb",
+      "domain": "driving_parking",
+      "scenario": "passenger_points_out_clear_curb_for_drop_off_near_entrance",
+      "lexicalThemes": [
+        "dropping someone off",
+        "curbside",
+        "choosing a convenient spot"
+      ],
+      "targetVocabulary": [
+        "לרדת",
+        "שפת מדרכה",
+        "פנויה",
+        "לעצור",
+        "לחסום את הדרך"
+      ],
+      "brief": "A passenger tells the driver where it is convenient to get out near the entrance, and the driver pulls over at a clear curb without blocking the way.",
+      "storyPattern": {
+        "goal": "Let a passenger get out close to an entrance without stopping in the way",
+        "relationship": "Driver and passenger traveling together",
+        "interaction": "The driver asks the passenger to choose a convenient clear spot",
+        "outcome": "The driver pulls over at the clear curb for the drop-off"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "friend-helps-pick-up-dropped-shopping",
+      "domain": "family_friends",
+      "scenario": "passerby_helps_woman_gather_groceries_after_bag_falls",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "thanking someone"
+      ],
+      "targetVocabulary": [
+        "שקית נפלה",
+        "לאסוף",
+        "מצרכים",
+        "לעזור",
+        "להודות"
+      ],
+      "brief": "Near a shop, a passerby offers to help a woman after her grocery bag falls. She accepts, and they gather the groceries and put them back in the bag.",
+      "storyPattern": {
+        "goal": "Help someone recover groceries that have fallen from a bag",
+        "relationship": "Two strangers briefly helping each other",
+        "interaction": "Offer practical help and accept it",
+        "outcome": "Gather the groceries and return them to the bag"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "neighbors-help-open-building-door",
+      "domain": "municipal_services",
+      "scenario": "resident_holds_heavy_shared_entrance_door_for_neighbor_using_walking_stick",
+      "lexicalThemes": [
+        "offering assistance",
+        "building entrance",
+        "polite thanks"
+      ],
+      "targetVocabulary": [
+        "מקל הליכה",
+        "להחזיק את הדלת",
+        "לעבור",
+        "תודה"
+      ],
+      "brief": "At the shared apartment entrance, one resident sees her neighbor approaching the heavy door with a walking stick. She opens and holds the door so the neighbor can pass through comfortably.",
+      "storyPattern": {
+        "goal": "Make it easier for someone using a walking stick to pass through a heavy door",
+        "relationship": "Two residents at a shared entrance",
+        "interaction": "Notice the difficulty and offer immediate physical help",
+        "outcome": "Hold the door while the neighbor passes through"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "neighbors-agree-on-courtyard-bench-location",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_compromise_on_a_shared_courtyard_bench_location",
+      "lexicalThemes": [
+        "courtyard",
+        "shared spaces",
+        "preferences",
+        "compromise"
+      ],
+      "targetVocabulary": [
+        "bench",
+        "courtyard",
+        "path",
+        "wall",
+        "move",
+        "keep clear"
+      ],
+      "brief": "Two neighbors discussed where to put a shared courtyard bench. One wanted a sunny spot, while the other wanted to keep the path clear. They placed the bench beside the garden wall, where it does not block the path.",
+      "storyPattern": {
+        "goal": "Choose a comfortable place for a shared courtyard bench without blocking the path",
+        "relationship": "Neighbors sharing a building courtyard",
+        "interaction": "Express different preferences and suggest a compromise",
+        "outcome": "Agree on a spot beside the garden wall and move the bench there"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "adult-asks-music-teacher-to-slow-a-passage",
+      "domain": "creative_hobbies",
+      "scenario": "adult_learner_practices_a_difficult_music_transition",
+      "lexicalThemes": [
+        "music lessons",
+        "tempo and practice",
+        "explaining difficulty",
+        "asking for repetition"
+      ],
+      "targetVocabulary": [
+        "קטע",
+        "תיבה",
+        "לאט",
+        "מהר",
+        "לתרגל"
+      ],
+      "brief": "At an evening music lesson, an adult learner explains that she loses her place when a short passage is played at full speed. Her teacher demonstrates it slowly, helps her identify and practice the transition between two measures, and the learner marks the measures for home practice after managing the transition at a slightly quicker pace.",
+      "storyPattern": {
+        "goal": "Work through a difficult part of a practiced skill by identifying the exact point of difficulty",
+        "relationship": "Adult learner and instructor in a one-to-one music lesson",
+        "interaction": "Explain where progress breaks down, use a slower demonstration, and identify the transition that needs attention",
+        "outcome": "Practice the troublesome transition at a manageable pace and mark the measures for later practice"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "resident-and-neighbor-clear-access-to-a-meter",
+      "domain": "home_repairs_utilities",
+      "scenario": "neighbors_rearrange_shared_service_nook_to_leave_meter_accessible",
+      "lexicalThemes": [
+        "shared building spaces",
+        "access and obstruction",
+        "making a request",
+        "finding a workable arrangement"
+      ],
+      "targetVocabulary": [
+        "meter",
+        "access",
+        "in the way",
+        "move",
+        "clear"
+      ],
+      "brief": "A resident preparing for a scheduled meter reading asks her neighbor to move boxes that block access in their shared service nook. Together they try a corner, find the cabinet door still cannot open fully, then move the boxes along the wall and check that the meter is reachable and the passage is clear.",
+      "storyPattern": {
+        "goal": "Make a shared utility area accessible without obstructing the common passage",
+        "relationship": "Neighbors sharing a building service area",
+        "interaction": "Explain what is blocked, acknowledge the other person's concern, and propose a practical compromise",
+        "outcome": "Reposition stored items and check that the meter can be reached and the walkway remains clear"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "driver-returns-for-a-scarf-left-in-a-taxi",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_recovers_scarf_left_in_taxi_through_driver_and_staffed_pickup_point",
+      "lexicalThemes": [
+        "taxi rides",
+        "forgotten belongings",
+        "describing an object",
+        "arranging a handoff"
+      ],
+      "targetVocabulary": [
+        "left behind",
+        "back seat",
+        "pattern",
+        "leave it",
+        "pick up"
+      ],
+      "brief": "After a taxi ride across town, a passenger realizes her colorful scarf is missing and calls the driver. He has found it on the back seat but is on another trip, so they arrange for her to collect it from a nearby staffed kiosk, where she identifies it and takes it home.",
+      "storyPattern": {
+        "goal": "Recover a personal item forgotten during a ride without disrupting the driver's current trip",
+        "relationship": "Passenger and taxi driver arranging a handoff",
+        "interaction": "Describe the missing item, hear that it has been found, and agree on a practical place to collect it",
+        "outcome": "Collect the identified item from a staffed nearby pickup point"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "coworkers-plan-a-safe-first-use-of-an-unfamiliar-tool",
+      "domain": "work_pay",
+      "scenario": "employee_admits_lack_of_experience_and_checks_an_unfamiliar_tool_before_use",
+      "lexicalThemes": [
+        "workplace instructions",
+        "admitting inexperience",
+        "clarifying equipment",
+        "checking before action"
+      ],
+      "targetVocabulary": [
+        "tool",
+        "guard",
+        "attachment",
+        "test",
+        "check"
+      ],
+      "brief": "At a workshop, Yael tells her supervisor Amir that she has not used this model of cutting tool before. Amir explains the different control and guard, and she repeats the checks. Yael notices the blade attachment is loose, so they secure it together. Amir demonstrates a short test on scrap material, then supervises Yael's first cut. She completes the task and agrees to ask before using an unfamiliar attachment again.",
+      "storyPattern": {
+        "goal": "Use unfamiliar workplace equipment without pretending to know how it works",
+        "relationship": "Employee responsible for a task and supervisor able to demonstrate the equipment",
+        "interaction": "Admit limited experience, ask what is different, restate the checks, and flag a concern for a joint inspection",
+        "outcome": "Secure the attachment, observe a demonstration, and complete a supervised first use"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "friends-discuss-returning-to-an-exhibit",
+      "domain": "arts_events",
+      "scenario": "friends_choose_a_focus_for_a_return_visit_to_an_art_exhibition",
+      "lexicalThemes": [
+        "art exhibitions",
+        "expressing interest",
+        "discussing what stood out",
+        "agreeing on a shared plan"
+      ],
+      "targetVocabulary": [
+        "exhibition",
+        "room",
+        "crowded",
+        "viewpoint",
+        "take our time"
+      ],
+      "brief": "Noa and Gil talk about returning to an art exhibition. They explain what they missed and preferred, agree to look closely at the installation and paintings without rushing, and plan to meet by the entrance afterward.",
+      "storyPattern": {
+        "goal": "Make a return visit more rewarding by sharing what each person wants to notice",
+        "relationship": "Two friends who have visited the same exhibition",
+        "interaction": "Explain why they want to return, express different interests, and suggest a way to explore both",
+        "outcome": "Agree to revisit, look closely at a chosen work, take their time with the rest, and meet by the entrance afterward"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "language-partners-switch-to-voice-messages",
+      "domain": "books_reading",
+      "scenario": "language_exchange_partners_choose_voice_messages_and_send_a_first_greeting",
+      "lexicalThemes": [
+        "language exchange",
+        "voice messages",
+        "speaking practice"
+      ],
+      "targetVocabulary": [
+        "voice message",
+        "practice speaking",
+        "send a greeting"
+      ],
+      "brief": "Two adult language-exchange partners mostly write during their meetings, so they decide to practice speaking by sending each other short voice messages. They record and send a first greeting.",
+      "storyPattern": {
+        "goal": "Choose a simple format for practicing spoken language between meetings",
+        "relationship": "Two adults who exchange language practice",
+        "interaction": "Explain a preference for speaking practice and agree on a format",
+        "outcome": "Send each other a short voice greeting"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "dog-owner-identifies-untouchable-paw-for-groomer",
+      "domain": "pets_veterinary",
+      "scenario": "owner_identifies_sensitive_paw_at_grooming_appointment",
+      "lexicalThemes": [
+        "pet grooming",
+        "body parts",
+        "giving a helpful detail"
+      ],
+      "targetVocabulary": [
+        "כף הרגל הקדמית השמאלית",
+        "מושך את הרגל",
+        "מצביעה עליה"
+      ],
+      "brief": "At a grooming appointment, the owner tells the groomer that her dog pulls away when anyone touches his left front paw. The groomer confirms which paw to watch, and the owner points it out as the dog settles beside her.",
+      "storyPattern": {
+        "goal": "Help a groomer handle a pet with care by identifying a sensitive area",
+        "relationship": "Pet owner and groomer at an appointment",
+        "interaction": "Describe a specific reaction and point out the relevant paw",
+        "outcome": "The groomer understands which paw needs extra care"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "resident-checks-legibility-of-digital-document-copy",
+      "domain": "government_documents",
+      "scenario": "resident_rescans_a_blurry_page_in_a_digital_document_copy",
+      "lexicalThemes": [
+        "digital documents",
+        "scanning",
+        "checking readability"
+      ],
+      "targetVocabulary": [
+        "digital copy",
+        "blurry",
+        "rescan",
+        "read clearly"
+      ],
+      "brief": "A resident checks a digital copy of a document on her phone before attaching it to an application. She notices that one page is blurry, scans that page again, then opens the replacement copy and reads the text clearly.",
+      "storyPattern": {
+        "goal": "Make a digital document copy readable before using it",
+        "relationship": "Resident preparing her own application attachment",
+        "interaction": "Notice an unclear page and rescan it",
+        "outcome": "Open a clear replacement copy and read the text"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "hiker-asks-about-water-refill-points",
+      "domain": "nature_outdoors",
+      "scenario": "A hiker asks another walker for directions to a trail-side fountain and refills a bottle.",
+      "lexicalThemes": [
+        "walking route",
+        "water",
+        "giving directions"
+      ],
+      "targetVocabulary": [
+        "refill a bottle",
+        "fountain",
+        "beside the trail"
+      ],
+      "brief": "During a walk, a hiker asks another walker where to refill a water bottle before the next turn. The walker points out a fountain beside the trail, and the hiker fills the bottle there.",
+      "storyPattern": {
+        "goal": "Refill a water bottle during an outdoor walk",
+        "relationship": "Two walkers who do not know each other",
+        "interaction": "Ask where water can be refilled and receive a landmark-based direction",
+        "outcome": "Find the fountain and fill the bottle"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "phone-user-removes-location-tag-before-sharing-photo",
+      "domain": "digital_accounts",
+      "scenario": "Removing a location tag from a photo before sharing it",
+      "lexicalThemes": [
+        "photo sharing",
+        "privacy",
+        "checking a preview"
+      ],
+      "targetVocabulary": [
+        "location tag",
+        "remove",
+        "preview",
+        "share"
+      ],
+      "brief": "A woman notices that the preview of a photo shows where she took it. She removes the location tag, checks that the place no longer appears, and shares the photo.",
+      "storyPattern": {
+        "goal": "Share a photo without revealing where it was taken",
+        "relationship": "A phone user managing her own photo",
+        "interaction": "Notice the location label and remove it before sharing",
+        "outcome": "Check that the preview no longer shows the place"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "customer-chooses-slip-resistant-work-shoes",
+      "domain": "shopping_returns",
+      "scenario": "shopper_compares_work_shoe_sole_grip_and_selects_a_less_slippery_pair",
+      "lexicalThemes": [
+        "work footwear",
+        "preference",
+        "comparing products"
+      ],
+      "targetVocabulary": [
+        "sole",
+        "grip",
+        "smooth floor",
+        "compare"
+      ],
+      "brief": "A worker shops for shoes, explains that the smooth floor at work makes a firm-grip sole important, compares two pairs, and chooses the one that feels steadier underfoot.",
+      "storyPattern": {
+        "goal": "Choose work shoes that feel steady on a smooth floor",
+        "relationship": "Shopper selecting footwear for everyday work",
+        "interaction": "Explain a practical preference and compare how two soles feel",
+        "outcome": "Choose the pair with the steadier-feeling sole"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "server-corrects-similar-looking-food-order",
+      "domain": "food_service_orders",
+      "scenario": "diner_politely_flags_a_different_topping_on_a_similar_looking_plate",
+      "lexicalThemes": [
+        "restaurant orders",
+        "polite correction",
+        "similar-looking dishes"
+      ],
+      "targetVocabulary": [
+        "נראית כמו ההזמנה שלי",
+        "תוספת אחרת",
+        "אולי זו צלחת של שולחן אחר",
+        "לבדוק את ההזמנה"
+      ],
+      "brief": "At a café, a diner receives a plate that resembles her order but has a different topping. She politely notes that it may be for another table, and the server takes it back to check the order.",
+      "storyPattern": {
+        "goal": "Prevent a mix-up when a delivered dish looks like the diner’s order",
+        "relationship": "Diner and server",
+        "interaction": "Point out a visible difference without assuming whose dish it is",
+        "outcome": "The server takes the plate back to check the order"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "driver-drops-passenger-at-convenient-curb",
+      "domain": "driving_parking",
+      "scenario": "driver_and_passenger_choose_a_clear_curb_for_a_quick_drop_off",
+      "lexicalThemes": [
+        "dropping someone off",
+        "curbside",
+        "choosing a spot"
+      ],
+      "targetVocabulary": [
+        "get out",
+        "clear curb",
+        "pull over",
+        "drop off"
+      ],
+      "brief": "A driver asks her passenger where it would be easiest to get out near the entrance. The passenger points to a clear curb just ahead, and the driver pulls over there for the drop-off.",
+      "storyPattern": {
+        "goal": "Let a passenger get out close to an entrance without stopping in the way",
+        "relationship": "Driver and passenger traveling together",
+        "interaction": "Ask the passenger to choose a convenient safe spot",
+        "outcome": "Pull over at the clear curb for the drop-off"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "friend-helps-pick-up-dropped-shopping",
+      "domain": "family_friends",
+      "scenario": "stranger_offers_to_help_a_shopper_gather_groceries_after_a_bag_drops",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "thanking someone"
+      ],
+      "targetVocabulary": [
+        "drop a bag",
+        "pick up",
+        "groceries",
+        "thank you"
+      ],
+      "brief": "Outside a shop, a woman drops her grocery bag. Another woman offers to help, the shopper thanks her, and together they gather the groceries and put them back in the bag.",
+      "storyPattern": {
+        "goal": "Help someone recover groceries that have fallen from a bag",
+        "relationship": "Two strangers briefly helping each other",
+        "interaction": "Offer practical help and accept it",
+        "outcome": "Gather the groceries and return them to the bag"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "neighbors-help-open-building-door",
+      "domain": "municipal_services",
+      "scenario": "A resident holds the heavy shared building door open for a neighbor with a walking stick.",
+      "lexicalThemes": [
+        "offering assistance",
+        "building entrance",
+        "polite thanks"
+      ],
+      "targetVocabulary": [
+        "walking stick",
+        "hold the door",
+        "pass through",
+        "thank you"
+      ],
+      "brief": "At the shared entrance to an apartment building, one resident meets a neighbor using a walking stick and holds the heavy door open so she can pass through comfortably. The neighbor thanks her.",
+      "storyPattern": {
+        "goal": "Make it easier for someone using a walking stick to pass through a heavy door.",
+        "relationship": "Two residents at a shared entrance.",
+        "interaction": "Notice the difficulty and offer immediate physical help.",
+        "outcome": "Hold the door while the neighbor passes through comfortably and thanks her."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "coworker-asks-for-clear-workplace-instruction",
+      "domain": "employment_jobs",
+      "scenario": "coworker_clarifies_which_labeled_tray_is_for_finished_forms",
+      "lexicalThemes": [
+        "workplace instructions",
+        "admitting uncertainty",
+        "labels"
+      ],
+      "targetVocabulary": [
+        "finished forms",
+        "tray",
+        "label",
+        "mix up"
+      ],
+      "brief": "Dana is unsure which of two labeled trays is for the finished forms. She admits she may have mixed up the labels and asks her coworker Uri to explain; he points out the matching label, and she puts the forms in that tray.",
+      "storyPattern": {
+        "goal": "Put completed work in the correct place",
+        "relationship": "Coworkers handling a shared office task",
+        "interaction": "Admit uncertainty and ask for an explanation of the labels",
+        "outcome": "Identify the right tray and place the forms there"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "adult-asks-music-teacher-to-slow-a-passage",
+      "domain": "creative_hobbies",
+      "scenario": "music_student_identifies_and_practices_a_difficult_passage_at_a_slower_tempo",
+      "lexicalThemes": [
+        "music lessons",
+        "tempo and practice",
+        "explaining difficulty",
+        "asking for repetition"
+      ],
+      "targetVocabulary": [
+        "passage",
+        "measure",
+        "slowly",
+        "faster",
+        "practice"
+      ],
+      "brief": "At an evening one-to-one music lesson, an adult learner loses her place when a short passage is played at full speed. She asks the teacher to play it slowly, identifies the transition between two measures as the difficult part, and practices it slowly before trying a slightly faster pace. She manages the transition and marks the measures for practice at home.",
+      "storyPattern": {
+        "goal": "Work through a difficult part of a practiced skill by identifying the exact point of difficulty",
+        "relationship": "Adult learner and instructor in a one-to-one lesson",
+        "interaction": "Explain where progress breaks down, ask for a slower demonstration, and specify which transition needs attention",
+        "outcome": "Practice the troublesome transition at a manageable pace and mark it for later practice"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "resident-and-neighbor-clear-access-to-a-meter",
+      "domain": "home_repairs_utilities",
+      "scenario": "neighbors_rearrange_shared_service_nook_to_leave_meter_accessible",
+      "lexicalThemes": [
+        "shared building spaces",
+        "access and obstruction",
+        "making a request",
+        "finding a workable arrangement"
+      ],
+      "targetVocabulary": [
+        "meter",
+        "access",
+        "in the way",
+        "move",
+        "clear"
+      ],
+      "brief": "Ahead of a scheduled meter reading, a resident and her neighbor move storage boxes in their shared service nook. They find that the cabinet door will not open in the corner, so they move the boxes along the wall and check that the meter is accessible and the passage is clear.",
+      "storyPattern": {
+        "goal": "Make a shared utility area accessible without obstructing the common passage",
+        "relationship": "Neighbors sharing a building service area",
+        "interaction": "Explain what is blocked, acknowledge the other person's concern, and propose a practical compromise",
+        "outcome": "Reposition stored items and check that the meter can be reached and the walkway remains clear"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "driver-returns-for-a-scarf-left-in-a-taxi",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_recovers_scarf_left_in_taxi_through_driver_and_staffed_pickup_point",
+      "lexicalThemes": [
+        "taxi rides",
+        "forgotten belongings",
+        "describing an object",
+        "arranging a handoff"
+      ],
+      "targetVocabulary": [
+        "left behind",
+        "back seat",
+        "pattern",
+        "leave it",
+        "pick up"
+      ],
+      "brief": "After a short taxi ride, a passenger realizes her patterned scarf is missing, calls the driver, and arranges to collect it later from a nearby staffed kiosk while he is on another trip.",
+      "storyPattern": {
+        "goal": "Recover a personal item forgotten during a ride without disrupting the driver's current trip",
+        "relationship": "Passenger and taxi driver arranging a handoff",
+        "interaction": "Describe the missing item, hear that it has been found, and agree on a practical place to collect it",
+        "outcome": "Collect the identified item from a staffed nearby pickup point"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "coworkers-plan-a-safe-first-use-of-an-unfamiliar-tool",
+      "domain": "work_pay",
+      "scenario": "yael_checks_and_uses_an_unfamiliar_cutting_tool_with_amir",
+      "lexicalThemes": [
+        "workplace instructions",
+        "admitting inexperience",
+        "clarifying equipment controls",
+        "checking an attachment before use",
+        "supervised first use"
+      ],
+      "targetVocabulary": [
+        "כלי חיתוך",
+        "מגן",
+        "להב",
+        "חיבור",
+        "בדיקה",
+        "להשגיח"
+      ],
+      "brief": "At a workshop, Yael tells her supervisor Amir that she has not used a compact cutting tool model before. Amir explains its control and guard, and asks her to say what she will check. They notice the blade attachment is loose, secure it together, and Amir demonstrates a short test on scrap material. Yael makes her first cut while Amir supervises and agrees to ask before using an unfamiliar attachment again.",
+      "storyPattern": {
+        "goal": "Use unfamiliar workplace equipment without pretending to know how it works",
+        "relationship": "Yael is an employee responsible for a task; Amir is her supervisor and can demonstrate the equipment",
+        "interaction": "Yael admits limited experience, asks what is different, restates the checks, and asks Amir to check a loose attachment with her",
+        "outcome": "They secure the attachment, Amir demonstrates a short test, Yael makes her first cut under supervision, and agrees to ask before using an unfamiliar attachment again"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-23",
+      "storyId": "friends-discuss-returning-to-an-exhibit",
+      "domain": "arts_events",
+      "scenario": "friends_choose_a_focus_for_a_return_visit_to_an_art_exhibition",
+      "lexicalThemes": [
+        "art exhibitions",
+        "expressing interest",
+        "discussing what stood out",
+        "agreeing on a shared plan"
+      ],
+      "targetVocabulary": [
+        "exhibition",
+        "room",
+        "crowded",
+        "viewpoint",
+        "take our time"
+      ],
+      "brief": "Two friends who have already visited a small art exhibition talk about returning together. Noa explains why she wants to revisit one room, and they agree to look closely at different works without rushing through the rest of the exhibition.",
+      "storyPattern": {
+        "goal": "Make a return visit to an experience more rewarding by sharing what each person wants to notice",
+        "relationship": "Two friends who have visited the same exhibition",
+        "interaction": "Explain a reason for wanting to return, express different interests, and suggest a way to explore both",
+        "outcome": "Agree to revisit, look closely at a chosen work, and allow time for the rest of the exhibition"
+      },
+      "edition": "bet"
     }
   ]
 }
