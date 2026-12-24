@@ -71641,6 +71641,1255 @@
         "outcome": "Agree to revisit, look closely at a chosen work, and allow time for the rest of the exhibition"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "friends-avoid-film-spoilers-for-late-arriver",
+      "domain": "arts_events",
+      "scenario": "Friends switch to discussing a film's music to avoid revealing its ending to a friend who has not seen it",
+      "lexicalThemes": [
+        "films",
+        "spoilers",
+        "changing the subject"
+      ],
+      "targetVocabulary": [
+        "ending",
+        "surprise",
+        "music"
+      ],
+      "brief": "After a film, Dani starts talking about the ending. Yael points out that Tomer has not seen the film, so they switch to talking about the music and keep the surprise intact.",
+      "storyPattern": {
+        "goal": "Discuss a film without spoiling it for someone who has not seen it",
+        "relationship": "Friends talking after a film with a third friend nearby",
+        "interaction": "Point out that the third friend has not seen the film and suggest a spoiler-free topic",
+        "outcome": "Talk about the music instead and keep the ending undisclosed"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "pet-owner-demonstrates-cage-door-latch",
+      "domain": "pets_veterinary",
+      "scenario": "A pet owner shows a friend how to close a cage door",
+      "lexicalThemes": [
+        "pets",
+        "cage",
+        "latch"
+      ],
+      "targetVocabulary": [
+        "door",
+        "close",
+        "slide"
+      ],
+      "brief": "At home, a pet owner shows a friend how to close the small animal cage door and asks the friend to try the latch. The friend slides it into place, and the door stays shut.",
+      "storyPattern": {
+        "goal": "Make sure a friend can securely close a pet cage",
+        "relationship": "A pet owner showing a friend how the cage works",
+        "interaction": "Demonstrate the latch and ask the friend to try it",
+        "outcome": "The friend moves the latch into place, and the door stays shut"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "hiker-points-out-trail-start-to-stranger",
+      "domain": "nature_outdoors",
+      "scenario": "A visitor asks where a marked walking trail starts and follows the directions.",
+      "lexicalThemes": [
+        "walking trails",
+        "signs",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "path",
+        "start",
+        "wooden post"
+      ],
+      "brief": "At a park entrance, a visitor asks a passerby where the loop trail starts. The passerby points to the path beside a wooden post, and the visitor starts walking there.",
+      "storyPattern": {
+        "goal": "Find the start of a marked walking trail",
+        "relationship": "Visitor and passerby at a park entrance",
+        "interaction": "Ask where the loop walk begins and receive a direction",
+        "outcome": "Identify the path beside the wooden post and set off"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "friend-texts-long-address-for-navigation",
+      "domain": "digital_accounts",
+      "scenario": "A driver gets a friend's long address by text and copies it into a map",
+      "lexicalThemes": [
+        "text messages",
+        "addresses",
+        "navigation"
+      ],
+      "targetVocabulary": [
+        "send",
+        "copy",
+        "address"
+      ],
+      "brief": "A driver asks her friend to send a long street address by text so she can copy it into a map without mistyping it. The friend sends it, and the driver copies it into the map.",
+      "storyPattern": {
+        "goal": "Enter a long destination address accurately",
+        "relationship": "Friends coordinating a trip by phone",
+        "interaction": "Ask for the address in a text so it can be copied rather than typed",
+        "outcome": "Receive the address and copy it into the map"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "event-visitor-finds-quieter-room",
+      "domain": "municipal_services",
+      "scenario": "A visitor moves into an open side room to get away from noise at an event",
+      "lexicalThemes": [
+        "public events",
+        "noise",
+        "rooms",
+        "conversation"
+      ],
+      "targetVocabulary": [
+        "quiet",
+        "side room",
+        "talk",
+        "noise"
+      ],
+      "brief": "At a noisy community event, a visitor tells the organizer that it is hard to talk and asks about a quiet room. The organizer says an open side room is available, and the visitor goes inside.",
+      "storyPattern": {
+        "goal": "Find a quieter place to speak during a noisy event",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain that the noise makes conversation difficult and ask about another room",
+        "outcome": "The visitor enters an open side room"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "shopper-matches-backpack-to-laptop",
+      "domain": "shopping_returns",
+      "scenario": "A shopper checks a backpack's padded laptop compartment with her own laptop",
+      "lexicalThemes": [
+        "backpacks",
+        "laptops",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "תא מרופד (padded compartment)",
+        "מחשב נייד (laptop)",
+        "נכנס (fits)"
+      ],
+      "brief": "A shopper brings her laptop to a shop and checks whether it fits in the padded compartment of a backpack she likes. The shop assistant helps her test it, and it fits with room to spare.",
+      "storyPattern": {
+        "goal": "Find a backpack that safely fits a particular laptop",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "The shopper explains which laptop she carries and tests it in the backpack compartment with the assistant's help",
+        "outcome": "The laptop fits in the padded compartment with room to spare"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "swap-listing-photo-shows-small-flaw",
+      "domain": "community_activities",
+      "scenario": "A community member photographs and posts a used lamp listing that clearly shows a chip in its base",
+      "lexicalThemes": [
+        "community swap",
+        "listings",
+        "photographs",
+        "used items"
+      ],
+      "targetVocabulary": [
+        "שבר",
+        "בסיס",
+        "תמונה",
+        "מודעה"
+      ],
+      "brief": "At a neighborhood swap, a woman photographs a used lamp for a listing, notices a small chip on its base, moves the lamp so the chip is visible, and posts the honest photo.",
+      "storyPattern": {
+        "goal": "Show an item's condition clearly in a swap listing",
+        "relationship": "Community member preparing a listing for a shared exchange",
+        "interaction": "Notice a flaw and reposition the item so the camera captures it",
+        "outcome": "Post a photo that clearly shows the flaw"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "driver-admits-bumping-another-car",
+      "domain": "driving_parking",
+      "scenario": "A driver tells the owner of a parked car that she lightly bumped it and gives her phone number.",
+      "lexicalThemes": [
+        "parking",
+        "minor collision",
+        "taking responsibility"
+      ],
+      "targetVocabulary": [
+        "נגעתי ברכב",
+        "רכב חונה",
+        "מספר הטלפון"
+      ],
+      "brief": "A driver lightly bumps a parked car while pulling into a space, tells its owner what happened, and gives her contact details.",
+      "storyPattern": {
+        "goal": "Tell the owner about accidental contact with their parked car.",
+        "relationship": "Driver and owner of the parked car.",
+        "interaction": "Admit the mistake plainly and offer contact details.",
+        "outcome": "The owner receives a way to follow up."
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "family-mutes-video-before-showing-guests",
+      "domain": "family_friends",
+      "scenario": "Relatives mute a loud family video before showing it to guests",
+      "lexicalThemes": [
+        "family gatherings",
+        "phone video",
+        "volume"
+      ],
+      "targetVocabulary": [
+        "להשתיק (mute)",
+        "צליל (sound)",
+        "להראות (show)"
+      ],
+      "brief": "At a family meal, a relative notices that a phone video is very loud, suggests muting it, and the uncle mutes the phone before they show the clip to guests quietly.",
+      "storyPattern": {
+        "goal": "Show a family video without playing loud audio around guests",
+        "relationship": "Relatives preparing to show guests a video",
+        "interaction": "Suggest muting the video because its sound is too loud",
+        "outcome": "The uncle mutes the phone, and they show the clip quietly"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "customer-chooses-easy-to-style-haircut",
+      "domain": "personal_services",
+      "scenario": "A customer chooses a low-maintenance haircut with her stylist",
+      "lexicalThemes": [
+        "haircuts",
+        "styling",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "length",
+        "layers",
+        "easy to manage"
+      ],
+      "brief": "A customer tells her hairstylist she wants a haircut that is easy to manage at home. The stylist suggests keeping the length and adding light layers, and the customer agrees.",
+      "storyPattern": {
+        "goal": "Choose a haircut that is quick to manage at home",
+        "relationship": "Customer and hairstylist discussing a cut",
+        "interaction": "State a preference and explain the reason for it",
+        "outcome": "Choose a simple cut with light layers"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "traveler-hangs-wet-clothes-to-dry",
+      "domain": "travel_day_trips",
+      "scenario": "Traveler hangs her wet jacket and scarf on a rack by the open window after a rainy walk",
+      "lexicalThemes": [
+        "travel",
+        "rain",
+        "wet clothes",
+        "drying"
+      ],
+      "targetVocabulary": [
+        "מעיל",
+        "צעיף",
+        "מתלה",
+        "חלון"
+      ],
+      "brief": "After a rainy walk, a traveler asks the host of her guest room where she can hang her wet jacket and scarf. The host points to a rack by the open window, and the traveler hangs them there.",
+      "storyPattern": {
+        "goal": "Hang damp clothes somewhere they can dry",
+        "relationship": "Traveler and guest-room host",
+        "interaction": "Ask where to put a wet jacket and scarf",
+        "outcome": "Hang them on a rack by an open window"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "adult-prepares-for-first-evening-swim-class",
+      "domain": "sports_recreation",
+      "scenario": "Prepare for a first evening swimming class",
+      "lexicalThemes": [
+        "first class",
+        "pool equipment",
+        "what to bring",
+        "changing room",
+        "arriving early"
+      ],
+      "targetVocabulary": [
+        "שיעור שחייה",
+        "מגבת",
+        "בקבוק מים",
+        "ציוד",
+        "חדר הלבשה",
+        "להגיע מוקדם"
+      ],
+      "brief": "An adult beginner prepares for her first evening swimming class. She asks the instructor what to bring, learns that basic equipment is available at the pool, and packs a towel and water before arriving early to find the changing room.",
+      "storyPattern": {
+        "goal": "Prepare for a first group activity by finding out what is needed",
+        "relationship": "Adult beginner and class instructor",
+        "interaction": "The beginner asks what to bring, and the instructor explains what the pool provides and what she should bring herself.",
+        "outcome": "She packs a towel and water and arrives early, ready to join the class."
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "renter-notes-existing-mark-on-rental-car",
+      "domain": "insurance_claims",
+      "scenario": "record_existing_scratch_during_rental_car_pickup",
+      "lexicalThemes": [
+        "rental car pickup",
+        "visible damage",
+        "describing location",
+        "clarifying a record",
+        "uncertainty"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "rear door",
+        "bumper",
+        "rental agent",
+        "note",
+        "describe"
+      ],
+      "brief": "A renter notices a scratch near the rear door of a rental car before driving away. She tells the rental agent she does not know when it appeared. They check the pickup paperwork, correct the note to place the scratch by the rear door rather than the bumper, and confirm the description together.",
+      "storyPattern": {
+        "goal": "Make a clear record of visible damage before taking responsibility for a vehicle",
+        "relationship": "Renter and rental agent reviewing the vehicle together",
+        "interaction": "Point out an existing mark, explain uncertainty about when it appeared, and clarify its exact location",
+        "outcome": "Check and correct the written description so the mark is recorded accurately"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "shopper-checks-prepared-salad-for-dinner-guest",
+      "domain": "supermarket_queues",
+      "scenario": "choose_a_labeled_lentil_salad_for_dinner_guest",
+      "lexicalThemes": [
+        "prepared food",
+        "ingredients",
+        "dietary preference",
+        "checking a label",
+        "choosing an alternative"
+      ],
+      "targetVocabulary": [
+        "prepared salad",
+        "ingredient label",
+        "cheese",
+        "yogurt",
+        "lentil salad",
+        "without dairy"
+      ],
+      "brief": "A shopper checks the labels on prepared salads to find a dairy-free option for a dinner guest, then chooses a lentil salad after reading its label with the counter worker.",
+      "storyPattern": {
+        "goal": "Choose ready-to-serve food that suits a guest's stated dietary preference",
+        "relationship": "Shopper buying food for a guest and supermarket counter worker",
+        "interaction": "Ask about specific ingredients, verify the answer from the label, and request a suitable alternative",
+        "outcome": "Select a labeled option that fits the guest's preference"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "tenant-arranges-technician-entry-while-away",
+      "domain": "housing_landlord",
+      "scenario": "coordinate_landlord_access_for_apartment_technician_visit",
+      "lexicalThemes": [
+        "landlord and tenant",
+        "technician visit",
+        "being away",
+        "access to an apartment",
+        "agreeing on arrangements"
+      ],
+      "targetVocabulary": [
+        "technician",
+        "intercom",
+        "let in",
+        "morning",
+        "visit window",
+        "entry area"
+      ],
+      "brief": "Tenant Yael tells her landlord Amir that her intercom is not working and that she will be at work when a technician visits. They compare the visit window with Amir's availability, agree that he will let the technician in and meet him in the morning, and Yael will clear the apartment entry area before leaving.",
+      "storyPattern": {
+        "goal": "Arrange practical access for a service visit when the resident cannot be home",
+        "relationship": "Tenant coordinating with landlord who can provide access",
+        "interaction": "Explain the absence, compare availability, and clarify who will meet the technician and what needs preparing",
+        "outcome": "Agree on a morning visit window, Amir's responsibility for access, and Yael's preparation of the entry area"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "buyer-clarifies-old-appliance-removal-with-delivery",
+      "domain": "home_repairs_utilities",
+      "scenario": "clarify_old_washing_machine_removal_with_delivery",
+      "lexicalThemes": [
+        "appliance purchase",
+        "delivery arrangements",
+        "removal of old equipment",
+        "clarifying an estimate",
+        "making a choice"
+      ],
+      "targetVocabulary": [
+        "washing machine",
+        "delivery",
+        "remove",
+        "old appliance",
+        "disconnect",
+        "estimate"
+      ],
+      "brief": "At an appliance shop, Noa asks Eitan whether delivery of her new washing machine includes removal of the old one. Eitan explains that delivery and removal are listed separately, clarifies that removal means carrying the old machine out of the apartment and that Noa must disconnect it beforehand, and confirms both services can happen during the same visit. Noa chooses removal and agrees to disconnect the machine before the visit.",
+      "storyPattern": {
+        "goal": "Understand what an appliance delivery arrangement includes before choosing an option",
+        "relationship": "Buyer purchasing a new appliance and shop assistant explaining the offer",
+        "interaction": "Ask whether removal is included, express a preference, and clarify what the removal service covers and what the buyer must prepare",
+        "outcome": "Choose the removal option and identify the buyer’s preparation task"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "friends-avoid-film-spoilers-for-late-arriver",
+      "domain": "arts_events",
+      "scenario": "Friends avoid revealing a film's ending by talking about its music",
+      "lexicalThemes": [
+        "films",
+        "spoilers",
+        "changing the subject"
+      ],
+      "targetVocabulary": [
+        "ending",
+        "surprise",
+        "music"
+      ],
+      "brief": "After a film, Roni begins describing the ending. Dani reminds her that Yael has not seen the film, so they talk about its music instead and keep the ending secret.",
+      "storyPattern": {
+        "goal": "Discuss a film without spoiling it for someone who has not seen it",
+        "relationship": "Friends talking after a film with a third friend nearby",
+        "interaction": "Dani points out that Yael has not seen the film and redirects the conversation to its music",
+        "outcome": "Roni and Dani talk about the music without revealing the ending to Yael"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "pet-owner-demonstrates-cage-door-latch",
+      "domain": "pets_veterinary",
+      "scenario": "A pet owner demonstrates and checks a cage-door latch with a friend",
+      "lexicalThemes": [
+        "pets",
+        "cage",
+        "latch"
+      ],
+      "targetVocabulary": [
+        "door",
+        "close",
+        "slide"
+      ],
+      "brief": "At home, Dani showed his friend Yael how the small animal cage door closes. He asked her to try the latch; she slid it into place, and the door stayed shut.",
+      "storyPattern": {
+        "goal": "Make sure a friend can securely close a pet cage",
+        "relationship": "Pet owner showing a friend how the cage works",
+        "interaction": "Demonstrate the latch and invite the friend to try it",
+        "outcome": "The friend slides the latch into place and the door stays shut"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "hiker-points-out-trail-start-to-stranger",
+      "domain": "nature_outdoors",
+      "scenario": "A visitor finds the start of a marked loop trail at a park entrance",
+      "lexicalThemes": [
+        "walking trails",
+        "signs",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "path",
+        "start",
+        "wooden post"
+      ],
+      "brief": "At a park entrance, a visitor asks a passerby which marked path begins the loop walk. The passerby points to the path beside the wooden post, and the visitor starts walking there.",
+      "storyPattern": {
+        "goal": "Find the start of a marked walking trail",
+        "relationship": "Visitor and passerby at a park entrance",
+        "interaction": "Ask which marked path begins the loop walk",
+        "outcome": "Identify the path beside the wooden post and set off"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "friend-texts-long-address-for-navigation",
+      "domain": "digital_accounts",
+      "scenario": "A driver gets her friend's long home address by text and copies it into navigation",
+      "lexicalThemes": [
+        "text messages",
+        "addresses",
+        "navigation"
+      ],
+      "targetVocabulary": [
+        "send",
+        "copy",
+        "address"
+      ],
+      "brief": "A driver wanted to reach her friend's home. She asked her friend to send the long address by text so she could copy it into the map search instead of typing it and risking a mistake.",
+      "storyPattern": {
+        "goal": "Enter a long destination address accurately",
+        "relationship": "Friends coordinating a trip by phone",
+        "interaction": "Ask for the address in a text so it can be copied rather than typed",
+        "outcome": "Receive the address and copy it into the map search"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "event-visitor-finds-quieter-room",
+      "domain": "municipal_services",
+      "scenario": "A visitor moves into an open side room to talk away from the noise at a community event",
+      "lexicalThemes": [
+        "public events",
+        "noise",
+        "rooms"
+      ],
+      "targetVocabulary": [
+        "רעש",
+        "חדר שקט",
+        "לדבר"
+      ],
+      "brief": "At a crowded community event, a visitor tells the organizer that the noise makes it hard to talk, asks if there is a quieter room, and moves into an open side room.",
+      "storyPattern": {
+        "goal": "Find a quieter place to speak during a noisy event",
+        "relationship": "Visitor and event organizer",
+        "interaction": "The visitor explains that the noise makes conversation difficult and asks about another room",
+        "outcome": "The organizer points to an open side room, and the visitor goes inside"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "shopper-matches-backpack-to-laptop",
+      "domain": "shopping_returns",
+      "scenario": "A shopper tests her laptop in a backpack at a shop",
+      "lexicalThemes": [
+        "backpacks",
+        "laptops",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "compartment",
+        "padded",
+        "fit"
+      ],
+      "brief": "A shopper brought her laptop to a shop and tested whether it fit in the padded compartment of a backpack she liked. The laptop slid in easily, with room to spare.",
+      "storyPattern": {
+        "goal": "Find a backpack that safely fits a particular laptop",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Explain which laptop she carries and test it in the backpack compartment",
+        "outcome": "Confirm the laptop fits with room to spare"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "swap-listing-photo-shows-small-flaw",
+      "domain": "community_activities",
+      "scenario": "Photographing a used lamp honestly for a neighborhood swap listing",
+      "lexicalThemes": [
+        "community swap",
+        "listings",
+        "photographs"
+      ],
+      "targetVocabulary": [
+        "שבר קטן",
+        "בסיס",
+        "תמונה ברורה"
+      ],
+      "brief": "At a neighborhood swap, a woman photographs a used lamp for a listing, notices a small chip on its base, moves the lamp so the chip is visible, and posts the honest photo.",
+      "storyPattern": {
+        "goal": "Show a used lamp's condition clearly in a swap listing",
+        "relationship": "A community member preparing a listing for a shared exchange",
+        "interaction": "Notice a small chip and reposition the lamp so the camera captures it",
+        "outcome": "Post a photo that clearly shows the chip"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "driver-admits-bumping-another-car",
+      "domain": "driving_parking",
+      "scenario": "A driver admits she lightly bumped a parked car and gives its owner her phone number.",
+      "lexicalThemes": [
+        "parking",
+        "minor collision",
+        "taking responsibility"
+      ],
+      "targetVocabulary": [
+        "לחנות",
+        "לפגוע",
+        "מכונית חונה",
+        "מספר טלפון"
+      ],
+      "brief": "A driver lightly bumps a parked car while pulling into a space, finds its owner nearby, explains what happened, and gives her contact information.",
+      "storyPattern": {
+        "goal": "Tell the owner about accidental contact with her parked car.",
+        "relationship": "Driver and owner of the parked car.",
+        "interaction": "The driver plainly admits the mistake and offers contact details.",
+        "outcome": "The owner receives the driver’s phone number to follow up."
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "family-mutes-video-before-showing-guests",
+      "domain": "family_friends",
+      "scenario": "Relatives mute a loud family video before showing it to guests",
+      "lexicalThemes": [
+        "family gatherings",
+        "phone video",
+        "volume"
+      ],
+      "targetVocabulary": [
+        "להשתיק (mute)",
+        "צליל (sound)",
+        "להראות (show)"
+      ],
+      "brief": "Before showing guests a family video, Yael opens it on her phone. The sound is loud, so her brother mutes the phone and they show the clip quietly.",
+      "storyPattern": {
+        "goal": "Show a family video without playing loud audio around guests",
+        "relationship": "Relatives preparing to show guests a video",
+        "interaction": "One relative suggests muting the video because its sound is too loud",
+        "outcome": "A relative mutes the phone, and they show the clip quietly"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "customer-chooses-easy-to-style-haircut",
+      "domain": "personal_services",
+      "scenario": "A customer chooses a low-maintenance haircut with her stylist",
+      "lexicalThemes": [
+        "haircuts",
+        "styling",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "length",
+        "layers",
+        "easy to manage"
+      ],
+      "brief": "A customer tells her hairstylist she wants a haircut that is quick to manage at home. The stylist suggests keeping the length and adding light layers, and the customer agrees.",
+      "storyPattern": {
+        "goal": "Choose a haircut that is quick to manage at home",
+        "relationship": "Customer and hairstylist discussing a cut",
+        "interaction": "State a preference and explain the reason for it",
+        "outcome": "Choose a simple cut with light layers"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "traveler-hangs-wet-clothes-to-dry",
+      "domain": "travel_day_trips",
+      "scenario": "Hanging wet clothes after a rainy walk",
+      "lexicalThemes": [
+        "travel",
+        "wet clothes",
+        "drying"
+      ],
+      "targetVocabulary": [
+        "jacket",
+        "scarf",
+        "rack",
+        "open window"
+      ],
+      "brief": "After a rainy walk, a traveler asked the guest-room host where to hang her wet jacket and scarf. The host pointed to a rack by the open window, and the traveler hung both items there.",
+      "storyPattern": {
+        "goal": "Hang damp clothes somewhere they can dry",
+        "relationship": "Traveler and guest-room host",
+        "interaction": "Ask where to put a wet jacket and scarf",
+        "outcome": "Hang them on a rack by an open window"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "adult-prepares-for-first-evening-swim-class",
+      "domain": "sports_recreation",
+      "scenario": "prepare_for_first_evening_swimming_class",
+      "lexicalThemes": [
+        "first class",
+        "pool equipment",
+        "what to bring",
+        "changing room",
+        "arriving early"
+      ],
+      "targetVocabulary": [
+        "swimming class",
+        "towel",
+        "water bottle",
+        "equipment",
+        "changing room",
+        "arrive early"
+      ],
+      "brief": "Maya asks her swimming instructor what to bring to her first evening class, packs a large beach towel and water, and arrives early to find the changing room and join the class.",
+      "storyPattern": {
+        "goal": "Prepare for a first group activity by finding out what is needed",
+        "relationship": "Adult beginner and class instructor",
+        "interaction": "Explain what is unclear, ask what to bring, and clarify what the venue provides",
+        "outcome": "Pack the useful items and arrive ready to participate"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "renter-notes-existing-mark-on-rental-car",
+      "domain": "insurance_claims",
+      "scenario": "record_existing_scratch_during_rental_car_pickup",
+      "lexicalThemes": [
+        "rental car pickup",
+        "visible damage",
+        "describing location",
+        "clarifying a record",
+        "uncertainty"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "rear door",
+        "bumper",
+        "rental agent",
+        "note",
+        "describe"
+      ],
+      "brief": "Before driving away in a rental car, a renter points out a thin scratch near the rear door. She is unsure when it appeared, and she and the rental agent correct the written note so it identifies the rear door, not the bumper.",
+      "storyPattern": {
+        "goal": "Make a clear record of visible damage before taking responsibility for a vehicle",
+        "relationship": "Renter and rental agent reviewing the vehicle together",
+        "interaction": "Point out an existing mark, explain uncertainty about when it appeared, and clarify its exact location",
+        "outcome": "Check and correct the written description so the mark is recorded accurately"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "shopper-checks-prepared-salad-for-dinner-guest",
+      "domain": "supermarket_queues",
+      "scenario": "checking_a_prepared_salad_label_and_choosing_a_lentil_salad",
+      "lexicalThemes": [
+        "prepared food",
+        "ingredients",
+        "dietary preference",
+        "checking a label",
+        "choosing an alternative"
+      ],
+      "targetVocabulary": [
+        "prepared salad",
+        "ingredient label",
+        "cheese",
+        "yogurt",
+        "lentil salad",
+        "without dairy"
+      ],
+      "brief": "A shopper checks the ingredient label on a prepared salad for an evening guest who avoids dairy, then chooses a labeled lentil salad without dairy.",
+      "storyPattern": {
+        "goal": "Choose ready-to-serve food that suits a guest's stated dietary preference",
+        "relationship": "A shopper buying food for a guest and a supermarket counter worker",
+        "interaction": "Ask about specific ingredients, verify the answer from the label, and request a suitable alternative",
+        "outcome": "Select a labeled lentil salad without dairy for dinner"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "tenant-arranges-technician-entry-while-away",
+      "domain": "housing_landlord",
+      "scenario": "coordinate_amir_access_for_morning_intercom_repair",
+      "lexicalThemes": [
+        "tenant and landlord",
+        "faulty intercom",
+        "technician visit",
+        "being away at work",
+        "apartment access",
+        "preparing the entry area"
+      ],
+      "targetVocabulary": [
+        "תקלה",
+        "אינטרקום",
+        "טכנאי",
+        "להכניס",
+        "בבוקר",
+        "אזור הכניסה",
+        "לפנות"
+      ],
+      "brief": "Tenant Yael arranges a morning visit for an intercom technician while she is at work. Her landlord Amir agrees to meet and let in the technician, and Yael agrees to clear the entry area and leave the intercom accessible.",
+      "storyPattern": {
+        "goal": "Arrange practical access for an intercom service visit while the tenant is at work",
+        "relationship": "Tenant Yael coordinating with landlord Amir, who can provide apartment access",
+        "interaction": "Yael explains the problem and her absence; they compare availability, confirm the morning visit, and agree on preparation and who will meet the technician",
+        "outcome": "They agree on a nine o'clock morning visit, Amir will meet and let in the technician, and Yael will clear the entry area and leave the intercom accessible"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "buyer-clarifies-old-appliance-removal-with-delivery",
+      "domain": "home_repairs_utilities",
+      "scenario": "clarify_old_washing_machine_removal_in_delivery_offer",
+      "lexicalThemes": [
+        "appliance purchase",
+        "delivery arrangements",
+        "removal of old equipment",
+        "clarifying an estimate",
+        "making a choice"
+      ],
+      "targetVocabulary": [
+        "washing machine",
+        "delivery",
+        "remove",
+        "old appliance",
+        "disconnect",
+        "estimate"
+      ],
+      "brief": "Buyer Noa asks shop assistant Eitan what the washing-machine delivery offer includes, clarifies the separately listed removal option and her preparation task, then chooses it for the same visit.",
+      "storyPattern": {
+        "goal": "Understand what an appliance delivery arrangement includes before choosing an option",
+        "relationship": "Buyer purchasing a new appliance and shop assistant explaining the offer",
+        "interaction": "Ask whether removal is included, express a preference, and clarify what the removal service covers and what the buyer must prepare",
+        "outcome": "Choose the suitable arrangement and identify the buyer’s preparation task"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "friends-avoid-film-spoilers-for-late-arriver",
+      "domain": "arts_events",
+      "scenario": "Friends switch from discussing a film's ending to its music so they do not spoil it for a friend who has not seen it.",
+      "lexicalThemes": [
+        "films",
+        "spoilers",
+        "changing the subject",
+        "music"
+      ],
+      "targetVocabulary": [
+        "ending",
+        "surprise",
+        "music"
+      ],
+      "brief": "After a film, Dani starts describing the ending, but Mia reminds him that Omer has not seen it. They switch to talking about the music and keep the ending secret.",
+      "storyPattern": {
+        "goal": "Discuss a film without spoiling it for someone who has not seen it.",
+        "relationship": "Friends talking after a film with a third friend nearby.",
+        "interaction": "Mia points out that Omer has not seen the film and redirects Dani to a spoiler-free topic.",
+        "outcome": "They talk about the music instead and keep the ending undisclosed."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "pet-owner-demonstrates-cage-door-latch",
+      "domain": "pets_veterinary",
+      "scenario": "A pet owner shows a friend how to secure a rabbit's cage door",
+      "lexicalThemes": [
+        "pets",
+        "cage",
+        "latch"
+      ],
+      "targetVocabulary": [
+        "door",
+        "close",
+        "slide"
+      ],
+      "brief": "At home, Dana shows her friend how to close the rabbit's cage door and asks him to try the latch. He slides it into place, and the door stays shut.",
+      "storyPattern": {
+        "goal": "Make sure a friend can securely close a pet cage",
+        "relationship": "Pet owner showing a friend how the cage works",
+        "interaction": "Demonstrate the latch and invite the friend to try it",
+        "outcome": "The friend slides the latch into place and the door stays shut"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "hiker-points-out-trail-start-to-stranger",
+      "domain": "nature_outdoors",
+      "scenario": "A visitor asks a passerby where the marked loop trail starts and begins walking",
+      "lexicalThemes": [
+        "walking trails",
+        "signs",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "path",
+        "start",
+        "wooden post",
+        "loop trail"
+      ],
+      "brief": "At a park entrance, I study the trail signs and ask a passerby where the marked loop walk begins. They point to the path beside a wooden post, and I set off from there.",
+      "storyPattern": {
+        "goal": "Find the start of a marked walking trail",
+        "relationship": "Visitor and passerby at a park entrance",
+        "interaction": "Ask where the marked path for a loop walk begins; the passerby points it out",
+        "outcome": "Identify the path beside the wooden post and set off"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "friend-texts-long-address-for-navigation",
+      "domain": "digital_accounts",
+      "scenario": "Copying a friend's long address from a text into navigation",
+      "lexicalThemes": [
+        "text messages",
+        "addresses",
+        "navigation"
+      ],
+      "targetVocabulary": [
+        "לשלוח",
+        "להעתיק",
+        "כתובת"
+      ],
+      "brief": "A driver asks her friend Dana to send a long address by text so she can copy it into the map search. Dana sends it, and the driver copies it into navigation.",
+      "storyPattern": {
+        "goal": "Enter a long destination address accurately",
+        "relationship": "Friends coordinating a trip by phone",
+        "interaction": "Ask for the address in a text so it can be copied rather than typed",
+        "outcome": "Receive the address and copy it into the map search"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "event-visitor-finds-quieter-room",
+      "domain": "municipal_services",
+      "scenario": "A visitor moves into an open side room to talk away from the noise at a community event",
+      "lexicalThemes": [
+        "community events",
+        "noise",
+        "conversation",
+        "rooms"
+      ],
+      "targetVocabulary": [
+        "רעש",
+        "לדבר",
+        "חדר שקט יותר",
+        "חדר צדדי",
+        "להיכנס"
+      ],
+      "brief": "At a crowded community event, a visitor finds it difficult to talk over the noise, asks the organizer about a quieter room, and moves into an open side room.",
+      "storyPattern": {
+        "goal": "Find a quieter place to speak during a noisy event",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain that the noise is making conversation difficult and ask about another room",
+        "outcome": "Move into an open side room"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "shopper-matches-backpack-to-laptop",
+      "domain": "shopping_returns",
+      "scenario": "A shopper tests her laptop in a backpack's padded compartment",
+      "lexicalThemes": [
+        "backpacks",
+        "laptops",
+        "fit",
+        "shopping"
+      ],
+      "targetVocabulary": [
+        "תיק גב",
+        "מחשב נייד",
+        "תא מרופד",
+        "להתאים"
+      ],
+      "brief": "A shopper brings her laptop to a shop and checks whether it fits in a backpack she likes. The shop assistant opens the padded compartment, and they find that the laptop fits easily with room to spare.",
+      "storyPattern": {
+        "goal": "Find a backpack that safely fits a particular laptop",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "The shopper explains which laptop she carries, and they test it in the backpack compartment",
+        "outcome": "The laptop fits easily with room to spare"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "swap-listing-photo-shows-small-flaw",
+      "domain": "community_activities",
+      "scenario": "Photographing a used lamp for a neighborhood swap listing",
+      "lexicalThemes": [
+        "community swap",
+        "listings",
+        "photographs"
+      ],
+      "targetVocabulary": [
+        "שבר",
+        "בסיס",
+        "נראה"
+      ],
+      "brief": "At a neighborhood swap, Noa photographs a used lamp for a listing, notices a small chip on its base, shifts the lamp so the chip is clearly visible, and posts the honest picture.",
+      "storyPattern": {
+        "goal": "Show the lamp's condition clearly in a swap listing",
+        "relationship": "Community member preparing a listing for a shared exchange",
+        "interaction": "Notice a flaw and reposition the lamp so the camera captures it",
+        "outcome": "Post a photo that clearly shows the flaw"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "driver-admits-bumping-another-car",
+      "domain": "driving_parking",
+      "scenario": "A driver admits lightly bumping a parked car and leaves her phone number with its owner",
+      "lexicalThemes": [
+        "parking",
+        "minor collision",
+        "taking responsibility"
+      ],
+      "targetVocabulary": [
+        "נגעתי קלות",
+        "מכונית שחנתה",
+        "מספר הטלפון"
+      ],
+      "brief": "A driver lightly bumps a parked car while pulling into a space, tells its owner what happened, and leaves her contact details.",
+      "storyPattern": {
+        "goal": "Tell the owner about accidental contact with their parked car",
+        "relationship": "Driver and owner of the parked car",
+        "interaction": "Admit the mistake plainly and offer contact details",
+        "outcome": "The owner receives a way to follow up"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "family-mutes-video-before-showing-guests",
+      "domain": "family_friends",
+      "scenario": "Relatives mute a loud family video before showing it to guests",
+      "lexicalThemes": [
+        "family gatherings",
+        "phone video",
+        "volume"
+      ],
+      "targetVocabulary": [
+        "להשתיק",
+        "צליל",
+        "להראות"
+      ],
+      "brief": "Before guests arrive, Ori opens a family video on his phone. His sister notices that the sound is loud and suggests muting the phone; they mute it and show the video quietly.",
+      "storyPattern": {
+        "goal": "Show a family video without playing loud audio around guests",
+        "relationship": "Relatives preparing to show guests a video",
+        "interaction": "The sister suggests muting the video because its sound is too loud",
+        "outcome": "They mute the phone and show the clip quietly"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "customer-chooses-easy-to-style-haircut",
+      "domain": "personal_services",
+      "scenario": "A customer chooses a low-maintenance haircut with her hairstylist",
+      "lexicalThemes": [
+        "haircuts",
+        "styling",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "length",
+        "layers",
+        "easy to manage"
+      ],
+      "brief": "At a hair salon, a customer asks for a haircut that will be quick and easy to manage at home. The hairstylist suggests keeping the length and adding light layers, and the customer agrees.",
+      "storyPattern": {
+        "goal": "Choose a haircut that is quick to manage at home",
+        "relationship": "Customer and hairstylist discussing a cut",
+        "interaction": "State a preference and explain the reason for it",
+        "outcome": "Choose a simple cut that keeps the length and adds light layers"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "traveler-hangs-wet-clothes-to-dry",
+      "domain": "travel_day_trips",
+      "scenario": "A traveler hangs wet clothes to dry after a rainy walk",
+      "lexicalThemes": [
+        "travel",
+        "wet clothes",
+        "drying"
+      ],
+      "targetVocabulary": [
+        "jacket",
+        "scarf",
+        "rack",
+        "window",
+        "dry"
+      ],
+      "brief": "After a rainy walk, Michal asks the guest-room host where she can hang her wet jacket and scarf. The host points to a rack by the open window, and Michal hangs them there to dry.",
+      "storyPattern": {
+        "goal": "Hang damp clothes somewhere they can dry",
+        "relationship": "Traveler and guest-room host",
+        "interaction": "Ask where to put a wet jacket and scarf",
+        "outcome": "Hang them on a rack by an open window to dry"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "adult-prepares-for-first-evening-swim-class",
+      "domain": "sports_recreation",
+      "scenario": "prepare_for_first_evening_swimming_class",
+      "lexicalThemes": [
+        "first class",
+        "pool equipment",
+        "what to bring",
+        "changing room",
+        "arriving early"
+      ],
+      "targetVocabulary": [
+        "swimming class",
+        "towel",
+        "water bottle",
+        "equipment",
+        "changing room",
+        "arrive early"
+      ],
+      "brief": "Noa prepares for her first evening swimming class by asking the instructor what equipment to bring, then packs a towel and water and arrives early, ready to join.",
+      "storyPattern": {
+        "goal": "Prepare for a first group activity by finding out what is needed",
+        "relationship": "Adult beginner and class instructor",
+        "interaction": "Explain what is unclear, ask what to bring, and clarify what the venue provides",
+        "outcome": "Pack the useful items and arrive ready to participate"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "renter-notes-existing-mark-on-rental-car",
+      "domain": "insurance_claims",
+      "scenario": "record_existing_scratch_during_rental_car_pickup",
+      "lexicalThemes": [
+        "rental car pickup",
+        "visible damage",
+        "describing location",
+        "clarifying a record",
+        "uncertainty"
+      ],
+      "targetVocabulary": [
+        "scratch",
+        "rear door",
+        "bumper",
+        "rental agent",
+        "note",
+        "describe"
+      ],
+      "brief": "Before driving away in her rental car, Michal notices a thin scratch by the rear door. She and the rental agent review the pickup form, correct the note to identify the rear door rather than the bumper, and confirm the description without guessing when the scratch appeared.",
+      "storyPattern": {
+        "goal": "Make a clear record of visible damage before taking responsibility for a vehicle",
+        "relationship": "Renter and rental agent reviewing the vehicle together",
+        "interaction": "Point out an existing mark, explain uncertainty about when it appeared, and clarify its exact location",
+        "outcome": "Check and correct the written description so the mark is recorded accurately"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "shopper-checks-prepared-salad-for-dinner-guest",
+      "domain": "supermarket_queues",
+      "scenario": "check_prepared_salad_ingredients_for_dairy_avoiding_guest",
+      "lexicalThemes": [
+        "prepared food",
+        "ingredients",
+        "dietary preference",
+        "checking a label",
+        "choosing an alternative"
+      ],
+      "targetVocabulary": [
+        "prepared salad",
+        "ingredient label",
+        "cheese",
+        "yogurt",
+        "lentil salad",
+        "without dairy"
+      ],
+      "brief": "A shopper buying dinner for a guest who avoids dairy asks a supermarket counter worker about cheese and yogurt in a prepared salad. The worker checks the ingredient label, finds cheese listed, and helps her check the label on a lentil salad. She chooses the lentil salad for dinner.",
+      "storyPattern": {
+        "goal": "Choose ready-to-serve food that suits a guest's stated dietary preference",
+        "relationship": "Shopper buying food for a guest and supermarket counter worker",
+        "interaction": "Ask about specific ingredients, verify the answer from the label, and request a suitable alternative",
+        "outcome": "Select a labeled option that fits the guest's preference"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "tenant-arranges-technician-entry-while-away",
+      "domain": "housing_landlord",
+      "scenario": "coordinate_landlord_access_for_intercom_technician_visit",
+      "lexicalThemes": [
+        "landlord and tenant",
+        "faulty intercom",
+        "technician visit",
+        "morning availability",
+        "access to the apartment",
+        "preparing the entry area"
+      ],
+      "targetVocabulary": [
+        "intercom",
+        "technician",
+        "morning",
+        "available",
+        "let in",
+        "entry area",
+        "clear",
+        "visit"
+      ],
+      "brief": "Tenant Yael arranges for her landlord Amir to meet a technician at the apartment while she is at work. They agree on a morning visit, Amir will let the technician in, and Yael will clear the entry area before leaving.",
+      "storyPattern": {
+        "goal": "Arrange practical access for a service visit when the resident cannot be home",
+        "relationship": "Tenant Yael coordinating with landlord Amir, who can provide access",
+        "interaction": "Yael explains she will be at work, they compare availability and confirm the visit window, access responsibility, and preparation",
+        "outcome": "Amir will meet the technician in the morning and let him in; Yael will clear the entry area before leaving"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-24",
+      "storyId": "buyer-clarifies-old-appliance-removal-with-delivery",
+      "domain": "home_repairs_utilities",
+      "scenario": "clarify_old_washing_machine_removal_in_delivery_offer",
+      "lexicalThemes": [
+        "appliance purchase",
+        "delivery arrangements",
+        "removal of old equipment",
+        "clarifying an estimate",
+        "making a choice"
+      ],
+      "targetVocabulary": [
+        "washing machine",
+        "delivery",
+        "remove",
+        "old appliance",
+        "disconnect",
+        "estimate"
+      ],
+      "brief": "Buyer Noa asks shop assistant Eitan what an appliance delivery offer includes. Eitan explains that delivery and removal are listed separately, that the removal option takes the old washing machine from the apartment, and that Noa must disconnect it beforehand. Noa confirms that both services are arranged for the same visit, chooses the removal option, and agrees to disconnect the machine before the visit.",
+      "storyPattern": {
+        "goal": "Understand what an appliance delivery arrangement includes before choosing an option",
+        "relationship": "Buyer purchasing a new appliance and shop assistant explaining the offer",
+        "interaction": "Ask whether removal is included, express a preference, and clarify what the removal service covers and what the buyer must prepare",
+        "outcome": "Choose the suitable arrangement and identify the buyer’s preparation task"
+      },
+      "edition": "bet"
     }
   ]
 }
