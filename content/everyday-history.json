@@ -72890,6 +72890,1304 @@
         "outcome": "Choose the suitable arrangement and identify the buyer’s preparation task"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "tenant-repositions-desk-for-side-daylight",
+      "domain": "housing_landlord",
+      "scenario": "tenant_turns_her_desk_to_get_side_daylight",
+      "lexicalThemes": [
+        "furniture placement",
+        "daylight",
+        "home workspace"
+      ],
+      "targetVocabulary": [
+        "desk",
+        "window",
+        "side",
+        "screen",
+        "light"
+      ],
+      "brief": "A tenant places her desk by a window, notices that the daylight shines directly on her screen, and turns the desk so the light comes from the side and the screen is easier to see.",
+      "storyPattern": {
+        "goal": "Position a desk so daylight illuminates the work area without shining directly on the screen",
+        "relationship": "Tenant arranging her own home workspace",
+        "interaction": "Notice where the light falls and turn the desk to change its direction",
+        "outcome": "The screen is easier to see with daylight coming from the side"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-explains-different-surname-spelling-on-documents",
+      "domain": "government_documents",
+      "scenario": "resident_explains_a_surname_spelling_difference_between_two_documents",
+      "lexicalThemes": [
+        "surname",
+        "spelling",
+        "documents"
+      ],
+      "targetVocabulary": [
+        "surname",
+        "spelling",
+        "document",
+        "different",
+        "older"
+      ],
+      "brief": "A resident shows a clerk two documents and explains that her surname has two spellings because one is an older transliteration. The clerk notes the difference on the papers for her to review without deciding which spelling is official.",
+      "storyPattern": {
+        "goal": "Clearly explain why the same surname appears with two spellings",
+        "relationship": "Resident and office clerk reviewing documents together",
+        "interaction": "Point out the discrepancy and explain its ordinary source without claiming which version is authoritative",
+        "outcome": "The clerk notes the difference on the papers for the resident to review"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "walker-tells-leader-the-group-pace-is-too-fast",
+      "domain": "nature_outdoors",
+      "scenario": "walker_asks_group_leader_to_slow_the_pace",
+      "lexicalThemes": [
+        "group walk",
+        "pace",
+        "keeping up"
+      ],
+      "targetVocabulary": [
+        "walk",
+        "pace",
+        "slow down",
+        "group",
+        "behind"
+      ],
+      "brief": "During a group walk, a participant tells the leader that the pace is too fast for her. The leader slows down, and she stays with the group.",
+      "storyPattern": {
+        "goal": "Stay with a walking group at a manageable pace",
+        "relationship": "Walk participant and group leader",
+        "interaction": "Explain plainly that the current pace is too fast",
+        "outcome": "The leader slows down and the participant keeps up"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "user-changes-language-on-self-service-terminal",
+      "domain": "digital_accounts",
+      "scenario": "user_changes_the_display_language_on_a_self_service_terminal",
+      "lexicalThemes": [
+        "self-service terminal",
+        "language setting",
+        "screen menu"
+      ],
+      "targetVocabulary": [
+        "terminal",
+        "language",
+        "menu",
+        "screen",
+        "setting"
+      ],
+      "brief": "At a self-service terminal, the menu is in English, so the user changes the language on the screen and the main menu appears in Hebrew.",
+      "storyPattern": {
+        "goal": "Make a self-service terminal's menu easier to understand",
+        "relationship": "User operating a self-service terminal independently",
+        "interaction": "Find and change the display-language setting",
+        "outcome": "The main menu appears in the preferred language"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "shopper-tests-weight-of-display-item",
+      "domain": "shopping_returns",
+      "scenario": "shopper_lifts_a_display_bowl_to_check_its_weight",
+      "lexicalThemes": [
+        "shopping",
+        "weight",
+        "handling an item"
+      ],
+      "targetVocabulary": [
+        "hold",
+        "lift",
+        "light",
+        "carry"
+      ],
+      "brief": "A shopper sees a small bowl on a shop shelf, asks the shop assistant if she can hold it, lifts it briefly, and finds it light enough to carry.",
+      "storyPattern": {
+        "goal": "Judge whether a display item is comfortable to carry",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Ask permission to hold the item and assess its weight directly",
+        "outcome": "The shopper finds it light enough to carry"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "shopper-chooses-another-herb-when-one-is-unavailable",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_parsley_instead_of_unavailable_mint_for_a_salad",
+      "lexicalThemes": [
+        "fresh herbs",
+        "ingredient substitution",
+        "salad"
+      ],
+      "targetVocabulary": [
+        "herb",
+        "fresh",
+        "salad",
+        "instead",
+        "bunch"
+      ],
+      "brief": "A shopper making a salad finds no mint at the market stall and chooses parsley instead.",
+      "storyPattern": {
+        "goal": "Choose a practical substitute when a fresh ingredient is unavailable",
+        "relationship": "Shopper selecting ingredients for a meal",
+        "interaction": "Accept a change of ingredient and choose an available herb",
+        "outcome": "Choose parsley for the salad"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "driver-guides-roadside-assistance-using-landmark",
+      "domain": "driving_parking",
+      "scenario": "driver_uses_a_visible_landmark_to_describe_her_location_to_roadside_assistance",
+      "lexicalThemes": [
+        "location",
+        "landmarks",
+        "roadside assistance"
+      ],
+      "targetVocabulary": [
+        "stopped",
+        "beside",
+        "tower",
+        "landmark",
+        "location"
+      ],
+      "brief": "A driver calls roadside assistance and explains that her car is stopped beside a large blue water tower. The operator repeats the landmark back, and the driver confirms that it identifies her location.",
+      "storyPattern": {
+        "goal": "Help roadside assistance identify where a car has stopped",
+        "relationship": "Driver and roadside assistance operator",
+        "interaction": "Describe a visible landmark and confirm that the operator understood it",
+        "outcome": "The operator repeats the landmark, and the driver confirms the location"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "laundry-customer-reports-object-found-in-pocket",
+      "domain": "personal_services",
+      "scenario": "Customer retrieves a key found in a shirt pocket at the laundry",
+      "lexicalThemes": [
+        "laundry",
+        "pockets",
+        "personal belongings"
+      ],
+      "targetVocabulary": [
+        "כיס",
+        "חולצה",
+        "מפתח",
+        "למצוא",
+        "לקבל בחזרה"
+      ],
+      "brief": "A woman drops off a shirt at a laundry, finds a small key in its pocket, tells the worker it is hers, and asks for it back. The worker returns it to her.",
+      "storyPattern": {
+        "goal": "Recover a personal item found in clothing at the laundry",
+        "relationship": "Laundry customer and laundry worker",
+        "interaction": "Identify the key and explain that it is hers and was in the shirt pocket",
+        "outcome": "The worker returns the key to the customer"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-asks-for-stair-free-route",
+      "domain": "municipal_services",
+      "scenario": "resident_follows_a_stair_free_route_to_a_service_desk",
+      "lexicalThemes": [
+        "building directions",
+        "stairs",
+        "accessible route"
+      ],
+      "targetVocabulary": [
+        "route",
+        "stairs",
+        "corridor",
+        "desk",
+        "follow"
+      ],
+      "brief": "A resident at a municipal building asks an employee how to reach the service desk without stairs. The employee shows her a straight corridor, and she follows it to the desk.",
+      "storyPattern": {
+        "goal": "Reach a service desk without using stairs",
+        "relationship": "Resident and staff member in a municipal building",
+        "interaction": "Ask for directions along a route without stairs",
+        "outcome": "Follow the indicated corridor to the service desk"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-requests-copy-of-damaged-certificate",
+      "domain": "government_documents",
+      "scenario": "resident_gets_a_readable_copy_of_a_torn_certificate",
+      "lexicalThemes": [
+        "certificate",
+        "copy",
+        "readable text"
+      ],
+      "targetVocabulary": [
+        "תעודה",
+        "עותק",
+        "קרועה",
+        "כתב",
+        "ברור"
+      ],
+      "brief": "A resident brings a torn certificate to an office, asks the clerk for a copy to keep in her folder, and checks that the copy is readable.",
+      "storyPattern": {
+        "goal": "Keep a readable copy of a damaged personal certificate",
+        "relationship": "Resident and office clerk",
+        "interaction": "Explain that the certificate is torn and ask for a copy",
+        "outcome": "Receive a copy and check that its text is readable"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "friends-arrange-transport-for-a-group-too-large-for-one-car",
+      "domain": "transport_fares_routes",
+      "scenario": "friends_split_into_two_cars_when_the_group_will_not_fit_in_one",
+      "lexicalThemes": [
+        "group transport",
+        "car capacity",
+        "splitting a group"
+      ],
+      "targetVocabulary": [
+        "fit",
+        "one car",
+        "two cars",
+        "group",
+        "ride"
+      ],
+      "brief": "Seven friends realize they cannot all fit in one car, so Dana suggests taking two cars and they split into two groups to travel together.",
+      "storyPattern": {
+        "goal": "Get a group to an outing when one car cannot carry everyone",
+        "relationship": "Friends traveling together",
+        "interaction": "Point out the capacity problem and propose a simple alternative",
+        "outcome": "Agree to travel in two cars"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "patient-leaves-with-a-written-follow-up-contact",
+      "domain": "health_appointments",
+      "scenario": "patient_gets_written_contact_for_routine_follow_up_questions",
+      "lexicalThemes": [
+        "clinic visits",
+        "asking for written details",
+        "follow-up questions",
+        "checking contact information"
+      ],
+      "targetVocabulary": [
+        "follow-up question",
+        "contact person",
+        "write it down",
+        "phone number",
+        "visit papers",
+        "make sure"
+      ],
+      "brief": "At the end of a clinic visit, a patient asks who to contact with an ordinary question later. A staff member writes a contact name and number from the patient's visit paper, clarifies that the note is for routine questions rather than urgent situations, and the patient checks and keeps it.",
+      "storyPattern": {
+        "goal": "Leave a visit with a clear way to direct ordinary follow-up questions",
+        "relationship": "Adult patient and clinic staff member",
+        "interaction": "Explain uncertainty about whom to contact later and ask for the relevant details in writing",
+        "outcome": "Check and keep a written contact note for future questions"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "adult-finishes-a-small-pottery-project-in-a-trial-lesson",
+      "domain": "creative_hobbies",
+      "scenario": "participant_completes_a_simple_pinch_bowl_during_a_trial_pottery_lesson",
+      "lexicalThemes": [
+        "trial class",
+        "pottery",
+        "choosing a manageable project",
+        "finishing a handmade item"
+      ],
+      "targetVocabulary": [
+        "trial lesson",
+        "clay",
+        "pinch bowl",
+        "shape",
+        "smooth the rim",
+        "decorate",
+        "dry"
+      ],
+      "brief": "An adult makes a small, plain pinch bowl in a trial pottery lesson, smooths its rim, marks it, and learns it must dry before use.",
+      "storyPattern": {
+        "goal": "Finish one manageable creative project during a first lesson",
+        "relationship": "Adult participant and instructor in a one-to-one trial lesson",
+        "interaction": "Explain the time constraint, compare project options, and choose a simpler design after clarifying what can be finished",
+        "outcome": "Complete and mark a small bowl, with drying left as the next step"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "sender-gets-a-postal-dispatch-receipt",
+      "domain": "postal_parcels",
+      "scenario": "resident_requests_and_checks_receipt_for_a_parcel_she_has_dispatched",
+      "lexicalThemes": [
+        "sending a parcel",
+        "counter questions",
+        "receipts",
+        "confirming a handover"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "post office",
+        "counter",
+        "dispatch receipt",
+        "hand over",
+        "label",
+        "check"
+      ],
+      "brief": "A woman brings a small parcel to the post office, asks when she gets proof of dispatch, hands over the parcel, and checks that the receipt is for it.",
+      "storyPattern": {
+        "goal": "Keep a clear record that a parcel has been handed over for dispatch",
+        "relationship": "Resident sending her own parcel and post-office clerk",
+        "interaction": "Ask how and when to receive proof of dispatch, then clarify what document the clerk is referring to",
+        "outcome": "Hand over the parcel and check the receipt before leaving"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "friends-agree-on-a-ground-floor-visitor-signal",
+      "domain": "neighbors_building",
+      "scenario": "ground_floor_neighbors_agree_on_one_call_and_a_short_message_for_visits",
+      "lexicalThemes": [
+        "visiting neighbors",
+        "building entrance buzzer",
+        "hearing from inside the apartment",
+        "agreeing on a simple visitor signal"
+      ],
+      "targetVocabulary": [
+        "ground floor",
+        "entrance buzzer",
+        "hear",
+        "knock",
+        "call once",
+        "short message",
+        "arrive for a visit"
+      ],
+      "brief": "Noa and her neighbor Eyal agree that Eyal will call once when he arrives to visit, then send a short message if Noa does not answer, because she may not hear the building entrance buzzer from inside her ground-floor apartment.",
+      "storyPattern": {
+        "goal": "Agree on a visitor signal Noa can notice from inside her apartment",
+        "relationship": "Noa and Eyal are neighbors in the same building; Noa lives on the ground floor and Eyal plans to visit",
+        "interaction": "Noa explains that she may not hear the building buzzer, they clarify that knocking at her apartment door will not help if she has not heard it, and Noa asks Eyal to call once and send a short message if she does not answer",
+        "outcome": "Eyal agrees to call once when he arrives for the visit and send a short message if Noa does not answer"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "candidate-declines-a-position-after-clarifying-the-schedule",
+      "domain": "employment_jobs",
+      "scenario": "yael_declines_job_with_regular_evening_shifts",
+      "lexicalThemes": [
+        "job offers",
+        "work schedules",
+        "polite refusal",
+        "future opportunities"
+      ],
+      "targetVocabulary": [
+        "עבודה",
+        "שעות",
+        "משמרות",
+        "בערב",
+        "רגיל",
+        "לקבל",
+        "פרטים",
+        "עבודות אחרות"
+      ],
+      "brief": "After their interview, candidate Yael asks recruiter Omer whether the evening shifts are occasional or regular. When he says they are a regular part of the job, she politely declines because the schedule does not fit her responsibilities and agrees that he may keep her details for other openings.",
+      "storyPattern": {
+        "goal": "Decide whether a job offer fits current responsibilities and respond courteously",
+        "relationship": "Job candidate Yael and recruiter Omer discussing an offered position",
+        "interaction": "Yael expresses uncertainty, asks whether evening shifts are occasional or regular, then politely declines and explains that the schedule does not fit",
+        "outcome": "Yael declines this position and agrees that Omer may keep her details for other openings"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "tenant-repositions-desk-for-side-daylight",
+      "domain": "housing_landlord",
+      "scenario": "tenant_repositions_desk_to_receive_daylight_from_the_side",
+      "lexicalThemes": [
+        "furniture placement",
+        "daylight",
+        "home workspace"
+      ],
+      "targetVocabulary": [
+        "desk",
+        "window",
+        "side",
+        "screen",
+        "light"
+      ],
+      "brief": "A tenant sets her desk beside a window, notices that daylight shines directly onto the screen, and turns the desk so the light comes from the side and the screen is easier to see.",
+      "storyPattern": {
+        "goal": "Position a desk so daylight illuminates the work area without shining directly on the screen",
+        "relationship": "Tenant arranging her own home workspace",
+        "interaction": "Notice where the light falls and turn the desk to change its direction",
+        "outcome": "The screen is easier to see with daylight coming from the side"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-explains-different-surname-spelling-on-documents",
+      "domain": "government_documents",
+      "scenario": "resident_explains_a_surname_spelling_difference_between_two_documents",
+      "lexicalThemes": [
+        "surname",
+        "spelling",
+        "documents",
+        "reviewing papers"
+      ],
+      "targetVocabulary": [
+        "שם המשפחה",
+        "כתיב",
+        "מסמך",
+        "הבדל",
+        "ישן",
+        "לבדוק"
+      ],
+      "brief": "At an office counter, a resident brings two documents and explains that her surname appears with two spellings because one document uses an older transliteration. The clerk marks the difference on the papers for her to review; they do not decide which spelling is official.",
+      "storyPattern": {
+        "goal": "Clearly explain why the same surname appears with two spellings.",
+        "relationship": "A resident and an office clerk review documents together.",
+        "interaction": "The resident points out the difference and explains that one document uses the older spelling, without claiming which version is official.",
+        "outcome": "The clerk marks the difference on the papers for the resident to review; no decision is made about which spelling is official."
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "walker-tells-leader-the-group-pace-is-too-fast",
+      "domain": "nature_outdoors",
+      "scenario": "A walker asks the group leader to slow the pace",
+      "lexicalThemes": [
+        "group walk",
+        "pace",
+        "keeping up"
+      ],
+      "targetVocabulary": [
+        "walk",
+        "pace",
+        "slow down",
+        "group",
+        "behind"
+      ],
+      "brief": "During a group walk, a participant fell behind because the pace was too fast for her. She told the leader, who slowed down, and she stayed with the group.",
+      "storyPattern": {
+        "goal": "Stay with a walking group at a manageable pace",
+        "relationship": "Walk participant and group leader",
+        "interaction": "Explain plainly that the current pace is too fast",
+        "outcome": "The leader slows down and the participant keeps up"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "user-changes-language-on-self-service-terminal",
+      "domain": "digital_accounts",
+      "scenario": "user_changes_the_display_language_on_a_self_service_terminal",
+      "lexicalThemes": [
+        "self-service terminal",
+        "language setting",
+        "screen menu"
+      ],
+      "targetVocabulary": [
+        "מסוף",
+        "שפה",
+        "תפריט",
+        "מסך",
+        "הגדרה"
+      ],
+      "brief": "A user uses a self-service terminal, finds that its menu is in a language she does not comfortably read, changes the display-language setting, and sees the main menu in Hebrew.",
+      "storyPattern": {
+        "goal": "Make a self-service terminal's menu easier to understand",
+        "relationship": "User operating a self-service terminal independently",
+        "interaction": "Find and change the display-language setting",
+        "outcome": "The main menu appears in the preferred language"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "shopper-tests-weight-of-display-item",
+      "domain": "shopping_returns",
+      "scenario": "shopper_lifts_a_small_bowl_to_judge_its_weight",
+      "lexicalThemes": [
+        "shopping",
+        "weight",
+        "handling an item"
+      ],
+      "targetVocabulary": [
+        "hold",
+        "lift",
+        "heavy",
+        "light",
+        "carry"
+      ],
+      "brief": "A shopper asks a shop assistant to hold a small bowl, lifts it briefly to judge its weight, and finds it light enough to carry home.",
+      "storyPattern": {
+        "goal": "Judge whether a display item is comfortable to carry",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Ask permission to hold the item and assess its weight directly",
+        "outcome": "The shopper finds it light enough to carry"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "shopper-chooses-another-herb-when-one-is-unavailable",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_parsley_instead_of_unavailable_cilantro_for_a_salad",
+      "lexicalThemes": [
+        "fresh herbs",
+        "ingredient substitution",
+        "salad",
+        "market shopping"
+      ],
+      "targetVocabulary": [
+        "herb",
+        "fresh",
+        "salad",
+        "instead",
+        "bunch"
+      ],
+      "brief": "At a market stall, a shopper finds that the fresh herb she wanted is unavailable. She accepts parsley as a substitute and takes a bunch for her salad.",
+      "storyPattern": {
+        "goal": "Choose a practical substitute when a fresh ingredient is unavailable",
+        "relationship": "Shopper selecting ingredients for a meal",
+        "interaction": "Accept a change of ingredient and choose an available herb",
+        "outcome": "Choose a bunch of parsley for the salad"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "driver-guides-roadside-assistance-using-landmark",
+      "domain": "driving_parking",
+      "scenario": "driver_uses_a_visible_landmark_to_describe_her_location_to_roadside_assistance",
+      "lexicalThemes": [
+        "location",
+        "landmarks",
+        "roadside assistance"
+      ],
+      "targetVocabulary": [
+        "stopped",
+        "beside",
+        "tower",
+        "landmark",
+        "location"
+      ],
+      "brief": "A driver calls roadside assistance after her car stops beside a large blue water tower. She tells the operator where she is, and confirms the landmark when he repeats it.",
+      "storyPattern": {
+        "goal": "Help roadside assistance identify where a car has stopped",
+        "relationship": "Driver and roadside assistance operator",
+        "interaction": "Describe a visible landmark and confirm that the operator understood it",
+        "outcome": "The operator repeats the landmark, and the driver confirms the location"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "laundry-customer-reports-object-found-in-pocket",
+      "domain": "personal_services",
+      "scenario": "customer_gets_a_key_back_from_a_shirt_at_the_laundry",
+      "lexicalThemes": [
+        "laundry",
+        "clothing pockets",
+        "personal belongings"
+      ],
+      "targetVocabulary": [
+        "pocket",
+        "shirt",
+        "key",
+        "remember",
+        "return"
+      ],
+      "brief": "A customer remembers that a small key is in the pocket of a shirt she left at the laundry. She tells the worker which garment it came from and asks for the key back; the worker returns it.",
+      "storyPattern": {
+        "goal": "Recover a personal item found in clothing at the laundry",
+        "relationship": "Laundry customer and laundry worker",
+        "interaction": "Identify the key and explain which garment it came from",
+        "outcome": "The worker returns the key to the customer"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-asks-for-stair-free-route",
+      "domain": "municipal_services",
+      "scenario": "resident_follows_a_stair_free_route_to_a_service_desk",
+      "lexicalThemes": [
+        "building directions",
+        "stairs",
+        "accessible route"
+      ],
+      "targetVocabulary": [
+        "route",
+        "stairs",
+        "corridor",
+        "desk",
+        "follow"
+      ],
+      "brief": "A resident at a municipal building asks a staff member how to reach the service desk without stairs. The staff member shows her a level corridor, and she follows it to the desk.",
+      "storyPattern": {
+        "goal": "Reach a service desk without using stairs",
+        "relationship": "Resident and staff member in a municipal building",
+        "interaction": "Ask for directions along a route without stairs",
+        "outcome": "Follow the indicated corridor to the service desk"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-requests-copy-of-damaged-certificate",
+      "domain": "government_documents",
+      "scenario": "resident_gets_a_readable_copy_of_a_damaged_certificate",
+      "lexicalThemes": [
+        "certificate",
+        "copy",
+        "readable text"
+      ],
+      "targetVocabulary": [
+        "certificate",
+        "copy",
+        "damaged",
+        "print",
+        "readable"
+      ],
+      "brief": "A resident brings a water-damaged personal certificate to an office, asks the clerk for a copy, receives one, and checks that the text is clear before keeping it with her papers.",
+      "storyPattern": {
+        "goal": "Keep a readable copy of a damaged personal certificate",
+        "relationship": "Resident and office clerk",
+        "interaction": "Explain the document is damaged and ask for a copy",
+        "outcome": "Receive a copy and check that its text is readable"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "friends-arrange-transport-for-a-group-too-large-for-one-car",
+      "domain": "transport_fares_routes",
+      "scenario": "friends_split_into_two_cars_for_an_outing",
+      "lexicalThemes": [
+        "group transport",
+        "car capacity",
+        "splitting a group"
+      ],
+      "targetVocabulary": [
+        "fit",
+        "one car",
+        "two cars",
+        "group",
+        "ride"
+      ],
+      "brief": "Friends planning an outing discover that one car will not fit everyone, so they agree to split into two groups and travel in two cars.",
+      "storyPattern": {
+        "goal": "Get a group to an outing when one car cannot carry everyone",
+        "relationship": "Friends traveling together",
+        "interaction": "Point out the capacity problem and propose a simple alternative",
+        "outcome": "Agree to travel in two cars"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "patient-leaves-with-a-written-follow-up-contact",
+      "domain": "health_appointments",
+      "scenario": "patient_gets_written_contact_for_routine_follow_up_questions",
+      "lexicalThemes": [
+        "clinic visits",
+        "asking for written details",
+        "follow-up questions",
+        "checking contact information"
+      ],
+      "targetVocabulary": [
+        "follow-up question",
+        "contact person",
+        "write it down",
+        "phone number",
+        "visit papers",
+        "make sure"
+      ],
+      "brief": "At the end of her clinic visit, Dana was unsure whom to contact with routine questions later. She asked the staff member to write down the contact details, repeated them to check, and kept the note with her papers.",
+      "storyPattern": {
+        "goal": "Leave a visit with a clear way to direct ordinary follow-up questions",
+        "relationship": "Adult patient and clinic staff member",
+        "interaction": "Explain uncertainty about whom to contact later and ask for the relevant details in writing",
+        "outcome": "Check and keep a written contact note for future questions"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "adult-finishes-a-small-pottery-project-in-a-trial-lesson",
+      "domain": "creative_hobbies",
+      "scenario": "participant_completes_a_simple_pinch_bowl_during_a_trial_pottery_lesson",
+      "lexicalThemes": [
+        "trial class",
+        "pottery",
+        "choosing a manageable project",
+        "finishing a handmade item"
+      ],
+      "targetVocabulary": [
+        "trial lesson",
+        "clay",
+        "pinch bowl",
+        "shape",
+        "smooth the rim",
+        "decorate",
+        "dry"
+      ],
+      "brief": "An adult attends a trial pottery lesson, chooses a small bowl she can finish during the session, smooths its rim, marks it, and learns it must dry before use.",
+      "storyPattern": {
+        "goal": "Finish one manageable creative project during a first lesson",
+        "relationship": "Adult participant and instructor in a one-to-one trial lesson",
+        "interaction": "Explain the time constraint, compare project options, and choose a simpler design after clarifying what can be finished",
+        "outcome": "Complete and mark a small bowl, with drying left as the next step"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "sender-gets-a-postal-dispatch-receipt",
+      "domain": "postal_parcels",
+      "scenario": "resident_requests_and_checks_receipt_for_a_parcel_she_has_dispatched",
+      "lexicalThemes": [
+        "sending a parcel",
+        "counter questions",
+        "receipts",
+        "confirming a handover"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "post office",
+        "counter",
+        "dispatch receipt",
+        "hand over",
+        "label",
+        "check"
+      ],
+      "brief": "A woman brings a small parcel to the post office, asks when she will receive proof of dispatch, clarifies that the address-label copy in her hand is hers to keep, hands over the ready parcel, and checks the receipt before leaving.",
+      "storyPattern": {
+        "goal": "Keep a clear record that a parcel has been handed over for dispatch",
+        "relationship": "Resident sending her own parcel and post-office clerk",
+        "interaction": "Ask how and when to receive proof of dispatch, then clarify what document the clerk is referring to",
+        "outcome": "Hand over the parcel and check the receipt before leaving"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "friends-agree-on-a-ground-floor-visitor-signal",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_agree_on_one_call_and_a_short_message_for_a_visit",
+      "lexicalThemes": [
+        "visiting neighbors",
+        "ground-floor apartment",
+        "entrance buzzer",
+        "agreeing on a visit signal"
+      ],
+      "targetVocabulary": [
+        "ground floor",
+        "entrance buzzer",
+        "hear",
+        "knock",
+        "call once",
+        "short message",
+        "when you arrive"
+      ],
+      "brief": "Noa and Eyal agree that when Eyal visits, he will call once and send a short message if Noa does not answer, because she may not hear the entrance buzzer from the back of her ground-floor apartment.",
+      "storyPattern": {
+        "goal": "Agree on a visitor signal Noa can notice from inside her apartment",
+        "relationship": "Noa and Eyal are neighbors in the same building; Noa lives on the ground floor and Eyal plans to visit",
+        "interaction": "Noa explains that she may not hear the entrance buzzer, and that knocking at her apartment door will not help if she has not heard it; they discuss and choose a call with a message as backup",
+        "outcome": "Eyal will call once when he arrives and send a short message if Noa does not answer"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "candidate-declines-a-position-after-clarifying-the-schedule",
+      "domain": "employment_jobs",
+      "scenario": "candidate_declines_role_after_confirming_regular_evening_shifts",
+      "lexicalThemes": [
+        "job offers",
+        "clarifying a work schedule",
+        "polite refusal",
+        "future job opportunities"
+      ],
+      "targetVocabulary": [
+        "position",
+        "schedule",
+        "evening shifts",
+        "regular",
+        "responsibilities",
+        "decline an offer",
+        "other openings"
+      ],
+      "brief": "After their interview, Yael tells recruiter Omer that she liked the work but is unsure the schedule fits her current responsibilities. She asks whether evening shifts are occasional or regular. Omer explains that they are a regular part of the role, so Yael politely declines the position because of the evening hours. Omer asks to keep her details for other openings, and Yael agrees.",
+      "storyPattern": {
+        "goal": "Decide whether a job offer fits current responsibilities and respond courteously",
+        "relationship": "Job candidate Yael and recruiter Omer discussing an offered position",
+        "interaction": "Yael expresses uncertainty and asks whether evening shifts are occasional or regular; Omer clarifies, and Yael politely declines with her reason",
+        "outcome": "Yael declines this position because of the regular evening shifts but agrees that Omer may keep her details for other openings"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "tenant-repositions-desk-for-side-daylight",
+      "domain": "housing_landlord",
+      "scenario": "tenant_repositions_desk_to_receive_daylight_from_the_side",
+      "lexicalThemes": [
+        "furniture placement",
+        "daylight",
+        "home workspace"
+      ],
+      "targetVocabulary": [
+        "desk",
+        "window",
+        "side",
+        "screen",
+        "light"
+      ],
+      "brief": "A tenant turns her desk so daylight comes from the side instead of shining directly onto the screen, making it easier to see.",
+      "storyPattern": {
+        "goal": "Position a desk so daylight illuminates the work area without shining directly on the screen",
+        "relationship": "Tenant arranging her own home workspace",
+        "interaction": "Notice where the light falls and turn the desk to change its direction",
+        "outcome": "The screen is easier to see with daylight coming from the side"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-explains-different-surname-spelling-on-documents",
+      "domain": "government_documents",
+      "scenario": "resident_explains_a_surname_spelling_difference_between_two_documents",
+      "lexicalThemes": [
+        "surname",
+        "spelling",
+        "documents",
+        "transliteration"
+      ],
+      "targetVocabulary": [
+        "surname",
+        "spelling",
+        "document",
+        "different",
+        "older"
+      ],
+      "brief": "At an office counter, a resident shows two documents where her surname is spelled differently. She explains that one uses an older transliteration. The clerk notes the difference on the papers for her to review without deciding which spelling is official.",
+      "storyPattern": {
+        "goal": "Clearly explain why the same surname appears with two spellings",
+        "relationship": "Resident and office clerk reviewing documents together",
+        "interaction": "Point out the discrepancy and explain its ordinary source without claiming which version is authoritative",
+        "outcome": "The clerk notes the difference on the papers for the resident to review"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "walker-tells-leader-the-group-pace-is-too-fast",
+      "domain": "nature_outdoors",
+      "scenario": "walker_asks_group_leader_to_slow_the_pace",
+      "lexicalThemes": [
+        "group walk",
+        "pace",
+        "keeping up"
+      ],
+      "targetVocabulary": [
+        "walk",
+        "pace",
+        "slow down",
+        "group",
+        "behind"
+      ],
+      "brief": "On a group walk, a participant explains that the pace is too fast for her. The leader slows down, and she stays with the group.",
+      "storyPattern": {
+        "goal": "Stay with a walking group at a manageable pace",
+        "relationship": "Walk participant and group leader",
+        "interaction": "Explain plainly that the current pace is too fast",
+        "outcome": "The leader slows down and the participant keeps up"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "user-changes-language-on-self-service-terminal",
+      "domain": "digital_accounts",
+      "scenario": "user_changes_the_display_language_on_a_self_service_terminal",
+      "lexicalThemes": [
+        "self-service terminal",
+        "language setting",
+        "screen menu"
+      ],
+      "targetVocabulary": [
+        "terminal",
+        "language",
+        "menu",
+        "screen",
+        "setting"
+      ],
+      "brief": "A woman using a self-service terminal finds the menus difficult to read in their current language, changes the display language to Hebrew, and can understand the main menu.",
+      "storyPattern": {
+        "goal": "Make a self-service terminal's menu easier to understand",
+        "relationship": "User operating a self-service terminal independently",
+        "interaction": "Find and change the display-language setting",
+        "outcome": "The main menu appears in the preferred language"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "shopper-tests-weight-of-display-item",
+      "domain": "shopping_returns",
+      "scenario": "shopper_lifts_a_display_item_to_judge_its_weight",
+      "lexicalThemes": [
+        "shopping",
+        "weight",
+        "handling an item"
+      ],
+      "targetVocabulary": [
+        "hold",
+        "lift",
+        "heavy",
+        "light",
+        "carry"
+      ],
+      "brief": "A shopper considers a small display stand, asks to lift it briefly to judge its weight, and decides it is light enough to carry.",
+      "storyPattern": {
+        "goal": "Judge whether a display item is comfortable to carry",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "Ask permission to lift the item and assess its weight directly",
+        "outcome": "The shopper finds it light enough to carry and decides to take it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "shopper-chooses-another-herb-when-one-is-unavailable",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_selects_parsley_as_a_substitute_for_cilantro_for_salad",
+      "lexicalThemes": [
+        "fresh herbs",
+        "ingredient substitution",
+        "salad"
+      ],
+      "targetVocabulary": [
+        "herb",
+        "fresh",
+        "salad",
+        "instead",
+        "bunch"
+      ],
+      "brief": "At a market stall, a shopper finds that the fresh cilantro she wanted is unavailable. She accepts a different herb and chooses a fresh bunch of parsley for her salad.",
+      "storyPattern": {
+        "goal": "Choose a practical substitute when a fresh ingredient is unavailable",
+        "relationship": "Shopper selecting ingredients for a meal",
+        "interaction": "Accept a change of ingredient and choose an available herb",
+        "outcome": "Choose a fresh bunch of parsley for the salad"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "driver-guides-roadside-assistance-using-landmark",
+      "domain": "driving_parking",
+      "scenario": "driver_calls_roadside_assistance_and_confirms_a_water_tower_as_her_location",
+      "lexicalThemes": [
+        "location",
+        "landmarks",
+        "roadside assistance"
+      ],
+      "targetVocabulary": [
+        "נעצרה",
+        "ליד",
+        "מגדל מים",
+        "סיוע בדרך",
+        "מקום"
+      ],
+      "brief": "A driver calls roadside assistance after her car stops beside a large blue water tower. The operator repeats the landmark, and she confirms that it identifies her location.",
+      "storyPattern": {
+        "goal": "Help roadside assistance identify where a car has stopped",
+        "relationship": "A female driver and a roadside assistance operator",
+        "interaction": "The driver describes a visible landmark, and the operator repeats it back for confirmation",
+        "outcome": "The driver confirms that the blue water tower identifies her location"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "laundry-customer-reports-object-found-in-pocket",
+      "domain": "personal_services",
+      "scenario": "customer_retrieves_key_from_shirt_pocket_at_laundry",
+      "lexicalThemes": [
+        "laundry",
+        "pockets",
+        "personal belongings"
+      ],
+      "targetVocabulary": [
+        "pocket",
+        "shirt",
+        "key",
+        "notice",
+        "return"
+      ],
+      "brief": "A customer notices a small key in the pocket of a shirt she has dropped off at the laundry. She identifies the shirt to the laundry worker and asks for the key back; the worker returns it.",
+      "storyPattern": {
+        "goal": "Recover a personal item found in clothing at the laundry",
+        "relationship": "Laundry customer and laundry worker",
+        "interaction": "Identify the item and explain which garment it came from",
+        "outcome": "The worker returns the key to the customer"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-asks-for-stair-free-route",
+      "domain": "municipal_services",
+      "scenario": "resident_follows_a_stair_free_route_to_a_service_desk",
+      "lexicalThemes": [
+        "building directions",
+        "stairs",
+        "accessible route"
+      ],
+      "targetVocabulary": [
+        "route",
+        "stairs",
+        "corridor",
+        "desk",
+        "follow"
+      ],
+      "brief": "At a municipal building, a resident asks a staff member to show her a route to the service desk without stairs. The staff member points down a level corridor, and she follows it to the desk.",
+      "storyPattern": {
+        "goal": "Reach a service desk without using stairs",
+        "relationship": "Resident and staff member in a municipal building",
+        "interaction": "Ask for directions along a route without stairs",
+        "outcome": "Follow the indicated corridor to the service desk"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "resident-requests-copy-of-damaged-certificate",
+      "domain": "government_documents",
+      "scenario": "resident_gets_a_readable_copy_of_a_torn_certificate",
+      "lexicalThemes": [
+        "certificate",
+        "copy",
+        "damage",
+        "printing",
+        "readable text"
+      ],
+      "targetVocabulary": [
+        "תעודה",
+        "עותק",
+        "נקרעה",
+        "צילם",
+        "ברור"
+      ],
+      "brief": "A resident brings a certificate torn at the edge to an office, asks for a copy, and checks that the print is readable.",
+      "storyPattern": {
+        "goal": "Keep a readable copy of a damaged personal certificate",
+        "relationship": "Resident and office clerk",
+        "interaction": "Explain the document is damaged and ask for a copy",
+        "outcome": "Receive a copy and check that its text is readable"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "friends-arrange-transport-for-a-group-too-large-for-one-car",
+      "domain": "transport_fares_routes",
+      "scenario": "friends_split_into_two_cars_when_the_group_will_not_fit_in_one",
+      "lexicalThemes": [
+        "group transport",
+        "car capacity",
+        "splitting a group"
+      ],
+      "targetVocabulary": [
+        "fit",
+        "one car",
+        "two cars",
+        "group",
+        "ride"
+      ],
+      "brief": "A group of friends realizes they will not all fit in one car for their outing, so they agree to split into two groups and travel in two cars.",
+      "storyPattern": {
+        "goal": "Get a group to an outing when one car cannot carry everyone",
+        "relationship": "Friends traveling together",
+        "interaction": "Point out the capacity problem and propose a simple alternative",
+        "outcome": "Agree to travel in two cars"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "patient-leaves-with-a-written-follow-up-contact",
+      "domain": "health_appointments",
+      "scenario": "patient_gets_written_contact_for_routine_follow_up_questions",
+      "lexicalThemes": [
+        "clinic visits",
+        "asking for written details",
+        "follow-up questions",
+        "checking contact information"
+      ],
+      "targetVocabulary": [
+        "follow-up question",
+        "contact person",
+        "write it down",
+        "phone number",
+        "visit papers",
+        "make sure"
+      ],
+      "brief": "At the end of a clinic visit, Noa asks the clinic staff member how to direct ordinary follow-up questions. The staff member explains that the contact note is for routine questions, writes down her name and a phone number from the visit information, and Noa checks and keeps the note.",
+      "storyPattern": {
+        "goal": "Leave a visit with a clear way to direct ordinary follow-up questions",
+        "relationship": "Adult patient and clinic staff member",
+        "interaction": "Explain uncertainty about whom to contact later and ask for the relevant details in writing",
+        "outcome": "Check and keep a written contact note for future questions"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "adult-finishes-a-small-pottery-project-in-a-trial-lesson",
+      "domain": "creative_hobbies",
+      "scenario": "participant_completes_a_simple_pinch_bowl_during_a_trial_pottery_lesson",
+      "lexicalThemes": [
+        "trial pottery lesson",
+        "clay shaping",
+        "choosing a manageable design",
+        "smoothing and marking a bowl",
+        "drying handmade pottery"
+      ],
+      "targetVocabulary": [
+        "שיעור ניסיון",
+        "קדרות",
+        "חימר",
+        "לעצב",
+        "קערה",
+        "להחליק את השפה",
+        "לקשט",
+        "להתייבש"
+      ],
+      "brief": "An adult completes a small pinch bowl in a trial pottery lesson after choosing a simple design; the bowl needs to dry before use.",
+      "storyPattern": {
+        "goal": "Finish one manageable creative project during a first lesson",
+        "relationship": "Adult participant and instructor in a one-to-one trial lesson",
+        "interaction": "The instructor explains that a small bowl is manageable and a taller shape takes longer; the participant asks about finishing and decorating, then chooses a plain design.",
+        "outcome": "The participant completes and marks a small bowl; it needs to dry before it can be used."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "sender-gets-a-postal-dispatch-receipt",
+      "domain": "postal_parcels",
+      "scenario": "resident_requests_and_checks_receipt_for_a_parcel_she_has_dispatched",
+      "lexicalThemes": [
+        "sending a parcel",
+        "counter questions",
+        "receipts",
+        "confirming a handover"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "post office",
+        "counter",
+        "dispatch receipt",
+        "hand over",
+        "label",
+        "check"
+      ],
+      "brief": "Michal brings a small parcel to the post office, asks when she will receive proof of dispatch, hands it over after the clerk explains the sequence, and checks the receipt before leaving.",
+      "storyPattern": {
+        "goal": "Keep a clear record that a parcel has been handed over for dispatch",
+        "relationship": "Resident sending her own parcel and post-office clerk",
+        "interaction": "Ask how and when to receive proof of dispatch, then clarify what document the clerk is referring to",
+        "outcome": "Hand over the parcel and check the receipt before leaving"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "friends-agree-on-a-ground-floor-visitor-signal",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_agree_on_one_call_and_a_short_message_for_visits",
+      "lexicalThemes": [
+        "visiting neighbors",
+        "building entrance",
+        "hearing the buzzer",
+        "agreeing on a simple signal"
+      ],
+      "targetVocabulary": [
+        "ground floor",
+        "entrance buzzer",
+        "hear",
+        "knock",
+        "call",
+        "short message",
+        "when you arrive"
+      ],
+      "brief": "Noa and her neighbor Eyal agree on a reliable way for him to let her know he has arrived for a visit: he will call once and send a short message if she does not answer.",
+      "storyPattern": {
+        "goal": "Agree on a visitor signal Noa can notice from inside her apartment",
+        "relationship": "Noa lives on the ground floor and Eyal is her neighbor who plans to visit",
+        "interaction": "They explain why the entrance buzzer and knocking at the apartment door may not work, then agree on a call and message",
+        "outcome": "Eyal will call once when he arrives and send a short message if Noa does not answer"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-25",
+      "storyId": "candidate-declines-a-position-after-clarifying-the-schedule",
+      "domain": "employment_jobs",
+      "scenario": "job_candidate_declines_position_after_clarifying_regular_evening_shifts",
+      "lexicalThemes": [
+        "job offers",
+        "clarifying a schedule",
+        "polite refusal",
+        "future opportunities"
+      ],
+      "targetVocabulary": [
+        "position",
+        "schedule",
+        "evening shift",
+        "regular",
+        "current responsibilities",
+        "decline",
+        "another opening"
+      ],
+      "brief": "After a job interview, candidate Yael asks recruiter Omer whether regular evening shifts are a usual part of the position. When he confirms they are, Yael politely declines because the schedule does not fit her current responsibilities. Omer asks to keep her details for other openings, and she agrees.",
+      "storyPattern": {
+        "goal": "Decide whether a job offer fits current responsibilities and respond courteously",
+        "relationship": "Job candidate and recruiter discussing an offered position",
+        "interaction": "Express uncertainty, ask a focused follow-up about the schedule, then politely decline the arrangement and give a reason",
+        "outcome": "Decline this position while agreeing that the recruiter may contact the candidate about other openings"
+      },
+      "edition": "bet"
     }
   ]
 }
