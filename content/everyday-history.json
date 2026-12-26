@@ -74188,6 +74188,1336 @@
         "outcome": "Decline this position while agreeing that the recruiter may contact the candidate about other openings"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "tenant-checks-wardrobe-fit-around-stairwell-turn",
+      "domain": "housing_landlord",
+      "scenario": "Tenant and neighbor test a wardrobe's fit around the stairwell turn using a cardboard box of the same width",
+      "lexicalThemes": [
+        "furniture",
+        "measurements",
+        "stairwell",
+        "moving"
+      ],
+      "targetVocabulary": [
+        "wardrobe",
+        "width",
+        "turn",
+        "measure",
+        "tilt"
+      ],
+      "brief": "A tenant and neighbor check the stairwell turn before a wardrobe is delivered. They tilt a cardboard box of the same width through the turn and confirm the wardrobe can pass that way.",
+      "storyPattern": {
+        "goal": "Check whether a large piece of furniture can pass a tight stairwell turn",
+        "relationship": "Tenant and neighbor sharing the building",
+        "interaction": "Explain the concern and test the turning space with a similarly sized object",
+        "outcome": "Confirm that the object can pass when tilted"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-shows-worker-raised-paving-stone-in-photo",
+      "domain": "municipal_services",
+      "scenario": "A resident points out a raised paving stone in a phone photo",
+      "lexicalThemes": [
+        "sidewalk",
+        "paving",
+        "photo",
+        "location"
+      ],
+      "targetVocabulary": [
+        "paving stone",
+        "raised",
+        "photo",
+        "corner",
+        "shop sign"
+      ],
+      "brief": "A resident shows a municipal worker a photo of a raised paving stone and points out a shop sign so the worker can identify the spot.",
+      "storyPattern": {
+        "goal": "Make a raised paving stone easy to locate",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Show a photo and point out a nearby landmark",
+        "outcome": "The worker identifies the spot"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-sends-transfer-confirmation-to-recipient",
+      "domain": "banking_credit",
+      "scenario": "A friend shares a payment transfer confirmation by message",
+      "lexicalThemes": [
+        "payment",
+        "transfer",
+        "confirmation",
+        "messages"
+      ],
+      "targetVocabulary": [
+        "transfer",
+        "confirmation",
+        "send",
+        "received",
+        "payment"
+      ],
+      "brief": "A woman sends a friend the confirmation for a payment transfer. Her friend says it arrived, and the sender closes the screen.",
+      "storyPattern": {
+        "goal": "Give a recipient a clear record of a payment sent",
+        "relationship": "Friends settling a payment",
+        "interaction": "Send the transfer confirmation and receive a brief acknowledgment",
+        "outcome": "The recipient confirms it arrived"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-finds-adapter-by-comparing-connector-photo",
+      "domain": "shopping_returns",
+      "scenario": "A shopper compares adapters with a connector photo",
+      "lexicalThemes": [
+        "electronics",
+        "connectors",
+        "adapters",
+        "comparison"
+      ],
+      "targetVocabulary": [
+        "connector",
+        "adapter",
+        "photo",
+        "shape",
+        "match"
+      ],
+      "brief": "At an electronics shop, a shopper shows the assistant a photo of a small connector. They compare two adapters, and she chooses the one whose shape matches.",
+      "storyPattern": {
+        "goal": "Find an adapter that fits a connector she already has",
+        "relationship": "Shopper and electronics assistant",
+        "interaction": "Show a photo and compare it with available options",
+        "outcome": "Choose the adapter with the matching shape"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-chooses-fruit-that-will-ripen-at-home",
+      "domain": "supermarket_queues",
+      "scenario": "A shopper selects firm bananas to ripen at home",
+      "lexicalThemes": [
+        "fruit",
+        "ripeness",
+        "shopping",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "ripe",
+        "firm",
+        "later",
+        "choose",
+        "ripen"
+      ],
+      "brief": "At a market stall, a shopper explains that she wants bananas to eat in a few days, not today. The seller shows her firm bananas, and she chooses some to ripen at home.",
+      "storyPattern": {
+        "goal": "Choose fruit that will be ready to eat later rather than immediately",
+        "relationship": "Shopper and market seller",
+        "interaction": "Explain when she plans to eat the fruit and select firmer pieces",
+        "outcome": "Take home fruit that can ripen"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "driver-describes-turning-only-car-noise-to-mechanic",
+      "domain": "driving_parking",
+      "scenario": "A driver demonstrates a brief car noise that happens only when she turns the steering wheel",
+      "lexicalThemes": [
+        "car",
+        "sound",
+        "turning",
+        "demonstration"
+      ],
+      "targetVocabulary": [
+        "noise",
+        "turn",
+        "steering wheel",
+        "parked",
+        "imitate"
+      ],
+      "brief": "At a repair shop, a driver tells the mechanic that she hears a brief noise only when turning the car. With the car parked, she turns the steering wheel and imitates the sound so the mechanic can hear when it happens.",
+      "storyPattern": {
+        "goal": "Describe a car noise precisely without guessing what causes it",
+        "relationship": "Driver and mechanic",
+        "interaction": "Explain when the sound happens and demonstrate the movement",
+        "outcome": "The mechanic hears the sound in the same situation"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "passenger-finds-temporary-bus-stop-during-roadwork",
+      "domain": "transport_fares_routes",
+      "scenario": "A passenger locates a temporary bus stop while the usual stop is closed for roadwork",
+      "lexicalThemes": [
+        "bus",
+        "roadwork",
+        "temporary stop",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "bus stop",
+        "temporary",
+        "roadwork",
+        "across the street",
+        "sign"
+      ],
+      "brief": "A passenger finds the signed temporary bus stop across the street after roadwork closes the usual stop.",
+      "storyPattern": {
+        "goal": "Find the replacement stop when roadwork closes the usual one",
+        "relationship": "Passenger and passerby",
+        "interaction": "Ask where the temporary stop is and follow a landmark-based direction",
+        "outcome": "Reach the signed stop across the street"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-tests-shoes-with-own-insoles",
+      "domain": "shopping_returns",
+      "scenario": "A shopper tries on shoes with her own insoles",
+      "lexicalThemes": [
+        "shoes",
+        "insoles",
+        "fit",
+        "comfort"
+      ],
+      "targetVocabulary": [
+        "insoles",
+        "try on",
+        "fit",
+        "walk",
+        "comfortable"
+      ],
+      "brief": "A shopper brings her own insoles to a shoe shop, tries them inside shoes she likes, walks a few steps, and finds the shoes comfortable with the insoles in place.",
+      "storyPattern": {
+        "goal": "Check that new shoes feel comfortable with the insoles she uses",
+        "relationship": "Shopper choosing shoes for herself",
+        "interaction": "Explain her preference and test the shoes with her own insoles",
+        "outcome": "Find a comfortable fit with the insoles in place"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-asks-delivery-agent-to-leave-package-with-doorman",
+      "domain": "delivery_customer_service",
+      "scenario": "A customer arranges for a package to be left with the building doorman while she is away.",
+      "lexicalThemes": [
+        "delivery",
+        "package",
+        "doorman",
+        "message"
+      ],
+      "targetVocabulary": [
+        "delivery",
+        "package",
+        "doorman",
+        "leave",
+        "expect"
+      ],
+      "brief": "A customer is away when the delivery arrives, asks the delivery agent to leave the package with the building doorman, and messages the doorman to expect it.",
+      "storyPattern": {
+        "goal": "Arrange a simple handoff for a package when she is away.",
+        "relationship": "Customer, delivery agent, and building doorman.",
+        "interaction": "Ask for a nearby handoff and notify the person receiving it.",
+        "outcome": "The delivery agent agrees to leave the package with the doorman, and the customer messages him that it is on its way."
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-notices-unusual-line-on-water-bill-and-sets-it-aside",
+      "domain": "bills_taxes",
+      "scenario": "A resident marks an unfamiliar line on her water bill and sets it aside",
+      "lexicalThemes": [
+        "water bill",
+        "reviewing a bill",
+        "unfamiliar wording",
+        "marking a detail"
+      ],
+      "targetVocabulary": [
+        "חשבון",
+        "שורה",
+        "מכירה",
+        "מסמנת",
+        "עותק"
+      ],
+      "brief": "A resident reviews her water bill, notices a line she does not recognize, marks it without guessing its meaning, and sets the bill aside for later review.",
+      "storyPattern": {
+        "goal": "Keep track of a detail on a bill she does not understand yet",
+        "relationship": "Resident reviewing her own paperwork",
+        "interaction": "Notice the unfamiliar line and mark it without guessing its meaning",
+        "outcome": "Set the marked copy aside for later review"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "user-sends-pin-for-specific-building-entrance",
+      "domain": "digital_accounts",
+      "scenario": "A visitor sends her friend a location for the specific entrance of a large building",
+      "lexicalThemes": [
+        "location",
+        "entrance",
+        "address",
+        "meeting"
+      ],
+      "targetVocabulary": [
+        "location",
+        "entrance",
+        "address",
+        "send",
+        "visible"
+      ],
+      "brief": "A woman waiting beside a large building sends her friend the location of the specific entrance after noticing that the address points to the other side. Her friend confirms she can see the entrance.",
+      "storyPattern": {
+        "goal": "Guide a visitor to the exact entrance rather than the general building address",
+        "relationship": "Two friends meeting at a large building",
+        "interaction": "Notice the address is too general and send a location for the entrance",
+        "outcome": "The friend confirms the correct entrance is visible"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "parent-accompanies-adult-child-to-trial-class",
+      "domain": "school_childcare",
+      "scenario": "adult_learner_attends_trial_art_class_with_mother_observing",
+      "lexicalThemes": [
+        "trial class",
+        "arriving with a companion",
+        "observing a class",
+        "taking part in an activity",
+        "signing up again"
+      ],
+      "targetVocabulary": [
+        "class",
+        "feel nervous",
+        "come along",
+        "sit",
+        "take part",
+        "wait",
+        "sign up"
+      ],
+      "brief": "An adult learner feels more comfortable attending a new trial art class with her mother. The organizer lets her mother sit in during the first part but not join the class activity, and tells her where to wait. The learner attends, enjoys drawing flowers and talking with the group, and signs up for another class.",
+      "storyPattern": {
+        "goal": "Attend an unfamiliar class while feeling more comfortable with a companion",
+        "relationship": "Adult learner and class organizer, with the learner's mother accompanying her",
+        "interaction": "Ask whether her mother may come in, clarify that she can observe but not join the activity, and learn where she can wait",
+        "outcome": "Attend the trial class with her mother observing, enjoy parts of the class, and sign up for another class"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "employee-asks-manager-for-a-good-example",
+      "domain": "work_pay",
+      "scenario": "new_employee_requests_example_of_expected_customer_update",
+      "lexicalThemes": [
+        "work instructions",
+        "asking for an example",
+        "writing a customer update",
+        "editing a draft",
+        "checking expectations"
+      ],
+      "targetVocabulary": [
+        "טיוטה",
+        "דוגמה",
+        "קצר",
+        "מילים פשוטות",
+        "פרטים",
+        "הצעד הבא"
+      ],
+      "brief": "A new employee asks her manager to show her a good example of a customer update. She uses it to shorten and clarify her draft, checks that the key information remains, and sends the update.",
+      "storyPattern": {
+        "goal": "Understand the expected standard for a short work deliverable before completing it",
+        "relationship": "A new employee seeks practical guidance from her manager",
+        "interaction": "She shows what she drafted, asks to see an example, and learns what makes it effective",
+        "outcome": "She removes extra details, checks the important information, and sends a concise update"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-describes-water-under-sink",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_traces_under_sink_water_to_a_connection_while_using_tap",
+      "lexicalThemes": [
+        "describing a household problem",
+        "when water appears",
+        "checking a fitting",
+        "temporary precautions",
+        "arranging a repair"
+      ],
+      "targetVocabulary": [
+        "under the sink",
+        "damp",
+        "a few drops",
+        "connection",
+        "tap",
+        "bowl underneath"
+      ],
+      "brief": "A resident shows the building maintenance worker when and where water appears under the kitchen sink. They briefly run the tap, spot drops near a connection, put a bowl underneath, and agree that he will check the fitting and return with suitable parts. The resident wipes the shelf and keeps the cabinet clear.",
+      "storyPattern": {
+        "goal": "Give a maintenance worker a precise description of when and where a household leak appears",
+        "relationship": "Resident reporting a problem to a building maintenance worker",
+        "interaction": "Describe the timing and location, answer a clarifying question, and inspect the area together",
+        "outcome": "Identify where drops appear, place a bowl underneath, and agree on a practical repair next step"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "clothing-drive-volunteers-agree-on-seated-sorting-role",
+      "domain": "community_activities",
+      "scenario": "volunteers_reassign_clothing_drive_tasks_to_allow_seated_box_labeling",
+      "lexicalThemes": [
+        "volunteer roles",
+        "explaining a limitation",
+        "offering an alternative task",
+        "sorting donated clothes",
+        "agreeing on a practical division"
+      ],
+      "targetVocabulary": [
+        "clothing drive",
+        "sort",
+        "label",
+        "box",
+        "by size",
+        "take over"
+      ],
+      "brief": "At a neighborhood clothing drive, Tamar tells her friend Lior, who is coordinating the volunteers, that standing for a long time is uncomfortable today. Tamar offers to label boxes by size while seated. Lior says another volunteer has arrived to sort the clothes. They try a box, make the writing larger so it is easy to see, and continue the work with Tamar seated.",
+      "storyPattern": {
+        "goal": "Keep contributing to a shared volunteer activity with a role that fits a participant's needs",
+        "relationship": "Two friends volunteering together; one coordinates the work and the other offers a workable alternative",
+        "interaction": "Explain a limitation, propose a contribution, and clarify whether the team can cover the original task",
+        "outcome": "Reassign sorting and labeling so the volunteer can work seated while the drive continues"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-and-tailor-mark-trouser-length-with-shoes",
+      "domain": "personal_services",
+      "scenario": "customer_and_tailor_set_trouser_hem_length_with_shoes_on",
+      "lexicalThemes": [
+        "clothing alterations",
+        "describing a fit preference",
+        "clarifying a measurement",
+        "checking in a mirror",
+        "agreeing on an alteration"
+      ],
+      "targetVocabulary": [
+        "hem",
+        "trousers",
+        "shoes",
+        "drag on the ground",
+        "stand naturally",
+        "pin"
+      ],
+      "brief": "Maya visits neighborhood tailor Ori wearing the shoes she plans to wear with her trousers. They check and adjust the trouser hems in the mirror, agree on the length, and Maya leaves the trousers for alteration.",
+      "storyPattern": {
+        "goal": "Set a trouser hem length that works with the customer's intended shoes",
+        "relationship": "Customer and tailor discussing the customer's own trousers",
+        "interaction": "Describe the preferred length, respond to fitting questions, and politely ask for an adjustment after checking the pin in the mirror",
+        "outcome": "Agree on the adjusted hem length with the shoes on and leave the trousers for alteration"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "tenant-checks-wardrobe-fit-around-stairwell-turn",
+      "domain": "housing_landlord",
+      "scenario": "Tenant and neighbor test the stairwell turn with a cardboard box before a wardrobe delivery",
+      "lexicalThemes": [
+        "furniture",
+        "measurements",
+        "stairwell",
+        "moving"
+      ],
+      "targetVocabulary": [
+        "wardrobe",
+        "width",
+        "turn",
+        "measure",
+        "tilt"
+      ],
+      "brief": "A tenant and a neighbor measure the stairwell turn and test it with a cardboard box as wide as the wardrobe. The tilted box passes, so they confirm the wardrobe can be carried upstairs at an angle.",
+      "storyPattern": {
+        "goal": "Check whether a large piece of furniture can pass a tight stairwell turn",
+        "relationship": "Tenant and neighbor sharing the building",
+        "interaction": "Explain the concern and test the turning space with a similarly sized object",
+        "outcome": "Confirm that the object can pass when tilted"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-shows-worker-raised-paving-stone-in-photo",
+      "domain": "municipal_services",
+      "scenario": "Resident shows a municipal worker a photo of a raised paving stone",
+      "lexicalThemes": [
+        "sidewalk",
+        "paving",
+        "photo",
+        "location"
+      ],
+      "targetVocabulary": [
+        "paving stone",
+        "raised",
+        "photo",
+        "corner",
+        "shop sign"
+      ],
+      "brief": "A resident showed a municipal worker a phone photo of a raised paving stone, pointed out the corner by a shop sign, and the worker recognized the location.",
+      "storyPattern": {
+        "goal": "Make a raised paving stone easy to locate",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Show a photo and point out a nearby landmark",
+        "outcome": "The worker identifies the spot"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-sends-transfer-confirmation-to-recipient",
+      "domain": "banking_credit",
+      "scenario": "A woman sends a transfer confirmation to a friend who received her payment",
+      "lexicalThemes": [
+        "payment",
+        "bank transfer",
+        "confirmation",
+        "messages"
+      ],
+      "targetVocabulary": [
+        "transfer",
+        "confirmation",
+        "send",
+        "arrived",
+        "payment"
+      ],
+      "brief": "Yesterday, a woman transferred money to a friend, opened the transfer confirmation, and sent it to her in a message. Her friend replied that the confirmation arrived, and the sender closed the screen.",
+      "storyPattern": {
+        "goal": "Give a friend a clear record of a payment sent",
+        "relationship": "Friends settling a payment",
+        "interaction": "The sender shares the transfer confirmation, and the recipient acknowledges receiving it",
+        "outcome": "The friend confirms the confirmation arrived, and the sender closes the screen"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-finds-adapter-by-comparing-connector-photo",
+      "domain": "shopping_returns",
+      "scenario": "A shopper compares a connector photo with two adapters and chooses the matching one",
+      "lexicalThemes": [
+        "electronics",
+        "connectors",
+        "adapters",
+        "comparison"
+      ],
+      "targetVocabulary": [
+        "connector",
+        "adapter",
+        "photo",
+        "shape",
+        "match"
+      ],
+      "brief": "At an electronics shop, a shopper shows an assistant a photo of a small connector. They compare the photo with two adapters on the counter, and she chooses the one with the matching shape.",
+      "storyPattern": {
+        "goal": "Find an adapter that fits a connector she already has",
+        "relationship": "Shopper and electronics assistant",
+        "interaction": "Show a photo and compare it with available options",
+        "outcome": "Choose the adapter with the matching shape"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-chooses-fruit-that-will-ripen-at-home",
+      "domain": "supermarket_queues",
+      "scenario": "A shopper chooses firm fruit for later in the week",
+      "lexicalThemes": [
+        "fruit",
+        "ripeness",
+        "shopping",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "ripe",
+        "firm",
+        "later",
+        "choose",
+        "ripen"
+      ],
+      "brief": "At a market stall, a shopper asks for fruit to eat at the end of the week rather than today. The seller shows her firm fruit, and she chooses two to ripen at home.",
+      "storyPattern": {
+        "goal": "Choose fruit that will be ready to eat later rather than immediately",
+        "relationship": "Shopper and market seller",
+        "interaction": "The shopper explains when she plans to eat the fruit and chooses firmer pieces",
+        "outcome": "She takes home two firm fruits that can ripen"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "driver-describes-turning-only-car-noise-to-mechanic",
+      "domain": "driving_parking",
+      "scenario": "A driver demonstrates a turning-related car noise to a mechanic",
+      "lexicalThemes": [
+        "car",
+        "sound",
+        "turning",
+        "demonstration"
+      ],
+      "targetVocabulary": [
+        "רעש",
+        "לסובב",
+        "הגה",
+        "רכב עומד",
+        "לחקות"
+      ],
+      "brief": "At a repair shop, a driver describes a noise that happens only when she turns the steering wheel, imitates it, and demonstrates the movement while the car is parked so the mechanic can hear it.",
+      "storyPattern": {
+        "goal": "Describe a car noise precisely without guessing what causes it",
+        "relationship": "Driver and mechanic",
+        "interaction": "Explain when the sound happens and demonstrate the movement",
+        "outcome": "The mechanic hears the sound in the same situation"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "passenger-finds-temporary-bus-stop-during-roadwork",
+      "domain": "transport_fares_routes",
+      "scenario": "Finding the temporary bus stop across the street during roadwork",
+      "lexicalThemes": [
+        "bus",
+        "roadwork",
+        "temporary stop",
+        "directions",
+        "sign"
+      ],
+      "targetVocabulary": [
+        "תחנת אוטובוס",
+        "זמנית",
+        "עבודות בכביש",
+        "מעבר לכביש",
+        "שלט"
+      ],
+      "brief": "A passenger finds the temporary bus stop across the street after roadwork closes the usual stop, asking a passerby for directions and following the sign.",
+      "storyPattern": {
+        "goal": "Find the replacement stop when roadwork closes the usual one",
+        "relationship": "Passenger and passerby",
+        "interaction": "Ask where the temporary stop is and follow a landmark-based direction",
+        "outcome": "Reach the signed stop across the street"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-tests-shoes-with-own-insoles",
+      "domain": "shopping_returns",
+      "scenario": "A shopper tries on shoes with her own insoles",
+      "lexicalThemes": [
+        "shoes",
+        "insoles",
+        "fit",
+        "comfort"
+      ],
+      "targetVocabulary": [
+        "insoles",
+        "try on",
+        "fit",
+        "walk",
+        "comfortable"
+      ],
+      "brief": "A shopper brings her own insoles to a shoe shop, tries them inside a pair she likes, walks a few steps, and finds the shoes comfortable with the insoles in place.",
+      "storyPattern": {
+        "goal": "Check that new shoes feel comfortable with the insoles she uses",
+        "relationship": "Shopper choosing shoes for herself",
+        "interaction": "Explain her preference and test the shoes with her own insoles",
+        "outcome": "Find a comfortable fit with the insoles in place"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-asks-delivery-agent-to-leave-package-with-doorman",
+      "domain": "delivery_customer_service",
+      "scenario": "Customer arranges for a package to be left with the building doorman while she is away",
+      "lexicalThemes": [
+        "delivery",
+        "package",
+        "doorman",
+        "message"
+      ],
+      "targetVocabulary": [
+        "delivery",
+        "package",
+        "doorman",
+        "leave",
+        "expect"
+      ],
+      "brief": "A customer calls the delivery agent because she will be away when the package arrives. The agent agrees to leave it with the building doorman, and she messages the doorman to expect it.",
+      "storyPattern": {
+        "goal": "Arrange a simple handoff for a package when she is away",
+        "relationship": "Customer, delivery agent, and building doorman",
+        "interaction": "Ask for a nearby handoff and notify the person receiving it",
+        "outcome": "The delivery agent agrees to leave the package with the doorman"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-notices-unusual-line-on-water-bill-and-sets-it-aside",
+      "domain": "bills_taxes",
+      "scenario": "Resident marks an unfamiliar line on her water bill and sets it aside",
+      "lexicalThemes": [
+        "water bill",
+        "reviewing paperwork",
+        "unfamiliar wording",
+        "marking a copy"
+      ],
+      "targetVocabulary": [
+        "חשבון",
+        "שורה",
+        "הכרתי",
+        "סימנתי",
+        "עותק"
+      ],
+      "brief": "While reviewing her water bill, a resident notices an unfamiliar line, marks it on her copy without guessing what it means, and sets the bill aside to review later.",
+      "storyPattern": {
+        "goal": "Keep track of a detail on a bill she does not understand yet",
+        "relationship": "Resident reviewing her own paperwork",
+        "interaction": "Notice the unfamiliar line and mark it without guessing its meaning",
+        "outcome": "Set the marked copy aside for later review"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "user-sends-pin-for-specific-building-entrance",
+      "domain": "digital_accounts",
+      "scenario": "Friends use a location pin to find the correct entrance of a large building",
+      "lexicalThemes": [
+        "location",
+        "entrance",
+        "pin",
+        "meeting"
+      ],
+      "targetVocabulary": [
+        "location pin",
+        "entrance",
+        "address",
+        "send",
+        "visible"
+      ],
+      "brief": "A visitor notices that the address she sent points to the other side of a large building. Standing by the correct entrance, she sends her friend a location pin, and the friend confirms that the entrance is visible.",
+      "storyPattern": {
+        "goal": "Guide a visitor to the exact entrance rather than the general building address",
+        "relationship": "Two friends meeting at a large building",
+        "interaction": "Notice the address is too general and send a pin for the entrance",
+        "outcome": "The friend confirms the correct entrance is visible"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "parent-accompanies-adult-child-to-trial-class",
+      "domain": "school_childcare",
+      "scenario": "adult_learner_attends_neighborhood_trial_class_with_mother_observing",
+      "lexicalThemes": [
+        "trial class",
+        "arriving with a companion",
+        "observing a class",
+        "joining an activity",
+        "signing up for another class"
+      ],
+      "targetVocabulary": [
+        "trial class",
+        "come along",
+        "sit",
+        "take part",
+        "feel nervous",
+        "sign up"
+      ],
+      "brief": "Noa feels more comfortable attending a neighborhood trial class with her mother. She asks the organizer whether her mother can come, learns that her mother can sit near the door during the first part but cannot join the activity, attends the class, tells her mother what she enjoyed, and signs up for another class.",
+      "storyPattern": {
+        "goal": "Attend an unfamiliar class while feeling more comfortable with her mother accompanying her",
+        "relationship": "Adult learner, class organizer, and the learner's mother",
+        "interaction": "Ask whether her mother may come, clarify that she can observe but not join the activity, and find out where she can sit",
+        "outcome": "Attend the trial class with her mother observing, enjoy parts of the class, and sign up for another class"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "employee-asks-manager-for-a-good-example",
+      "domain": "work_pay",
+      "scenario": "new_employee_requests_example_of_expected_customer_update",
+      "lexicalThemes": [
+        "work instructions",
+        "asking for an example",
+        "writing a customer update",
+        "editing a draft",
+        "checking expectations"
+      ],
+      "targetVocabulary": [
+        "draft",
+        "example",
+        "brief",
+        "plain language",
+        "background",
+        "next action"
+      ],
+      "brief": "A new employee prepares a short customer message but cannot tell from the instructions what style is expected. She asks her manager for an example, removes extra background from her draft, checks that the key information remains, and sends the clearer message.",
+      "storyPattern": {
+        "goal": "Understand the expected standard for a short work deliverable before completing it",
+        "relationship": "New employee seeking practical guidance from a manager",
+        "interaction": "Explain what remains unclear, ask to see an example, and clarify which parts make it effective",
+        "outcome": "Revise and send a concise update that meets the demonstrated expectation"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-describes-water-under-sink",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_traces_under_sink_water_to_a_connection_while_using_tap",
+      "lexicalThemes": [
+        "describing a household problem",
+        "when water appears",
+        "checking a fitting",
+        "temporary precautions",
+        "arranging a repair"
+      ],
+      "targetVocabulary": [
+        "under the sink",
+        "damp",
+        "a few drops",
+        "connection",
+        "tap",
+        "bowl underneath"
+      ],
+      "brief": "A resident tells the building maintenance worker that a small patch of water appears under the kitchen sink after she uses it, then checks the area with him. They see drops near one connection, place a bowl underneath, and arrange for him to return with suitable parts after checking the fitting.",
+      "storyPattern": {
+        "goal": "Give a maintenance worker a precise description of when and where a household leak appears",
+        "relationship": "Resident reporting a problem to a building maintenance worker",
+        "interaction": "Describe the timing and location, answer a clarifying question, and inspect the area together",
+        "outcome": "Identify where drops appear, place a bowl underneath, and agree on a practical repair next step"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "clothing-drive-volunteers-agree-on-seated-sorting-role",
+      "domain": "community_activities",
+      "scenario": "volunteers_reassign_clothing_drive_tasks_to_allow_seated_box_labeling",
+      "lexicalThemes": [
+        "volunteer roles",
+        "explaining a limitation",
+        "offering an alternative task",
+        "sorting donated clothes",
+        "labeling boxes by size",
+        "agreeing on a practical division"
+      ],
+      "targetVocabulary": [
+        "clothing drive",
+        "sort",
+        "label",
+        "box",
+        "by size",
+        "take over",
+        "seated"
+      ],
+      "brief": "At a neighborhood clothing drive, Tamar explains that standing for a long time is uncomfortable and offers to label boxes while seated. Lior says a new volunteer can continue sorting. They agree on a side-table role, test a label, move it higher so it is easy to see, and continue the work.",
+      "storyPattern": {
+        "goal": "Keep contributing to a shared volunteer activity with a role that fits a participant's needs",
+        "relationship": "Two friends volunteering together; Lior coordinates the work and Tamar offers a workable alternative",
+        "interaction": "Tamar explains a limitation and proposes labeling boxes while seated; Lior clarifies that another volunteer can take over sorting, and they adjust a test label together",
+        "outcome": "Tamar labels boxes by size at a side table while Lior moves ready boxes, allowing the clothing drive to continue"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-and-tailor-mark-trouser-length-with-shoes",
+      "domain": "personal_services",
+      "scenario": "maya_and_uri_mark_trouser_hem_with_shoes_on",
+      "lexicalThemes": [
+        "clothing alterations",
+        "describing a fit preference",
+        "clarifying a measurement",
+        "checking in a mirror",
+        "agreeing on an alteration"
+      ],
+      "targetVocabulary": [
+        "מכנסיים",
+        "נעליים",
+        "מכפלת",
+        "לגרור",
+        "לעמוד רגיל",
+        "סיכה"
+      ],
+      "brief": "At a neighborhood tailor, Maya wears her intended shoes while she and Uri agree on the hem length for her trousers. Maya points out that one leg hangs lower, checks the pins in the mirror, asks for a little more room, then agrees on the adjusted length and leaves the trousers for alteration.",
+      "storyPattern": {
+        "goal": "Set a trouser hem length that works with the customer's intended shoes",
+        "relationship": "Maya is a customer and Uri is her tailor",
+        "interaction": "Maya describes her preferred length, answers fitting questions, points out that one trouser leg sits lower, and asks Uri to adjust the pin placement after checking it in the mirror",
+        "outcome": "They agree on the adjusted hem length with the shoes on, and Maya leaves the trousers for alteration"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "tenant-checks-wardrobe-fit-around-stairwell-turn",
+      "domain": "housing_landlord",
+      "scenario": "A tenant and neighbor check a tight stairwell turn before a wardrobe delivery by carrying a same-width cardboard box through it at an angle.",
+      "lexicalThemes": [
+        "furniture",
+        "measurements",
+        "stairwell",
+        "moving"
+      ],
+      "targetVocabulary": [
+        "wardrobe",
+        "width",
+        "turn",
+        "measure",
+        "tilt"
+      ],
+      "brief": "Before delivery, a tenant and a neighbor measure the stairwell turn and test it with a cardboard box of the wardrobe's width, confirming the wardrobe can be carried upstairs when tilted.",
+      "storyPattern": {
+        "goal": "Check whether a large piece of furniture can pass a tight stairwell turn",
+        "relationship": "Tenant and neighbor sharing the building",
+        "interaction": "Explain the concern and test the turning space with a similarly sized object",
+        "outcome": "Confirm that the object can pass when tilted"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-shows-worker-raised-paving-stone-in-photo",
+      "domain": "municipal_services",
+      "scenario": "Resident shows a worker a photo of a raised paving stone",
+      "lexicalThemes": [
+        "sidewalk",
+        "paving",
+        "photo",
+        "location"
+      ],
+      "targetVocabulary": [
+        "paving stone",
+        "raised",
+        "photo",
+        "corner",
+        "shop sign"
+      ],
+      "brief": "A resident shows a municipal worker a phone photo of a raised paving stone, points to the exact spot beside a shop sign in the picture, and the worker recognizes the location.",
+      "storyPattern": {
+        "goal": "Make a raised paving stone easy to locate",
+        "relationship": "Resident and municipal worker",
+        "interaction": "Show a photo and point out a nearby landmark",
+        "outcome": "The worker identifies the spot"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-sends-transfer-confirmation-to-recipient",
+      "domain": "banking_credit",
+      "scenario": "Sending a transfer confirmation to a friend",
+      "lexicalThemes": [
+        "payment",
+        "bank transfer",
+        "confirmation",
+        "messages"
+      ],
+      "targetVocabulary": [
+        "transfer",
+        "confirmation",
+        "send",
+        "received",
+        "payment"
+      ],
+      "brief": "A woman sends her friend a transfer confirmation after sending her money; her friend confirms that it arrived, and the sender closes the screen.",
+      "storyPattern": {
+        "goal": "Give a recipient a clear record of a payment sent",
+        "relationship": "Friends settling a payment",
+        "interaction": "Send the transfer confirmation and receive a brief acknowledgment",
+        "outcome": "The recipient confirms it arrived"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-finds-adapter-by-comparing-connector-photo",
+      "domain": "shopping_returns",
+      "scenario": "A shopper compares a connector photo with two adapters",
+      "lexicalThemes": [
+        "electronics",
+        "connectors",
+        "adapters",
+        "comparison"
+      ],
+      "targetVocabulary": [
+        "connector",
+        "adapter",
+        "photo",
+        "shape",
+        "match"
+      ],
+      "brief": "At an electronics shop, a customer shows an assistant a photo of a small connector. They compare it with two adapters on the counter, and she chooses the one with the matching shape.",
+      "storyPattern": {
+        "goal": "Find an adapter that fits a connector she already has",
+        "relationship": "Shopper and electronics assistant",
+        "interaction": "Show a photo and compare it with available options",
+        "outcome": "Choose the adapter with the matching shape"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-chooses-fruit-that-will-ripen-at-home",
+      "domain": "supermarket_queues",
+      "scenario": "A shopper chooses firmer peaches to ripen at home",
+      "lexicalThemes": [
+        "fruit",
+        "ripeness",
+        "shopping",
+        "preferences"
+      ],
+      "targetVocabulary": [
+        "ripe",
+        "firm",
+        "later",
+        "choose",
+        "ripen"
+      ],
+      "brief": "At a market stall, a shopper tells the seller she wants fruit for later in the week rather than for eating today. The seller suggests firmer peaches, and she chooses a few to ripen at home.",
+      "storyPattern": {
+        "goal": "Choose fruit that will be ready to eat later rather than immediately",
+        "relationship": "Shopper and market seller",
+        "interaction": "Explain when she plans to eat the fruit and select firmer pieces",
+        "outcome": "Take home fruit that can ripen"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "driver-describes-turning-only-car-noise-to-mechanic",
+      "domain": "driving_parking",
+      "scenario": "A driver demonstrates a brief noise that happens only when she turns the steering wheel",
+      "lexicalThemes": [
+        "car",
+        "sound",
+        "turning",
+        "demonstration"
+      ],
+      "targetVocabulary": [
+        "רעש",
+        "לסובב",
+        "הגה",
+        "חונה",
+        "לחַקות"
+      ],
+      "brief": "At a repair shop, a driver describes a brief noise that occurs only when she turns the steering wheel, imitates it, and turns the wheel while the car is parked so the mechanic can hear it.",
+      "storyPattern": {
+        "goal": "Describe a car noise precisely without guessing what causes it",
+        "relationship": "Driver and mechanic",
+        "interaction": "Explain when the sound happens and demonstrate the movement",
+        "outcome": "The mechanic hears the sound in the same situation"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "passenger-finds-temporary-bus-stop-during-roadwork",
+      "domain": "transport_fares_routes",
+      "scenario": "A passenger finds and walks to a signed temporary bus stop across the street during roadwork.",
+      "lexicalThemes": [
+        "bus",
+        "roadwork",
+        "temporary stop",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "bus stop",
+        "temporary",
+        "roadwork",
+        "across the street",
+        "sign"
+      ],
+      "brief": "A passenger sees that roadwork has closed the usual bus stop, asks a passerby where the temporary stop is, and follows the passerby's direction to the signed stop across the street.",
+      "storyPattern": {
+        "goal": "Find the replacement stop when roadwork closes the usual one",
+        "relationship": "Passenger and passerby",
+        "interaction": "Ask where the temporary stop is and follow a landmark-based direction",
+        "outcome": "Reach the signed stop across the street"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "shopper-tests-shoes-with-own-insoles",
+      "domain": "shopping_returns",
+      "scenario": "Trying shoes with her own insoles",
+      "lexicalThemes": [
+        "shoes",
+        "insoles",
+        "fit",
+        "comfort"
+      ],
+      "targetVocabulary": [
+        "מדרסים",
+        "למדוד",
+        "נוחות",
+        "ללכת",
+        "נוח"
+      ],
+      "brief": "A shopper tries a pair of shoes she likes with the insoles she wears every day, walks a few steps, and finds the fit comfortable.",
+      "storyPattern": {
+        "goal": "Check that new shoes feel comfortable with the insoles she uses",
+        "relationship": "A shopper choosing shoes for herself",
+        "interaction": "Explain her preference and test the shoes with her own insoles",
+        "outcome": "Find a comfortable fit with the insoles in place"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-asks-delivery-agent-to-leave-package-with-doorman",
+      "domain": "delivery_customer_service",
+      "scenario": "A customer coordinates a package handoff with the building doorman while she is away.",
+      "lexicalThemes": [
+        "delivery",
+        "package",
+        "doorman",
+        "message"
+      ],
+      "targetVocabulary": [
+        "delivery",
+        "package",
+        "doorman",
+        "leave",
+        "expect"
+      ],
+      "brief": "A customer realizes she will be away when her package arrives, asks the delivery agent to leave it with the building doorman, and messages the doorman to expect it.",
+      "storyPattern": {
+        "goal": "Arrange a simple handoff for a package when she is away",
+        "relationship": "Customer, delivery agent, and building doorman",
+        "interaction": "Ask for a nearby handoff and notify the person receiving it",
+        "outcome": "The delivery agent agrees to leave the package with the doorman"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-notices-unusual-line-on-water-bill-and-sets-it-aside",
+      "domain": "bills_taxes",
+      "scenario": "Marking an unfamiliar line on a water bill for later review",
+      "lexicalThemes": [
+        "water bill",
+        "reviewing paperwork",
+        "unfamiliar wording",
+        "marking a copy"
+      ],
+      "targetVocabulary": [
+        "חשבון",
+        "שורה",
+        "להכיר",
+        "לסמן",
+        "עותק"
+      ],
+      "brief": "A resident reviews her water bill, notices a line she does not recognize, marks it without guessing what it means, and sets the copy aside to check later.",
+      "storyPattern": {
+        "goal": "Keep track of a detail on a bill she does not understand yet",
+        "relationship": "A resident reviewing her own paperwork",
+        "interaction": "She notices an unfamiliar line and marks it without guessing its meaning",
+        "outcome": "She sets the marked copy aside to review later"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "user-sends-pin-for-specific-building-entrance",
+      "domain": "digital_accounts",
+      "scenario": "A visitor sends a location pin for the specific entrance instead of the general building address",
+      "lexicalThemes": [
+        "location",
+        "entrance",
+        "pin",
+        "meeting"
+      ],
+      "targetVocabulary": [
+        "location pin",
+        "entrance",
+        "address",
+        "send",
+        "visible"
+      ],
+      "brief": "A visitor notices that the general address she sent points her friend to the opposite side of a large building. She sends a location pin for the entrance beside her, and her friend confirms she can see the right entrance.",
+      "storyPattern": {
+        "goal": "Guide a visitor to the exact entrance rather than the general building address",
+        "relationship": "Two friends meeting at a large building",
+        "interaction": "Notice the address is too general and send a pin for the entrance",
+        "outcome": "The friend confirms the correct entrance is visible"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "parent-accompanies-adult-child-to-trial-class",
+      "domain": "school_childcare",
+      "scenario": "adult_learner_attends_neighborhood_trial_class_with_mother_observing",
+      "lexicalThemes": [
+        "trial class",
+        "arriving with a parent",
+        "observing a class",
+        "paired exercises",
+        "signing up for another class"
+      ],
+      "targetVocabulary": [
+        "שיעור ניסיון",
+        "לבוא עם מישהו",
+        "לשבת ולצפות",
+        "להשתתף בפעילות",
+        "להרגיש בנוח",
+        "להירשם לשיעור"
+      ],
+      "brief": "נועה contacted the neighborhood class organizer before an unfamiliar trial class and asked whether her mother could accompany her. The organizer allowed her mother to observe the first part from a seating area near the entrance, but not to join the activity. After attending, Noa told her mother she enjoyed the paired exercises and closing conversation, then signed up for another class the following week.",
+      "storyPattern": {
+        "goal": "Attend an unfamiliar class while easing the first visit with a companion",
+        "relationship": "Adult learner and class organizer, with the learner's mother accompanying her",
+        "interaction": "Ask whether a companion may attend, clarify whether she may join the activity or only observe, and explain the reason for bringing her",
+        "outcome": "Attend the trial session with her mother observing, then decide to return for another class"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "employee-asks-manager-for-a-good-example",
+      "domain": "work_pay",
+      "scenario": "new_employee_requests_example_of_expected_customer_update",
+      "lexicalThemes": [
+        "work instructions",
+        "asking for an example",
+        "writing a customer update",
+        "editing a draft",
+        "checking expectations"
+      ],
+      "targetVocabulary": [
+        "draft",
+        "example",
+        "brief",
+        "plain language",
+        "background",
+        "next action"
+      ],
+      "brief": "A new employee asks her manager for an example of the expected customer update, then revises and sends a concise version using that example as a reference.",
+      "storyPattern": {
+        "goal": "Understand the expected standard for a short work deliverable before completing it",
+        "relationship": "New employee seeking practical guidance from a manager",
+        "interaction": "Explain what remains unclear, ask to see an example, and clarify which parts make it effective",
+        "outcome": "Revise and send a concise update that meets the demonstrated expectation"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "resident-describes-water-under-sink",
+      "domain": "home_repairs_utilities",
+      "scenario": "resident_traces_under_sink_water_to_a_connection_while_using_tap",
+      "lexicalThemes": [
+        "describing a household problem",
+        "when water appears",
+        "checking a fitting",
+        "temporary precautions",
+        "arranging a repair"
+      ],
+      "targetVocabulary": [
+        "under the sink",
+        "damp",
+        "a few drops",
+        "connection",
+        "tap",
+        "bowl underneath"
+      ],
+      "brief": "A resident explains to the building maintenance worker that water appears under the kitchen sink after she uses it. They briefly run the tap, spot drops near a connection, place a bowl below it, and agree that the worker will return with suitable parts after checking the fitting.",
+      "storyPattern": {
+        "goal": "Give a maintenance worker a precise description of when and where a household leak appears",
+        "relationship": "Resident reporting a problem to a building maintenance worker",
+        "interaction": "Describe the timing and location, answer a clarifying question, and inspect the area together",
+        "outcome": "Identify where drops appear, place a bowl underneath, and agree on a practical repair next step"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "clothing-drive-volunteers-agree-on-seated-sorting-role",
+      "domain": "community_activities",
+      "scenario": "volunteers_reassign_clothing_drive_tasks_to_allow_seated_box_labeling",
+      "lexicalThemes": [
+        "volunteer roles",
+        "explaining a limitation",
+        "offering an alternative task",
+        "sorting donated clothes",
+        "agreeing on a practical division"
+      ],
+      "targetVocabulary": [
+        "clothing drive",
+        "sort",
+        "label",
+        "box",
+        "by size",
+        "take over"
+      ],
+      "brief": "At a neighborhood clothing drive, Tamar explains that standing for a long time is uncomfortable today. She offers to label boxes by size while seated and checks that Lior will still have help sorting. Lior says another volunteer has arrived and can take over sorting. They agree that Tamar will label boxes at a side table and call when each is ready to move. After testing one box, they make the label easier to see, and the work continues smoothly.",
+      "storyPattern": {
+        "goal": "Keep contributing to a shared volunteer activity with a role that fits a participant's needs",
+        "relationship": "Two friends volunteering together; one coordinates the work and the other offers a workable alternative",
+        "interaction": "Explain a limitation, propose a contribution, and clarify whether the team can cover the original task",
+        "outcome": "Reassign sorting and labeling so the volunteer can work seated while the drive continues"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-26",
+      "storyId": "customer-and-tailor-mark-trouser-length-with-shoes",
+      "domain": "personal_services",
+      "scenario": "customer_and_tailor_set_trouser_hem_length_with_shoes_on",
+      "lexicalThemes": [
+        "clothing alterations",
+        "describing a fit preference",
+        "clarifying a measurement",
+        "checking in a mirror",
+        "agreeing on an alteration"
+      ],
+      "targetVocabulary": [
+        "hem",
+        "trousers",
+        "shoes",
+        "drag on the ground",
+        "stand naturally",
+        "pin"
+      ],
+      "brief": "Maya brings trousers to tailor Ori and wears the shoes she plans to pair with them. They discuss the preferred hem, mark each leg separately because one sits lower, adjust the pin placement after Maya checks in the mirror, agree on the length, and Maya leaves the trousers for alteration.",
+      "storyPattern": {
+        "goal": "Set a trouser hem length that works with the customer's intended shoes",
+        "relationship": "Customer and tailor discussing the customer's own trousers",
+        "interaction": "Describe the preferred length, respond to the tailor's fitting questions, and politely correct the pin placement after checking it",
+        "outcome": "Agree on the adjusted hem length with the shoes on and leave the trousers for alteration"
+      },
+      "edition": "bet"
     }
   ]
 }
