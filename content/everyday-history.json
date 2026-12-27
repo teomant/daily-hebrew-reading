@@ -75518,6 +75518,1347 @@
         "outcome": "Agree on the adjusted hem length with the shoes on and leave the trousers for alteration"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "child-asks-for-quieter-place-in-group",
+      "domain": "school_childcare",
+      "scenario": "parent_explains_noise_and_child_moves_to_quieter_table",
+      "lexicalThemes": [
+        "noise",
+        "group activities",
+        "quiet space",
+        "participation"
+      ],
+      "targetVocabulary": [
+        "רועש",
+        "שקט",
+        "שולחן",
+        "לעקוב"
+      ],
+      "brief": "At a children's activity, a parent explains that the noisy group makes it hard for her child to follow. The leader points to a nearby open table, and the child moves there to take part.",
+      "storyPattern": {
+        "goal": "Help a child take part in an activity from a less noisy spot",
+        "relationship": "Parent, child, and activity leader",
+        "interaction": "The parent explains that the noise makes it hard for the child to follow and asks about a quieter place",
+        "outcome": "The leader points out an open table nearby, and the child moves there"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "ticket-saved-for-offline-access",
+      "domain": "digital_accounts",
+      "scenario": "Saving a venue ticket image to phone photos for offline access",
+      "lexicalThemes": [
+        "phone",
+        "ticket",
+        "photos",
+        "internet access"
+      ],
+      "targetVocabulary": [
+        "save",
+        "image",
+        "gallery",
+        "offline"
+      ],
+      "brief": "A visitor saves an image of her ticket to her phone before entering a venue, then checks that it appears in her photos so she can open it without internet.",
+      "storyPattern": {
+        "goal": "Keep a ticket accessible when internet service may be unavailable",
+        "relationship": "Visitor managing her own ticket on her phone",
+        "interaction": "Save the ticket image to the phone’s photo gallery",
+        "outcome": "Open the saved image in the gallery"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "friend-practices-a-more-polite-request",
+      "domain": "books_reading",
+      "scenario": "friends_practice_a_polite_request_to_borrow_a_book",
+      "lexicalThemes": [
+        "polite requests",
+        "borrowing",
+        "books",
+        "conversation"
+      ],
+      "targetVocabulary": [
+        "borrow",
+        "please",
+        "could I",
+        "polite"
+      ],
+      "brief": "Two friends practice turning a blunt request to give over a book into a courteous request to borrow it. One asks how to phrase the request politely, hears a suggestion, and repeats it.",
+      "storyPattern": {
+        "goal": "Make a request to borrow something sound more courteous",
+        "relationship": "Two friends practicing everyday phrasing",
+        "interaction": "Ask for a more polite version of a blunt request and repeat the suggested wording",
+        "outcome": "Use a courteous request to borrow the book"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "shopper-requests-thick-cheese-slices",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_a_small_piece_of_cheese_cut_thick_for_frying_and_approves_a_sample_slice",
+      "lexicalThemes": [
+        "cheese counter",
+        "slices",
+        "cooking",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "thick",
+        "slice",
+        "fry",
+        "sample"
+      ],
+      "brief": "At the supermarket cheese counter, a shopper asks for a small piece of cheese cut into thick slices for frying. The worker cuts a sample slice, and she confirms that the thickness suits her.",
+      "storyPattern": {
+        "goal": "Get a small piece of cheese cut to a thickness suitable for frying",
+        "relationship": "Shopper and cheese-counter worker",
+        "interaction": "Explain the intended use and ask for thick slices",
+        "outcome": "Check a sample slice and confirm that the thickness is suitable"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "asks-whether-someone-else-can-collect-document",
+      "domain": "government_documents",
+      "scenario": "resident_checks_information_sheet_about_another_person_collecting_document",
+      "lexicalThemes": [
+        "document collection",
+        "another person",
+        "office counter",
+        "information"
+      ],
+      "targetVocabulary": [
+        "collect",
+        "document",
+        "someone else",
+        "check"
+      ],
+      "brief": "A resident cannot return to the office and asks where to check whether another person can pick up her document. The clerk shows her an information sheet with the question to check, without promising that someone else may collect it.",
+      "storyPattern": {
+        "goal": "Find where to verify whether another person can collect the document",
+        "relationship": "Resident and office clerk",
+        "interaction": "The resident explains she cannot return and asks about another person collecting the document; the clerk shows her an information sheet with the question to check",
+        "outcome": "The resident sees the question on the printed information sheet, with no promise that collection will be allowed"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "walker-turns-back-because-of-wind",
+      "domain": "nature_outdoors",
+      "scenario": "Two companions turn back from an exposed path in strong wind",
+      "lexicalThemes": [
+        "wind",
+        "walking path",
+        "preference",
+        "turning back",
+        "lookout"
+      ],
+      "targetVocabulary": [
+        "רוח חזקה",
+        "מעדיפה",
+        "לחזור",
+        "תצפית"
+      ],
+      "brief": "Two women walk along an exposed path. One says the wind is too strong and that she would rather turn back than continue to the lookout. Her companion agrees, and they return along the path.",
+      "storyPattern": {
+        "goal": "Choose to return from an exposed walk when the wind feels too strong",
+        "relationship": "Two companions on a walk",
+        "interaction": "One companion explains that the wind is too strong and says she would rather turn back than continue to the lookout",
+        "outcome": "The companion agrees, and they walk back along the path"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "neighbors-arrange-bicycle-giveaway",
+      "domain": "community_activities",
+      "scenario": "resident_offers_unused_child_bicycle_to_another_family_through_neighbor",
+      "lexicalThemes": [
+        "sharing",
+        "bicycle",
+        "neighbors",
+        "families"
+      ],
+      "targetVocabulary": [
+        "unused",
+        "bicycle",
+        "offer",
+        "family"
+      ],
+      "brief": "A resident offers her child's unused bicycle to another family in the building. She asks her neighbor to ask around and leaves the bicycle beside her door.",
+      "storyPattern": {
+        "goal": "Find another family who can use an unused bicycle",
+        "relationship": "A resident offering an item to a neighbor who may know interested families",
+        "interaction": "The resident explains that the bicycle is no longer used and asks the neighbor to pass along the offer",
+        "outcome": "The neighbor agrees to ask around, and the resident leaves the bicycle ready nearby"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "passenger-checks-train-door-side",
+      "domain": "transport_fares_routes",
+      "scenario": "Passenger asks which side train doors open at next stop and moves her bag toward the platform",
+      "lexicalThemes": [
+        "train",
+        "doors",
+        "platform",
+        "next stop",
+        "left",
+        "bag"
+      ],
+      "targetVocabulary": [
+        "which side",
+        "doors",
+        "platform",
+        "left",
+        "bag"
+      ],
+      "brief": "At the station, a passenger asks a fellow traveler which side the train doors will open on at the next stop. He points to the platform on the left, and she moves her bag toward that side.",
+      "storyPattern": {
+        "goal": "Know which side of the train will open before the next stop",
+        "relationship": "Passenger and fellow traveler",
+        "interaction": "Ask which side the doors will open on and receive an immediate visual answer",
+        "outcome": "Move the bag toward the side facing the platform"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "photographer-asks-where-to-place-light",
+      "domain": "creative_hobbies",
+      "scenario": "photography_participant_moves_light_to_shift_shadow_from_subjects_face",
+      "lexicalThemes": [
+        "photography",
+        "light",
+        "shadow",
+        "position"
+      ],
+      "targetVocabulary": [
+        "lamp",
+        "shadow",
+        "side",
+        "move"
+      ],
+      "brief": "At a photography workshop, Lia sees a shadow on the face of the woman being photographed and asks the instructor where to put the lamp. The instructor moves it to the side, and the shadow shifts away from the face.",
+      "storyPattern": {
+        "goal": "Change a shadow by repositioning a light during a photo setup",
+        "relationship": "Photography learner and instructor",
+        "interaction": "Point out the shadow and ask where to place the light",
+        "outcome": "Move the lamp to the side and see the shadow shift"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "visitor-offers-seat-to-tired-person",
+      "domain": "municipal_services",
+      "scenario": "visitor_offers_seat_to_woman_using_cane_in_public_waiting_room",
+      "lexicalThemes": [
+        "waiting room",
+        "standing with a cane",
+        "offering a seat",
+        "making room"
+      ],
+      "targetVocabulary": [
+        "כיסא",
+        "לשבת",
+        "להציע",
+        "מקום"
+      ],
+      "brief": "In a public waiting room, a visitor sees a woman standing with a cane, offers her the available chair, and steps aside after she sits down.",
+      "storyPattern": {
+        "goal": "Offer a seat to someone who would benefit from sitting",
+        "relationship": "Two visitors in a public waiting area",
+        "interaction": "Notice someone standing with a cane and offer the available seat",
+        "outcome": "The woman accepts the seat, and the visitor steps aside to make room"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "driver-asks-where-resident-zone-ends",
+      "domain": "driving_parking",
+      "scenario": "driver_asks_and_walks_to_next_signpost_to_check_zone_boundary",
+      "lexicalThemes": [
+        "parking sign",
+        "zone boundary",
+        "street",
+        "checking"
+      ],
+      "targetVocabulary": [
+        "residents’ zone",
+        "end",
+        "signpost",
+        "read"
+      ],
+      "brief": "A driver checks a parking sign, asks another driver where the residents’ zone ends, then walks to the next signpost and reads the posted information.",
+      "storyPattern": {
+        "goal": "Locate the posted boundary of a residents’ parking zone",
+        "relationship": "Driver and another driver on the street",
+        "interaction": "Ask where the zone ends and receive a direction to the next sign",
+        "outcome": "Walk to the signpost and read the posted information"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "resident-identifies-correct-building-entrance-for-parcel-pickup",
+      "domain": "postal_parcels",
+      "scenario": "resident_distinguishes_two_similar_building_entrances_for_parcel_delivery",
+      "lexicalThemes": [
+        "building entrances",
+        "street and courtyard landmarks",
+        "delivery directions",
+        "checking an address"
+      ],
+      "targetVocabulary": [
+        "entrance",
+        "awning",
+        "courtyard",
+        "building worker",
+        "parcel",
+        "apartment number",
+        "around the corner",
+        "the right place"
+      ],
+      "brief": "A resident asks a building worker which of two similar entrances leads to her building, checks the apartment numbers by the blue awning, and directs the courier to the correct entrance for her parcel.",
+      "storyPattern": {
+        "goal": "Guide a delivery to the correct entrance when two nearby entrances look alike",
+        "relationship": "Resident receiving her own parcel and a building worker who knows the entrances",
+        "interaction": "Describe the visible sign and ask how to distinguish the street entrance from the courtyard entrance",
+        "outcome": "Check the apartment numbers at the identified entrance and direct the courier there"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "adult-compares-levels-at-a-trial-group-class",
+      "domain": "sports_recreation",
+      "scenario": "trial_fitness_class_participant_chooses_gentler_group",
+      "lexicalThemes": [
+        "trial classes",
+        "fitness level",
+        "pace and breaks",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "trial class",
+        "fitness class",
+        "warm-up",
+        "exercise",
+        "pace",
+        "break",
+        "gentler group",
+        "sign-up sheet"
+      ],
+      "brief": "Dana tries a fitness group class, tells the instructor how the pace felt, learns how the gentler level differs, completes the trial at her own pace, and identifies the gentler group as her next step.",
+      "storyPattern": {
+        "goal": "Choose a suitable group level after trying a class and noticing its pace",
+        "relationship": "Adult participant and group instructor",
+        "interaction": "Describe what felt manageable, ask how the levels differ, and share a preference",
+        "outcome": "Finish the trial at a comfortable pace and identify the gentler group as the next step"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "cook-adjusts-a-shared-dinner-after-a-guest-arrives-late",
+      "domain": "food_cooking",
+      "scenario": "sisters_serve_warm_vegetables_first_and_finish_salad_later",
+      "lexicalThemes": [
+        "preparing a shared meal",
+        "changing plans",
+        "serving food in stages",
+        "keeping salad fresh"
+      ],
+      "targetVocabulary": [
+        "guest",
+        "arrive late",
+        "vegetables",
+        "salad",
+        "bread",
+        "bowl",
+        "cover",
+        "dressing",
+        "on the side",
+        "serve"
+      ],
+      "brief": "Two sisters preparing dinner learn that their guest will arrive late. They serve the ready vegetables with bread, keep the salad covered and the dressing separate, then finish the salad together when the guest arrives.",
+      "storyPattern": {
+        "goal": "Keep a shared meal enjoyable when a guest's arrival time changes",
+        "relationship": "Sisters preparing dinner together",
+        "interaction": "Explain the timing change, decide to serve the ready vegetables with bread, and keep the salad covered with dressing on the side",
+        "outcome": "Serve the warm food first and finish the salad together when the guest arrives"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "neighbors-return-misdelivered-letter-with-a-clear-note",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_return_a_misdelivered_letter_to_the_correct_mailbox",
+      "lexicalThemes": [
+        "mailboxes",
+        "apartment numbers",
+        "misdelivered letters",
+        "neighborly requests"
+      ],
+      "targetVocabulary": [
+        "letter",
+        "mailbox",
+        "envelope",
+        "upstairs",
+        "apartment number",
+        "faded labels",
+        "wrong mailbox",
+        "correct mailbox"
+      ],
+      "brief": "Two neighbors find an unopened letter in the wrong mailbox, confirm the recipient's apartment number, and put the letter in the correct mailbox. They agree to tell each other if another letter is misdelivered.",
+      "storyPattern": {
+        "goal": "Get a neighbor's unopened letter into the correct mailbox and prevent further mix-ups",
+        "relationship": "Two neighbors in the same apartment building; one found the other's letter",
+        "interaction": "Ask who the letter belongs to, clarify the apartment number, and correct a mistaken assumption about the faded labels",
+        "outcome": "Put the unopened letter in the correct mailbox and agree to tell each other about another misdelivered letter"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "parent-briefs-babysitter-on-childs-bedtime-comfort-items",
+      "domain": "family_friends",
+      "scenario": "parent_explains_bedtime_comfort_items_and_routine_to_babysitter",
+      "lexicalThemes": [
+        "babysitting handover",
+        "bedtime routine",
+        "children's belongings",
+        "clarifying a child's words"
+      ],
+      "targetVocabulary": [
+        "babysitter",
+        "bedtime",
+        "comfort item",
+        "cloth rabbit",
+        "cup",
+        "low shelf",
+        "beside the sink",
+        "story",
+        "ask for",
+        "call"
+      ],
+      "brief": "Yael tells Dana, the babysitter, about her child's familiar bedtime requests and where to find the cloth rabbit and cup. Dana checks when the child uses each item, repeats the locations, and agrees to call if he asks for something else. Yael gives her the bedtime book and leaves for the evening.",
+      "storyPattern": {
+        "goal": "Help a caregiver understand a child’s familiar bedtime requests and locate the needed items",
+        "relationship": "Parent leaving for the evening and babysitter caring for the parent’s child",
+        "interaction": "Explain the child’s shorthand for a comfort item, answer questions about where objects are and when they are used, and check the babysitter’s understanding",
+        "outcome": "Babysitter knows where to find the bedtime items and when the child uses them; parent leaves the book and goes out"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "child-asks-for-quieter-place-in-group",
+      "domain": "school_childcare",
+      "scenario": "parent_explains_noise_and_child_moves_to_quieter_table",
+      "lexicalThemes": [
+        "noise",
+        "group activities",
+        "quiet space",
+        "participation"
+      ],
+      "targetVocabulary": [
+        "רעש",
+        "שקט",
+        "שולחן",
+        "לעקוב"
+      ],
+      "brief": "At a children's activity, the parent explains that noise makes it hard for her daughter to follow the explanation and asks for a quieter spot. The leader points out an available table nearby, and the child moves there and continues the activity.",
+      "storyPattern": {
+        "goal": "Help a child take part in an activity from a less noisy spot",
+        "relationship": "Parent, child, and activity leader",
+        "interaction": "Explain that the noise makes it hard for the child to follow and suggest a quieter place",
+        "outcome": "The leader points out an open table, and the child moves there and continues the activity"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "ticket-saved-for-offline-access",
+      "domain": "digital_accounts",
+      "scenario": "visitor_saves_ticket_image_to_phone_photos_for_offline_access",
+      "lexicalThemes": [
+        "phone",
+        "ticket",
+        "photos",
+        "internet access"
+      ],
+      "targetVocabulary": [
+        "save",
+        "image",
+        "gallery",
+        "offline"
+      ],
+      "brief": "Before entering a venue with weak internet reception, a visitor saves the ticket image to her phone’s photo gallery and checks that it appears there, so she can open it without internet.",
+      "storyPattern": {
+        "goal": "Keep a ticket accessible when internet service may be unavailable",
+        "relationship": "Visitor managing her own ticket on her phone",
+        "interaction": "Save the ticket image to the phone’s photo gallery and check that it appears there",
+        "outcome": "Open the saved image in the gallery without internet"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "shopper-requests-thick-cheese-slices",
+      "domain": "supermarket_queues",
+      "scenario": "Shopper asks for thick cheese for frying and checks a sample slice",
+      "lexicalThemes": [
+        "cheese counter",
+        "slices",
+        "cooking",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "thick",
+        "slice",
+        "fry",
+        "sample"
+      ],
+      "brief": "At the supermarket cheese counter, a shopper asks for a small piece of cheese cut into thick slices for frying. The worker cuts a sample slice, and she confirms that the thickness suits her.",
+      "storyPattern": {
+        "goal": "Get cheese cut to a thickness suitable for frying",
+        "relationship": "Shopper and cheese-counter worker",
+        "interaction": "Explain the intended use and ask for a thick slice",
+        "outcome": "Check a sample slice and confirm the thickness"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "asks-whether-someone-else-can-collect-document",
+      "domain": "government_documents",
+      "scenario": "resident_checks_information_sheet_about_sister_collecting_ready_document",
+      "lexicalThemes": [
+        "document collection",
+        "another person",
+        "office counter",
+        "information"
+      ],
+      "targetVocabulary": [
+        "collect",
+        "document",
+        "someone else",
+        "check"
+      ],
+      "brief": "A resident learns that her document is ready, but cannot return to the office, so she asks whether her sister can collect it. The clerk shows her an information sheet and tells her to check whether another person can collect the document; no collection permission is promised.",
+      "storyPattern": {
+        "goal": "Find out where to verify whether another person can collect a document",
+        "relationship": "Resident and office clerk",
+        "interaction": "Explain that she cannot return herself and ask whether her sister can collect the ready document",
+        "outcome": "The clerk shows her a printed information sheet and directs her to check whether another person can collect it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "neighbors-arrange-bicycle-giveaway",
+      "domain": "community_activities",
+      "scenario": "neighbor_agrees_to_ask_building_families_about_unused_child_bicycle",
+      "lexicalThemes": [
+        "sharing",
+        "bicycles",
+        "neighbors",
+        "families"
+      ],
+      "targetVocabulary": [
+        "אופניים",
+        "משתמשת",
+        "משפחה",
+        "שכנה",
+        "ליד הדלת"
+      ],
+      "brief": "A resident tells a neighbor that her family no longer uses a child's bicycle. The neighbor agrees to ask families in the building, while the resident leaves the bicycle beside her door for now.",
+      "storyPattern": {
+        "goal": "Find another family who can use an unused bicycle",
+        "relationship": "A resident offering an item and a neighbor who may know interested families",
+        "interaction": "The resident explains that her family no longer uses the child's bicycle, and the neighbor agrees to ask families in the building",
+        "outcome": "The neighbor will ask around, and the resident leaves the bicycle beside her door for now"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "passenger-checks-train-door-side",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_checks_train_door_side_at_next_stop",
+      "lexicalThemes": [
+        "train",
+        "doors",
+        "platform",
+        "next stop",
+        "left"
+      ],
+      "targetVocabulary": [
+        "באיזה צד",
+        "דלתות",
+        "רציף",
+        "משמאל"
+      ],
+      "brief": "At a station, a passenger asks a fellow traveler which side the train doors will open on at the next stop. The traveler points to the platform visible on the left, and the passenger moves her bag to that side.",
+      "storyPattern": {
+        "goal": "Know which side of the train will open before the next stop",
+        "relationship": "Passenger and fellow traveler",
+        "interaction": "Ask which side the doors will open on and get an immediate visual answer",
+        "outcome": "Move the bag toward the side facing the platform"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "photographer-asks-where-to-place-light",
+      "domain": "creative_hobbies",
+      "scenario": "photography_workshop_participant_asks_instructor_to_move_lamp",
+      "lexicalThemes": [
+        "photography",
+        "light",
+        "shadow",
+        "position"
+      ],
+      "targetVocabulary": [
+        "lamp",
+        "shadow",
+        "side",
+        "move"
+      ],
+      "brief": "At a photography workshop, a participant sees a shadow on her friend's face and asks the instructor where to put the lamp. The instructor moves it to the side, and the shadow shifts away from the face.",
+      "storyPattern": {
+        "goal": "Change a shadow by repositioning a light during a photo setup",
+        "relationship": "Photography learner and instructor",
+        "interaction": "Point out the shadow and ask where to place the light",
+        "outcome": "Move the lamp to the side and see the shadow shift"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "visitor-offers-seat-to-tired-person",
+      "domain": "municipal_services",
+      "scenario": "visitor_offers_seat_to_woman_with_cane_in_waiting_area",
+      "lexicalThemes": [
+        "waiting area",
+        "seat",
+        "offering help",
+        "making room"
+      ],
+      "targetVocabulary": [
+        "seat",
+        "sit",
+        "offer",
+        "room"
+      ],
+      "brief": "In a public waiting area, I noticed a woman standing with a cane and offered her my seat. She accepted, and I moved aside to make room for her.",
+      "storyPattern": {
+        "goal": "Offer a seat to someone who would benefit from sitting",
+        "relationship": "Two visitors in a public waiting area",
+        "interaction": "Notice a woman standing with a cane and offer her the available seat",
+        "outcome": "She accepts the seat, and the visitor moves aside to make room"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "driver-asks-where-resident-zone-ends",
+      "domain": "driving_parking",
+      "scenario": "driver_checks_residents_zone_boundary_at_next_signpost",
+      "lexicalThemes": [
+        "parking signs",
+        "residents’ zone",
+        "street",
+        "checking information"
+      ],
+      "targetVocabulary": [
+        "אזור לתושבים",
+        "נגמר",
+        "תמרור",
+        "לקרוא"
+      ],
+      "brief": "A driver asks another driver where the residents’ parking zone ends on the street. The other driver points to the next signpost, and the driver walks over to read the posted sign.",
+      "storyPattern": {
+        "goal": "Locate the posted boundary of a residents’ parking zone",
+        "relationship": "A driver asks another driver on the street",
+        "interaction": "Ask where the zone ends and receive a direction to the next sign",
+        "outcome": "Walk to the signpost and read the posted information"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "customer-locates-refund-after-card-replacement",
+      "domain": "banking_credit",
+      "scenario": "customer_checks_account_activity_to_locate_refund_after_card_replacement",
+      "lexicalThemes": [
+        "card replacement",
+        "refund",
+        "account activity",
+        "purchase",
+        "shop name"
+      ],
+      "targetVocabulary": [
+        "refund",
+        "replacement card",
+        "account activity",
+        "purchase",
+        "entry"
+      ],
+      "brief": "After replacing her bank card, a customer cannot find a refund for a returned purchase. She asks a bank clerk where to look, and they review the account activity together and find the refund under the shop’s name.",
+      "storyPattern": {
+        "goal": "Locate a refund for a purchase after replacing the payment card",
+        "relationship": "Bank customer reviewing her own account with a bank clerk",
+        "interaction": "Explain that the refund is missing from view and ask where to look",
+        "outcome": "Find the refund entry in the account activity under the shop’s name"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "traveler-requests-room-away-from-lift",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_requests_a_quiet_room_away_from_the_lift_at_a_guesthouse",
+      "lexicalThemes": [
+        "accommodation",
+        "location",
+        "quiet",
+        "sleep"
+      ],
+      "targetVocabulary": [
+        "room",
+        "lift",
+        "farther away",
+        "quiet",
+        "prefer"
+      ],
+      "brief": "A traveler arrives at a guesthouse, asks for a quiet room away from the lift because its noise might disturb her sleep, and accepts a quieter room at the end of the corridor.",
+      "storyPattern": {
+        "goal": "Choose a quieter room away from a shared lift",
+        "relationship": "Traveler and guesthouse host",
+        "interaction": "Express a room preference and give a simple reason",
+        "outcome": "Accept a room at the end of the corridor"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "resident-identifies-correct-building-entrance-for-parcel-pickup",
+      "domain": "postal_parcels",
+      "scenario": "resident_checks_blue_awning_entrance_before_guiding_courier",
+      "lexicalThemes": [
+        "building entrances",
+        "street and courtyard landmarks",
+        "delivery directions",
+        "checking an address"
+      ],
+      "targetVocabulary": [
+        "כניסה",
+        "סככה",
+        "חצר",
+        "עובד בבניין",
+        "חבילה",
+        "מספרי דירות",
+        "מסביב לפינה",
+        "הכניסה הנכונה"
+      ],
+      "brief": "A resident checked which of two similar entrances was hers, then guided the courier to the entrance with the blue awning and confirmed the apartment numbers.",
+      "storyPattern": {
+        "goal": "Guide a delivery to the correct entrance when two nearby entrances look alike",
+        "relationship": "Resident receiving her own parcel and a building worker who knows the entrances",
+        "interaction": "Describe the visible sign and ask how to distinguish the street entrance from the courtyard entrance",
+        "outcome": "Check the apartment numbers at the identified entrance and direct the courier there"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "adult-compares-levels-at-a-trial-group-class",
+      "domain": "sports_recreation",
+      "scenario": "trial_fitness_class_participant_compares_group_levels_and_chooses_a_gentler_start",
+      "lexicalThemes": [
+        "trial fitness classes",
+        "fitness levels",
+        "pace and breaks",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "שיעור ניסיון",
+        "קבוצת כושר",
+        "חימום",
+        "תרגיל",
+        "קצב",
+        "הפסקה",
+        "לחזור על תנועות",
+        "להתחיל בקבוצה",
+        "לעמוד בקצב",
+        "דף הרשמה"
+      ],
+      "brief": "After trying a group fitness class, a woman compares the two group levels with the instructor and chooses the gentler group as her next step.",
+      "storyPattern": {
+        "goal": "Choose a suitable group level after trying an activity and noticing how its pace feels",
+        "relationship": "Adult participant and group instructor",
+        "interaction": "Describe what felt manageable, ask how the levels differ, and explain a preference with a reason",
+        "outcome": "Finish the trial at a comfortable pace and identify the gentler group as the next step"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "cook-adjusts-a-shared-dinner-after-a-guest-arrives-late",
+      "domain": "food_cooking",
+      "scenario": "sisters_serve_warm_vegetables_first_and_finish_salad_later",
+      "lexicalThemes": [
+        "preparing dinner together",
+        "a guest arriving late",
+        "serving a meal in stages",
+        "keeping salad fresh"
+      ],
+      "targetVocabulary": [
+        "ירקות",
+        "סלט",
+        "לחם",
+        "קערה",
+        "רוטב",
+        "לכסות",
+        "להגיש",
+        "להגיע מאוחר"
+      ],
+      "brief": "Two sisters preparing dinner learn that their guest will arrive later than expected. They serve the nearly ready hot vegetables with bread, keep the salad leaves and dressing separate, cover the vegetable bowl, and finish the salad together when the guest arrives.",
+      "storyPattern": {
+        "goal": "Keep a shared meal enjoyable when a guest's arrival time changes",
+        "relationship": "Two sisters preparing dinner together",
+        "interaction": "One sister reports the guest's delay and asks what to finish first; the other suggests serving the warm vegetables and explains how to keep the salad fresh",
+        "outcome": "They serve the warm vegetables with bread, keep the salad undressed, and finish it together when the guest arrives"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "neighbors-return-misdelivered-letter-with-a-clear-note",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_check_and_redirect_a_misdelivered_letter",
+      "lexicalThemes": [
+        "mailboxes",
+        "apartment numbers",
+        "misdelivered letters",
+        "neighborly requests"
+      ],
+      "targetVocabulary": [
+        "mailbox",
+        "letter",
+        "envelope",
+        "upstairs",
+        "apartment number",
+        "faded labels",
+        "wrong mailbox",
+        "correct mailbox",
+        "by mistake"
+      ],
+      "brief": "Two neighbors find that a letter was delivered to the wrong mailbox, check its apartment number without opening it, and put it in the correct mailbox.",
+      "storyPattern": {
+        "goal": "Get a neighbor’s unopened letter into the correct mailbox and prevent further mix-ups",
+        "relationship": "Two neighbors in the same apartment building; Noa found Uri’s letter",
+        "interaction": "Noa asks who the letter belongs to; they clarify the apartment number and correct a mistaken assumption about the faded labels",
+        "outcome": "Noa agrees to put the unopened letter in Uri’s mailbox and tell him if another arrives by mistake"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "parent-briefs-babysitter-on-childs-bedtime-comfort-items",
+      "domain": "family_friends",
+      "scenario": "parent_briefs_babysitter_about_childs_bedtime_items_and_routine",
+      "lexicalThemes": [
+        "babysitting handover",
+        "bedtime routine",
+        "comfort items",
+        "clarifying a child's words"
+      ],
+      "targetVocabulary": [
+        "babysitter",
+        "bedtime",
+        "cloth rabbit",
+        "yellow cup",
+        "low shelf",
+        "beside the sink",
+        "water",
+        "story",
+        "ask for",
+        "call"
+      ],
+      "brief": "Yael briefs Dana, the babysitter, about her child's familiar bedtime requests, where to find the cloth rabbit and yellow cup, and when the child drinks water. Dana checks her understanding, receives the bedtime book, and Yael leaves for the evening.",
+      "storyPattern": {
+        "goal": "Help a caregiver understand a child’s familiar bedtime requests and locate the needed items",
+        "relationship": "Parent leaving for the evening and babysitter caring for the parent’s child",
+        "interaction": "Explain the child's shorthand for the rabbit, answer where the rabbit and cup are and when water is given, and check the babysitter's understanding",
+        "outcome": "The babysitter knows where the rabbit and cup are and when the child drinks water; she receives the bedtime book, and the parent leaves for the evening"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "child-asks-for-quieter-place-in-group",
+      "domain": "school_childcare",
+      "scenario": "parent_explains_child_struggles_in_noisy_group_and_moves_to_quieter_table",
+      "lexicalThemes": [
+        "noise",
+        "group activities",
+        "quiet space",
+        "participation"
+      ],
+      "targetVocabulary": [
+        "רועש",
+        "שקט",
+        "שולחן",
+        "לעקוב"
+      ],
+      "brief": "At a children's activity, Noa has trouble following because of the noise. Her mother asks the leader about a quieter place, the leader points out an open table nearby, and Noa moves there.",
+      "storyPattern": {
+        "goal": "Help a child take part in an activity from a less noisy spot",
+        "relationship": "A mother, her daughter Noa, and the activity leader",
+        "interaction": "The mother explains that the noise makes it hard for Noa to follow and asks about a quieter place",
+        "outcome": "The leader points out an open table nearby, and Noa moves there"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "ticket-saved-for-offline-access",
+      "domain": "digital_accounts",
+      "scenario": "visitor_saves_ticket_image_to_phone_photos_for_offline_access",
+      "lexicalThemes": [
+        "phone",
+        "ticket",
+        "photos",
+        "internet access"
+      ],
+      "targetVocabulary": [
+        "save",
+        "image",
+        "gallery",
+        "offline"
+      ],
+      "brief": "Before entering a venue, a visitor saved her ticket image to her phone and checked that it appeared in the photo gallery so she could show it without internet.",
+      "storyPattern": {
+        "goal": "Keep a ticket accessible when internet service may be unavailable",
+        "relationship": "Visitor managing her own ticket on her phone",
+        "interaction": "Save the ticket image to the phone’s photo gallery",
+        "outcome": "Open the saved image in the gallery"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "friend-practices-a-more-polite-request",
+      "domain": "books_reading",
+      "scenario": "friends_rephrase_a_blunt_book_borrowing_request_politely",
+      "lexicalThemes": [
+        "polite requests",
+        "borrowing",
+        "books",
+        "conversation"
+      ],
+      "targetVocabulary": [
+        "borrow",
+        "please",
+        "could I",
+        "polite"
+      ],
+      "brief": "Two friends practice turning a blunt request to borrow a book into a more courteous request. One asks how to phrase it, hears a suggestion, and repeats it.",
+      "storyPattern": {
+        "goal": "Make a request to borrow something sound more courteous",
+        "relationship": "Two friends practicing everyday phrasing",
+        "interaction": "Ask for a more polite version of a blunt request and repeat the suggested wording",
+        "outcome": "Use a courteous request to borrow the book"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "shopper-requests-thick-cheese-slices",
+      "domain": "supermarket_queues",
+      "scenario": "Shopper requests cheese cut thick for frying and checks a sample",
+      "lexicalThemes": [
+        "cheese counter",
+        "slices",
+        "cooking",
+        "preference"
+      ],
+      "targetVocabulary": [
+        "thick",
+        "slice",
+        "fry",
+        "sample"
+      ],
+      "brief": "At a supermarket cheese counter, a shopper asks for a small piece cut into thick slices for frying. The worker cuts a sample slice, and she confirms that the thickness suits her.",
+      "storyPattern": {
+        "goal": "Get cheese cut to a thickness suitable for frying",
+        "relationship": "Shopper and cheese-counter worker",
+        "interaction": "Explain the intended use and ask for a thick slice",
+        "outcome": "Check a sample slice and confirm the thickness"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "asks-whether-someone-else-can-collect-document",
+      "domain": "government_documents",
+      "scenario": "resident_asks_clerk_where_to_check_if_another_person_can_collect_document",
+      "lexicalThemes": [
+        "document collection",
+        "another person",
+        "office counter",
+        "information"
+      ],
+      "targetVocabulary": [
+        "collect",
+        "document",
+        "someone else",
+        "check"
+      ],
+      "brief": "At an office counter, a resident says she cannot return herself and asks whether someone else can collect her finished document. The clerk points her to a printed information sheet where she can check whether another person may collect it, without promising that collection will be allowed.",
+      "storyPattern": {
+        "goal": "Find out where to verify whether another person can collect a document",
+        "relationship": "Resident and office clerk",
+        "interaction": "Explain that she cannot return herself and ask about collection by another person",
+        "outcome": "The clerk points her to a printed information sheet to check"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "walker-turns-back-because-of-wind",
+      "domain": "nature_outdoors",
+      "scenario": "friends_turn_back_from_exposed_path_in_strong_wind",
+      "lexicalThemes": [
+        "wind",
+        "walking path",
+        "preference",
+        "turning back",
+        "lookout"
+      ],
+      "targetVocabulary": [
+        "רוח חזקה",
+        "מעדיפה",
+        "לחזור",
+        "להמשיך",
+        "נקודת התצפית"
+      ],
+      "brief": "Two friends walking on an exposed path feel that the wind is too strong. Noa says she would rather turn back than continue to the lookout, Dana agrees, and they walk back along the path.",
+      "storyPattern": {
+        "goal": "Choose to return from an exposed walk when the wind feels too strong",
+        "relationship": "Two companions on a walk",
+        "interaction": "Explain discomfort with the wind and state a preference to turn back",
+        "outcome": "The companion agrees, and they walk back"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "neighbors-arrange-bicycle-giveaway",
+      "domain": "community_activities",
+      "scenario": "resident_offers_outgrown_child_bicycle_to_neighbor_for_another_building_family",
+      "lexicalThemes": [
+        "sharing",
+        "bicycles",
+        "neighbors",
+        "families"
+      ],
+      "targetVocabulary": [
+        "אופניים",
+        "לגדול",
+        "להשתמש",
+        "משפחה",
+        "לשאול"
+      ],
+      "brief": "A resident whose daughter has outgrown her bicycle asks a neighbor to find another family in the building that could use it. The neighbor agrees to ask around, and the resident leaves the bicycle by her door for now.",
+      "storyPattern": {
+        "goal": "Find another family who can use an unused bicycle",
+        "relationship": "A resident offering an item to a neighbor who may know interested families",
+        "interaction": "Explain that the bicycle is no longer used and ask the neighbor to pass along the offer",
+        "outcome": "The neighbor agrees to ask around, and the resident leaves the bicycle ready nearby"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "passenger-checks-train-door-side",
+      "domain": "transport_fares_routes",
+      "scenario": "Passenger checks which side the train doors will open at the next stop and moves her bag toward the platform.",
+      "lexicalThemes": [
+        "train",
+        "doors",
+        "platform",
+        "next stop",
+        "bag"
+      ],
+      "targetVocabulary": [
+        "באיזה צד",
+        "דלתות",
+        "רציף",
+        "משמאל"
+      ],
+      "brief": "At a station, a passenger asks a fellow traveler which side the doors will open on at the next stop. The traveler points to the platform on the left, and the passenger moves her bag to that side.",
+      "storyPattern": {
+        "goal": "Know which side of the train will open before the next stop.",
+        "relationship": "Passenger and fellow traveler.",
+        "interaction": "The passenger asks which side the doors will open on, and the other traveler points out the platform on the left.",
+        "outcome": "The passenger moves her bag toward the side facing the platform."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "photographer-asks-where-to-place-light",
+      "domain": "creative_hobbies",
+      "scenario": "photography_participant_moves_light_to_shift_shadow_from_subjects_face",
+      "lexicalThemes": [
+        "photography",
+        "light",
+        "shadow",
+        "position"
+      ],
+      "targetVocabulary": [
+        "lamp",
+        "shadow",
+        "side",
+        "move"
+      ],
+      "brief": "At a photography workshop, a participant sees a shadow on her friend's face and asks the instructor where to put the lamp. The instructor moves it to the side, and the shadow shifts away from the face.",
+      "storyPattern": {
+        "goal": "Change a shadow by repositioning a light during a photo setup",
+        "relationship": "Photography learner and instructor",
+        "interaction": "Point out the shadow and ask where to place the light",
+        "outcome": "Move the lamp to the side and see the shadow shift"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "visitor-offers-seat-to-tired-person",
+      "domain": "municipal_services",
+      "scenario": "visitor_offers_seat_to_woman_with_cane_in_public_waiting_area",
+      "lexicalThemes": [
+        "waiting area",
+        "seat",
+        "offering help",
+        "making room"
+      ],
+      "targetVocabulary": [
+        "כיסא",
+        "לשבת",
+        "להציע",
+        "מקום"
+      ],
+      "brief": "In a public waiting area, a visitor notices a woman standing with a cane, offers her the available seat, and steps aside after she accepts.",
+      "storyPattern": {
+        "goal": "Offer a seat to someone who would benefit from sitting",
+        "relationship": "Two visitors in a public waiting area",
+        "interaction": "Notice a woman standing with a cane and offer her the available seat",
+        "outcome": "She accepts the seat, and the visitor steps aside to make room"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "customer-locates-refund-after-card-replacement",
+      "domain": "banking_credit",
+      "scenario": "customer_checks_account_activity_to_locate_refund_after_card_replacement",
+      "lexicalThemes": [
+        "card replacement",
+        "refund",
+        "account activity",
+        "purchase",
+        "shop name"
+      ],
+      "targetVocabulary": [
+        "refund",
+        "replacement card",
+        "account activity",
+        "purchase",
+        "entry"
+      ],
+      "brief": "A customer who replaced her bank card asks a bank clerk where to find a refund for a returned purchase. They review the account activity together and locate the refund under the shop’s name.",
+      "storyPattern": {
+        "goal": "Locate a refund for a purchase after replacing the payment card",
+        "relationship": "Bank customer reviewing her own account with a bank clerk",
+        "interaction": "Explain that the refund is missing from view and ask where to look",
+        "outcome": "Find the refund entry in the account activity under the shop’s name"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "resident-identifies-correct-building-entrance-for-parcel-pickup",
+      "domain": "postal_parcels",
+      "scenario": "resident_uses_blue_awning_and_apartment_numbers_to_identify_delivery_entrance",
+      "lexicalThemes": [
+        "building entrances",
+        "street and courtyard landmarks",
+        "delivery directions",
+        "checking an address"
+      ],
+      "targetVocabulary": [
+        "entrance",
+        "awning",
+        "courtyard",
+        "building worker",
+        "parcel",
+        "apartment number",
+        "around the corner",
+        "the right place"
+      ],
+      "brief": "A resident unsure which of two similar entrances is hers asks a building worker about a blue awning, checks the apartment numbers there, and guides the courier to the right entrance to receive her parcel.",
+      "storyPattern": {
+        "goal": "Guide a delivery to the correct entrance when two nearby entrances look alike",
+        "relationship": "Resident receiving her own parcel and a building worker who knows the entrances",
+        "interaction": "Describe the visible sign and ask how to distinguish the street entrance from the courtyard entrance",
+        "outcome": "Check the apartment numbers at the identified entrance and direct the courier there"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "adult-compares-levels-at-a-trial-group-class",
+      "domain": "sports_recreation",
+      "scenario": "trial_class_participant_compares_group_levels_and_chooses_a_comfortable_start",
+      "lexicalThemes": [
+        "trial classes",
+        "fitness level",
+        "pace and breaks",
+        "expressing a preference"
+      ],
+      "targetVocabulary": [
+        "trial class",
+        "group level",
+        "warm-up",
+        "exercise",
+        "pace",
+        "break",
+        "repeat",
+        "start with",
+        "keep up",
+        "sign-up sheet"
+      ],
+      "brief": "An adult tries a group fitness class, asks the instructor how its levels differ after the pace feels too fast, and chooses the gentler group for her next class.",
+      "storyPattern": {
+        "goal": "Choose a suitable group level after trying an activity and noticing how its pace feels",
+        "relationship": "Adult participant and group instructor",
+        "interaction": "Describe what felt manageable, ask how the levels differ, and explain a preference with a reason",
+        "outcome": "Finish the trial at a comfortable pace and identify the gentler group as the next step"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "cook-adjusts-a-shared-dinner-after-a-guest-arrives-late",
+      "domain": "food_cooking",
+      "scenario": "sisters_serve_warm_food_first_and_finish_salad_later",
+      "lexicalThemes": [
+        "preparing a shared meal",
+        "changing dinner timing",
+        "serving food in stages",
+        "keeping salad fresh"
+      ],
+      "targetVocabulary": [
+        "guest",
+        "arrive late",
+        "vegetables",
+        "salad",
+        "bread",
+        "cover",
+        "dressing",
+        "on the side",
+        "serve",
+        "wilt"
+      ],
+      "brief": "Two sisters adjust their shared dinner when a guest says she will arrive much later than expected. They serve the ready vegetables with bread, keep the salad covered and the dressing separate, and finish the salad when the guest arrives.",
+      "storyPattern": {
+        "goal": "Keep a shared meal enjoyable when a guest's arrival time changes",
+        "relationship": "Sisters preparing dinner together",
+        "interaction": "Explain the timing change, discuss what can be served now, and clarify how to keep the remaining food fresh",
+        "outcome": "Serve the ready warm food first and finish the salad when the guest arrives"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "neighbors-return-misdelivered-letter-with-a-clear-note",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_check_and_return_a_misdelivered_letter",
+      "lexicalThemes": [
+        "mailboxes",
+        "apartment numbers",
+        "faded labels",
+        "misdelivered letters",
+        "neighborly requests"
+      ],
+      "targetVocabulary": [
+        "mailbox",
+        "letter",
+        "envelope",
+        "upstairs",
+        "apartment number",
+        "faded label",
+        "wrong mailbox",
+        "right mailbox",
+        "put through",
+        "by mistake"
+      ],
+      "brief": "Two neighbors find a sealed letter in the wrong mailbox, confirm the recipient's apartment number, and put the letter in the correct box. They agree to tell each other if another letter is misdelivered.",
+      "storyPattern": {
+        "goal": "Get a neighbor’s unopened letter into the correct mailbox and prevent further mix-ups",
+        "relationship": "Two neighbors in the same apartment building; Noa found Uri’s letter",
+        "interaction": "Noa asks who the letter belongs to; they check the sealed envelope together, clarify the apartment number, and correct the mistaken assumption caused by faded labels",
+        "outcome": "They put the unopened letter in Uri’s mailbox and agree to tell each other if another letter arrives by mistake"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-27",
+      "storyId": "parent-briefs-babysitter-on-childs-bedtime-comfort-items",
+      "domain": "family_friends",
+      "scenario": "parent_explains_bedtime_comfort_items_and_routine_to_babysitter",
+      "lexicalThemes": [
+        "babysitting handover",
+        "bedtime routine",
+        "children's belongings",
+        "clarifying a child's words"
+      ],
+      "targetVocabulary": [
+        "babysitter",
+        "bedtime",
+        "comfort item",
+        "cloth rabbit",
+        "cup",
+        "low shelf",
+        "beside the sink",
+        "story",
+        "ask for",
+        "call"
+      ],
+      "brief": "Yael leaves her daughter with Dana for the evening and explains the child's bedtime requests, where to find the rabbit and cup, and when the child may drink water. Dana checks her understanding, and Yael leaves the bedtime book before going out.",
+      "storyPattern": {
+        "goal": "Help a caregiver understand a child’s familiar bedtime requests and locate the needed items",
+        "relationship": "Parent leaving for the evening and babysitter caring for the parent’s child",
+        "interaction": "Explain the child’s shorthand for a comfort item, answer questions about where objects are and when they are used, and check the babysitter’s understanding",
+        "outcome": "Babysitter knows where to find the bedtime items and when the child uses them; parent leaves the book and goes out"
+      },
+      "edition": "bet"
     }
   ]
 }
