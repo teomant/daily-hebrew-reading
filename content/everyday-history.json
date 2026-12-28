@@ -76859,6 +76859,1260 @@
         "outcome": "Babysitter knows where to find the bedtime items and when the child uses them; parent leaves the book and goes out"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "school-checks-classroom-supplies",
+      "domain": "school_childcare",
+      "scenario": "student_asks_about_classroom_markers_and_uses_her_own_notebook",
+      "lexicalThemes": [
+        "classroom supplies",
+        "markers",
+        "notebook"
+      ],
+      "targetVocabulary": [
+        "טושים",
+        "מחברת",
+        "קופסה משותפת"
+      ],
+      "brief": "Before class, a student asks her teacher whether markers are available in the classroom. The teacher points to the shared box, and the student takes a notebook from her bag.",
+      "storyPattern": {
+        "goal": "Know which basic materials are already available before class",
+        "relationship": "Student and teacher at the start of a class",
+        "interaction": "The student asks whether markers are available in the room, and the teacher points out the shared box",
+        "outcome": "The student sees the shared markers and takes her own notebook from her bag"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "transit-passenger-steady-folded-stroller",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_asks_another_rider_to_steady_a_folded_stroller_briefly",
+      "lexicalThemes": [
+        "public transport",
+        "folded stroller",
+        "brief assistance",
+        "travel card"
+      ],
+      "targetVocabulary": [
+        "folded",
+        "steady",
+        "travel card",
+        "hold",
+        "tap"
+      ],
+      "brief": "On a crowded bus, a woman asks the passenger beside her to hold her folded stroller steady while she reaches for her travel card. The passenger holds it while she taps the card, and she takes hold of the stroller again.",
+      "storyPattern": {
+        "goal": "Keep a folded stroller steady during a brief necessary movement",
+        "relationship": "Two passengers on a bus",
+        "interaction": "Ask a nearby passenger for momentary help holding the stroller",
+        "outcome": "The passenger steadies it while the rider taps her travel card and takes hold of it again"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "neighbor-warns-about-open-window",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_warns_upstairs_resident_about_open_window_as_rain_starts",
+      "lexicalThemes": [
+        "neighbors",
+        "weather",
+        "windows"
+      ],
+      "targetVocabulary": [
+        "חלון",
+        "פתוח",
+        "גשם"
+      ],
+      "brief": "As rain begins, Dana notices her upstairs neighbor's window is open and calls up to warn her. The neighbor closes the window.",
+      "storyPattern": {
+        "goal": "Alert a neighbor to an open window as rain starts",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Call out a brief warning about the open window",
+        "outcome": "The neighbor closes the window"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "sports-swimmer-asks-about-valuables",
+      "domain": "sports_recreation",
+      "scenario": "swimmer_leaves_keys_in_small_locker_before_swimming",
+      "lexicalThemes": [
+        "swimming",
+        "keys",
+        "lockers",
+        "changing room"
+      ],
+      "targetVocabulary": [
+        "מפתחות",
+        "ארונית",
+        "חדר הלבשה"
+      ],
+      "brief": "Before swimming, a swimmer asks the lifeguard where to leave her keys. The lifeguard shows her a small locker beside the changing room, and she puts the keys inside.",
+      "storyPattern": {
+        "goal": "Put personal valuables somewhere secure before swimming",
+        "relationship": "Swimmer and lifeguard at a pool",
+        "interaction": "Ask where valuables can be left",
+        "outcome": "Find a nearby locker and put the keys inside"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "digital-user-shows-error-safely",
+      "domain": "digital_accounts",
+      "scenario": "covering_account_details_before_showing_error_message",
+      "lexicalThemes": [
+        "online accounts",
+        "error message",
+        "privacy"
+      ],
+      "targetVocabulary": [
+        "הודעת שגיאה",
+        "מסך",
+        "פרטים אישיים"
+      ],
+      "brief": "A woman sees an error message in her account. She covers her name and account number on the screen before showing the error to a support worker.",
+      "storyPattern": {
+        "goal": "Show an account error while keeping personal details private",
+        "relationship": "Account user and support worker",
+        "interaction": "Explain the concern and cover identifying details before sharing the screen",
+        "outcome": "Show the error message with private information hidden"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "municipal-resident-disposes-large-packaging",
+      "domain": "municipal_services",
+      "scenario": "resident_disposes_of_large_cardboard_packaging_at_collection_point",
+      "lexicalThemes": [
+        "recycling",
+        "cardboard",
+        "municipal services"
+      ],
+      "targetVocabulary": [
+        "flatten",
+        "cardboard",
+        "collection cage"
+      ],
+      "brief": "Tamar unpacks a new chair, takes its large cardboard box to a municipal service point, asks a worker where it belongs, then flattens it and puts it in the cardboard cage the worker indicates.",
+      "storyPattern": {
+        "goal": "Dispose of bulky cardboard in the appropriate nearby place",
+        "relationship": "Resident and municipal service worker",
+        "interaction": "Ask where to take a large cardboard box",
+        "outcome": "Put the flattened box in the indicated collection cage"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "driver-reports-streaking-wiper",
+      "domain": "driving_parking",
+      "scenario": "showing_a_wiper_streak_at_the_garage",
+      "lexicalThemes": [
+        "car maintenance",
+        "windshield",
+        "wipers"
+      ],
+      "targetVocabulary": [
+        "מגב",
+        "פס",
+        "שמשה"
+      ],
+      "brief": "At a garage, a driver shows the mechanic the streak one wiper leaves across the part of the windshield she looks through. The mechanic switches on the wipers, and she points to the spot.",
+      "storyPattern": {
+        "goal": "Show a mechanic exactly where a wiper streak affects visibility",
+        "relationship": "Driver and mechanic at a garage",
+        "interaction": "Describe the streak and demonstrate it with the wipers",
+        "outcome": "The mechanic sees the streak, and the driver points out its location"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "family-leaves-before-dessert",
+      "domain": "family_friends",
+      "scenario": "guest_tells_host_she_needs_to_leave_before_dessert",
+      "lexicalThemes": [
+        "visiting friends",
+        "polite departure",
+        "dessert"
+      ],
+      "targetVocabulary": [
+        "leave",
+        "before dessert",
+        "ride"
+      ],
+      "brief": "At dinner with friends, a guest tells the host she needs to leave before dessert to catch a ride home. The host understands, and she says goodbye before heading out.",
+      "storyPattern": {
+        "goal": "Leave a gathering at a suitable moment without seeming abrupt",
+        "relationship": "Guest and host at a meal",
+        "interaction": "Politely explain the need to leave before dessert",
+        "outcome": "The host understands, and the guest says goodbye and leaves"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "tailor-checks-shirt-pull",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_where_shirt_pulls_during_arm_movement",
+      "lexicalThemes": [
+        "clothing alterations",
+        "fit",
+        "movement"
+      ],
+      "targetVocabulary": [
+        "shirt",
+        "pulls",
+        "raise my arms"
+      ],
+      "brief": "A customer shows a tailor that her shirt pulls across the back when she raises her arms. The tailor marks the tight area with chalk.",
+      "storyPattern": {
+        "goal": "Show where a shirt restricts movement so an alteration can be considered",
+        "relationship": "Customer and tailor",
+        "interaction": "Describe the pulling and demonstrate the movement that causes it",
+        "outcome": "The tailor marks the tight area"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "sports-cyclist-parks-in-courtyard",
+      "domain": "sports_recreation",
+      "scenario": "visitor_asks_to_park_bicycle_inside_gated_courtyard",
+      "lexicalThemes": [
+        "visiting",
+        "bicycles",
+        "courtyard"
+      ],
+      "targetVocabulary": [
+        "אופניים",
+        "חצר",
+        "ליד הקיר"
+      ],
+      "brief": "A visitor arrives by bicycle and asks her host if she can leave it in the gated courtyard. The host opens the gate, and she parks beside the wall.",
+      "storyPattern": {
+        "goal": "Leave a bicycle in a convenient place during a short visit",
+        "relationship": "Visitor and host",
+        "interaction": "Ask permission to park the bicycle inside the courtyard",
+        "outcome": "The host opens the gate, and the visitor parks beside the wall"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "driving-finds-clinic-car-park-entrance",
+      "domain": "driving_parking",
+      "scenario": "driver_asks_pedestrian_for_clinic_car_park_entrance",
+      "lexicalThemes": [
+        "driving",
+        "clinic",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "car park",
+        "entrance",
+        "lane"
+      ],
+      "brief": "A driver arrives at a clinic, asks a nearby woman where the car park entrance is, and turns into the short lane beside the clinic after she points it out.",
+      "storyPattern": {
+        "goal": "Find the entrance to a clinic car park",
+        "relationship": "Driver and nearby pedestrian",
+        "interaction": "Ask where the car-park entrance is",
+        "outcome": "Follow the direction to the lane beside the clinic"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "late-arrival-entry-at-theater-performance",
+      "domain": "arts_events",
+      "scenario": "late_arriver_waits_for_a_quiet_break_before_entering_a_show",
+      "lexicalThemes": [
+        "arriving late",
+        "live performances",
+        "quietly entering",
+        "finding a seat"
+      ],
+      "targetVocabulary": [
+        "late",
+        "performance",
+        "usher",
+        "aisle",
+        "scene",
+        "wait",
+        "quietly",
+        "seat"
+      ],
+      "brief": "Maya arrives late to a small theater performance, asks the usher when she can enter, waits for a signal at the end of a quiet scene, and slips in to her aisle-side seat.",
+      "storyPattern": {
+        "goal": "Join a performance already in progress without disrupting the audience",
+        "relationship": "Late-arriving audience member and theater usher",
+        "interaction": "Explain the late arrival, ask whether entry is possible now, and clarify when a quiet moment will come",
+        "outcome": "Wait briefly for the usher’s signal, enter quietly, and find the seat"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "employee-asks-to-finish-a-point-in-a-meeting",
+      "domain": "work_pay",
+      "scenario": "lior_finishes_explaining_missing_diagram_in_team_handoff",
+      "lexicalThemes": [
+        "meetings",
+        "taking a turn",
+        "explaining a concern",
+        "team handoffs"
+      ],
+      "targetVocabulary": [
+        "meeting",
+        "point",
+        "finish",
+        "moment",
+        "draft",
+        "attachment",
+        "handoff",
+        "update"
+      ],
+      "brief": "During a team meeting, Lior politely asks for a moment to finish explaining that the next team receives a draft without its attached diagram. A colleague understands and suggests adding a note about the diagram; Lior agrees to update the draft after the meeting.",
+      "storyPattern": {
+        "goal": "Make sure a practical work concern is heard before a meeting moves on",
+        "relationship": "Employee speaking with a colleague in a team meeting",
+        "interaction": "Politely ask to finish a point, explain the missing diagram in a handoff, and check that the example is clear",
+        "outcome": "The colleague understands and suggests a note about the diagram; Lior agrees to update the draft after the meeting"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "diner-makes-room-for-stroller",
+      "domain": "food_service_orders",
+      "scenario": "rina_and_her_sister_choose_a_wall_side_cafe_table_for_the_stroller",
+      "lexicalThemes": [
+        "café seating",
+        "strollers",
+        "clear walkways",
+        "polite preferences"
+      ],
+      "targetVocabulary": [
+        "table",
+        "stroller",
+        "passage",
+        "wall",
+        "chair",
+        "space",
+        "free",
+        "fine"
+      ],
+      "brief": "At a busy café, Rina and her sister choose a wall-side table so their stroller does not block the passage. They move an extra chair and place the stroller beside their table.",
+      "storyPattern": {
+        "goal": "Settle at a café table without obstructing the walkway with a stroller",
+        "relationship": "Diner with her sister and a café server",
+        "interaction": "Explain why the offered table is awkward and ask to use a wall-side table",
+        "outcome": "Choose the wall-side table, move an extra chair, and place the stroller beside the table"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "neighbors-record-water-damage-for-an-insurance-claim",
+      "domain": "insurance_claims",
+      "scenario": "neighbors_document_a_new_stairwell_damp_patch_without_guessing_its_cause",
+      "lexicalThemes": [
+        "visible water damage",
+        "describing changes",
+        "neighbor cooperation",
+        "claim documentation"
+      ],
+      "targetVocabulary": [
+        "damp patch",
+        "peeling paint",
+        "notice",
+        "photograph",
+        "cause",
+        "record",
+        "insurer",
+        "copy"
+      ],
+      "brief": "Yael and her neighbor Amir inspect a damp patch on their shared stairwell wall. They compare what they have noticed without guessing at the cause, take photographs from the same spot, write down when they noticed the change, and agree that Yael will ask her insurer what information is useful while Amir keeps a copy.",
+      "storyPattern": {
+        "goal": "Record visible damage carefully while avoiding assumptions about its cause or coverage",
+        "relationship": "Two neighbors inspecting a shared stairwell wall; one plans to contact her insurer",
+        "interaction": "Compare observations, clarify what is known and unknown, and agree on a useful record of the damage",
+        "outcome": "Take matching photographs and note when the change was noticed; Yael contacts her insurer and Amir keeps a copy"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "candidate-explains-transferable-skill-from-community-volunteering",
+      "domain": "employment_jobs",
+      "scenario": "candidate_connects_community_volunteer_coordination_to_an_office_role",
+      "lexicalThemes": [
+        "job interviews",
+        "transferable skills",
+        "volunteer experience",
+        "clarifying responsibilities"
+      ],
+      "targetVocabulary": [
+        "interview",
+        "experience",
+        "volunteer",
+        "coordinate",
+        "tasks",
+        "delivery",
+        "colleagues",
+        "responsibility"
+      ],
+      "brief": "In a job interview, Noa describes how coordinating neighborhood food-collection volunteers taught her to divide tasks, track ready boxes, and adapt when a delivery arrived early. Eitan clarifies that the office role involves coordinating with colleagues, not managing staff; they agree to continue with a practical task.",
+      "storyPattern": {
+        "goal": "Explain how experience outside paid employment can relate to a job opening",
+        "relationship": "Job candidate and interviewer discussing role requirements",
+        "interaction": "Describe a specific skill learned through volunteering, answer a follow-up about adapting plans, and clarify what the job entails",
+        "outcome": "Connect the experience to the role and agree to continue with a practical interview task"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "school-checks-classroom-supplies",
+      "domain": "school_childcare",
+      "scenario": "student_checks_classroom_supplies_before_class",
+      "lexicalThemes": [
+        "classroom supplies",
+        "materials",
+        "notebook"
+      ],
+      "targetVocabulary": [
+        "markers",
+        "notebook",
+        "shared box"
+      ],
+      "brief": "Before class, a student asked the teacher what supplies were available in the classroom. The teacher showed her the shared box of markers, and the student took a notebook from her bag.",
+      "storyPattern": {
+        "goal": "Know which basic materials are already available before class",
+        "relationship": "Student and teacher at the start of a class",
+        "interaction": "The student asks which materials are supplied in the room, and the teacher points out the shared markers",
+        "outcome": "The student knows she can use the markers and takes a personal notebook from her bag"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "transit-passenger-steady-folded-stroller",
+      "domain": "transport_fares_routes",
+      "scenario": "Passenger asks a nearby rider to steady a folded stroller briefly on a crowded bus",
+      "lexicalThemes": [
+        "public transport",
+        "folded stroller",
+        "brief assistance",
+        "travel card"
+      ],
+      "targetVocabulary": [
+        "עגלה מקופלת",
+        "לייצב",
+        "כרטיס נסיעה"
+      ],
+      "brief": "On a crowded bus, a passenger asks the nearby passenger to steady her folded stroller while she taps her travel card, then takes hold of it again.",
+      "storyPattern": {
+        "goal": "Keep a folded stroller steady during a brief necessary movement",
+        "relationship": "Two passengers on a bus",
+        "interaction": "Ask a nearby passenger for momentary help holding the stroller while tapping a travel card",
+        "outcome": "The passenger steadies it while the rider taps her card and takes hold of it again"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "neighbor-warns-about-open-window",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_warns_resident_about_open_window_as_rain_starts",
+      "lexicalThemes": [
+        "neighbors",
+        "weather",
+        "windows"
+      ],
+      "targetVocabulary": [
+        "window",
+        "open",
+        "rain",
+        "close"
+      ],
+      "brief": "A neighbor calls up to warn that rain is starting and the resident's window is open. The resident closes it.",
+      "storyPattern": {
+        "goal": "Alert a neighbor to an open window as rain starts",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Call out a brief warning about the open window",
+        "outcome": "The resident closes the window"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "sports-swimmer-asks-about-valuables",
+      "domain": "sports_recreation",
+      "scenario": "swimmer_finds_a_locker_for_keys_before_entering_pool",
+      "lexicalThemes": [
+        "swimming",
+        "valuables",
+        "lockers"
+      ],
+      "targetVocabulary": [
+        "keys",
+        "locker",
+        "changing area"
+      ],
+      "brief": "Before swimming, a swimmer asks the lifeguard where she can leave her keys. The lifeguard shows her a small locker beside the changing area, and she puts the keys inside.",
+      "storyPattern": {
+        "goal": "Put personal valuables somewhere secure before swimming",
+        "relationship": "Swimmer and lifeguard at a pool",
+        "interaction": "Ask where valuables can be left",
+        "outcome": "Find a nearby locker and put the keys inside"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "digital-user-shows-error-safely",
+      "domain": "digital_accounts",
+      "scenario": "user_hides_personal_details_before_showing_account_error_on_screen",
+      "lexicalThemes": [
+        "online accounts",
+        "error message",
+        "privacy"
+      ],
+      "targetVocabulary": [
+        "error message",
+        "screen",
+        "personal details"
+      ],
+      "brief": "A woman saw an error message in her account and wanted to show it to a support worker without exposing personal details. She covered her name and account number on the screen, then showed the error message.",
+      "storyPattern": {
+        "goal": "Show an account error while keeping personal details private",
+        "relationship": "Account user and support worker",
+        "interaction": "Explain the concern and cover identifying details before sharing the screen",
+        "outcome": "Show the error message with private information hidden"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "municipal-resident-disposes-large-packaging",
+      "domain": "municipal_services",
+      "scenario": "resident_takes_flattened_chair_box_to_cardboard_collection_cage",
+      "lexicalThemes": [
+        "recycling",
+        "cardboard",
+        "municipal service point"
+      ],
+      "targetVocabulary": [
+        "קרטון",
+        "לשטח",
+        "כלוב איסוף לקרטון"
+      ],
+      "brief": "After unpacking a new chair, a resident takes the large cardboard box to a municipal service point and asks a worker where it belongs. The worker points out the cardboard collection cage, and the resident flattens the box and puts it there.",
+      "storyPattern": {
+        "goal": "Dispose of bulky cardboard in the appropriate nearby place",
+        "relationship": "Resident and municipal service worker",
+        "interaction": "Ask where to take a large cardboard box",
+        "outcome": "Put the flattened box in the indicated collection cage"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "driver-reports-streaking-wiper",
+      "domain": "driving_parking",
+      "scenario": "driver_demonstrates_wiper_streak_in_driver_view",
+      "lexicalThemes": [
+        "car maintenance",
+        "windshield",
+        "wipers"
+      ],
+      "targetVocabulary": [
+        "wiper",
+        "streak",
+        "windshield"
+      ],
+      "brief": "At a garage, a driver tells the mechanic that one wiper leaves a streak across the part of the windshield she looks through. The mechanic switches on the wipers, and she points to the exact area.",
+      "storyPattern": {
+        "goal": "Show a mechanic exactly where a wiper streak affects visibility",
+        "relationship": "Driver and mechanic at a garage",
+        "interaction": "Describe the streak and demonstrate it with the wipers",
+        "outcome": "The mechanic sees the streak, and the driver points out its location"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "family-leaves-before-dessert",
+      "domain": "family_friends",
+      "scenario": "guest_leaves_friends_dinner_before_dessert",
+      "lexicalThemes": [
+        "visiting friends",
+        "polite departure",
+        "dessert",
+        "ride home"
+      ],
+      "targetVocabulary": [
+        "לצאת",
+        "לפני הקינוח",
+        "לקחת אותי",
+        "להתראות"
+      ],
+      "brief": "A guest at a dinner with a friend explains that she needs to leave before dessert because her ride is waiting outside. The host understands, and the guest says goodbye and leaves.",
+      "storyPattern": {
+        "goal": "Leave a gathering at a suitable moment without seeming abrupt",
+        "relationship": "Guest and host at a meal",
+        "interaction": "The guest politely explains that her ride is waiting and she needs to leave before dessert",
+        "outcome": "The host understands, and the guest says goodbye and leaves"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "tailor-checks-shirt-pull",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_where_shirt_pulls_during_arm_movement",
+      "lexicalThemes": [
+        "clothing alterations",
+        "fit",
+        "movement"
+      ],
+      "targetVocabulary": [
+        "חולצה",
+        "לוחצת",
+        "להרים ידיים"
+      ],
+      "brief": "A customer shows a tailor that her shirt feels tight across the back when she raises her arms. The tailor marks the tight spot with chalk.",
+      "storyPattern": {
+        "goal": "Show where a shirt restricts movement so an alteration can be considered",
+        "relationship": "Customer and tailor",
+        "interaction": "Describe the pulling and demonstrate the movement that causes it",
+        "outcome": "The tailor marks the tight area"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "sports-cyclist-parks-in-courtyard",
+      "domain": "sports_recreation",
+      "scenario": "visitor_parks_bicycle_in_host_courtyard",
+      "lexicalThemes": [
+        "visiting",
+        "bicycles",
+        "courtyard"
+      ],
+      "targetVocabulary": [
+        "אופניים",
+        "חצר סגורה",
+        "שער",
+        "ליד הקיר"
+      ],
+      "brief": "A visitor arrives by bicycle and asks her host if she can leave it inside the gated courtyard during her visit. The host opens the gate, and she parks the bicycle beside the wall.",
+      "storyPattern": {
+        "goal": "Leave a bicycle in a convenient place during a short visit",
+        "relationship": "Visitor and host",
+        "interaction": "The visitor asks permission to park the bicycle inside the courtyard",
+        "outcome": "The host opens the gate, and the visitor parks the bicycle beside the wall"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "driving-finds-clinic-car-park-entrance",
+      "domain": "driving_parking",
+      "scenario": "driver_gets_directions_to_clinic_car_park_entrance",
+      "lexicalThemes": [
+        "driving",
+        "clinic",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "car park",
+        "entrance",
+        "lane"
+      ],
+      "brief": "A driver reaches a clinic, cannot see the car-park entrance from the road, asks a nearby woman for directions, and turns into the short lane beside the clinic.",
+      "storyPattern": {
+        "goal": "Find the entrance to a clinic car park",
+        "relationship": "Driver and nearby pedestrian",
+        "interaction": "Ask where the car-park entrance is",
+        "outcome": "Follow the direction to the lane beside the clinic"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "late-arrival-entry-at-theater-performance",
+      "domain": "arts_events",
+      "scenario": "late_arriver_waits_for_a_quiet_break_before_entering_a_show",
+      "lexicalThemes": [
+        "arriving late",
+        "live performances",
+        "quietly entering",
+        "finding a seat"
+      ],
+      "targetVocabulary": [
+        "late",
+        "performance",
+        "usher",
+        "aisle",
+        "scene",
+        "wait",
+        "quietly",
+        "seat"
+      ],
+      "brief": "Maya arrives a few minutes after a small theater performance has begun. She asks the usher whether she can enter, learns that the scene is quiet and that she should wait for his signal, then enters quietly and finds her seat without disturbing the audience.",
+      "storyPattern": {
+        "goal": "Join a performance already in progress without disrupting the audience",
+        "relationship": "Late-arriving audience member and theater usher",
+        "interaction": "Explain the late arrival, ask whether entry is possible now, and clarify when a quiet moment will come",
+        "outcome": "Wait briefly for the usher’s signal, enter quietly, and find the seat"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "employee-asks-to-finish-a-point-in-a-meeting",
+      "domain": "work_pay",
+      "scenario": "employee_requests_a_moment_to_finish_explaining_a_handoff_problem",
+      "lexicalThemes": [
+        "meetings",
+        "taking a turn",
+        "explaining a concern",
+        "team handoffs"
+      ],
+      "targetVocabulary": [
+        "meeting",
+        "point",
+        "finish",
+        "moment",
+        "draft",
+        "attachment",
+        "handoff",
+        "update"
+      ],
+      "brief": "In a team meeting, Lior politely asks for a moment to finish explaining that the next team received a draft without its diagram. A colleague understands and suggests adding a clear note; Lior agrees to update the draft after the meeting.",
+      "storyPattern": {
+        "goal": "Make sure a practical work concern is heard before a meeting moves on",
+        "relationship": "Employee speaking in a team meeting with colleagues",
+        "interaction": "Politely ask to finish a point, explain a specific handoff issue, and check that the example is clear",
+        "outcome": "The team identifies a simple improvement, and the speaker agrees to update the draft"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "diner-makes-room-for-stroller",
+      "domain": "food_service_orders",
+      "scenario": "rina_and_sister_choose_wall_side_table_for_stroller",
+      "lexicalThemes": [
+        "ordering and seating",
+        "strollers",
+        "clear walkways",
+        "polite preferences"
+      ],
+      "targetVocabulary": [
+        "table",
+        "stroller",
+        "passage",
+        "wall",
+        "chair",
+        "space",
+        "free",
+        "fine"
+      ],
+      "brief": "Rina and her sister arrive at a busy neighborhood café with a stroller. Rina explains that the offered table would narrow the walkway and asks for the free wall-side table. Her sister moves one chair aside, and they place the stroller beside their table without blocking the passage.",
+      "storyPattern": {
+        "goal": "Settle at a café table without obstructing the walkway with a stroller",
+        "relationship": "Diner with her sister and a café server",
+        "interaction": "Explain why the offered table is awkward and ask to use the workable wall-side alternative",
+        "outcome": "Choose the wall-side table, move one chair aside, and place the stroller beside the table"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "neighbors-record-water-damage-for-an-insurance-claim",
+      "domain": "insurance_claims",
+      "scenario": "neighbors_document_a_new_stairwell_damp_patch_without_guessing_its_cause",
+      "lexicalThemes": [
+        "visible water damage",
+        "describing changes",
+        "neighbor cooperation",
+        "claim documentation"
+      ],
+      "targetVocabulary": [
+        "damp patch",
+        "peeling paint",
+        "notice",
+        "photograph",
+        "cause",
+        "record",
+        "insurer",
+        "copy"
+      ],
+      "brief": "Yael and Amir inspect a damp patch on their shared stairwell wall after rain. They compare what they observed without guessing at the cause, photograph the wall from the same spot, and note when they noticed the change. Yael will send the photos and note to her insurer to ask what information is useful, while Amir keeps a copy in case the damage needs follow-up.",
+      "storyPattern": {
+        "goal": "Record visible damage carefully while avoiding assumptions about its cause or coverage",
+        "relationship": "Two neighbors inspecting a shared stairwell wall; one plans to contact her insurer",
+        "interaction": "Compare observations, clarify what is known and unknown, and agree on a useful record of the damage",
+        "outcome": "Take matching photographs and note when the change was noticed; Yael contacts her insurer and Amir keeps a copy"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "candidate-explains-transferable-skill-from-community-volunteering",
+      "domain": "employment_jobs",
+      "scenario": "candidate_connects_community_volunteer_coordination_to_an_office_role",
+      "lexicalThemes": [
+        "job interviews",
+        "transferable skills",
+        "volunteer experience",
+        "clarifying responsibilities"
+      ],
+      "targetVocabulary": [
+        "interview",
+        "experience",
+        "volunteer",
+        "coordinate",
+        "tasks",
+        "delivery",
+        "colleagues",
+        "responsibility"
+      ],
+      "brief": "At an office-coordination job interview, Noa explains how coordinating volunteers at a neighborhood food collection taught her to divide tasks, track ready boxes, and adapt when a delivery arrived early. She clarifies that the role coordinates colleagues rather than supervises staff, then agrees to continue with a practical task.",
+      "storyPattern": {
+        "goal": "Explain how experience outside paid employment can relate to a job opening",
+        "relationship": "Job candidate and interviewer discussing role requirements",
+        "interaction": "Describe a specific skill learned through volunteering, answer a follow-up about adapting plans, and clarify what the job entails",
+        "outcome": "Connect the experience to the role and agree to continue with a practical interview task"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "school-checks-classroom-supplies",
+      "domain": "school_childcare",
+      "scenario": "student_finds_out_which_class_materials_are_provided_on_site",
+      "lexicalThemes": [
+        "classroom supplies",
+        "materials",
+        "notebook"
+      ],
+      "targetVocabulary": [
+        "markers",
+        "notebook",
+        "provided"
+      ],
+      "brief": "Before class begins, Noa asks the teacher which supplies are already available in the classroom. The teacher points out the shared box of markers, and Noa takes a notebook from her bag.",
+      "storyPattern": {
+        "goal": "Know which basic materials are already available before class",
+        "relationship": "Student and teacher at the start of a class",
+        "interaction": "Ask which materials are supplied in the room",
+        "outcome": "Identify the shared markers and use a personal notebook"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "transit-passenger-steady-folded-stroller",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_asks_another_rider_to_steady_a_folded_stroller_briefly",
+      "lexicalThemes": [
+        "public transport",
+        "folded stroller",
+        "brief assistance"
+      ],
+      "targetVocabulary": [
+        "folded",
+        "steady",
+        "travel card"
+      ],
+      "brief": "On a crowded bus, a passenger holding a folded stroller asks the passenger beside her to steady it while she takes her travel card from her bag and taps it on the reader. The other passenger steadies the stroller, and the rider takes hold of it again.",
+      "storyPattern": {
+        "goal": "Keep a folded stroller steady during a brief necessary movement",
+        "relationship": "Two passengers on a bus",
+        "interaction": "Ask a nearby passenger for momentary help holding the stroller",
+        "outcome": "The passenger steadies it while the rider taps her travel card and takes hold of it again"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "neighbor-warns-about-open-window",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_calls_up_about_open_window_as_rain_starts",
+      "lexicalThemes": [
+        "neighbors",
+        "weather",
+        "windows"
+      ],
+      "targetVocabulary": [
+        "חלון",
+        "פתוח",
+        "גשם"
+      ],
+      "brief": "As rain starts, a neighbor calls out to alert the resident upstairs that her window is still open. She closes it, and he goes back inside.",
+      "storyPattern": {
+        "goal": "Alert a neighbor to an open window as rain starts",
+        "relationship": "Neighbors in the same building",
+        "interaction": "Call out a brief warning about the open window",
+        "outcome": "The neighbor closes the window"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "sports-swimmer-asks-about-valuables",
+      "domain": "sports_recreation",
+      "scenario": "swimmer_puts_keys_in_nearby_locker_before_entering_pool",
+      "lexicalThemes": [
+        "swimming",
+        "valuables",
+        "lockers"
+      ],
+      "targetVocabulary": [
+        "keys",
+        "locker",
+        "changing area"
+      ],
+      "brief": "Before entering the pool, a swimmer asks the lifeguard where she can leave her keys. He points to a small locker beside the changing area, and she puts her keys inside.",
+      "storyPattern": {
+        "goal": "Put personal valuables somewhere secure before swimming",
+        "relationship": "A swimmer and a lifeguard at a pool",
+        "interaction": "The swimmer asks where she can leave her valuables",
+        "outcome": "The lifeguard points out a nearby locker, and the swimmer puts her keys inside"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "digital-user-shows-error-safely",
+      "domain": "digital_accounts",
+      "scenario": "showing_an_online_account_error_after_hiding_identifying_details",
+      "lexicalThemes": [
+        "online accounts",
+        "error messages",
+        "privacy"
+      ],
+      "targetVocabulary": [
+        "הודעת שגיאה",
+        "מסך",
+        "פרטים אישיים"
+      ],
+      "brief": "A woman sees an error message in her online account. She covers her name and account number on the screen before showing the error to a support worker.",
+      "storyPattern": {
+        "goal": "Show an account error while keeping personal details private",
+        "relationship": "Account user and support worker",
+        "interaction": "Explain the concern and cover identifying details before sharing the screen",
+        "outcome": "Show the error message with private information hidden"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "municipal-resident-disposes-large-packaging",
+      "domain": "municipal_services",
+      "scenario": "resident_disposes_of_large_cardboard_packaging_at_collection_point",
+      "lexicalThemes": [
+        "recycling",
+        "cardboard",
+        "municipal services"
+      ],
+      "targetVocabulary": [
+        "flatten",
+        "cardboard",
+        "collection cage"
+      ],
+      "brief": "After unpacking a chair, a resident takes the large cardboard box to a municipal service point, asks a worker where it belongs, and puts the flattened box in the cardboard collection cage the worker indicates.",
+      "storyPattern": {
+        "goal": "Dispose of bulky cardboard in the appropriate nearby place",
+        "relationship": "Resident and municipal service worker",
+        "interaction": "Ask where to take a large cardboard box",
+        "outcome": "Put the flattened box in the indicated collection cage"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "driver-reports-streaking-wiper",
+      "domain": "driving_parking",
+      "scenario": "driver_demonstrates_wiper_streak_in_driver_view",
+      "lexicalThemes": [
+        "car maintenance",
+        "windshield",
+        "wipers"
+      ],
+      "targetVocabulary": [
+        "wiper",
+        "streak",
+        "windshield"
+      ],
+      "brief": "At a garage, a driver tells the mechanic that one wiper leaves a streak across the part of the windshield she looks through. The mechanic switches on the wipers, and the driver points to the exact area.",
+      "storyPattern": {
+        "goal": "Show a mechanic exactly where a wiper streak affects visibility",
+        "relationship": "Driver and mechanic at a garage",
+        "interaction": "Describe the streak and demonstrate it with the wipers",
+        "outcome": "The mechanic sees the streak, and the driver points out its location"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "family-leaves-before-dessert",
+      "domain": "family_friends",
+      "scenario": "Guest leaves a friend's dinner before dessert to catch a ride home",
+      "lexicalThemes": [
+        "visiting friends",
+        "polite departure",
+        "dessert",
+        "getting a ride home"
+      ],
+      "targetVocabulary": [
+        "לעזוב",
+        "לפני הקינוח",
+        "הסעה"
+      ],
+      "brief": "At dinner with friends, a guest tells the host she needs to leave before dessert to catch a ride home. The host understands, and she says goodbye before heading out.",
+      "storyPattern": {
+        "goal": "Leave a gathering at a suitable moment without seeming abrupt",
+        "relationship": "Guest and host at a meal",
+        "interaction": "Politely explain the need to leave before dessert",
+        "outcome": "The host understands, and the guest says goodbye and leaves"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "tailor-checks-shirt-pull",
+      "domain": "personal_services",
+      "scenario": "customer_shows_tailor_where_shirt_pulls_during_arm_movement",
+      "lexicalThemes": [
+        "clothing alterations",
+        "fit",
+        "movement"
+      ],
+      "targetVocabulary": [
+        "חולצה",
+        "לוחצת",
+        "מרימה את הידיים"
+      ],
+      "brief": "A customer tries on a shirt at a tailor’s shop, shows that it pulls across her back when she raises her arms, and the tailor marks the tight area with chalk.",
+      "storyPattern": {
+        "goal": "Show where a shirt restricts movement so an alteration can be considered",
+        "relationship": "Customer and tailor",
+        "interaction": "Describe the pulling and demonstrate the movement that causes it",
+        "outcome": "The tailor marks the tight area with chalk"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "sports-cyclist-parks-in-courtyard",
+      "domain": "sports_recreation",
+      "scenario": "visitor_asks_to_park_bicycle_inside_gated_courtyard",
+      "lexicalThemes": [
+        "visiting",
+        "bicycles",
+        "courtyard"
+      ],
+      "targetVocabulary": [
+        "bicycle",
+        "gated courtyard",
+        "beside the wall"
+      ],
+      "brief": "Dana arrives by bicycle to visit Yael. She asks whether she can leave the bicycle inside the gated courtyard; Yael opens the gate, and Dana parks beside the wall.",
+      "storyPattern": {
+        "goal": "Leave a bicycle in a convenient place during a short visit",
+        "relationship": "Visitor and host",
+        "interaction": "Ask permission to park the bicycle inside the courtyard",
+        "outcome": "The host opens the gate, and the visitor parks beside the wall"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "driving-finds-clinic-car-park-entrance",
+      "domain": "driving_parking",
+      "scenario": "Driver asks a pedestrian for the clinic car-park entrance",
+      "lexicalThemes": [
+        "driving",
+        "clinic",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "car park",
+        "entrance",
+        "lane"
+      ],
+      "brief": "A driver arrives at a clinic, cannot see the car-park entrance from the main road, asks a nearby pedestrian, and turns into the short lane beside the clinic.",
+      "storyPattern": {
+        "goal": "Find the entrance to a clinic car park",
+        "relationship": "Driver and nearby pedestrian",
+        "interaction": "Ask where the car-park entrance is",
+        "outcome": "Follow the direction to the lane beside the clinic"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "late-arrival-entry-at-theater-performance",
+      "domain": "arts_events",
+      "scenario": "late_arriver_waits_for_a_quiet_break_before_entering_a_show",
+      "lexicalThemes": [
+        "arriving late",
+        "live performances",
+        "quietly entering",
+        "finding a seat"
+      ],
+      "targetVocabulary": [
+        "late",
+        "performance",
+        "usher",
+        "aisle",
+        "scene",
+        "wait",
+        "quietly",
+        "seat"
+      ],
+      "brief": "Maya arrives late to a small theater performance, asks the usher whether she can enter, waits for a quiet break and the usher’s signal, then slips in and finds her seat without disturbing the audience.",
+      "storyPattern": {
+        "goal": "Join a performance already in progress without disrupting the audience",
+        "relationship": "Late-arriving audience member and theater usher",
+        "interaction": "Explain the late arrival, ask whether entry is possible now, and clarify when a quiet moment will come",
+        "outcome": "Wait briefly for the usher’s signal, enter quietly, and find the seat"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "employee-asks-to-finish-a-point-in-a-meeting",
+      "domain": "work_pay",
+      "scenario": "employee_requests_a_moment_to_finish_explaining_a_handoff_problem",
+      "lexicalThemes": [
+        "meetings",
+        "taking a turn",
+        "explaining a concern",
+        "team handoffs"
+      ],
+      "targetVocabulary": [
+        "meeting",
+        "point",
+        "finish",
+        "moment",
+        "draft",
+        "attachment",
+        "handoff",
+        "update"
+      ],
+      "brief": "During a team meeting, Lior asks for a moment to finish explaining that the next team has been receiving a draft without its attached diagram. After confirming which file he means, the team suggests adding a clear attachment note, and Lior agrees to update the draft after the meeting.",
+      "storyPattern": {
+        "goal": "Make sure a practical work concern is heard before a meeting moves on",
+        "relationship": "Employee speaking in a team meeting with colleagues",
+        "interaction": "Politely ask to finish a point, explain a specific handoff issue, and check that the example is clear",
+        "outcome": "The team identifies a simple improvement, and the speaker agrees to update the draft"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "diner-makes-room-for-stroller",
+      "domain": "food_service_orders",
+      "scenario": "rina_and_her_sister_choose_a_wall_side_table_for_the_stroller",
+      "lexicalThemes": [
+        "ordering and seating",
+        "strollers",
+        "clear walkways",
+        "polite preferences"
+      ],
+      "targetVocabulary": [
+        "table",
+        "stroller",
+        "passage",
+        "wall",
+        "chair",
+        "space",
+        "free",
+        "fine"
+      ],
+      "brief": "At a busy neighborhood café, Rina arrives with her sister and a stroller. She explains that the offered table would narrow the walkway and asks for a wall-side table. The server points out that it has only two chairs; Rina accepts, folds one chair away to make room, and parks the stroller beside the table without blocking the passage.",
+      "storyPattern": {
+        "goal": "Settle at a café table without obstructing the walkway with a stroller",
+        "relationship": "Diner with her sister and a café server",
+        "interaction": "Explain why the offered table is awkward and ask for a workable alternative",
+        "outcome": "Choose a wall-side table, move an extra chair, and park the stroller beside it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "neighbors-record-water-damage-for-an-insurance-claim",
+      "domain": "insurance_claims",
+      "scenario": "neighbors_document_a_new_stairwell_damp_patch_without_guessing_its_cause",
+      "lexicalThemes": [
+        "visible water damage",
+        "describing changes",
+        "neighbor cooperation",
+        "claim documentation"
+      ],
+      "targetVocabulary": [
+        "damp patch",
+        "peeling paint",
+        "notice",
+        "photograph",
+        "cause",
+        "record",
+        "insurer",
+        "copy"
+      ],
+      "brief": "Two neighbors inspect a damp patch on their shared stairwell wall after rain. They compare what they have observed without guessing at the cause, take matching photographs, and record when they noticed the change. Yael will ask her insurer what information to include, while Amir keeps a copy in case the building needs to follow up; the insurer decides whether there is coverage.",
+      "storyPattern": {
+        "goal": "Record visible damage carefully while avoiding assumptions about its cause or coverage",
+        "relationship": "Two neighbors inspecting a shared stairwell wall; one plans to contact her insurer",
+        "interaction": "Compare observations, clarify what is known and unknown, and agree on a useful record of the damage",
+        "outcome": "Take matching photographs and note when the change was noticed; the resident contacts her insurer and the neighbor keeps a copy"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-28",
+      "storyId": "candidate-explains-transferable-skill-from-community-volunteering",
+      "domain": "employment_jobs",
+      "scenario": "candidate_connects_community_volunteer_coordination_to_an_office_role",
+      "lexicalThemes": [
+        "job interviews",
+        "transferable skills",
+        "volunteer experience",
+        "clarifying responsibilities",
+        "workplace updates"
+      ],
+      "targetVocabulary": [
+        "interview",
+        "experience",
+        "volunteer",
+        "coordinate",
+        "tasks",
+        "delivery",
+        "colleagues",
+        "responsibility",
+        "update"
+      ],
+      "brief": "At an interview for an office coordination role, Noa explains how she coordinated volunteers at a neighborhood food collection, including dividing tasks, tracking ready boxes, and reassigning a volunteer when a delivery arrived early. Eitan clarifies that the role involves coordinating with colleagues rather than supervising staff. Noa gives an example of sharing an update, and they agree to continue with a practical task.",
+      "storyPattern": {
+        "goal": "Explain how experience outside paid employment can relate to a job opening",
+        "relationship": "Job candidate and interviewer discussing role requirements",
+        "interaction": "Describe a specific skill learned through volunteering, answer a follow-up about adapting plans, and clarify what the job entails",
+        "outcome": "Connect the experience to the role and agree to continue with a practical interview task"
+      },
+      "edition": "bet"
     }
   ]
 }
