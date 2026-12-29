@@ -35457,6 +35457,1283 @@
         "outcome": "The interviewer moves on to a practical task."
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "child-meets-new-classmates",
+      "domain": "school_childcare",
+      "scenario": "mother_asks_teacher_how_noa_can_join_new_classmates_in_a_pair_game",
+      "lexicalThemes": [
+        "meeting classmates",
+        "joining a game",
+        "choosing a card"
+      ],
+      "targetVocabulary": [
+        "classmate",
+        "pair",
+        "game",
+        "choose"
+      ],
+      "brief": "At a group activity, Noa's mother asks the teacher how Noa can start talking with new classmates. The teacher shows Noa a pair game, and Noa joins two children to choose a card for the game.",
+      "storyPattern": {
+        "goal": "Help Noa begin interacting with new classmates",
+        "relationship": "A parent and teacher support a child at a group activity",
+        "interaction": "The mother asks the teacher for a simple way to help Noa join in",
+        "outcome": "Noa joins two children and chooses a card with them for a game"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "visitor-picks-audio-guide",
+      "domain": "arts_events",
+      "scenario": "visitor_finds_an_audio_guide_labeled_in_her_language",
+      "lexicalThemes": [
+        "exhibit",
+        "audio guide",
+        "language labels"
+      ],
+      "targetVocabulary": [
+        "attendant",
+        "audio guide",
+        "language",
+        "label"
+      ],
+      "brief": "At a small exhibit, a visitor asks an attendant where she can get an audio guide in Hebrew. The attendant points to a row of devices labeled with language names, and the visitor picks the one marked Hebrew.",
+      "storyPattern": {
+        "goal": "Find an audio guide in a language the visitor understands",
+        "relationship": "Visitor and exhibit attendant",
+        "interaction": "The visitor asks where to find a guide in her language, and the attendant points out the labeled options",
+        "outcome": "The visitor picks the handset with the matching language label"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "traveler-collects-late-arrival-key",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_finds_room_key_envelope_after_late_arrival",
+      "lexicalThemes": [
+        "late arrival",
+        "room key",
+        "envelope",
+        "guesthouse entrance"
+      ],
+      "targetVocabulary": [
+        "host",
+        "key",
+        "envelope",
+        "entrance"
+      ],
+      "brief": "A traveler arrives late at a guesthouse, asks the host where the room key is, and takes the envelope with her name on it by the entrance.",
+      "storyPattern": {
+        "goal": "Collect a room key after arriving late",
+        "relationship": "Traveler and guesthouse host",
+        "interaction": "The traveler explains her late arrival and asks where the key is",
+        "outcome": "The host points out the envelope labeled with the traveler's name, and the traveler takes it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shopper-checks-displayed-total",
+      "domain": "banking_credit",
+      "scenario": "friends_check_the_final_total_on_a_purchase_screen",
+      "lexicalThemes": [
+        "checkout",
+        "displayed total",
+        "confirming a purchase"
+      ],
+      "targetVocabulary": [
+        "total",
+        "display",
+        "read aloud",
+        "confirm"
+      ],
+      "brief": "While buying something priced in euros, the shopper asks her friend to read the final total shown on the screen. Her friend reads it aloud, and the shopper presses the confirmation button.",
+      "storyPattern": {
+        "goal": "Understand the displayed final total before confirming a purchase",
+        "relationship": "Two friends checking a purchase screen together",
+        "interaction": "The shopper asks her friend to read the displayed final total aloud",
+        "outcome": "The friend reads the total aloud, and the shopper confirms the purchase"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "phone-user-enables-call-vibration",
+      "domain": "digital_accounts",
+      "scenario": "phone_user_turns_on_vibration_for_incoming_calls_during_quiet_visit",
+      "lexicalThemes": [
+        "phone settings",
+        "incoming calls",
+        "vibration"
+      ],
+      "targetVocabulary": [
+        "setting",
+        "call",
+        "vibrate",
+        "buzz"
+      ],
+      "brief": "While visiting a friend, a woman chooses vibration for calls in her phone settings so she can notice an incoming call without a ringtone. Her friend calls, and the phone buzzes in her hand.",
+      "storyPattern": {
+        "goal": "Notice incoming calls without an audible ringtone",
+        "relationship": "A woman adjusts her own phone while visiting a friend",
+        "interaction": "She selects vibration for calls in her phone settings",
+        "outcome": "Her friend's incoming call makes the phone vibrate in her hand"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "participant-sets-aside-unfinished-project",
+      "domain": "creative_hobbies",
+      "scenario": "participant_leaves_unfinished_clay_tile_on_an_empty_board",
+      "lexicalThemes": [
+        "pottery class",
+        "unfinished project",
+        "setting work aside"
+      ],
+      "targetVocabulary": [
+        "clay",
+        "tile",
+        "unfinished",
+        "board"
+      ],
+      "brief": "During a pottery class, a participant asks where to leave her unfinished clay tile. The instructor points to an empty board, and she puts the tile there.",
+      "storyPattern": {
+        "goal": "Leave an unfinished project in a place where it will not be disturbed",
+        "relationship": "Participant and instructor in a creative class",
+        "interaction": "The participant asks where to put her unfinished work, and the instructor indicates an open surface",
+        "outcome": "The participant sets the project on the empty board"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "participant-introduces-community-stand",
+      "domain": "community_activities",
+      "scenario": "friend_introduces_hand_printed_bookmarks_at_neighborhood_market",
+      "lexicalThemes": [
+        "neighborhood market",
+        "craft stand",
+        "introductions",
+        "hand-printed bookmarks"
+      ],
+      "targetVocabulary": [
+        "דוכן",
+        "סימניות",
+        "להציג",
+        "להסתכל"
+      ],
+      "brief": "At a neighborhood market, I ask my friend Noa to introduce my craft stand to people passing nearby. She points out the hand-printed bookmarks, and a neighbor comes closer to look.",
+      "storyPattern": {
+        "goal": "Draw a neighbor's attention to my stand",
+        "relationship": "Two friends taking part in a community market",
+        "interaction": "I ask my friend Noa to introduce my stand to nearby visitors",
+        "outcome": "Noa points out the hand-printed bookmarks, and a neighbor steps closer to look"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "customer-tries-nail-polish-shade",
+      "domain": "personal_services",
+      "scenario": "customer_tests_a_nail_polish_shade_on_one_nail",
+      "lexicalThemes": [
+        "nail salon",
+        "color choice",
+        "trying a shade"
+      ],
+      "targetVocabulary": [
+        "shade",
+        "nail",
+        "paint",
+        "color"
+      ],
+      "brief": "At a nail salon, a customer asks the worker to try a nail polish color on one nail. The worker paints it, and the customer sees how the color looks on her hand.",
+      "storyPattern": {
+        "goal": "See how a nail color looks before choosing it",
+        "relationship": "Customer and manicurist",
+        "interaction": "The customer asks to try the shade on one nail",
+        "outcome": "The worker paints one nail, showing the color on the customer's hand"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "traveler-chooses-lift-connection",
+      "domain": "transport_fares_routes",
+      "scenario": "traveler_chooses_lift_route_at_station",
+      "lexicalThemes": [
+        "station",
+        "route map",
+        "lift access",
+        "heavy bag"
+      ],
+      "targetVocabulary": [
+        "route",
+        "lift",
+        "symbol",
+        "map",
+        "heavy bag"
+      ],
+      "brief": "At a station, a traveler has a heavy bag and asks her companion which of two routes has a lift. He points to the lift symbol on the map, and she chooses that route.",
+      "storyPattern": {
+        "goal": "Choose a route that avoids carrying a heavy bag on stairs",
+        "relationship": "Two companions planning a journey together",
+        "interaction": "The traveler asks which route has a lift, and her companion points to its symbol on the map",
+        "outcome": "The traveler chooses the route marked with a lift"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "beginner-joins-team-game-as-passer",
+      "domain": "sports_recreation",
+      "scenario": "beginner_passes_first_volleyball_to_teammate",
+      "lexicalThemes": [
+        "team game",
+        "beginner role",
+        "passing the ball"
+      ],
+      "targetVocabulary": [
+        "teammate",
+        "beginner",
+        "pass",
+        "serve"
+      ],
+      "brief": "In a casual volleyball game, a beginner joins the back row after teammate Noa offers her the role of receiving and passing the first ball instead of serving. The beginner passes the ball to Noa.",
+      "storyPattern": {
+        "goal": "Help a beginner take part in a team game with a manageable role",
+        "relationship": "Two players on a casual team",
+        "interaction": "Noa offers the beginner a back-row role receiving and passing the first ball instead of serving",
+        "outcome": "The beginner joins the back row and passes the ball to Noa"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "family-waits-for-group-photo",
+      "domain": "family_friends",
+      "scenario": "family_waits_for_aunt_michal_before_group_photo",
+      "lexicalThemes": [
+        "family gathering",
+        "group photograph",
+        "waiting for a relative"
+      ],
+      "targetVocabulary": [
+        "photographer",
+        "ask to wait",
+        "arrive",
+        "stand together"
+      ],
+      "brief": "At a family gathering, I ask the photographer to wait because Aunt Michal has not arrived yet. When she arrives, we stand together as the photographer raises the camera.",
+      "storyPattern": {
+        "goal": "Include everyone in a group photograph",
+        "relationship": "Relatives gathering together",
+        "interaction": "One relative asks the photographer to wait because Aunt Michal has not arrived",
+        "outcome": "Aunt Michal arrives, the family stands together, and the photographer raises the camera"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "parcel-owner-gets-help-with-heavy-box",
+      "domain": "postal_parcels",
+      "scenario": "neighbor_helps_resident_carry_heavy_box_to_her_car",
+      "lexicalThemes": [
+        "collecting a parcel",
+        "describing weight and size",
+        "asking a neighbor for help",
+        "carrying something together"
+      ],
+      "targetVocabulary": [
+        "pick up a box",
+        "heavier than expected",
+        "call a neighbor",
+        "meet outside",
+        "hold one side",
+        "carry carefully"
+      ],
+      "brief": "Maya picks up a heavy box at a parcel collection point and calls her neighbor Eyal for help. He meets her outside, and they carry the box together to her car.",
+      "storyPattern": {
+        "goal": "Get an oversized personal delivery safely from its collection point to transport",
+        "relationship": "An adult parcel owner and her nearby neighbor",
+        "interaction": "Maya explains that the box is too heavy to carry alone and asks Eyal to meet her outside; they coordinate carrying it together",
+        "outcome": "They carry the box together to Maya's car"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "tile-shopper-compares-samples-in-daylight",
+      "domain": "home_repairs_utilities",
+      "scenario": "Yael compares two kitchen tile samples in daylight before taking one home",
+      "lexicalThemes": [
+        "comparing tile samples",
+        "describing color and tone",
+        "asking to compare something in daylight",
+        "choosing a sample to check at home"
+      ],
+      "targetVocabulary": [
+        "אריחים",
+        "השיש",
+        "לבדוק",
+        "ליד הכניסה",
+        "אור יום",
+        "אפור וקר",
+        "חם יותר",
+        "הביתה"
+      ],
+      "brief": "Yael compares two kitchen backsplash tile samples in daylight at a tile shop, chooses the warmer-looking tile, and takes it home to check beside her countertop.",
+      "storyPattern": {
+        "goal": "Choose a tile finish by comparing samples under the light where it will be used",
+        "relationship": "A homeowner and a tile-shop assistant",
+        "interaction": "Yael explains that the showroom light makes the tiles look alike and asks to compare them near the entrance in daylight",
+        "outcome": "Yael chooses the warmer-looking sample and takes it home to check beside the countertop"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shopper-shows-where-tote-bag-tears",
+      "domain": "shopping_returns",
+      "scenario": "rina_returns_a_tote_with_a_weak_side_seam_and_chooses_a_sturdier_replacement",
+      "lexicalThemes": [
+        "describing a product flaw",
+        "explaining when a problem appears",
+        "showing a seam",
+        "comparing replacement bags"
+      ],
+      "targetVocabulary": [
+        "תפר",
+        "נקרע",
+        "כשהוא מלא",
+        "מראה",
+        "תיקים",
+        "תפרים חזקים"
+      ],
+      "brief": "Rina returns to the shop with a grocery bag that tears at the side seam when full. She shows the shop assistant the seam, explains when it tears, and chooses a sturdier replacement after checking two bags. She leaves with her groceries in the new bag.",
+      "storyPattern": {
+        "goal": "Show a seller where a purchased item fails during ordinary use and choose a suitable remedy",
+        "relationship": "A shopper and a shop assistant discussing a recently purchased item",
+        "interaction": "Point out the failure, explain when it happens, and consider an offered replacement",
+        "outcome": "Choose a sturdier replacement and carry the groceries in it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "customer-weighs-nuts-in-her-own-jar",
+      "domain": "supermarket_queues",
+      "scenario": "customer_weighs_almonds_and_cashews_in_her_own_jar",
+      "lexicalThemes": [
+        "using a reusable container",
+        "asking how an item is weighed",
+        "clarifying whether the lid is included",
+        "choosing a mix and amount"
+      ],
+      "targetVocabulary": [
+        "צנצנת משלי",
+        "המכסה",
+        "לאפס את המשקל",
+        "כתוב אפס",
+        "שקדים",
+        "קשיו",
+        "זה מספיק"
+      ],
+      "brief": "At the market nut counter, Dina asks Amir to weigh almonds and cashews in her own jar without including the jar's weight. Amir explains that they will weigh the open jar without its lid, zero the scale, and then add the nuts. Dina checks that the display reads zero, chooses the mix, decides the amount is enough, puts the lid back on, and takes the jar toward checkout.",
+      "storyPattern": {
+        "goal": "Weigh loose nuts in a customer-owned container without including the container's weight",
+        "relationship": "A customer and a counter worker",
+        "interaction": "Explain the preference, clarify that the jar is weighed open and without the lid, and verify the scale before adding the nuts",
+        "outcome": "Weigh the chosen mix, put the lid back on, and take the filled jar toward checkout"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "companions-choose-a-shaded-rest-stop",
+      "domain": "nature_outdoors",
+      "scenario": "companions_choose_a_shaded_rest_spot_before_continuing_a_walk",
+      "lexicalThemes": [
+        "noticing that the children are slowing down",
+        "suggesting a pause in the shade",
+        "considering a nearby bench and choosing a different spot",
+        "checking that the resting place does not block the path"
+      ],
+      "targetVocabulary": [
+        "הולכים לאט",
+        "מעדיפה לעצור קצת בצל",
+        "התצפית קרובה",
+        "הספסל בשמש",
+        "מתחת לעץ הגדול",
+        "ליד השביל",
+        "לא חוסם את הדרך",
+        "נשב כאן קצת"
+      ],
+      "brief": "At a fork in a park path, Noa says the children are slowing down and suggests resting in the shade before continuing toward the lookout. Gil points out a sunny bench; they choose a low wall under a tree beside the path, confirm it leaves room for others, and sit with the children.",
+      "storyPattern": {
+        "goal": "Choose a comfortable stopping place that lets the group rest without blocking others",
+        "relationship": "Two companions on an outing with children",
+        "interaction": "Noa explains why she would rather pause while Gil suggests continuing, then they find and check a shaded place to sit",
+        "outcome": "They agree to sit with the children in the shade beside the path before continuing"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "child-meets-new-classmates",
+      "domain": "school_childcare",
+      "scenario": "parent_asks_teacher_about_joining_a_pair_card_game_with_new_classmates",
+      "lexicalThemes": [
+        "meeting new classmates",
+        "joining a pair game",
+        "choosing a card"
+      ],
+      "targetVocabulary": [
+        "כיתה",
+        "משחק",
+        "זוגות",
+        "קלף",
+        "לבחור"
+      ],
+      "brief": "Tomorrow, the narrator's daughter will join a group activity with new classmates. The narrator asks the teacher how she can help her daughter start talking with them; the teacher suggests a pair game, and the daughter joins two children to choose a card together.",
+      "storyPattern": {
+        "goal": "Help a child begin interacting with new classmates",
+        "relationship": "A parent and teacher support the parent's daughter at a group activity",
+        "interaction": "The parent asks the teacher for a simple way to help her daughter join in, and the teacher suggests a pair game",
+        "outcome": "The daughter joins two children and they choose a card together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "visitor-picks-audio-guide",
+      "domain": "arts_events",
+      "scenario": "visitor_selects_hebrew_audio_guide_at_small_exhibit",
+      "lexicalThemes": [
+        "small exhibit",
+        "audio guide",
+        "language labels",
+        "choosing a handset"
+      ],
+      "targetVocabulary": [
+        "attendant",
+        "audio guide",
+        "language",
+        "label",
+        "handset"
+      ],
+      "brief": "At a small exhibit, a visitor looks for an audio guide in Hebrew. The attendant points out a row of handsets labeled with different languages, and the visitor chooses the one marked Hebrew.",
+      "storyPattern": {
+        "goal": "Find an audio guide in a language the visitor understands",
+        "relationship": "Visitor and exhibit attendant",
+        "interaction": "The visitor looks for a Hebrew guide, and the attendant points out the row of handsets labeled by language",
+        "outcome": "The visitor chooses the handset marked Hebrew"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "traveler-collects-late-arrival-key",
+      "domain": "travel_day_trips",
+      "scenario": "traveler_arrives_late_and_collects_room_key_from_envelope",
+      "lexicalThemes": [
+        "late arrival",
+        "room key",
+        "envelope",
+        "guesthouse entrance"
+      ],
+      "targetVocabulary": [
+        "host",
+        "key",
+        "envelope",
+        "entrance"
+      ],
+      "brief": "A traveler wrote to the guesthouse host that she would arrive late and asked where to pick up the room key. When she arrived, the host pointed to an envelope with the traveler's name by the entrance; the key was inside, and the traveler took the envelope.",
+      "storyPattern": {
+        "goal": "Collect a room key after arriving late",
+        "relationship": "Traveler and guesthouse host",
+        "interaction": "The traveler tells the host she will arrive late and asks where to pick up the key; the host points out her labeled envelope",
+        "outcome": "The traveler finds the key inside the envelope by the entrance and takes it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shopper-checks-displayed-total",
+      "domain": "banking_credit",
+      "scenario": "Checking the displayed final total before confirming a foreign-currency purchase",
+      "lexicalThemes": [
+        "checkout",
+        "displayed price and total",
+        "reading a total aloud",
+        "confirming a purchase"
+      ],
+      "targetVocabulary": [
+        "סכום",
+        "מסך",
+        "לקרוא בקול",
+        "לאשר",
+        "כפתור האישור"
+      ],
+      "brief": "At checkout, the shopper sees a price in another currency. She asks her friend to read the final total displayed on the screen aloud, then presses the confirmation button.",
+      "storyPattern": {
+        "goal": "Understand the displayed final total before confirming a purchase",
+        "relationship": "Two friends checking a purchase screen together",
+        "interaction": "The shopper asks her friend to read the displayed final total aloud",
+        "outcome": "Her friend reads the total aloud, and the shopper presses the confirmation button"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "phone-user-enables-call-vibration",
+      "domain": "digital_accounts",
+      "scenario": "turning_on_call_vibration_during_a_quiet_visit",
+      "lexicalThemes": [
+        "phone settings",
+        "incoming calls",
+        "vibration",
+        "quiet visits"
+      ],
+      "targetVocabulary": [
+        "setting",
+        "call",
+        "vibrate",
+        "buzz"
+      ],
+      "brief": "During a quiet visit at her friend's home, a woman plans to turn off her phone's ringtone and enable vibration for calls. When her friend calls, the phone will buzz in her hand.",
+      "storyPattern": {
+        "goal": "Notice incoming calls without an audible ringtone",
+        "relationship": "A woman adjusting her own phone while visiting a friend",
+        "interaction": "She plans to turn off the ringtone and enable vibration for calls in the phone settings",
+        "outcome": "When her friend calls, the phone vibrates in her hand"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "participant-sets-aside-unfinished-project",
+      "domain": "creative_hobbies",
+      "scenario": "participant_places_unfinished_clay_tile_on_empty_board",
+      "lexicalThemes": [
+        "pottery class",
+        "unfinished project",
+        "setting work aside"
+      ],
+      "targetVocabulary": [
+        "clay",
+        "tile",
+        "unfinished",
+        "board"
+      ],
+      "brief": "During a pottery class, a participant asks the instructor where to leave her unfinished clay tile so it will not get in the way. The instructor points to an empty board, and the participant places the tile there.",
+      "storyPattern": {
+        "goal": "Leave an unfinished project in a place where it will not be disturbed",
+        "relationship": "Participant and instructor in a creative class",
+        "interaction": "The participant asks where to put her unfinished work, and the instructor indicates an open surface",
+        "outcome": "The participant sets the project on the empty board"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "participant-introduces-community-stand",
+      "domain": "community_activities",
+      "scenario": "friend_introduces_participants_craft_stand_to_a_neighbor",
+      "lexicalThemes": [
+        "neighborhood market",
+        "craft stand",
+        "introductions",
+        "hand-printed bookmarks"
+      ],
+      "targetVocabulary": [
+        "stand",
+        "bookmark",
+        "introduce",
+        "look"
+      ],
+      "brief": "At a neighborhood market, a participant asked her friend Noa to introduce her craft stand to nearby neighbors. Noa pointed out the hand-printed bookmarks, and a neighbor came closer to look.",
+      "storyPattern": {
+        "goal": "Draw a neighbor's attention to a participant's stand",
+        "relationship": "Two friends taking part in a community market",
+        "interaction": "The participant asks her friend to introduce the stand to nearby visitors",
+        "outcome": "The friend points out the hand-printed bookmarks, and a neighbor steps closer to look"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "customer-tries-nail-polish-shade",
+      "domain": "personal_services",
+      "scenario": "customer_tests_a_nail_polish_shade_on_one_nail",
+      "lexicalThemes": [
+        "nail salon",
+        "color choice",
+        "trying a shade"
+      ],
+      "targetVocabulary": [
+        "shade",
+        "nail",
+        "paint",
+        "color"
+      ],
+      "brief": "At a nail salon, a customer compares two colors and asks the manicurist to apply one to a single nail. Seeing it on her hand helps her choose.",
+      "storyPattern": {
+        "goal": "See how a nail color looks before choosing it",
+        "relationship": "Customer and manicurist",
+        "interaction": "The customer asks the manicurist to apply one color to a single nail",
+        "outcome": "The manicurist applies the color, and seeing it on her hand helps the customer choose"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "traveler-chooses-lift-connection",
+      "domain": "transport_fares_routes",
+      "scenario": "traveler_chooses_route_marked_with_lift_after_asking_companion",
+      "lexicalThemes": [
+        "station",
+        "route map",
+        "lift access"
+      ],
+      "targetVocabulary": [
+        "route",
+        "lift",
+        "symbol",
+        "heavy bag"
+      ],
+      "brief": "At the station, I carried a heavy bag and asked my companion which route had a lift. She pointed out the lift symbol on the route map, and I chose that route.",
+      "storyPattern": {
+        "goal": "Choose a route with a lift to avoid carrying a heavy bag on stairs",
+        "relationship": "Two companions planning a journey together",
+        "interaction": "The traveler asks her companion which route has a lift, and the companion points to the lift symbol on the route map",
+        "outcome": "The traveler chooses the route marked with a lift"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "beginner-joins-team-game-as-passer",
+      "domain": "sports_recreation",
+      "scenario": "new_player_joins_volleyball_game_as_back_row_passer",
+      "lexicalThemes": [
+        "team game",
+        "beginner role",
+        "passing the ball"
+      ],
+      "targetVocabulary": [
+        "teammate",
+        "beginner",
+        "pass",
+        "serve"
+      ],
+      "brief": "During a casual volleyball game with a new team, Tamar offers me a manageable role: I stand in the back row and pass her the first ball instead of serving. I do so and join the game.",
+      "storyPattern": {
+        "goal": "Help a beginner take part in a team game with a manageable role",
+        "relationship": "Two players on a casual team",
+        "interaction": "A teammate offers the beginner a back-row passing role instead of serving",
+        "outcome": "The beginner stands in the back row and passes the first ball to the teammate"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "family-waits-for-group-photo",
+      "domain": "family_friends",
+      "scenario": "Waiting for Mom to arrive before taking a family group photo",
+      "lexicalThemes": [
+        "family gathering",
+        "group photo",
+        "waiting for everyone"
+      ],
+      "targetVocabulary": [
+        "family",
+        "photo",
+        "wait",
+        "arrive",
+        "photographer"
+      ],
+      "brief": "At a family gathering, one relative asks to wait for the last person, Mom, before taking the group photo. Mom arrives, everyone gathers together, and the photographer raises the camera.",
+      "storyPattern": {
+        "goal": "Include everyone in a group photograph",
+        "relationship": "Relatives gathering together",
+        "interaction": "One relative asks to wait for Mom to arrive before taking the group photo",
+        "outcome": "Mom arrives, everyone stands together, and the photographer raises the camera"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "parcel-owner-gets-help-with-heavy-box",
+      "domain": "postal_parcels",
+      "scenario": "neighbor_helps_resident_carry_a_heavy_collected_box_to_her_car",
+      "lexicalThemes": [
+        "collecting a parcel",
+        "describing weight and size",
+        "asking a neighbor for help",
+        "carrying something together"
+      ],
+      "targetVocabulary": [
+        "picked up a parcel",
+        "heavier than she expected",
+        "asked him to meet her outside",
+        "held one side",
+        "carried carefully"
+      ],
+      "brief": "Maya collects a parcel and finds its wide box too heavy to carry comfortably by herself. She calls her neighbor Eyal, asks him to meet her outside, and they carry the box together to her car.",
+      "storyPattern": {
+        "goal": "Get an oversized personal delivery safely from its collection point to transport",
+        "relationship": "An adult parcel owner and a nearby neighbor",
+        "interaction": "Explain that the box is difficult to manage alone and coordinate carrying it together",
+        "outcome": "Carry the box together to the owner's car"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "tile-shopper-compares-samples-in-daylight",
+      "domain": "home_repairs_utilities",
+      "scenario": "Yael compares backsplash tile samples in daylight before choosing one to test at home",
+      "lexicalThemes": [
+        "comparing home-finish samples",
+        "describing color and tone",
+        "asking to check an item in different light",
+        "making a considered choice"
+      ],
+      "targetVocabulary": [
+        "these look almost the same",
+        "under this light",
+        "can I compare them there",
+        "warmer tone",
+        "cool gray",
+        "take one home"
+      ],
+      "brief": "Yael compares two tile samples beside a photo of her kitchen countertop. The showroom light makes them look alike, so she compares them near the entrance in daylight, chooses the warmer-looking sample, and takes it home to check beside the countertop.",
+      "storyPattern": {
+        "goal": "Choose a finish by comparing samples under the light where it will be used",
+        "relationship": "A homeowner and a shop assistant",
+        "interaction": "Explain that the showroom light makes the options hard to distinguish and compare them in daylight",
+        "outcome": "Choose a sample to check at home"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shopper-shows-where-tote-bag-tears",
+      "domain": "shopping_returns",
+      "scenario": "rina_exchanges_a_tote_with_a_weak_side_seam",
+      "lexicalThemes": [
+        "describing a product flaw",
+        "explaining when a problem appears",
+        "checking an offered exchange",
+        "comparing replacement bags"
+      ],
+      "targetVocabulary": [
+        "שקית",
+        "תפר",
+        "בצד",
+        "מלאה במצרכים",
+        "להחליף",
+        "התפרים",
+        "חזקה יותר"
+      ],
+      "brief": "Rina returns a grocery tote to the shop after its side seam starts opening when the bag is full. The shop assistant checks the stitching and offers a different model. Rina compares two bags, chooses the sturdier one, and transfers her groceries into it.",
+      "storyPattern": {
+        "goal": "Show a seller where a purchased bag fails during ordinary use and choose a suitable replacement",
+        "relationship": "Rina, a shopper, and a shop assistant discussing a bag Rina bought there",
+        "interaction": "Rina shows the weak seam and explains when it opens; the assistant checks the stitching and offers another model, which Rina compares with a second bag",
+        "outcome": "Rina chooses the bag with stronger-looking seams and carries her groceries in it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "customer-weighs-nuts-in-her-own-jar",
+      "domain": "supermarket_queues",
+      "scenario": "Dina weighs a mix of almonds and cashews in her own jar at the market nut counter",
+      "lexicalThemes": [
+        "using a reusable container",
+        "asking how an item is weighed",
+        "clarifying whether the lid is included",
+        "choosing a mix and amount"
+      ],
+      "targetVocabulary": [
+        "my own jar",
+        "without the jar's weight",
+        "the lid",
+        "set it to zero",
+        "the display",
+        "a mix of almonds and cashews",
+        "that's enough"
+      ],
+      "brief": "At a market nut counter, Dina uses her own open jar to weigh a mix of almonds and cashews. Amir explains that they will set the scale to zero with the open jar on it; Dina checks the display, chooses a small amount, and closes the jar before taking it to checkout.",
+      "storyPattern": {
+        "goal": "Weigh loose nuts in a customer-owned container without including the container's weight",
+        "relationship": "A customer and a market counter worker",
+        "interaction": "Dina explains her preference, asks about the lid, and checks the scale before the nuts are added",
+        "outcome": "They weigh her chosen mix; Dina closes the jar and takes it toward checkout"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "companions-choose-a-shaded-rest-stop",
+      "domain": "nature_outdoors",
+      "scenario": "companions_choose_a_shaded_rest_spot_before_continuing_a_walk",
+      "lexicalThemes": [
+        "describing how a group is doing",
+        "expressing a preference to pause",
+        "suggesting a shaded alternative",
+        "checking that a resting place leaves the path clear"
+      ],
+      "targetVocabulary": [
+        "הילדים מאטים",
+        "מעדיפה לעצור בצל",
+        "בשמש ישירה",
+        "מתחת לעץ",
+        "ליד השביל",
+        "המעבר נשאר פתוח",
+        "נשב קצת בצל"
+      ],
+      "brief": "Noa and Gil pause their park walk with the children at a low wall under a tree. They choose it over a sunny bench, check that they will leave the path clear, and sit in the shade before continuing toward the lookout.",
+      "storyPattern": {
+        "goal": "Choose a comfortable stopping place that lets the group rest without blocking others",
+        "relationship": "Two companions on an outing with children",
+        "interaction": "Noa favors a pause because the children are slowing down; Gil points out a sunny bench, and they consider a shaded spot together",
+        "outcome": "They agree to sit in the shade beside the path before continuing to the lookout"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "child-meets-new-classmates",
+      "domain": "school_childcare",
+      "scenario": "mother_asks_teacher_about_joining_a_pairs_game",
+      "lexicalThemes": [
+        "meeting new classmates",
+        "joining a pairs game",
+        "choosing a card together"
+      ],
+      "targetVocabulary": [
+        "classmate",
+        "pair",
+        "game",
+        "choose",
+        "card"
+      ],
+      "brief": "At a classroom group activity, a mother notices that her daughter is standing apart from the new children. She asks the teacher how to help, and the teacher suggests a pairs game. The girl joins two classmates, and they choose a card together.",
+      "storyPattern": {
+        "goal": "Help a child begin interacting with new classmates",
+        "relationship": "A mother and teacher support a child at a group activity",
+        "interaction": "The mother asks the teacher for a simple way to help her daughter join in",
+        "outcome": "The girl joins two classmates and chooses a card with them for the game"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "visitor-picks-audio-guide",
+      "domain": "arts_events",
+      "scenario": "visitor_finds_a_labeled_audio_guide_at_a_small_exhibit",
+      "lexicalThemes": [
+        "exhibit",
+        "audio guide",
+        "language labels"
+      ],
+      "targetVocabulary": [
+        "attendant",
+        "guide",
+        "language",
+        "label"
+      ],
+      "brief": "At a small exhibit, a visitor asks an attendant where she can get an audio guide in her language. The attendant points to a row of handsets labeled in different languages, and the visitor picks the one with the matching label.",
+      "storyPattern": {
+        "goal": "Find an audio guide in a language the visitor understands",
+        "relationship": "Visitor and exhibit attendant",
+        "interaction": "The visitor asks where to get a guide in her language, and the attendant points out handsets labeled in different languages",
+        "outcome": "The visitor chooses the handset labeled in her language"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "traveler-collects-late-arrival-key",
+      "domain": "travel_day_trips",
+      "scenario": "late_guesthouse_arrival_and_key_collection",
+      "lexicalThemes": [
+        "late arrival",
+        "room key",
+        "labeled envelope",
+        "guesthouse entrance"
+      ],
+      "targetVocabulary": [
+        "host",
+        "key",
+        "envelope",
+        "entrance",
+        "guesthouse"
+      ],
+      "brief": "A traveler arrives at a guesthouse late in the evening and asks the host where to collect the room key. The host points to an envelope bearing the traveler's name by the entrance, and the traveler takes the key from it.",
+      "storyPattern": {
+        "goal": "Collect a room key after arriving late",
+        "relationship": "Traveler and guesthouse host",
+        "interaction": "The traveler explains her late arrival and asks where she can collect the room key",
+        "outcome": "The host points out the envelope labeled with the traveler's name by the entrance, and the traveler takes the key"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shopper-checks-displayed-total",
+      "domain": "banking_credit",
+      "scenario": "friends_check_the_displayed_final_total_before_confirming_a_foreign_currency_purchase",
+      "lexicalThemes": [
+        "checkout",
+        "displayed final total",
+        "reading a total aloud",
+        "confirming a purchase"
+      ],
+      "targetVocabulary": [
+        "סכום",
+        "מסך",
+        "לקרוא בקול",
+        "אישור"
+      ],
+      "brief": "While checking out for a purchase priced in another currency, the shopper sees the displayed final total and asks her friend to read it aloud. After hearing the total, she taps the confirm button.",
+      "storyPattern": {
+        "goal": "Understand the displayed final total before confirming a purchase",
+        "relationship": "Two friends checking a purchase screen together",
+        "interaction": "The shopper asks her friend to read the displayed total aloud",
+        "outcome": "The friend reads the total aloud, and the shopper taps confirm"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "phone-user-enables-call-vibration",
+      "domain": "digital_accounts",
+      "scenario": "Turning on call vibration during a quiet visit",
+      "lexicalThemes": [
+        "phone settings",
+        "incoming calls",
+        "vibration",
+        "quiet visit"
+      ],
+      "targetVocabulary": [
+        "הגדרות",
+        "שיחות נכנסות",
+        "רטט",
+        "צלצול"
+      ],
+      "brief": "During a quiet visit with a friend, a woman turns on vibration for incoming calls so she can notice them without an audible ringtone. When her friend calls, the phone buzzes in her hand.",
+      "storyPattern": {
+        "goal": "Notice incoming calls without an audible ringtone",
+        "relationship": "A woman adjusting her own phone while visiting a friend",
+        "interaction": "Change the call alert setting from sound to vibration",
+        "outcome": "An incoming call makes the phone buzz quietly in her hand"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "participant-sets-aside-unfinished-project",
+      "domain": "creative_hobbies",
+      "scenario": "participant_leaves_unfinished_clay_tile_on_an_empty_board",
+      "lexicalThemes": [
+        "pottery class",
+        "unfinished project",
+        "setting work aside"
+      ],
+      "targetVocabulary": [
+        "clay",
+        "tile",
+        "unfinished",
+        "board"
+      ],
+      "brief": "At a pottery class, I hadn’t finished my clay tile, so I asked the instructor where I could leave it without getting in anyone’s way. She pointed to an empty board, and I placed the tile there.",
+      "storyPattern": {
+        "goal": "Leave an unfinished project in a place where it will not be disturbed",
+        "relationship": "Participant and instructor in a creative class",
+        "interaction": "The participant asks where to put her unfinished work, and the instructor indicates an open surface",
+        "outcome": "The participant sets the project on the empty board"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "participant-introduces-community-stand",
+      "domain": "community_activities",
+      "scenario": "friend_introduces_my_craft_stand_at_a_neighborhood_market",
+      "lexicalThemes": [
+        "neighborhood market",
+        "craft stand",
+        "introductions",
+        "hand-printed bookmarks"
+      ],
+      "targetVocabulary": [
+        "stand",
+        "bookmark",
+        "introduce",
+        "look"
+      ],
+      "brief": "At a neighborhood market, I asked my friend to introduce my craft stand to nearby visitors. She pointed out my hand-printed bookmarks, and a neighbor came closer to look.",
+      "storyPattern": {
+        "goal": "Draw a neighbor's attention to my stand",
+        "relationship": "Two friends taking part in a community market",
+        "interaction": "I ask my friend to introduce my stand to nearby visitors",
+        "outcome": "My friend points out the hand-printed bookmarks, and a neighbor steps closer to look"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "customer-tries-nail-polish-shade",
+      "domain": "personal_services",
+      "scenario": "customer_tests_a_nail_polish_shade_on_one_nail",
+      "lexicalThemes": [
+        "nail salon",
+        "choosing a nail polish shade",
+        "trying a shade on one nail"
+      ],
+      "targetVocabulary": [
+        "shade",
+        "nail",
+        "apply nail polish",
+        "color"
+      ],
+      "brief": "At a nail salon, a customer is choosing between two nail polish shades. She asks the manicurist to apply one shade to a single nail, then sees how the color looks on her hand.",
+      "storyPattern": {
+        "goal": "See how a nail color looks before choosing it",
+        "relationship": "Customer and manicurist",
+        "interaction": "The customer asks the manicurist to apply one shade to a single nail",
+        "outcome": "The manicurist applies the shade, and the customer sees how the color looks on her hand"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "traveler-chooses-lift-connection",
+      "domain": "transport_fares_routes",
+      "scenario": "traveler_selects_a_connection_marked_with_a_lift_on_the_route_map",
+      "lexicalThemes": [
+        "station",
+        "route map",
+        "lift access"
+      ],
+      "targetVocabulary": [
+        "connection",
+        "lift",
+        "symbol",
+        "route"
+      ],
+      "brief": "At a station, I carried a heavy bag and saw two connection options on the route map. I asked my companion which one had a lift. She pointed to the lift symbol, and I chose that route.",
+      "storyPattern": {
+        "goal": "Choose a connection that avoids carrying a heavy bag on stairs",
+        "relationship": "Two companions planning a journey together",
+        "interaction": "The traveler asks which connection has a lift, and her companion identifies its symbol on the map",
+        "outcome": "The traveler selects the connection marked with a lift"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "beginner-joins-team-game-as-passer",
+      "domain": "sports_recreation",
+      "scenario": "beginner_takes_a_back_row_passing_role_in_a_friendly_volleyball_game",
+      "lexicalThemes": [
+        "team game",
+        "beginner role",
+        "passing the ball"
+      ],
+      "targetVocabulary": [
+        "teammate",
+        "beginner",
+        "pass",
+        "serve",
+        "back row"
+      ],
+      "brief": "During a casual volleyball game with friends, a beginner who is hesitant to serve accepts Maya's suggestion to stand in the back row and pass the first ball to her. The beginner joins the play and feels part of the team.",
+      "storyPattern": {
+        "goal": "Help a beginner take part in a team game with a manageable role",
+        "relationship": "Two players on a casual team",
+        "interaction": "A teammate offers the beginner a passing role instead of serving",
+        "outcome": "The beginner joins the back row, passes the first ball to a teammate, and feels part of the team"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "family-waits-for-group-photo",
+      "domain": "family_friends",
+      "scenario": "waiting_for_cousin_to_join_family_group_photo",
+      "lexicalThemes": [
+        "family gathering",
+        "group photograph",
+        "waiting for a relative"
+      ],
+      "targetVocabulary": [
+        "family gathering",
+        "photographer",
+        "cousin",
+        "wait",
+        "arrive",
+        "group photo"
+      ],
+      "brief": "At a family gathering, I ask the photographer to wait until my cousin arrives so she can be in the group picture. When she arrives, everyone gathers and the photographer raises the camera.",
+      "storyPattern": {
+        "goal": "Include everyone in a group photograph",
+        "relationship": "Relatives gathering together",
+        "interaction": "One relative asks the photographer to wait for the last person",
+        "outcome": "The last person arrives, and the family gathers for the picture"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "parcel-owner-gets-help-with-heavy-box",
+      "domain": "postal_parcels",
+      "scenario": "neighbor_helps_resident_carry_a_heavy_collected_box_to_her_car",
+      "lexicalThemes": [
+        "collecting a parcel",
+        "describing weight and size",
+        "asking a neighbor for help",
+        "carrying something together"
+      ],
+      "targetVocabulary": [
+        "I picked it up",
+        "heavier than I expected",
+        "could you meet me",
+        "take this side",
+        "carefully",
+        "we managed"
+      ],
+      "brief": "After picking up her parcel, Maya realizes its wide box is too heavy to carry comfortably alone. She calls her neighbor Eyal, who meets her outside and helps her carry it to her car.",
+      "storyPattern": {
+        "goal": "Get an oversized personal delivery safely from its collection point to transport",
+        "relationship": "An adult parcel owner and a nearby neighbor",
+        "interaction": "Explain that the load is difficult to manage alone and coordinate a shared lift",
+        "outcome": "Carry the box together to the owner's car"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "tile-shopper-compares-samples-in-daylight",
+      "domain": "home_repairs_utilities",
+      "scenario": "yael_compares_two_kitchen_tile_samples_in_daylight",
+      "lexicalThemes": [
+        "comparing tile samples",
+        "describing color and tone",
+        "checking samples in daylight",
+        "choosing a sample to test at home"
+      ],
+      "targetVocabulary": [
+        "two samples",
+        "under the shop lighting",
+        "compare them in daylight",
+        "cool gray",
+        "warmer tone",
+        "take a sample home"
+      ],
+      "brief": "Yael compares two backsplash tile samples beside a photo of her kitchen countertop. The showroom lighting makes them hard to tell apart, so she asks the shop assistant to let her compare them by the entrance in daylight. She notices the difference in tone, then takes the warmer sample home to check beside the countertop.",
+      "storyPattern": {
+        "goal": "Choose a backsplash tile sample by comparing it in daylight",
+        "relationship": "A homeowner and a shop assistant",
+        "interaction": "Yael explains that the showroom lighting makes the samples hard to distinguish and asks to compare them by the entrance",
+        "outcome": "Yael chooses the warmer sample to check beside her countertop at home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shopper-shows-where-tote-bag-tears",
+      "domain": "shopping_returns",
+      "scenario": "rina_exchanges_tote_with_weak_side_seam",
+      "lexicalThemes": [
+        "describing a product flaw",
+        "explaining when a problem appears",
+        "asking about an exchange",
+        "comparing replacement bags"
+      ],
+      "targetVocabulary": [
+        "side seam",
+        "starts tearing",
+        "when the bag is full",
+        "I bought it here",
+        "can I exchange it",
+        "stronger seams",
+        "replacement bag"
+      ],
+      "brief": "Rina returns to the shop with her full tote, shows the assistant that its side seam starts tearing only when the bag is full, and asks about an exchange. The assistant checks the seams and offers another model. Rina compares two bags, chooses the one with stronger-looking seams, transfers her groceries, and leaves with the replacement.",
+      "storyPattern": {
+        "goal": "Show a seller where a purchased item fails during ordinary use and choose a suitable remedy",
+        "relationship": "A shopper and a shop assistant discussing a recently purchased item",
+        "interaction": "Point out the failure, explain when it happens, and consider an offered replacement",
+        "outcome": "Choose a sturdier replacement and carry the groceries in it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "customer-weighs-nuts-in-her-own-jar",
+      "domain": "supermarket_queues",
+      "scenario": "customer_weighs_a_half_and_half_nut_mix_in_her_own_jar",
+      "lexicalThemes": [
+        "using a reusable container",
+        "asking how loose goods are weighed",
+        "clarifying whether the lid is included",
+        "choosing a nut mix and amount"
+      ],
+      "targetVocabulary": [
+        "my own jar",
+        "without including the jar's weight",
+        "the lid",
+        "set the scale to zero",
+        "the display",
+        "a half-and-half mix",
+        "that's enough"
+      ],
+      "brief": "At a market nut counter, Dina brings her own jar and asks Amir to weigh almonds and cashews without counting the jar's weight. They remove the lid, set the scale to zero with the open jar on it, choose a half-and-half mix, and stop when Dina has enough to take to checkout.",
+      "storyPattern": {
+        "goal": "Weigh loose almonds and cashews in a customer-owned jar without including the container's weight",
+        "relationship": "Dina is a customer and Amir works at the nut counter",
+        "interaction": "Dina explains her preference, asks about the lid, and checks that the display reads zero before choosing the mix",
+        "outcome": "Amir weighs the half-and-half mix; Dina says the amount is enough, replaces the lid, and takes the jar toward checkout"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "companions-choose-a-shaded-rest-stop",
+      "domain": "nature_outdoors",
+      "scenario": "companions_choose_a_shaded_rest_spot_before_continuing_a_walk",
+      "lexicalThemes": [
+        "describing how a group is doing",
+        "expressing a preference to pause",
+        "suggesting an alternative place to rest",
+        "checking that a resting place leaves the path clear"
+      ],
+      "targetVocabulary": [
+        "הילדים מאטים",
+        "מעדיפה לעצור",
+        "בשמש ישירה",
+        "מתחת לעץ",
+        "ליד השביל",
+        "מספיק מקום לעבור",
+        "נשב שם כמה דקות"
+      ],
+      "brief": "Noa and Gil pause their walk with the children at a fork in the park path. After noticing the children slowing down, Noa suggests resting in the shade before continuing to the lookout. They choose a low wall under a broad tree beside the path, check that it leaves room for others, and sit down with the children.",
+      "storyPattern": {
+        "goal": "Choose a comfortable stopping place that lets a group rest without blocking others",
+        "relationship": "Two companions on an outing with children",
+        "interaction": "One favors continuing to a destination while the other explains why a pause is preferable and proposes a workable spot",
+        "outcome": "Agree to rest in the shade beside the path before continuing"
+      },
+      "edition": "bet"
     }
   ]
 }
