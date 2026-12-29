@@ -78113,6 +78113,1322 @@
         "outcome": "Connect the experience to the role and agree to continue with a practical interview task"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "playground-glass-report",
+      "domain": "municipal_services",
+      "scenario": "father_reports_glass_by_playground_path_worker_marks_spot_with_cone",
+      "lexicalThemes": [
+        "playground",
+        "broken glass",
+        "path",
+        "warning cone"
+      ],
+      "targetVocabulary": [
+        "זכוכית שבורה",
+        "ליד השביל",
+        "איפה",
+        "קונוס"
+      ],
+      "brief": "A father notices broken glass beside a playground path and tells a nearby municipal worker exactly where it is. The worker places a cone by the glass, and people can see it and be careful.",
+      "storyPattern": {
+        "goal": "Alert others to a small hazard beside a playground",
+        "relationship": "Parent at a playground and municipal worker nearby",
+        "interaction": "The parent tells the worker the exact location of the broken glass",
+        "outcome": "The worker puts a cone beside the glass so people see it and are careful"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "neighbors-book-shelf-exchange",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_place_book_exchange_shelf_by_noticeboard",
+      "lexicalThemes": [
+        "neighbors",
+        "book exchange",
+        "shared entrance",
+        "clear doorway"
+      ],
+      "targetVocabulary": [
+        "shelf",
+        "exchange",
+        "leave a book",
+        "doorway"
+      ],
+      "brief": "Two neighbors place a small shelf beside the building noticeboard for books they are ready to pass on. They keep the doorway clear.",
+      "storyPattern": {
+        "goal": "Set up a simple place for neighbors to exchange books",
+        "relationship": "Two neighbors sharing a building entrance",
+        "interaction": "Agree on a practical location that keeps the entrance usable",
+        "outcome": "Place the shelf beside the noticeboard with the doorway clear"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "friend-offers-practical-help-choice",
+      "domain": "family_friends",
+      "scenario": "A friend offers a choice between shopping help and a ride; the friend chooses the ride and arranges pickup after work.",
+      "lexicalThemes": [
+        "friends",
+        "practical help",
+        "shopping",
+        "ride"
+      ],
+      "targetVocabulary": [
+        "Would it help if",
+        "pick you up",
+        "after work",
+        "that would help"
+      ],
+      "brief": "Two friends discuss a busy afternoon. One offers help with shopping or a ride, and her friend chooses a ride. The friend offers to pick her up after work.",
+      "storyPattern": {
+        "goal": "Offer a friend a useful kind of practical help",
+        "relationship": "Two friends discussing a busy day",
+        "interaction": "Offer two concrete kinds of help and let the friend choose",
+        "outcome": "The friend chooses a ride, and the offer is made specific"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "tourist-marks-tour-endpoint",
+      "domain": "travel_day_trips",
+      "scenario": "Visitor asks the walking-tour organizer to circle the endpoint on her paper map",
+      "lexicalThemes": [
+        "walking tour",
+        "paper map",
+        "endpoint",
+        "meeting point"
+      ],
+      "targetVocabulary": [
+        "mark",
+        "circle",
+        "end point",
+        "map"
+      ],
+      "brief": "At the start of a walking tour, a visitor asks the organizer to mark the planned endpoint on her paper map. The organizer circles the endpoint, so the visitor can see where the tour finishes.",
+      "storyPattern": {
+        "goal": "Know where a walking tour will finish",
+        "relationship": "Visitor and tour organizer",
+        "interaction": "The visitor asks the organizer to show the endpoint on a paper map",
+        "outcome": "The organizer circles the endpoint, making it easy to identify"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "beginner-chooses-team-game-role",
+      "domain": "sports_recreation",
+      "scenario": "beginner_offers_to_keep_score_instead_of_playing_central_role_in_team_game",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "keeping score",
+        "group agreement"
+      ],
+      "targetVocabulary": [
+        "I’m still learning",
+        "keep score",
+        "points",
+        "instead of playing in the middle"
+      ],
+      "brief": "Before a casual team game, a beginner who is still learning the rules offers to keep track of the points instead of playing in the middle. The group agrees, and she starts counting.",
+      "storyPattern": {
+        "goal": "Find a useful way to join a team game while learning its rules",
+        "relationship": "A beginner and other adults playing casually",
+        "interaction": "Explain a preference and suggest a different contribution",
+        "outcome": "The group accepts the scorekeeping role, and the beginner begins tracking points"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "friends-take-group-photo",
+      "domain": "family_friends",
+      "scenario": "cousin_waits_for_uncle_before_group_photo",
+      "lexicalThemes": [
+        "family gathering",
+        "group photo",
+        "waiting",
+        "phone"
+      ],
+      "targetVocabulary": [
+        "תמונה של כולם",
+        "לחכות רגע",
+        "להגיע",
+        "טלפון",
+        "מדף"
+      ],
+      "brief": "At a family gathering, the cousin asks everyone to wait a moment for the uncle to arrive so everyone can be in the photo. When he arrives, she places the phone on a shelf and the group takes the picture.",
+      "storyPattern": {
+        "goal": "Include everyone in one group photo",
+        "relationship": "Relatives gathered for a family occasion",
+        "interaction": "Ask the group to wait briefly for the last person",
+        "outcome": "The group pauses, the phone is placed on a shelf, and everyone takes the picture"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "renter-moves-rug-for-walker",
+      "domain": "housing_landlord",
+      "scenario": "tenant_moves_small_entry_rug_that_catches_visitors_walker",
+      "lexicalThemes": [
+        "entryway",
+        "rug",
+        "walker",
+        "clear passage"
+      ],
+      "targetVocabulary": [
+        "catch",
+        "move aside",
+        "doorway",
+        "pass through"
+      ],
+      "brief": "A visitor arrives with a walker. Its wheels catch on a small rug by the doorway, so the tenant moves the rug aside and the visitor passes through.",
+      "storyPattern": {
+        "goal": "Clear a doorway so a visitor's walker can pass easily",
+        "relationship": "Tenant and visitor using a walker",
+        "interaction": "Notice the rug catching the wheels and move it out of the way",
+        "outcome": "The walker passes through the doorway without catching"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "event-asks-about-hearing-assistance",
+      "domain": "municipal_services",
+      "scenario": "visitor_uses_listening_device_at_neighborhood_talk",
+      "lexicalThemes": [
+        "public talk",
+        "hearing",
+        "organizer",
+        "listening device"
+      ],
+      "targetVocabulary": [
+        "I can’t hear clearly",
+        "speaker",
+        "listening device",
+        "hear better"
+      ],
+      "brief": "At a neighborhood talk, a visitor sitting in the back cannot hear the speaker well. The organizer gives her a small listening device, and she can hear the talk better.",
+      "storyPattern": {
+        "goal": "Hear a speaker more clearly during a public talk",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain the difficulty hearing from the current seat",
+        "outcome": "Use a listening device and hear the talk more clearly"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "resident-explains-missed-work-shift",
+      "domain": "work_pay",
+      "scenario": "employee_explains_wrong_notebook_start_time_and_corrects_it",
+      "lexicalThemes": [
+        "work shift",
+        "mistake",
+        "start time",
+        "personal notes"
+      ],
+      "targetVocabulary": [
+        "I wrote it down wrong",
+        "start time",
+        "my mistake",
+        "correct it"
+      ],
+      "brief": "An employee arrives late because she wrote the wrong shift start time in her personal notebook. She tells her supervisor honestly and corrects the time in her notes.",
+      "storyPattern": {
+        "goal": "Explain a small work mistake honestly and correct the note that caused it",
+        "relationship": "Employee and supervisor",
+        "interaction": "Admit the error and state its cause plainly",
+        "outcome": "The supervisor hears the explanation, and the employee corrects her personal note"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "driver-parking-machine-ticket",
+      "domain": "driving_parking",
+      "scenario": "driver_tells_attendant_ticket_is_stuck_and_attendant_releases_it",
+      "lexicalThemes": [
+        "parking machine",
+        "ticket",
+        "attendant",
+        "small output flap"
+      ],
+      "targetVocabulary": [
+        "parking machine",
+        "ticket stayed inside",
+        "small flap",
+        "ticket comes out"
+      ],
+      "brief": "Dana's parking ticket stays inside the parking machine. She tells a nearby attendant, who opens the small output flap and lets the ticket slide out.",
+      "storyPattern": {
+        "goal": "Retrieve a parking ticket held inside a machine",
+        "relationship": "Driver and nearby parking attendant",
+        "interaction": "Describe what happened to the ticket",
+        "outcome": "The attendant opens the output flap and the ticket comes out"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shared-cooking-labels-leftovers",
+      "domain": "food_cooking",
+      "scenario": "Roommates label a container of leftover lentil soup with the dish name",
+      "lexicalThemes": [
+        "roommates",
+        "leftovers",
+        "container",
+        "label"
+      ],
+      "targetVocabulary": [
+        "leftovers",
+        "container",
+        "label",
+        "lentil soup"
+      ],
+      "brief": "Two roommates put the leftover lentil soup in a container. They choose to write the dish name, rather than the date, on the lid.",
+      "storyPattern": {
+        "goal": "Make a container of leftovers easy to identify",
+        "relationship": "Two roommates tidying up after a meal",
+        "interaction": "Consider writing either the date or the dish name and agree which is more useful",
+        "outcome": "Write the dish name, lentil soup, on the container lid"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-jewelry-fastener-choice",
+      "domain": "creative_hobbies",
+      "scenario": "maker_compares_fasteners_for_a_handmade_necklace",
+      "lexicalThemes": [
+        "jewelry making",
+        "fasteners and clasps",
+        "stating a preference",
+        "testing and checking a result"
+      ],
+      "targetVocabulary": [
+        "clasp",
+        "fasten",
+        "spring clasp",
+        "magnetic",
+        "beads",
+        "secure",
+        "sample strand",
+        "test"
+      ],
+      "brief": "While making a necklace for a family celebration, the maker takes it to a hobbyist friend at a craft table because its clasp keeps opening. She explains that she wants to fasten it by herself. They compare a spring clasp and a magnetic clasp, test both on a short strand, and choose the spring clasp because it holds the beads better. She attaches it, checks it with a gentle tug, and wears the finished necklace to the celebration.",
+      "storyPattern": {
+        "goal": "Choose a fastener that is manageable to use and suitable for a handmade necklace",
+        "relationship": "An adult maker and a hobbyist friend sharing a craft table",
+        "interaction": "Explain a practical preference, compare two clasp options, and consider whether one will hold the heavier beads",
+        "outcome": "Test both options, choose the spring clasp, attach it, and check that it holds"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-heavy-parcel-collection",
+      "domain": "postal_parcels",
+      "scenario": "siblings_collect_and_carry_wide_parcel_home",
+      "lexicalThemes": [
+        "parcel collection",
+        "asking for help",
+        "showing a parcel is in her name",
+        "carrying a wide box together"
+      ],
+      "targetVocabulary": [
+        "parcel point",
+        "large parcel",
+        "in my name",
+        "show",
+        "wide",
+        "trolley",
+        "handles",
+        "carry together"
+      ],
+      "brief": "Michal asks her nearby brother to help collect a large parcel, confirms at the parcel point that he can help carry it, and they take the box together to her building entrance.",
+      "storyPattern": {
+        "goal": "Collect a bulky parcel and get it home without carrying it alone",
+        "relationship": "A resident collecting her parcel with help from her nearby brother",
+        "interaction": "She asks her brother to come, asks the clerk what she needs to show, and they adjust how they carry the box when it does not fit the small trolley",
+        "outcome": "The clerk identifies the parcel and says her brother can help outside; they carry it together to the building entrance"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-shopper-shows-tearing-bag",
+      "domain": "shopping_returns",
+      "scenario": "shopper_exchanges_a_torn_bag_for_a_larger_sturdier_one",
+      "lexicalThemes": [
+        "describing a product problem",
+        "exchanging a product",
+        "stating a preference and reason",
+        "comparing and testing alternatives"
+      ],
+      "targetVocabulary": [
+        "shopping bag",
+        "seam",
+        "tear",
+        "full",
+        "exchange",
+        "sturdy",
+        "handles",
+        "larger"
+      ],
+      "brief": "A shopper returns a reusable bag with a split seam, explains that it held ordinary groceries, and exchanges it for a larger sturdy bag after testing its handles with a few groceries.",
+      "storyPattern": {
+        "goal": "Resolve a product failure by exchanging it for a more suitable replacement",
+        "relationship": "Shopper and cashier handling a straightforward return",
+        "interaction": "Show where the product failed, explain its ordinary use, and choose between available remedies",
+        "outcome": "Test a stronger, larger replacement and exchange the damaged item"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "dialog-library-books-in-another-language",
+      "domain": "community_activities",
+      "scenario": "resident_offers_remaining_spanish_books_to_library_for_review",
+      "lexicalThemes": [
+        "library and community collections",
+        "asking about accepting books",
+        "checking titles and condition",
+        "offering and sorting books"
+      ],
+      "targetVocabulary": [
+        "ספרים",
+        "ספרייה",
+        "בספרדית",
+        "נקיים",
+        "רשימה",
+        "כבר יש לנו",
+        "לבדיקה"
+      ],
+      "brief": "At a neighborhood library, Noa asks librarian Gil if it accepts her clean Spanish-language books. They check a list on her phone, identify books the library already has, and leave the remaining books in a small bag for the collection team to review.",
+      "storyPattern": {
+        "goal": "Find out how to offer Spanish-language books to a local library collection",
+        "relationship": "A resident offering books and a librarian responsible for the collection",
+        "interaction": "Ask whether the books are welcome, clarify how they will be reviewed, and check titles together",
+        "outcome": "Identify books already in the collection and leave the remaining books in a small bag for review"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "dialog-cooking-roasted-vegetables-timing",
+      "domain": "food_cooking",
+      "scenario": "friends_cut_zucchini_thicker_and_roast_mixed_vegetables",
+      "lexicalThemes": [
+        "preparing vegetables",
+        "comparing cooking options",
+        "seasoning food",
+        "sharing kitchen tasks"
+      ],
+      "targetVocabulary": [
+        "vegetables",
+        "potatoes",
+        "carrots",
+        "zucchini",
+        "thick pieces",
+        "herbs",
+        "tray",
+        "oven",
+        "lemon"
+      ],
+      "brief": "Maya and Oren prepare a tray of mixed vegetables together, compare their sizes, cut the zucchini thicker, season the vegetables with herbs, and agree to add lemon at the table after checking the tray.",
+      "storyPattern": {
+        "goal": "Prepare mixed vegetables so they cook evenly without the zucchini falling apart",
+        "relationship": "Two friends cooking together at Maya's apartment",
+        "interaction": "Oren raises a concern about the smaller zucchini; Maya explains her preference, and they choose thicker pieces and discuss seasoning",
+        "outcome": "They spread the vegetables out on a tray, put it in the oven, and agree to check them together before adding lemon at the table"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "playground-glass-report",
+      "domain": "municipal_services",
+      "scenario": "parent_reports_broken_glass_beside_playground_path_and_worker_marks_it",
+      "lexicalThemes": [
+        "playground",
+        "broken glass",
+        "path",
+        "warning cone"
+      ],
+      "targetVocabulary": [
+        "broken glass",
+        "beside the path",
+        "watch out",
+        "cone"
+      ],
+      "brief": "A parent notices broken glass beside a playground path, tells a nearby municipal worker exactly where it is, and the worker marks the spot with a small cone so people can avoid it.",
+      "storyPattern": {
+        "goal": "Alert others to a small hazard beside a playground",
+        "relationship": "Parent at a playground and nearby municipal worker",
+        "interaction": "Point out the exact location of broken glass",
+        "outcome": "The worker marks the spot with a cone so people can avoid it"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "neighbors-book-shelf-exchange",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_place_book_exchange_shelf_beside_noticeboard",
+      "lexicalThemes": [
+        "neighbors",
+        "book exchange",
+        "shared entrance",
+        "clear walkway"
+      ],
+      "targetVocabulary": [
+        "מדף",
+        "להחליף ספרים",
+        "לוח מודעות",
+        "כניסה"
+      ],
+      "brief": "Two neighbors brought a small shelf to their building entrance and placed it beside the noticeboard, leaving the doorway clear so neighbors can exchange books.",
+      "storyPattern": {
+        "goal": "Set up a simple place for neighbors to exchange books",
+        "relationship": "Two neighbors sharing a building entrance",
+        "interaction": "Agree on a practical location that keeps the entrance usable",
+        "outcome": "Place the shelf beside the noticeboard with the doorway clear"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "tourist-marks-tour-endpoint",
+      "domain": "travel_day_trips",
+      "scenario": "visitor_asks_guide_to_mark_tour_endpoint_on_paper_map",
+      "lexicalThemes": [
+        "walking tour",
+        "paper map",
+        "tour endpoint",
+        "meeting point"
+      ],
+      "targetVocabulary": [
+        "mark",
+        "circle",
+        "endpoint",
+        "map"
+      ],
+      "brief": "At the start of a walking tour, a visitor asks the guide to mark the planned endpoint on her paper map. The guide circles it, so the visitor can see where the tour finishes.",
+      "storyPattern": {
+        "goal": "Know where the walking tour will finish",
+        "relationship": "Visitor and tour guide",
+        "interaction": "The visitor asks the guide to show the endpoint on a paper map",
+        "outcome": "The guide circles the endpoint, making it easy for the visitor to identify"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "beginner-chooses-team-game-role",
+      "domain": "sports_recreation",
+      "scenario": "beginner_offers_to_keep_score_instead_of_playing_central_role_in_team_game",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "keeping score",
+        "group agreement"
+      ],
+      "targetVocabulary": [
+        "I’m still learning",
+        "keep score",
+        "your turn",
+        "points"
+      ],
+      "brief": "Before a casual team game, a beginner who is still learning the rules offers to keep score instead of playing in the center. Her friends agree, and she starts recording the points.",
+      "storyPattern": {
+        "goal": "Find a useful way to join a team game while learning its rules",
+        "relationship": "Beginner and other adults playing casually",
+        "interaction": "Explain a preference and suggest a different contribution",
+        "outcome": "The group accepts the scorekeeping role, and the beginner begins tracking points"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "friends-take-group-photo",
+      "domain": "family_friends",
+      "scenario": "cousin_waits_for_last_relative_before_setting_up_group_photo",
+      "lexicalThemes": [
+        "family gathering",
+        "group photo",
+        "waiting",
+        "phone and timer"
+      ],
+      "targetVocabulary": [
+        "להצטלם",
+        "לחכות",
+        "להגיע",
+        "טלפון",
+        "טיימר"
+      ],
+      "brief": "At a family gathering, a cousin asks everyone to wait until the last relative arrives, then sets her phone on a shelf and starts the timer for a group photo.",
+      "storyPattern": {
+        "goal": "Include everyone in one group photo",
+        "relationship": "Relatives gathered for a family occasion",
+        "interaction": "A cousin asks the group to wait until the last relative arrives",
+        "outcome": "The cousin sets the phone on a shelf and starts the timer for the group photo"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "renter-moves-rug-for-walker",
+      "domain": "housing_landlord",
+      "scenario": "tenant_moves_entry_rug_to_clear_doorway_for_visitors_walker",
+      "lexicalThemes": [
+        "entryway",
+        "rug",
+        "walker",
+        "clear passage"
+      ],
+      "targetVocabulary": [
+        "catch",
+        "move aside",
+        "doorway",
+        "pass through"
+      ],
+      "brief": "A tenant moves a small rug after it catches the front wheels of her visitor’s walker, clearing the doorway so the walker can pass.",
+      "storyPattern": {
+        "goal": "Clear a doorway so a visitor's walker can pass easily",
+        "relationship": "Tenant and visitor using a walker",
+        "interaction": "Notice the rug catching the wheels and move it out of the way",
+        "outcome": "The walker passes through the doorway without catching"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "event-asks-about-hearing-assistance",
+      "domain": "municipal_services",
+      "scenario": "visitor_uses_receiver_to_hear_neighborhood_talk",
+      "lexicalThemes": [
+        "public talk",
+        "hearing",
+        "organizer",
+        "listening receiver"
+      ],
+      "targetVocabulary": [
+        "hear clearly",
+        "speaker",
+        "receiver",
+        "hear better"
+      ],
+      "brief": "At a neighborhood talk, a visitor seated at the back tells the organizer that she cannot hear the speaker clearly. He brings her a small listening receiver, and she hears the talk better.",
+      "storyPattern": {
+        "goal": "Hear a speaker more clearly during a public talk",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Tell the organizer it is hard to hear from the back",
+        "outcome": "Use a listening receiver and hear the talk more clearly"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "resident-explains-missed-work-shift",
+      "domain": "work_pay",
+      "scenario": "employee_admits_wrong_shift_start_time_in_notebook_and_corrects_it",
+      "lexicalThemes": [
+        "work shift",
+        "mistake",
+        "start time",
+        "personal notes"
+      ],
+      "targetVocabulary": [
+        "I wrote it down wrong",
+        "start time",
+        "my mistake",
+        "correct it"
+      ],
+      "brief": "An employee tells her supervisor she arrived late because she wrote the wrong shift start time in her personal notebook, then corrects the note.",
+      "storyPattern": {
+        "goal": "Explain a small work mistake honestly and correct the note that caused it",
+        "relationship": "Employee and supervisor",
+        "interaction": "Admit the error and state its cause plainly",
+        "outcome": "The supervisor hears the explanation, and the employee corrects her personal note"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "driver-parking-machine-ticket",
+      "domain": "driving_parking",
+      "scenario": "driver_gets_ticket_back_from_parking_machine",
+      "lexicalThemes": [
+        "parking machine",
+        "ticket",
+        "parking attendant",
+        "output flap"
+      ],
+      "targetVocabulary": [
+        "kept my ticket",
+        "parking machine",
+        "flap",
+        "slide out"
+      ],
+      "brief": "Yesterday, a driver parked in a lot, noticed the parking machine had kept her ticket, and told a nearby attendant. The attendant opened the small output flap, and the ticket slid out.",
+      "storyPattern": {
+        "goal": "Retrieve a parking ticket held inside a machine",
+        "relationship": "Driver and nearby parking attendant",
+        "interaction": "Describe what happened to the ticket",
+        "outcome": "The attendant opens the output flap and the ticket comes out"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shared-cooking-labels-leftovers",
+      "domain": "food_cooking",
+      "scenario": "roommates_label_container_of_leftover_lentil_soup_with_dish_name",
+      "lexicalThemes": [
+        "roommates",
+        "leftovers",
+        "container",
+        "label",
+        "lentil soup"
+      ],
+      "targetVocabulary": [
+        "שאריות",
+        "קופסה",
+        "מכסה",
+        "שם המנה",
+        "מרק עדשים"
+      ],
+      "brief": "Two roommates put leftover lentil soup in a container, consider whether to label it with the date or dish name, and write the dish name on the lid.",
+      "storyPattern": {
+        "goal": "Make a container of leftovers easy to identify",
+        "relationship": "Two roommates tidying up after a meal",
+        "interaction": "Offer two simple label choices and agree which is more useful",
+        "outcome": "Write the dish name on the container lid"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shopper-tests-umbrella-opening",
+      "domain": "shopping_returns",
+      "scenario": "shopper_tests_compact_umbrella_opening_before_purchase",
+      "lexicalThemes": [
+        "shopping",
+        "umbrella",
+        "opening and closing",
+        "ease of use"
+      ],
+      "targetVocabulary": [
+        "compact umbrella",
+        "button",
+        "open",
+        "easy to use"
+      ],
+      "brief": "A shopper asks to test a compact umbrella in the shop before buying it, because she wants to open it with one hand. She presses the button, and it opens easily.",
+      "storyPattern": {
+        "goal": "Check that a compact umbrella opens easily before buying it",
+        "relationship": "Shopper choosing an umbrella for herself",
+        "interaction": "Explain a preference for one-handed use and test the umbrella by pressing its button",
+        "outcome": "The umbrella opens smoothly"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-jewelry-fastener-choice",
+      "domain": "creative_hobbies",
+      "scenario": "maker_tests_and_chooses_a_clasp_for_a_handmade_necklace",
+      "lexicalThemes": [
+        "jewelry making",
+        "clasps and fasteners",
+        "stating a practical preference",
+        "testing and checking a result"
+      ],
+      "targetVocabulary": [
+        "שרשרת",
+        "סוגר",
+        "סוגר קפיצי",
+        "סוגר מגנטי",
+        "חרוזים",
+        "לסגור",
+        "לבדוק",
+        "לחבר"
+      ],
+      "brief": "A maker brings a handmade necklace with a loose clasp to her hobbyist friend at a craft table. She explains that she wants to fasten it by herself, compares spring and magnetic clasps, tests both on a short strand, chooses the spring clasp, and checks that it holds.",
+      "storyPattern": {
+        "goal": "Choose a clasp that is manageable to use and suitable for a handmade necklace",
+        "relationship": "An adult maker and her hobbyist friend sharing a craft table",
+        "interaction": "The maker explains her preference, compares two clasp options, and considers the concern about holding heavier beads securely",
+        "outcome": "They test both clasps on a short strand; the maker chooses and attaches the spring clasp, then checks that it stays closed"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-heavy-parcel-collection",
+      "domain": "postal_parcels",
+      "scenario": "sibling_helps_collect_and_carry_oversized_parcel_home",
+      "lexicalThemes": [
+        "parcel collection",
+        "asking what identification to show",
+        "asking family for practical help",
+        "carrying a large box together"
+      ],
+      "targetVocabulary": [
+        "parcel point",
+        "box",
+        "in my name",
+        "identification",
+        "heavy",
+        "wide",
+        "trolley",
+        "carry together",
+        "handles"
+      ],
+      "brief": "A resident asks her nearby brother to help collect a large parcel. At the parcel point she confirms what to show and learns he can help carry it outside. When the box does not fit on the small trolley, they carry it together by its handles to her building entrance.",
+      "storyPattern": {
+        "goal": "Collect a bulky parcel and get it home without carrying it alone",
+        "relationship": "A resident collecting her parcel with help from her nearby brother",
+        "interaction": "She explains her need for help, asks what to show at the counter, and coordinates a shared carry when the box does not fit on the trolley",
+        "outcome": "The clerk identifies the parcel and confirms her brother can help; they carry it together to the building entrance"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-shopper-shows-tearing-bag",
+      "domain": "shopping_returns",
+      "scenario": "shopper_exchanges_a_split_seam_bag_for_a_tested_larger_model",
+      "lexicalThemes": [
+        "describing a product problem",
+        "returns and exchanges",
+        "stating a preference with a reason",
+        "comparing and testing alternatives"
+      ],
+      "targetVocabulary": [
+        "reusable bag",
+        "seam",
+        "tear",
+        "full",
+        "exchange",
+        "sturdy",
+        "handles",
+        "fit"
+      ],
+      "brief": "A shopper returns to the shop with a reusable bag whose seam split during ordinary use. She explains the problem, chooses a sturdier and larger replacement, tests it with a few groceries, and exchanges the damaged bag.",
+      "storyPattern": {
+        "goal": "Resolve a product failure by exchanging it for a more suitable replacement",
+        "relationship": "Shopper and cashier handling a straightforward return",
+        "interaction": "Show where the bag failed, explain its ordinary use, and choose a replacement",
+        "outcome": "Test a stronger, larger replacement and exchange the damaged bag"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "dialog-library-books-in-another-language",
+      "domain": "community_activities",
+      "scenario": "resident_offers_remaining_spanish_novels_for_library_review",
+      "lexicalThemes": [
+        "library and community collections",
+        "asking about donations",
+        "checking titles together",
+        "sorting books for review"
+      ],
+      "targetVocabulary": [
+        "donate",
+        "collection",
+        "novel",
+        "good condition",
+        "edition",
+        "list",
+        "already have",
+        "review"
+      ],
+      "brief": "Noa asks librarian Gil whether the neighborhood library accepts donated Spanish novels. They check a phone list together, identify books already in the collection, and leave the remaining books for the collection team to review.",
+      "storyPattern": {
+        "goal": "Find out how to offer useful Spanish novels to a local community collection",
+        "relationship": "A resident offering books and a librarian responsible for collection decisions",
+        "interaction": "Ask whether Spanish novels are welcome, clarify how selection works, and review titles together before bringing the remaining books",
+        "outcome": "Identify titles already held, leave the other books for the collection team to review, and understand that acceptance is not yet decided"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "dialog-cooking-roasted-vegetables-timing",
+      "domain": "food_cooking",
+      "scenario": "friends_adjust_cut_sizes_to_roast_mixed_vegetables_evenly",
+      "lexicalThemes": [
+        "preparing vegetables",
+        "explaining a cooking preference",
+        "comparing options",
+        "sharing a kitchen task"
+      ],
+      "targetVocabulary": [
+        "cut into pieces",
+        "thick",
+        "small",
+        "brown",
+        "fall apart",
+        "season",
+        "herbs",
+        "spread out"
+      ],
+      "brief": "Maya and Oren prepare a tray of roasted vegetables together. They cut the zucchini thicker so it can cook with the larger potato and carrot pieces, season the vegetables with herbs, and save the lemon for serving.",
+      "storyPattern": {
+        "goal": "Prepare mixed vegetables so they cook evenly while preserving the preferred texture",
+        "relationship": "Two friends cooking together in one friend’s kitchen",
+        "interaction": "Raise a concern about different cooking times, compare possible adjustments, and explain a preference about seasoning",
+        "outcome": "Adjust the cut sizes, arrange the vegetables with space, and agree to check them together before adding lemon at the table"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "playground-glass-report",
+      "domain": "municipal_services",
+      "scenario": "parent_reports_broken_glass_beside_playground_path_and_worker_places_cone",
+      "lexicalThemes": [
+        "playground",
+        "broken glass",
+        "path",
+        "warning cone"
+      ],
+      "targetVocabulary": [
+        "broken glass",
+        "beside the path",
+        "be careful",
+        "cone"
+      ],
+      "brief": "At a playground, a parent spots broken glass beside the path and tells a nearby municipal worker where it is. The worker places a cone beside the glass so people can see it and walk around the spot.",
+      "storyPattern": {
+        "goal": "Alert others to a small hazard beside a playground",
+        "relationship": "Parent at a playground and municipal worker nearby",
+        "interaction": "Point out the exact location of the broken glass",
+        "outcome": "The worker marks the spot with a cone so people can avoid it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "neighbors-book-shelf-exchange",
+      "domain": "neighbors_building",
+      "scenario": "neighbors_set_up_book_exchange_shelf_by_noticeboard",
+      "lexicalThemes": [
+        "neighbors",
+        "book exchange",
+        "shared entrance",
+        "clear walkway"
+      ],
+      "targetVocabulary": [
+        "shelf",
+        "exchange",
+        "leave a book",
+        "doorway"
+      ],
+      "brief": "Two neighbors bring a small shelf to the building entrance and agree to use it for books they are ready to pass on. They place it beside the noticeboard, leaving the doorway clear.",
+      "storyPattern": {
+        "goal": "Set up a simple place for neighbors to exchange books",
+        "relationship": "Two neighbors sharing a building entrance",
+        "interaction": "Agree on a practical location that keeps the entrance usable",
+        "outcome": "Place the shelf beside the noticeboard with the doorway clear"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "friend-offers-practical-help-choice",
+      "domain": "family_friends",
+      "scenario": "A friend with a busy afternoon chooses a ride instead of shopping help, and the offer is set for after work.",
+      "lexicalThemes": [
+        "friends",
+        "practical help",
+        "shopping",
+        "rides",
+        "after work"
+      ],
+      "targetVocabulary": [
+        "help with shopping",
+        "give someone a ride",
+        "choose",
+        "pick someone up",
+        "after work"
+      ],
+      "brief": "A woman offers her busy friend a choice between help with shopping and a ride. Her friend chooses the ride, and the woman offers to pick her up after work.",
+      "storyPattern": {
+        "goal": "Offer a friend a useful kind of practical help",
+        "relationship": "Two friends discussing a busy day",
+        "interaction": "Offer two concrete kinds of help and let the friend choose",
+        "outcome": "The friend chooses a ride, and the offer is made specific: pickup after work"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "tourist-marks-tour-endpoint",
+      "domain": "travel_day_trips",
+      "scenario": "visitor_asks_tour_organizer_to_mark_the_end_point_on_paper_map",
+      "lexicalThemes": [
+        "walking tour",
+        "paper map",
+        "endpoint",
+        "meeting point"
+      ],
+      "targetVocabulary": [
+        "mark",
+        "circle",
+        "end point",
+        "map"
+      ],
+      "brief": "At the start of a walking tour, a visitor asks the organizer to mark the planned endpoint on her paper map. The organizer circles it, so she can easily see where the tour will finish.",
+      "storyPattern": {
+        "goal": "Know where a walking tour will finish",
+        "relationship": "Visitor and tour organizer",
+        "interaction": "The visitor asks the organizer to show the endpoint on a paper map",
+        "outcome": "The organizer circles the endpoint, making it easy to identify"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "beginner-chooses-team-game-role",
+      "domain": "sports_recreation",
+      "scenario": "Yael offers to keep score in a casual team game",
+      "lexicalThemes": [
+        "team game",
+        "beginner",
+        "learning rules",
+        "keeping score",
+        "group agreement"
+      ],
+      "targetVocabulary": [
+        "עדיין לומדת את הכללים",
+        "לרשום את הנקודות",
+        "באמצע",
+        "מסכימים"
+      ],
+      "brief": "Before a casual team game, Yael says she is still learning the rules and offers to keep track of the points instead of playing in the middle. The others agree, and she starts recording the points.",
+      "storyPattern": {
+        "goal": "Find a useful way to join a team game while learning its rules",
+        "relationship": "A beginner and other adults playing casually",
+        "interaction": "Explain a preference and suggest a different contribution",
+        "outcome": "The group accepts the scorekeeping role, and the beginner begins tracking points"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "friends-take-group-photo",
+      "domain": "family_friends",
+      "scenario": "cousins_wait_for_uncle's_son_then_set_up_a_group_photo",
+      "lexicalThemes": [
+        "family gathering",
+        "group photo",
+        "waiting for a relative",
+        "phone timer"
+      ],
+      "targetVocabulary": [
+        "group photo",
+        "wait a moment",
+        "everyone is here",
+        "set the timer"
+      ],
+      "brief": "At a family gathering, the cousins pause before taking a group photo so the last relative can arrive. Once he arrives, one cousin places the phone on a shelf and starts the timer.",
+      "storyPattern": {
+        "goal": "Include everyone in one group photo",
+        "relationship": "Relatives gathered for a family occasion",
+        "interaction": "One cousin asks the group to wait briefly for the last person",
+        "outcome": "The group pauses, then the phone is placed on a shelf and the timer is started"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "renter-moves-rug-for-walker",
+      "domain": "housing_landlord",
+      "scenario": "tenant_moves_small_entry_rug_that_catches_visitors_walker",
+      "lexicalThemes": [
+        "entryway",
+        "rug",
+        "walker",
+        "clear passage"
+      ],
+      "targetVocabulary": [
+        "catch",
+        "move aside",
+        "doorway",
+        "pass through"
+      ],
+      "brief": "A tenant notices that a small rug catches the front wheels of her visitor’s walker near the doorway. She rolls the rug aside, and the walker passes through without catching.",
+      "storyPattern": {
+        "goal": "Clear a doorway so a visitor's walker can pass easily",
+        "relationship": "Tenant and visitor using a walker",
+        "interaction": "Notice the rug catching the wheels and move it out of the way",
+        "outcome": "The walker passes through the doorway without catching"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "event-asks-about-hearing-assistance",
+      "domain": "municipal_services",
+      "scenario": "visitor_tells_event_organizer_she_cannot_hear_speaker_and_uses_listening_receiver",
+      "lexicalThemes": [
+        "public talk",
+        "hearing",
+        "organizer",
+        "listening device"
+      ],
+      "targetVocabulary": [
+        "I can’t hear clearly",
+        "speaker",
+        "listening device",
+        "try this"
+      ],
+      "brief": "At a neighborhood talk, a visitor sitting in the back tells the organizer that she cannot hear the speaker clearly. The organizer brings her a small listening device, and she hears the talk better.",
+      "storyPattern": {
+        "goal": "Hear a speaker more clearly during a public talk",
+        "relationship": "Visitor and event organizer",
+        "interaction": "Explain the difficulty hearing from the current seat",
+        "outcome": "Use a listening device and hear the talk more clearly"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "resident-explains-missed-work-shift",
+      "domain": "work_pay",
+      "scenario": "employee_admits_wrong_shift_start_time_in_personal_notebook_and_corrects_it",
+      "lexicalThemes": [
+        "work shift",
+        "mistake",
+        "start time",
+        "personal notes"
+      ],
+      "targetVocabulary": [
+        "רשמתי לא נכון",
+        "שעת התחלה",
+        "טעות שלי",
+        "לתקן"
+      ],
+      "brief": "An employee arrives late after writing the wrong shift start time in her personal notebook. She honestly explains the mistake to her supervisor and corrects the time in her notes.",
+      "storyPattern": {
+        "goal": "Explain a small work mistake honestly and correct the note that caused it",
+        "relationship": "Employee and supervisor",
+        "interaction": "Admit the error and state its cause plainly",
+        "outcome": "The supervisor hears the explanation, and the employee corrects her personal note"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "driver-parking-machine-ticket",
+      "domain": "driving_parking",
+      "scenario": "driver_reports_parking_machine_kept_ticket_and_attendant_releases_it",
+      "lexicalThemes": [
+        "parking machine",
+        "ticket",
+        "attendant",
+        "output flap"
+      ],
+      "targetVocabulary": [
+        "kept my ticket",
+        "parking machine",
+        "flap",
+        "slide out"
+      ],
+      "brief": "A driver reports that the parking machine kept her ticket. A nearby attendant opens the output flap, and the ticket slides out.",
+      "storyPattern": {
+        "goal": "Retrieve a parking ticket held inside a machine",
+        "relationship": "Driver and nearby parking attendant",
+        "interaction": "Describe what happened to the ticket",
+        "outcome": "The attendant opens the output flap and the ticket comes out"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "shared-cooking-labels-leftovers",
+      "domain": "food_cooking",
+      "scenario": "roommates_label_container_of_leftover_lentil_soup_with_dish_name",
+      "lexicalThemes": [
+        "roommates",
+        "leftovers",
+        "container",
+        "label"
+      ],
+      "targetVocabulary": [
+        "leftovers",
+        "container",
+        "label",
+        "lentil soup"
+      ],
+      "brief": "After a meal, two roommates put the leftover lentil soup in a container. One asks whether to write the date or the dish name, they agree on the dish name, and write “lentil soup” on the lid.",
+      "storyPattern": {
+        "goal": "Make a container of leftovers easy to identify",
+        "relationship": "Two roommates tidying up after a meal",
+        "interaction": "Offer the date and dish name as label choices, then agree which is more useful",
+        "outcome": "Write the dish name on the container lid"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-jewelry-fastener-choice",
+      "domain": "creative_hobbies",
+      "scenario": "maker_compares_fasteners_for_a_handmade_necklace",
+      "lexicalThemes": [
+        "jewelry making",
+        "fasteners and clasps",
+        "stating a preference",
+        "testing and checking a result"
+      ],
+      "targetVocabulary": [
+        "clasp",
+        "fasten",
+        "spring clasp",
+        "magnetic",
+        "beads",
+        "secure",
+        "sample strand",
+        "test"
+      ],
+      "brief": "A maker finishes a handmade necklace for a family celebration, compares spring and magnetic clasps with a hobbyist friend, tests both on a sample strand, chooses the spring clasp, and checks that it holds.",
+      "storyPattern": {
+        "goal": "Choose a fastener that is easy to use alone and secure enough for a handmade necklace",
+        "relationship": "An adult maker and a hobbyist friend sharing a craft table",
+        "interaction": "Explain a practical preference, compare two clasps, and consider whether the magnetic clasp can hold the heavier beads securely",
+        "outcome": "Test both clasps, choose the spring clasp, and check that it holds"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-heavy-parcel-collection",
+      "domain": "postal_parcels",
+      "scenario": "siblings_collect_and_carry_an_oversized_parcel_together",
+      "lexicalThemes": [
+        "parcel collection",
+        "explaining a practical need",
+        "asking what to show at a counter",
+        "handling and carrying a bulky box"
+      ],
+      "targetVocabulary": [
+        "parcel",
+        "collection point",
+        "in my name",
+        "counter",
+        "box",
+        "trolley",
+        "wide",
+        "carry together"
+      ],
+      "brief": "A resident asks her nearby brother to help collect a large parcel, checks what she needs to show at the counter, and they carry the oversized box together to her building entrance.",
+      "storyPattern": {
+        "goal": "Collect a bulky parcel and get it home without carrying it alone",
+        "relationship": "A resident collecting her parcel with help from her nearby brother",
+        "interaction": "She explains that the parcel is in her name and asks what she needs to show; the clerk identifies it and confirms her brother can help carry it, then the siblings coordinate when the box does not fit on the trolley",
+        "outcome": "They collect the parcel and carry it together to the building entrance"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "everyday-shopper-shows-tearing-bag",
+      "domain": "shopping_returns",
+      "scenario": "shopper_explains_a_reusable_bag_seam_failed_under_normal_load",
+      "lexicalThemes": [
+        "describing a product problem",
+        "returns and exchanges",
+        "stating a preference with a reason",
+        "comparing and testing alternatives"
+      ],
+      "targetVocabulary": [
+        "reusable bag",
+        "seam",
+        "tear",
+        "full",
+        "exchange",
+        "sturdy",
+        "handles",
+        "fit"
+      ],
+      "brief": "Michal returns a reusable shopping bag with a split seam, explains it carried ordinary groceries, and exchanges it for a larger sturdy bag after testing the handles.",
+      "storyPattern": {
+        "goal": "Resolve a product failure by exchanging it for a more suitable replacement",
+        "relationship": "Shopper and cashier handling a straightforward return",
+        "interaction": "Show where the product failed, explain its ordinary use, and choose between available remedies",
+        "outcome": "Test a stronger, larger replacement and exchange the damaged item"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "dialog-library-books-in-another-language",
+      "domain": "community_activities",
+      "scenario": "resident_offers_spanish_novels_to_neighborhood_library_for_review",
+      "lexicalThemes": [
+        "library and community collections",
+        "asking about acceptance",
+        "clarifying condition and selection",
+        "offering and sorting books"
+      ],
+      "targetVocabulary": [
+        "donate",
+        "collection",
+        "novel",
+        "in good condition",
+        "edition",
+        "representative titles",
+        "already have",
+        "review"
+      ],
+      "brief": "At a neighborhood library, Noa asks librarian Gil whether it accepts Spanish novels. Gil explains that books in other languages may be considered if they are in good condition and suit the collection. They review Noa’s phone list, identify titles already held, and Noa leaves the remaining books in a smaller bag for the collection team to review.",
+      "storyPattern": {
+        "goal": "Find out how to offer a set of useful books to a local community collection",
+        "relationship": "A resident offering books and a librarian responsible for collection decisions",
+        "interaction": "Ask whether Spanish novels are welcome, clarify the selection process, review the list together, and respond to the librarian’s practical suggestion",
+        "outcome": "Identify titles already held, leave the remaining books in a smaller bag for review, and understand that acceptance is not guaranteed"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-29",
+      "storyId": "dialog-cooking-roasted-vegetables-timing",
+      "domain": "food_cooking",
+      "scenario": "friends_adjust_cut_sizes_to_roast_mixed_vegetables_evenly",
+      "lexicalThemes": [
+        "preparing vegetables",
+        "explaining a cooking preference",
+        "comparing options",
+        "dividing a shared kitchen task"
+      ],
+      "targetVocabulary": [
+        "cut into pieces",
+        "thick",
+        "small",
+        "brown",
+        "fall apart",
+        "season",
+        "herbs",
+        "spread out"
+      ],
+      "brief": "Maya and Oren prepare a tray of mixed vegetables in Maya's kitchen. They notice that the zucchini is cut much smaller than the potatoes and carrots, compare adding it later with cutting it thicker, and choose thicker pieces. They season the vegetables with herbs, keep the lemon for serving, spread the vegetables out on the tray, and agree to check them together before adding lemon at the table.",
+      "storyPattern": {
+        "goal": "Prepare mixed vegetables so they cook evenly while preserving the preferred texture",
+        "relationship": "Two friends cooking together in one friend's kitchen",
+        "interaction": "Raise a concern about different cooking times, compare possible adjustments, and explain a preference about seasoning",
+        "outcome": "Adjust the cut sizes, arrange the vegetables with space, and agree when to add the finishing ingredient"
+      },
+      "edition": "bet"
     }
   ]
 }
