@@ -1,7 +1,7 @@
 # Shared generated-scenario diversity guide
 
 Apply this guide to EVERYDAY, DIALOG, and individual SHORTS together.
-Start with the supplied concrete activities, including on retries and same-day appends. If the request gives only domain preferences, choose a fresh concrete activity within an allowed domain.
+Start with the supplied concrete activities, including on retries and same-day appends. Choose one per numbered line and use that activity's domain. If the request gives only domain preferences, choose a fresh concrete activity within an allowed domain.
 Keep the canonical domains, format contracts, and recent-scenario exclusions. A useful fresh activity takes priority over a pool target.
 
 Before drafting detailed briefs, choose each scenario's goal, relationship, interaction, and outcome in `everydayMeta.storyPattern`.
@@ -11,6 +11,8 @@ Compare the proposed patterns with each other and with the supplied recent and s
 If several differ mainly in objects or locations, change what happens before expanding their briefs.
 A new domain or format alone does not make a new plot.
 Keep useful repeated vocabulary while varying goals, relationships, actions, and results.
+
+Compare the sequence of actions before deciding on a setting. If the batch already has a problem, suggestion and agreement, give the next story a different shape. Try an observation that changes a memory, a preference that surprises a friend, an unsuccessful attempt, or a moment of recognition. Let the outcome record what actually happens, including uncertainty or disagreement. Vary the ending even when the activities are different.
 
 Choose a specific thing the learner needs to say or understand, independently of the domain. Reflect it in the pattern's interaction.
 Across the issue, vary that purpose: express a preference and give a reason, decline an offer politely, admit a mistake, disagree and propose a compromise, explain how something works, react to a discovery, or pass on what someone said.

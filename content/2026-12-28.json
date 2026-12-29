@@ -5939,7 +5939,7 @@
           "slug": "neighbors-record-water-damage-for-an-insurance-claim",
           "type": "dialog",
           "category": "everyday",
-          "brief": "Yael and her neighbor Amir inspect a damp patch on their shared stairwell wall. They compare what they have noticed without guessing at the cause, take photographs from the same spot, write down when they noticed the change, and agree that Yael will ask her insurer what information is useful while Amir keeps a copy.",
+          "brief": "Yael and Amir look at a damp patch in the stairwell, take photos, and note when they saw it. Yael plans to send the photos and note to her insurer. Amir spots more peeling paint.",
           "everydayMeta": {
             "domain": "insurance_claims",
             "scenario": "neighbors_document_a_new_stairwell_damp_patch_without_guessing_its_cause",
@@ -5963,7 +5963,7 @@
               "goal": "Record visible damage carefully while avoiding assumptions about its cause or coverage",
               "relationship": "Two neighbors inspecting a shared stairwell wall; one plans to contact her insurer",
               "interaction": "Compare observations, clarify what is known and unknown, and agree on a useful record of the damage",
-              "outcome": "Take matching photographs and note when the change was noticed; Yael contacts her insurer and Amir keeps a copy"
+              "outcome": "Yael will contact the insurer and Amir points out another detail to photograph."
             },
             "dialogSpeakers": [
               "יעל",
@@ -6018,11 +6018,75 @@
             ],
             "teaser": [
               {
-                "text": "יעל ואמיר רואים כתם רטוב בקיר המדרגות ומתעדים אותו.",
+                "text": "יעל",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "Яэль",
+                  "en": "Yael"
+                }
+              },
+              {
+                "text": "ואמיר",
+                "type": "properNoun",
+                "translations": {
+                  "ru": "и Амир",
+                  "en": "and Amir"
+                }
+              },
+              {
+                "text": "רואים",
                 "type": "word",
                 "translations": {
-                  "ru": "Яэль и Амир видят влажное пятно на стене лестничной клетки и фиксируют его.",
-                  "en": "Yael and Amir see a damp patch on the stairwell wall and document it."
+                  "ru": "видят",
+                  "en": "see"
+                }
+              },
+              {
+                "text": "כתם",
+                "type": "word",
+                "translations": {
+                  "ru": "пятно",
+                  "en": "a patch"
+                }
+              },
+              {
+                "text": "רטוב",
+                "type": "word",
+                "translations": {
+                  "ru": "влажное",
+                  "en": "damp"
+                }
+              },
+              {
+                "text": "על",
+                "type": "word",
+                "translations": {
+                  "ru": "на",
+                  "en": "on"
+                }
+              },
+              {
+                "text": "הקיר",
+                "type": "word",
+                "translations": {
+                  "ru": "стене",
+                  "en": "the wall"
+                }
+              },
+              {
+                "text": "בחדר המדרגות",
+                "type": "expression",
+                "translations": {
+                  "ru": "на лестничной клетке",
+                  "en": "in the stairwell"
+                }
+              },
+              {
+                "text": ".",
+                "type": "separator",
+                "translations": {
+                  "ru": "",
+                  "en": ""
                 }
               }
             ],
@@ -6069,19 +6133,27 @@
                   }
                 },
                 {
-                  "text": "בקיר",
+                  "text": "על",
                   "type": "word",
                   "translations": {
-                    "ru": "на стене",
-                    "en": "on the wall"
+                    "ru": "на",
+                    "en": "on"
                   }
                 },
                 {
-                  "text": "המדרגות",
+                  "text": "הקיר",
                   "type": "word",
                   "translations": {
-                    "ru": "лестницы",
-                    "en": "of the stairwell"
+                    "ru": "стене",
+                    "en": "the wall"
+                  }
+                },
+                {
+                  "text": "בחדר המדרגות",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "на лестничной клетке",
+                    "en": "in the stairwell"
                   }
                 },
                 {
@@ -6703,14 +6775,6 @@
                   }
                 },
                 {
-                  "text": "גם",
-                  "type": "word",
-                  "translations": {
-                    "ru": "тоже",
-                    "en": "also"
-                  }
-                },
-                {
                   "text": "אני",
                   "type": "word",
                   "translations": {
@@ -6719,59 +6783,11 @@
                   }
                 },
                 {
-                  "text": "אכתוב",
-                  "type": "word",
-                  "translations": {
-                    "ru": "запишу",
-                    "en": "will write down"
-                  }
-                },
-                {
-                  "text": "מתי",
-                  "type": "word",
-                  "translations": {
-                    "ru": "когда",
-                    "en": "when"
-                  }
-                },
-                {
-                  "text": "שמתי",
-                  "type": "word",
-                  "translations": {
-                    "ru": "я заметил",
-                    "en": "I noticed"
-                  }
-                },
-                {
-                  "text": "לב",
-                  "type": "word",
-                  "translations": {
-                    "ru": "внимание",
-                    "en": "notice"
-                  }
-                },
-                {
-                  "text": "לכתם",
-                  "type": "word",
-                  "translations": {
-                    "ru": "на пятно",
-                    "en": "the patch"
-                  }
-                },
-                {
-                  "text": ".",
-                  "type": "separator",
-                  "translations": {
-                    "ru": "",
-                    "en": ""
-                  }
-                },
-                {
                   "text": "אשמור",
                   "type": "word",
                   "translations": {
                     "ru": "сохраню",
-                    "en": "I'll keep"
+                    "en": "will keep"
                   }
                 },
                 {
@@ -6783,39 +6799,47 @@
                   }
                 },
                 {
-                  "text": "אם",
-                  "type": "word",
-                  "translations": {
-                    "ru": "если",
-                    "en": "if"
-                  }
-                },
-                {
-                  "text": "הבניין",
-                  "type": "word",
-                  "translations": {
-                    "ru": "зданию",
-                    "en": "the building"
-                  }
-                },
-                {
-                  "text": "יצטרך",
-                  "type": "word",
-                  "translations": {
-                    "ru": "понадобится",
-                    "en": "needs"
-                  }
-                },
-                {
-                  "text": "אותה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "её",
-                    "en": "it"
-                  }
-                },
-                {
                   "text": ".",
+                  "type": "separator",
+                  "translations": {
+                    "ru": "",
+                    "en": ""
+                  }
+                },
+                {
+                  "text": "תשלחי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "пришлёшь",
+                    "en": "will you send"
+                  }
+                },
+                {
+                  "text": "לי",
+                  "type": "word",
+                  "translations": {
+                    "ru": "мне",
+                    "en": "me"
+                  }
+                },
+                {
+                  "text": "את",
+                  "type": "word",
+                  "translations": {
+                    "ru": "показатель прямого дополнения",
+                    "en": "direct object marker"
+                  }
+                },
+                {
+                  "text": "התמונות",
+                  "type": "word",
+                  "translations": {
+                    "ru": "фотографии",
+                    "en": "the photos"
+                  }
+                },
+                {
+                  "text": "?",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -6841,59 +6865,11 @@
                   }
                 },
                 {
-                  "text": "אשלח",
+                  "text": "כן",
                   "type": "word",
                   "translations": {
-                    "ru": "я отправлю",
-                    "en": "I'll send"
-                  }
-                },
-                {
-                  "text": "את",
-                  "type": "word",
-                  "translations": {
-                    "ru": "(определённый артикль)",
-                    "en": "the"
-                  }
-                },
-                {
-                  "text": "התמונות",
-                  "type": "word",
-                  "translations": {
-                    "ru": "фотографии",
-                    "en": "pictures"
-                  }
-                },
-                {
-                  "text": "ואת",
-                  "type": "word",
-                  "translations": {
-                    "ru": "и (определённый артикль)",
-                    "en": "and the"
-                  }
-                },
-                {
-                  "text": "הפתק",
-                  "type": "word",
-                  "translations": {
-                    "ru": "записку",
-                    "en": "note"
-                  }
-                },
-                {
-                  "text": "לחברת",
-                  "type": "word",
-                  "translations": {
-                    "ru": "компании",
-                    "en": "to the company"
-                  }
-                },
-                {
-                  "text": "הביטוח",
-                  "type": "word",
-                  "translations": {
-                    "ru": "страхования",
-                    "en": "insurance"
+                    "ru": "да",
+                    "en": "yes"
                   }
                 },
                 {
@@ -6905,18 +6881,42 @@
                   }
                 },
                 {
+                  "text": "אחר כך",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "потом",
+                    "en": "later"
+                  }
+                },
+                {
                   "text": "אשאל",
                   "type": "word",
                   "translations": {
                     "ru": "спрошу",
-                    "en": "I'll ask"
+                    "en": "I will ask"
+                  }
+                },
+                {
+                  "text": "את",
+                  "type": "word",
+                  "translations": {
+                    "ru": "показатель прямого дополнения",
+                    "en": "direct object marker"
+                  }
+                },
+                {
+                  "text": "חברת הביטוח",
+                  "type": "expression",
+                  "translations": {
+                    "ru": "страховую компанию",
+                    "en": "the insurer"
                   }
                 },
                 {
                   "text": "מה",
                   "type": "word",
                   "translations": {
-                    "ru": "какая",
+                    "ru": "что",
                     "en": "what"
                   }
                 },
@@ -6963,11 +6963,11 @@
                   }
                 },
                 {
-                  "text": "טוב",
+                  "text": "תודה",
                   "type": "word",
                   "translations": {
-                    "ru": "хорошо",
-                    "en": "good"
+                    "ru": "спасибо",
+                    "en": "thanks"
                   }
                 },
                 {
@@ -6979,47 +6979,15 @@
                   }
                 },
                 {
-                  "text": "יש",
+                  "text": "תראי",
                   "type": "word",
                   "translations": {
-                    "ru": "есть",
-                    "en": "there is"
+                    "ru": "посмотри",
+                    "en": "look"
                   }
                 },
                 {
-                  "text": "לנו",
-                  "type": "word",
-                  "translations": {
-                    "ru": "у нас",
-                    "en": "we have"
-                  }
-                },
-                {
-                  "text": "תמונות",
-                  "type": "word",
-                  "translations": {
-                    "ru": "фотографии",
-                    "en": "photos"
-                  }
-                },
-                {
-                  "text": "ופטק",
-                  "type": "word",
-                  "translations": {
-                    "ru": "и записка",
-                    "en": "and a note"
-                  }
-                },
-                {
-                  "text": "ברור",
-                  "type": "word",
-                  "translations": {
-                    "ru": "понятная",
-                    "en": "clear"
-                  }
-                },
-                {
-                  "text": ".",
+                  "text": ",",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -7027,63 +6995,39 @@
                   }
                 },
                 {
-                  "text": "את",
+                  "text": "גם",
                   "type": "word",
                   "translations": {
-                    "ru": "ты",
-                    "en": "you"
+                    "ru": "тоже",
+                    "en": "also"
                   }
                 },
                 {
-                  "text": "תשאלי",
+                  "text": "פה",
                   "type": "word",
                   "translations": {
-                    "ru": "спросишь",
-                    "en": "will ask"
+                    "ru": "здесь",
+                    "en": "here"
                   }
                 },
                 {
-                  "text": "את",
+                  "text": "הצבע",
                   "type": "word",
                   "translations": {
-                    "ru": "(определённый артикль)",
-                    "en": "the"
+                    "ru": "краска",
+                    "en": "the paint"
                   }
                 },
                 {
-                  "text": "הביטוח",
+                  "text": "יורד",
                   "type": "word",
                   "translations": {
-                    "ru": "страховую компанию",
-                    "en": "insurer"
+                    "ru": "облезает",
+                    "en": "is peeling"
                   }
                 },
                 {
-                  "text": "מה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "что",
-                    "en": "what"
-                  }
-                },
-                {
-                  "text": "הם",
-                  "type": "word",
-                  "translations": {
-                    "ru": "они",
-                    "en": "they"
-                  }
-                },
-                {
-                  "text": "צריכים",
-                  "type": "word",
-                  "translations": {
-                    "ru": "хотят",
-                    "en": "need"
-                  }
-                },
-                {
-                  "text": ".",
+                  "text": "!",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -7123,7 +7067,7 @@
               "goal": "Explain how experience outside paid employment can relate to a job opening",
               "relationship": "Job candidate and interviewer discussing role requirements",
               "interaction": "Describe a specific skill learned through volunteering, answer a follow-up about adapting plans, and clarify what the job entails",
-              "outcome": "Connect the experience to the role and agree to continue with a practical interview task"
+              "outcome": "The interviewer moves on to a practical task."
             },
             "dialogSpeakers": [
               "נועה",
@@ -7653,19 +7597,19 @@
                   }
                 },
                 {
-                  "text": "האם",
+                  "text": "פעם",
                   "type": "word",
                   "translations": {
-                    "ru": "а",
-                    "en": "did"
+                    "ru": "когда-нибудь",
+                    "en": "ever"
                   }
                 },
                 {
                   "text": "משהו",
                   "type": "word",
                   "translations": {
-                    "ru": "что-нибудь",
-                    "en": "anything"
+                    "ru": "что-то",
+                    "en": "something"
                   }
                 },
                 {
@@ -7673,23 +7617,15 @@
                   "type": "word",
                   "translations": {
                     "ru": "изменилось",
-                    "en": "change"
+                    "en": "changed"
                   }
                 },
                 {
-                  "text": "ברגע",
-                  "type": "word",
+                  "text": "ברגע האחרון",
+                  "type": "expression",
                   "translations": {
                     "ru": "в последний момент",
                     "en": "at the last minute"
-                  }
-                },
-                {
-                  "text": "האחרון",
-                  "type": "word",
-                  "translations": {
-                    "ru": "",
-                    "en": "last"
                   }
                 },
                 {
@@ -7727,7 +7663,7 @@
                   }
                 },
                 {
-                  "text": ".",
+                  "text": ",",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -7740,14 +7676,6 @@
                   "translations": {
                     "ru": "однажды",
                     "en": "once"
-                  }
-                },
-                {
-                  "text": "אחת",
-                  "type": "word",
-                  "translations": {
-                    "ru": "",
-                    "en": "one"
                   }
                 },
                 {
@@ -7770,7 +7698,7 @@
                   "text": "מוקדם",
                   "type": "word",
                   "translations": {
-                    "ru": "раньше",
+                    "ru": "рано",
                     "en": "early"
                   }
                 },
@@ -7783,35 +7711,51 @@
                   }
                 },
                 {
-                  "text": "נתתי",
+                  "text": "ביקשתי",
                   "type": "word",
                   "translations": {
-                    "ru": "я поручила",
-                    "en": "I assigned"
+                    "ru": "попросила",
+                    "en": "I asked"
                   }
                 },
                 {
-                  "text": "למתנדבת",
+                  "text": "ממתנדבת",
                   "type": "word",
                   "translations": {
-                    "ru": "волонтёрке",
-                    "en": "to a volunteer"
+                    "ru": "волонтёрку",
+                    "en": "a volunteer"
                   }
                 },
                 {
-                  "text": "אחרת",
+                  "text": "לעזור",
                   "type": "word",
                   "translations": {
-                    "ru": "другой",
-                    "en": "another"
+                    "ru": "помочь",
+                    "en": "to help"
                   }
                 },
                 {
-                  "text": "משימה",
+                  "text": "לי",
                   "type": "word",
                   "translations": {
-                    "ru": "задачу",
-                    "en": "a task"
+                    "ru": "мне",
+                    "en": "me"
+                  }
+                },
+                {
+                  "text": "עם",
+                  "type": "word",
+                  "translations": {
+                    "ru": "с",
+                    "en": "with"
+                  }
+                },
+                {
+                  "text": "הארגזים",
+                  "type": "word",
+                  "translations": {
+                    "ru": "коробками",
+                    "en": "the boxes"
                   }
                 },
                 {
@@ -7841,19 +7785,11 @@
                   }
                 },
                 {
-                  "text": "בתפקיד",
+                  "text": "כאן",
                   "type": "word",
                   "translations": {
-                    "ru": "в этой должности",
-                    "en": "in this role"
-                  }
-                },
-                {
-                  "text": "הזה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "этой",
-                    "en": "this"
+                    "ru": "здесь",
+                    "en": "here"
                   }
                 },
                 {
@@ -7881,23 +7817,15 @@
                   }
                 },
                 {
-                  "text": "חברים",
+                  "text": "הצוות",
                   "type": "word",
                   "translations": {
-                    "ru": "коллегами",
-                    "en": "colleagues"
+                    "ru": "командой",
+                    "en": "the team"
                   }
                 },
                 {
-                  "text": "לעבודה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "",
-                    "en": "at work"
-                  }
-                },
-                {
-                  "text": ".",
+                  "text": ",",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -7921,11 +7849,11 @@
                   }
                 },
                 {
-                  "text": "עובדים",
+                  "text": "אותו",
                   "type": "word",
                   "translations": {
-                    "ru": "сотрудниками",
-                    "en": "employees"
+                    "ru": "ею",
+                    "en": "it"
                   }
                 },
                 {
@@ -8200,10 +8128,10 @@
                 },
                 {
                   "text": "בסדר",
-                  "type": "expression",
+                  "type": "word",
                   "translations": {
                     "ru": "хорошо",
-                    "en": "all right"
+                    "en": "okay"
                   }
                 },
                 {
@@ -8215,71 +8143,31 @@
                   }
                 },
                 {
-                  "text": "עכשיו",
+                  "text": "מה",
                   "type": "word",
                   "translations": {
-                    "ru": "теперь",
-                    "en": "now"
+                    "ru": "что",
+                    "en": "what"
                   }
                 },
                 {
-                  "text": "אני",
+                  "text": "צריך",
                   "type": "word",
                   "translations": {
-                    "ru": "я",
-                    "en": "I"
+                    "ru": "нужно",
+                    "en": "is needed"
                   }
                 },
                 {
-                  "text": "יודעת",
+                  "text": "לעשות",
                   "type": "word",
                   "translations": {
-                    "ru": "знаю",
-                    "en": "know"
+                    "ru": "сделать",
+                    "en": "to do"
                   }
                 },
                 {
-                  "text": "איך",
-                  "type": "word",
-                  "translations": {
-                    "ru": "как",
-                    "en": "how"
-                  }
-                },
-                {
-                  "text": "הניסיון",
-                  "type": "word",
-                  "translations": {
-                    "ru": "опыт",
-                    "en": "experience"
-                  }
-                },
-                {
-                  "text": "שלי",
-                  "type": "word",
-                  "translations": {
-                    "ru": "мой",
-                    "en": "my"
-                  }
-                },
-                {
-                  "text": "מתאים",
-                  "type": "word",
-                  "translations": {
-                    "ru": "подходит",
-                    "en": "fits"
-                  }
-                },
-                {
-                  "text": "לתפקיד",
-                  "type": "word",
-                  "translations": {
-                    "ru": "должности",
-                    "en": "the role"
-                  }
-                },
-                {
-                  "text": ".",
+                  "text": "?",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -16013,7 +15901,7 @@
                 }
               },
               {
-                "text": "..",
+                "text": ".",
                 "type": "separator",
                 "translations": {
                   "ru": "",
@@ -16096,43 +15984,51 @@
                   }
                 },
                 {
-                  "text": "בעיה",
+                  "text": "מה",
                   "type": "word",
                   "translations": {
-                    "ru": "проблему",
-                    "en": "a problem"
+                    "ru": "что",
+                    "en": "what"
                   }
                 },
                 {
-                  "text": "במעבר",
+                  "text": "קרה",
                   "type": "word",
                   "translations": {
-                    "ru": "при передаче",
-                    "en": "in the handoff"
+                    "ru": "случилось",
+                    "en": "happened"
                   }
                 },
                 {
-                  "text": "בין",
+                  "text": "לקובץ",
                   "type": "word",
                   "translations": {
-                    "ru": "между",
-                    "en": "between"
+                    "ru": "с файлом",
+                    "en": "to the file"
                   }
                 },
                 {
-                  "text": "שני",
+                  "text": "ששלחנו",
                   "type": "word",
                   "translations": {
-                    "ru": "двумя",
-                    "en": "two"
+                    "ru": "который мы отправили",
+                    "en": "we sent"
                   }
                 },
                 {
-                  "text": "צוותים",
+                  "text": "לצוות",
                   "type": "word",
                   "translations": {
-                    "ru": "командами",
-                    "en": "teams"
+                    "ru": "команде",
+                    "en": "to the team"
+                  }
+                },
+                {
+                  "text": "הבא",
+                  "type": "word",
+                  "translations": {
+                    "ru": "следующей",
+                    "en": "next"
                   }
                 },
                 {
@@ -16203,20 +16099,20 @@
                   "text": "אמרתי",
                   "type": "word",
                   "translations": {
-                    "ru": "я сказал",
+                    "ru": "сказал",
                     "en": "I said"
                   }
                 },
                 {
-                  "text": "בנימוס",
-                  "type": "word",
+                  "text": ":",
+                  "type": "separator",
                   "translations": {
-                    "ru": "вежливо",
-                    "en": "politely"
+                    "ru": "",
+                    "en": ""
                   }
                 },
                 {
-                  "text": ":",
+                  "text": " ",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -16236,7 +16132,7 @@
                   "type": "word",
                   "translations": {
                     "ru": "минутку",
-                    "en": "one moment"
+                    "en": "wait"
                   }
                 },
                 {
@@ -16252,7 +16148,7 @@
                   "type": "word",
                   "translations": {
                     "ru": "есть",
-                    "en": "I have"
+                    "en": "there is"
                   }
                 },
                 {
@@ -16268,31 +16164,15 @@
                   "type": "word",
                   "translations": {
                     "ru": "ещё",
-                    "en": "another"
+                    "en": "one more"
                   }
                 },
                 {
                   "text": "נקודה",
                   "type": "word",
                   "translations": {
-                    "ru": "пункт",
+                    "ru": "мысль",
                     "en": "point"
-                  }
-                },
-                {
-                  "text": "אחת",
-                  "type": "word",
-                  "translations": {
-                    "ru": "один",
-                    "en": "one"
-                  }
-                },
-                {
-                  "text": "להסביר",
-                  "type": "word",
-                  "translations": {
-                    "ru": "объяснить",
-                    "en": "to explain"
                   }
                 },
                 {
@@ -16373,16 +16253,24 @@
                   "text": "התרשים",
                   "type": "word",
                   "translations": {
-                    "ru": "схему",
+                    "ru": "схемы",
                     "en": "the diagram"
                   }
                 },
                 {
-                  "text": "שצירפתי",
+                  "text": "שצריך",
                   "type": "word",
                   "translations": {
-                    "ru": "которую я приложил",
-                    "en": "that I attached"
+                    "ru": "которую нужно",
+                    "en": "that needs to be"
+                  }
+                },
+                {
+                  "text": "לצרף",
+                  "type": "word",
+                  "translations": {
+                    "ru": "приложить",
+                    "en": "attached"
                   }
                 },
                 {
@@ -16779,206 +16667,6 @@
                 "translations": {
                   "ru": "",
                   "en": ""
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "כדי",
-                "type": "word",
-                "translations": {
-                  "ru": "чтобы",
-                  "en": "so that"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "שהעגלה",
-                "type": "word",
-                "translations": {
-                  "ru": "чтобы коляска",
-                  "en": "the stroller would"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "לא",
-                "type": "word",
-                "translations": {
-                  "ru": "не",
-                  "en": "not"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "תחסום",
-                "type": "word",
-                "translations": {
-                  "ru": "перекрыла",
-                  "en": "block"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "את",
-                "type": "word",
-                "translations": {
-                  "ru": "",
-                  "en": "(direct object marker)"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "המעבר",
-                "type": "word",
-                "translations": {
-                  "ru": "проход",
-                  "en": "the passage"
-                }
-              },
-              {
-                "text": ".",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "רינה",
-                "type": "properNoun",
-                "translations": {
-                  "ru": "Рина",
-                  "en": "Rina"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "ואחותה",
-                "type": "word",
-                "translations": {
-                  "ru": "и её сестра",
-                  "en": "and her sister"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "בוחרות",
-                "type": "word",
-                "translations": {
-                  "ru": "выбирают",
-                  "en": "choose"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "שולחן",
-                "type": "word",
-                "translations": {
-                  "ru": "столик",
-                  "en": "table"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "בבית",
-                "type": "word",
-                "translations": {
-                  "ru": "в кафе",
-                  "en": "in a café"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "קפה",
-                "type": "word",
-                "translations": {
-                  "ru": "кофе",
-                  "en": "coffee"
                 }
               },
               {
@@ -18915,7 +18603,7 @@
               "goal": "Explain how experience outside paid employment can relate to a job opening",
               "relationship": "Job candidate and interviewer discussing role requirements",
               "interaction": "Describe a specific skill learned through volunteering, answer a follow-up about adapting plans, and clarify what the job entails",
-              "outcome": "Connect the experience to the role and agree to continue with a practical interview task"
+              "outcome": "The interviewer moves on to a practical task."
             },
             "dialogSpeakers": [
               "נועה",
@@ -19931,51 +19619,11 @@
                   }
                 },
                 {
-                  "text": "זה",
+                  "text": "בשמחה",
                   "type": "word",
                   "translations": {
-                    "ru": "это",
-                    "en": "that"
-                  }
-                },
-                {
-                  "text": "יעזור",
-                  "type": "word",
-                  "translations": {
-                    "ru": "поможет",
-                    "en": "will help"
-                  }
-                },
-                {
-                  "text": "לכולם",
-                  "type": "word",
-                  "translations": {
-                    "ru": "всем",
-                    "en": "everyone"
-                  }
-                },
-                {
-                  "text": "לדעת",
-                  "type": "word",
-                  "translations": {
-                    "ru": "знать",
-                    "en": "to know"
-                  }
-                },
-                {
-                  "text": "מה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "что",
-                    "en": "what"
-                  }
-                },
-                {
-                  "text": "קורה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "происходит",
-                    "en": "is happening"
+                    "ru": "с удовольствием",
+                    "en": "gladly"
                   }
                 },
                 {
@@ -19987,55 +19635,47 @@
                   }
                 },
                 {
-                  "text": "אז",
+                  "text": "יש",
                   "type": "word",
                   "translations": {
-                    "ru": "тогда",
-                    "en": "then"
+                    "ru": "есть",
+                    "en": "is there"
                   }
                 },
                 {
-                  "text": "נמשיך",
+                  "text": "לך",
                   "type": "word",
                   "translations": {
-                    "ru": "продолжим",
-                    "en": "we'll continue"
+                    "ru": "у тебя",
+                    "en": "with you"
                   }
                 },
                 {
-                  "text": "עכשיו",
+                  "text": "דוגמה",
                   "type": "word",
                   "translations": {
-                    "ru": "сейчас",
-                    "en": "now"
+                    "ru": "пример",
+                    "en": "an example"
                   }
                 },
                 {
-                  "text": "למשימה",
+                  "text": "לעדכון",
                   "type": "word",
                   "translations": {
-                    "ru": "к заданию",
-                    "en": "with a task"
+                    "ru": "сообщения",
+                    "en": "of an update"
                   }
                 },
                 {
-                  "text": "מעשית",
+                  "text": "כזה",
                   "type": "word",
                   "translations": {
-                    "ru": "практическому",
-                    "en": "practical"
+                    "ru": "такого",
+                    "en": "like that"
                   }
                 },
                 {
-                  "text": "בריאיון",
-                  "type": "word",
-                  "translations": {
-                    "ru": "на собеседовании",
-                    "en": "in the interview"
-                  }
-                },
-                {
-                  "text": ".",
+                  "text": "?",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -20602,14 +20242,6 @@
                   "ru": "Импортёр попросил вернуть шоколадное печенье, потому что на упаковке не было указано, что оно содержит молоко.",
                   "en": "The importer asked customers to return chocolate biscuits because the package did not say they contained milk."
                 }
-              },
-              {
-                "text": ".",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
               }
             ],
             "paragraphs": [
@@ -21040,150 +20672,6 @@
               },
               {
                 "text": ". ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "מפקד",
-                "type": "word",
-                "translations": {
-                  "ru": "перепись",
-                  "en": "census"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "אוכלוסין",
-                "type": "word",
-                "translations": {
-                  "ru": "населения",
-                  "en": "population"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "עזר",
-                "type": "word",
-                "translations": {
-                  "ru": "помогла",
-                  "en": "helped"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "להכין",
-                "type": "word",
-                "translations": {
-                  "ru": "подготовить",
-                  "en": "prepare"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "את",
-                "type": "word",
-                "translations": {
-                  "ru": "—",
-                  "en": "—"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "תעודות",
-                "type": "word",
-                "translations": {
-                  "ru": "удостоверения",
-                  "en": "identity cards"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "הזהות",
-                "type": "word",
-                "translations": {
-                  "ru": "личности",
-                  "en": "identity"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "הראשונות",
-                "type": "word",
-                "translations": {
-                  "ru": "первые",
-                  "en": "first"
-                }
-              },
-              {
-                "text": " ",
-                "type": "separator",
-                "translations": {
-                  "ru": "",
-                  "en": ""
-                }
-              },
-              {
-                "text": "בישראל",
-                "type": "word",
-                "translations": {
-                  "ru": "в Израиле",
-                  "en": "in Israel"
-                }
-              },
-              {
-                "text": ".",
                 "type": "separator",
                 "translations": {
                   "ru": "",
@@ -29817,7 +29305,7 @@
           "slug": "neighbors-record-water-damage-for-an-insurance-claim",
           "type": "dialog",
           "category": "everyday",
-          "brief": "Two neighbors inspect a damp patch on their shared stairwell wall after rain. They compare what they have observed without guessing at the cause, take matching photographs, and record when they noticed the change. Yael will ask her insurer what information to include, while Amir keeps a copy in case the building needs to follow up; the insurer decides whether there is coverage.",
+          "brief": "Yael and Amir document a damp patch in the stairwell after rain. Yael will ask the insurer about the information needed. Amir asks her to photograph the window as well.",
           "everydayMeta": {
             "domain": "insurance_claims",
             "scenario": "neighbors_document_a_new_stairwell_damp_patch_without_guessing_its_cause",
@@ -29841,7 +29329,7 @@
               "goal": "Record visible damage carefully while avoiding assumptions about its cause or coverage",
               "relationship": "Two neighbors inspecting a shared stairwell wall; one plans to contact her insurer",
               "interaction": "Compare observations, clarify what is known and unknown, and agree on a useful record of the damage",
-              "outcome": "Take matching photographs and note when the change was noticed; the resident contacts her insurer and the neighbor keeps a copy"
+              "outcome": "Yael will contact the insurer and Amir points out another detail to photograph."
             },
             "dialogSpeakers": [
               "יעל",
@@ -30769,7 +30257,7 @@
                   "type": "word",
                   "translations": {
                     "ru": "сфотографирую",
-                    "en": "will photograph"
+                    "en": "will take a photo"
                   }
                 },
                 {
@@ -30797,19 +30285,11 @@
                   }
                 },
                 {
-                  "text": "ש",
+                  "text": "שאכתוב",
                   "type": "word",
                   "translations": {
-                    "ru": "чтобы",
-                    "en": "me to"
-                  }
-                },
-                {
-                  "text": "אכתוב",
-                  "type": "word",
-                  "translations": {
-                    "ru": "я записал",
-                    "en": "write down"
+                    "ru": "чтобы я записал",
+                    "en": "me to write"
                   }
                 },
                 {
@@ -30832,24 +30312,24 @@
                   "text": "שמנו",
                   "type": "word",
                   "translations": {
-                    "ru": "мы",
-                    "en": "we"
+                    "ru": "мы обратили",
+                    "en": "we paid"
                   }
                 },
                 {
                   "text": "לב",
                   "type": "word",
                   "translations": {
-                    "ru": "заметили",
-                    "en": "noticed"
+                    "ru": "внимание",
+                    "en": "attention"
                   }
                 },
                 {
                   "text": "לשינוי",
                   "type": "word",
                   "translations": {
-                    "ru": "изменение",
-                    "en": "the change"
+                    "ru": "на изменение",
+                    "en": "to the change"
                   }
                 },
                 {
@@ -31365,67 +30845,11 @@
                   }
                 },
                 {
-                  "text": "בדיוק",
+                  "text": "רגע",
                   "type": "word",
                   "translations": {
-                    "ru": "именно",
-                    "en": "exactly"
-                  }
-                },
-                {
-                  "text": ".",
-                  "type": "separator",
-                  "translations": {
-                    "ru": "",
-                    "en": ""
-                  }
-                },
-                {
-                  "text": "כך",
-                  "type": "word",
-                  "translations": {
-                    "ru": "так",
-                    "en": "this way"
-                  }
-                },
-                {
-                  "text": "יהיו",
-                  "type": "word",
-                  "translations": {
-                    "ru": "будут",
-                    "en": "there will be"
-                  }
-                },
-                {
-                  "text": "לנו",
-                  "type": "word",
-                  "translations": {
-                    "ru": "у нас",
-                    "en": "for us"
-                  }
-                },
-                {
-                  "text": "תמונות",
-                  "type": "word",
-                  "translations": {
-                    "ru": "фотографии",
-                    "en": "photos"
-                  }
-                },
-                {
-                  "text": "והערה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "и заметка",
-                    "en": "and a note"
-                  }
-                },
-                {
-                  "text": "ברורה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "понятная",
-                    "en": "clear"
+                    "ru": "минутку",
+                    "en": "wait"
                   }
                 },
                 {
@@ -31437,35 +30861,35 @@
                   }
                 },
                 {
-                  "text": "בלי",
+                  "text": "תצלמי",
                   "type": "word",
                   "translations": {
-                    "ru": "без",
-                    "en": "without"
+                    "ru": "сфотографируй",
+                    "en": "take a photo"
                   }
                 },
                 {
-                  "text": "לקבוע",
+                  "text": "גם",
                   "type": "word",
                   "translations": {
-                    "ru": "утверждать",
-                    "en": "deciding"
+                    "ru": "также",
+                    "en": "also"
                   }
                 },
                 {
-                  "text": "מה",
+                  "text": "את",
                   "type": "word",
                   "translations": {
-                    "ru": "что",
-                    "en": "what"
+                    "ru": "показатель прямого дополнения",
+                    "en": "direct object marker"
                   }
                 },
                 {
-                  "text": "הסיבה",
+                  "text": "החלון",
                   "type": "word",
                   "translations": {
-                    "ru": "причина",
-                    "en": "the cause"
+                    "ru": "окно",
+                    "en": "the window"
                   }
                 },
                 {
@@ -31511,7 +30935,7 @@
               "goal": "Explain how experience outside paid employment can relate to a job opening",
               "relationship": "Job candidate and interviewer discussing role requirements",
               "interaction": "Describe a specific skill learned through volunteering, answer a follow-up about adapting plans, and clarify what the job entails",
-              "outcome": "Connect the experience to the role and agree to continue with a practical interview task"
+              "outcome": "The interviewer moves on to a practical task."
             },
             "dialogSpeakers": [
               "נועה",
@@ -32785,127 +32209,31 @@
                   }
                 },
                 {
-                  "text": "אכתוב",
+                  "text": "למי",
                   "type": "word",
                   "translations": {
-                    "ru": "я напишу",
-                    "en": "I'll write"
+                    "ru": "кому",
+                    "en": "to whom"
                   }
                 },
                 {
-                  "text": "מה",
+                  "text": "אני",
                   "type": "word",
                   "translations": {
-                    "ru": "что",
-                    "en": "what"
+                    "ru": "я",
+                    "en": "I"
                   }
                 },
                 {
-                  "text": "הגיע",
+                  "text": "כותבת",
                   "type": "word",
                   "translations": {
-                    "ru": "прибыло",
-                    "en": "arrived"
+                    "ru": "пишу",
+                    "en": "am writing"
                   }
                 },
                 {
-                  "text": ",",
-                  "type": "separator",
-                  "translations": {
-                    "ru": "",
-                    "en": ""
-                  }
-                },
-                {
-                  "text": "מה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "что",
-                    "en": "what"
-                  }
-                },
-                {
-                  "text": "כבר",
-                  "type": "word",
-                  "translations": {
-                    "ru": "уже",
-                    "en": "already"
-                  }
-                },
-                {
-                  "text": "מוכן",
-                  "type": "word",
-                  "translations": {
-                    "ru": "готово",
-                    "en": "is ready"
-                  }
-                },
-                {
-                  "text": "ומה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "и что",
-                    "en": "and what"
-                  }
-                },
-                {
-                  "text": "השלב",
-                  "type": "word",
-                  "translations": {
-                    "ru": "следующий этап",
-                    "en": "the next step"
-                  }
-                },
-                {
-                  "text": ".",
-                  "type": "separator",
-                  "translations": {
-                    "ru": "",
-                    "en": ""
-                  }
-                },
-                {
-                  "text": "כך",
-                  "type": "word",
-                  "translations": {
-                    "ru": "так",
-                    "en": "that way"
-                  }
-                },
-                {
-                  "text": "כולם",
-                  "type": "word",
-                  "translations": {
-                    "ru": "все",
-                    "en": "everyone"
-                  }
-                },
-                {
-                  "text": "יידעו",
-                  "type": "word",
-                  "translations": {
-                    "ru": "будут знать",
-                    "en": "will know"
-                  }
-                },
-                {
-                  "text": "מה",
-                  "type": "word",
-                  "translations": {
-                    "ru": "что",
-                    "en": "what"
-                  }
-                },
-                {
-                  "text": "לעשות",
-                  "type": "word",
-                  "translations": {
-                    "ru": "делать",
-                    "en": "to do"
-                  }
-                },
-                {
-                  "text": ".",
+                  "text": "?",
                   "type": "separator",
                   "translations": {
                     "ru": "",
@@ -32931,11 +32259,19 @@
                   }
                 },
                 {
-                  "text": "מצוין",
+                  "text": "לצוות",
                   "type": "word",
                   "translations": {
-                    "ru": "отлично",
-                    "en": "excellent"
+                    "ru": "команде",
+                    "en": "to the team"
+                  }
+                },
+                {
+                  "text": "במחסן",
+                  "type": "word",
+                  "translations": {
+                    "ru": "на складе",
+                    "en": "in the warehouse"
                   }
                 },
                 {
@@ -32947,67 +32283,27 @@
                   }
                 },
                 {
-                  "text": "נתחיל",
+                  "text": "הנה",
                   "type": "word",
                   "translations": {
-                    "ru": "начнём",
-                    "en": "we'll start"
+                    "ru": "вот",
+                    "en": "here is"
                   }
                 },
                 {
-                  "text": "במשימה",
+                  "text": "ההודעה",
                   "type": "word",
                   "translations": {
-                    "ru": "с задания",
-                    "en": "with the task"
+                    "ru": "сообщение",
+                    "en": "the message"
                   }
                 },
                 {
-                  "text": "עכשיו",
+                  "text": "שקיבלנו",
                   "type": "word",
                   "translations": {
-                    "ru": "сейчас",
-                    "en": "now"
-                  }
-                },
-                {
-                  "text": ".",
-                  "type": "separator",
-                  "translations": {
-                    "ru": "",
-                    "en": ""
-                  }
-                },
-                {
-                  "text": "אחר",
-                  "type": "word",
-                  "translations": {
-                    "ru": "после",
-                    "en": "after"
-                  }
-                },
-                {
-                  "text": "כך",
-                  "type": "word",
-                  "translations": {
-                    "ru": "этого",
-                    "en": "that"
-                  }
-                },
-                {
-                  "text": "נמשיך",
-                  "type": "word",
-                  "translations": {
-                    "ru": "мы продолжим",
-                    "en": "we'll continue"
-                  }
-                },
-                {
-                  "text": "בריאיון",
-                  "type": "word",
-                  "translations": {
-                    "ru": "собеседование",
-                    "en": "the interview"
+                    "ru": "которое мы получили",
+                    "en": "we received"
                   }
                 },
                 {
@@ -33259,7 +32555,7 @@
                 }
               },
               {
-                "text": "..",
+                "text": ".",
                 "type": "separator",
                 "translations": {
                   "ru": "",

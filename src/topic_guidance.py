@@ -80,8 +80,10 @@ class ScenarioTopicRotation:
             return ""
         return (
             "OPTIONAL SCENARIO STARTERS\n"
-            "Start each story or short item with one concrete activity from its line. If the options "
-            "repeat a recent plot or cannot support the format, choose a fresh practical goal and action. "
+            "Each numbered line is one slot. Choose one activity from that line for the indicated format. "
+            "Keep the chosen activity and its domain together. Do not fill two slots from the same line. "
+            "If every option on a line repeats a recent plot, conflicts with a selected story or cannot support "
+            "the format, choose a fresh practical goal and action for that slot. "
             "Give concrete, fresh activities priority over pool balance. Vary what people need to say "
             "or do across the batch. For SHORTS, use only one exchange "
             "or action and its immediate result. Return the usual brief and metadata for the actual scenario.\n"

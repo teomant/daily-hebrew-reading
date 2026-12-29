@@ -25,8 +25,10 @@ def hebrew_field_errors(level: dict[str, Any], path: str) -> list[str]:
                     and re.search(r"[\u0400-\u052f]", unit["text"]) for unit in units)]
 
 
-def normalize_punctuation(adaptations: list[dict[str, Any]]) -> None:
-    """Clean accidental repeated marks before annotation is frozen; keep ellipses."""
+def normalize_punctuation(adaptations: list[dict[str, Any]]) -> int:
+    """Clean marks across lexical boundaries before freezing the visible text."""
+    changes = 0
+
     def clean(text: str) -> str:
         text = re.sub(r"(?<!\.)\.{2}(?!\.)", ".", text)
         text = re.sub(r"([?!])\1+", r"\1", text)
@@ -43,21 +45,110 @@ def normalize_punctuation(adaptations: list[dict[str, Any]]) -> None:
             for units in groups:
                 if not isinstance(units, list):
                     continue
-                # Adjacent punctuation-only separators can form one accidental mark.
+                # A separate mark can duplicate punctuation attached to a word.
                 merged = []
                 for unit in units:
-                    if (isinstance(unit, dict) and unit.get("type") == "separator"
-                            and re.fullmatch(r"[.!?]+", str(unit.get("text", "")))
-                            and merged and isinstance(merged[-1], dict)
-                            and merged[-1].get("type") == "separator"
-                            and re.fullmatch(r"[.!?]+", str(merged[-1].get("text", "")))):
-                        merged[-1]["text"] += unit["text"]
+                    if not isinstance(unit, dict) or not isinstance(unit.get("text"), str):
+                        merged.append(unit)
+                        continue
+                    original = unit["text"]
+                    unit["text"] = original.replace("。", ".").replace("．", ".")
+                    previous = merged[-1] if merged and isinstance(merged[-1], dict) else None
+                    if (previous and unit.get("type") == "separator"
+                            and re.fullmatch(r"[.!?]+", unit["text"])
+                            and str(previous.get("text", "")).endswith((".", "!", "?"))):
+                        previous["text"] += unit["text"]
+                        changes += 1
                     else:
                         merged.append(unit)
+                        changes += original != unit["text"]
                 units[:] = merged
                 for unit in units:
                     if isinstance(unit, dict) and isinstance(unit.get("text"), str):
-                        unit["text"] = clean(unit["text"])
+                        cleaned = clean(unit["text"])
+                        changes += cleaned != unit["text"]
+                        unit["text"] = cleaned
+            changes += _remove_repeated_teaser(level.get("teaser"))
+    return changes
+
+
+def _remove_repeated_teaser(units: Any) -> bool:
+    """Keep the first annotated sentence if the second repeats it or its long suffix."""
+    if not isinstance(units, list) or any(not isinstance(u, dict) for u in units):
+        return False
+    text = units_text(units).strip()
+    sentences = re.split(r"(?<=[.!?])\s+", text)
+    if len(sentences) != 2:
+        return False
+    first, second = (WORD.findall(s) for s in sentences)
+    if not _repeated_sentence(first, second):
+        return False
+    for end in range(1, len(units)):
+        if units_text(units[:end]).strip() == sentences[0]:
+            del units[end:]
+            while units and units[-1]["text"].isspace():
+                units.pop()
+            return True
+    return False
+
+
+def _repeated_sentence(first: list[str], second: list[str]) -> bool:
+    return bool(second) and (first == second or len(second) >= 5 and first[-len(second):] == second)
+
+
+def wording_errors(text: str, path: str, *, field: str) -> list[str]:
+    """Narrow signals for a rewrite. Never guess the missing words or change facts."""
+    errors = []
+    if field == "title" and re.search(r"\b(?:משנת|בשנת|לפי|בגלל|כדי|של|בין)\s*[.!?…]?$", text.strip()):
+        errors.append(f"{path}: unfinished title; complete the phrase or remove the dangling word")
+    if field == "teaser":
+        sentences = [WORD.findall(s) for s in re.split(r"[.!?]+", text) if WORD.search(s)]
+        if len(sentences) == 2 and _repeated_sentence(*sentences):
+            errors.append(f"{path}: repeated teaser; return one sentence once")
+    if re.search(r"\b(?:נראים|נראות|נראה|נראית) (?:כמעט )?אותו(?=[.!?…]|$)", text):
+        errors.append(f"{path}: incomplete comparison; use דומים or complete אותו הדבר")
+    if re.search(r"\bמספר [^.!?]{1,45}\b(?:אמור|צפוי) להכפיל(?=[.!?…]|$)", text):
+        errors.append(f"{path}: missing object after להכפיל; use לגדול פי שניים if supported")
+    if re.search(r'[.!?…][״”"]\s*\.', text):
+        errors.append(f"{path}: repeated punctuation around a closing quotation mark")
+    return errors
+
+
+def dialogue_errors(turns: list[str], path: str) -> list[str]:
+    """Flag repeated information and unmarked reversals of a speaker's own plan."""
+    errors = []
+    seen = set()
+    plans = {}
+    commitments = {}
+    requested_delivery = None
+    for index, turn in enumerate(turns, 1):
+        speaker, speech = turn.split(":", 1)
+        for sentence in re.split(r"[.!?…]+", speech):
+            words = WORD.findall(sentence)
+            if len(words) >= 4 and tuple(words) in seen:
+                errors.append(f"{path}: repeated sentence in turn {index}; give a new response")
+            seen.add(tuple(words))
+        if re.search(r"\b(?:למחרת|אחר כך|אחרי זה|כעבור|חזרתי|חזרנו|בפעם הבאה)\b", speech):
+            plans.clear()
+            commitments.clear()
+            requested_delivery = None
+        previous = plans.get(speaker)
+        if requested_delivery and requested_delivery[0] != speaker:
+            previous = previous or requested_delivery[1]
+        completed = re.search(r"\b(?:הבאתי|הבאנו|הנה (?:השקית|התיק|הארגז))\b", speech)
+        if previous and completed:
+            errors.append(f"{path}: turns {previous} and {index} switch from a promised delivery "
+                          "to a completed one; establish what is here now or mark the time change")
+        if re.search(r"\b(?:תביאי|תביא|תביאו)\b", speech):
+            requested_delivery = (speaker, index)
+        if re.search(r"\b(?:אביא|נביא)\b", speech) and not completed:
+            plans[speaker] = index
+        # A second speaker claiming the very same action can signal a role swap.
+        for action in re.findall(r"\b(א(?:כניס|שלח|שאיר|קח|ביא|חזיר|שלם|מסור) את [א-ת]{3,})\b", speech):
+            if action in commitments and commitments[action] != speaker:
+                errors.append(f"{path}: turn {index} changes who will perform {action}; check roles")
+            commitments[action] = speaker
+    return errors
 
 
 def segmentation_errors(units: list[dict[str, Any]], *, title: bool = False, dialog: bool = False) -> list[str]:

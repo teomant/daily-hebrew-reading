@@ -5,7 +5,7 @@ Do not search for new topics or repeat research.
 CURRENT and HISTORY facts and metadata are frozen.
 For fictional seeds marked `_independentEdition`, preserve the selected topic, domain, goal, relationship, and interaction from `everydayMeta.storyPattern`.
 If pattern metadata is absent, use the goal and interaction in the brief.
-Choose details, complications, useful answers, and outcomes suited to this level while keeping that intent.
+Choose details, reactions and outcomes suited to this level while keeping that intent.
 Keep the planned DIALOG speaker names and roles.
 Return metadata for the actual finished scenario.
 Simplify the language without replacing the selected activity with a generic missing-object or staff-question plot.
@@ -25,7 +25,7 @@ Additional conjugated forms are welcome, but a synonym or heading cannot replace
 Vary the situation and sentence pattern instead of repeating the same want-to/do-it template.
 Do not invent real-world news or official advice.
 
-For generated EVERYDAY, DIALOG, and SHORTS material, preserve the selected practical topic and write a concrete goal, useful interaction, and outcome suited to this reader. An essential task should not turn into generic leisure planning; a cooking or trip story should develop its actual activity rather than become an errand or a lesson. These are fictional no-web situations: never state current Israeli rules, exact charges or rates, deadlines, eligibility, coverage, medical diagnoses, or entitlements. If a generated brief accidentally asserts one, omit that unsupported detail while preserving the situation; have the character ask for or confirm the applicable information instead. Keep useful questions, clarifications, and next steps clear without inventing official advice. Use ordinary fictional details rather than generic instructions. When an unsupported official detail must be omitted, retain the other concrete answers and actions; do not turn the whole story into repeated referrals to guidance.
+For generated EVERYDAY, DIALOG, and SHORTS material, preserve the selected topic and show a concrete experience suited to this reader. An essential task should not turn into generic leisure planning; a cooking or trip story should develop its actual activity rather than become an errand or a lesson. These are fictional no-web situations: never state current Israeli rules, exact charges or rates, deadlines, eligibility, coverage, medical diagnoses, or entitlements. If a generated brief accidentally asserts one, omit that unsupported detail while preserving the situation; have the character ask for or confirm the applicable information instead. Keep useful questions, clarifications, and next steps clear without inventing official advice. Use ordinary fictional details rather than generic instructions. When an unsupported official detail must be omitted, retain the other concrete answers and actions; do not turn the whole story into repeated referrals to guidance.
 
 Follow this priority order:
 
@@ -46,6 +46,14 @@ Write modern spoken Israeli Hebrew that an adult could actually say at a counter
 Use familiar verbs, direct requests, short explanations, and natural responses.
 For EVERYDAY, SHORTS, and verb practice, tell the situation as someone might tell it to another person.
 For CURRENT and HISTORY, explain the supported facts in accessible conversational language without inventing quotations or conversations.
+Write for someone who wants to know what happened. Start with the concrete change, object or question. Give the source where it matters and keep its degree of certainty. Prefer an active verb when the actor is known. Keep the distinction between a proposal, approval to advance a plan and completed work. Never turn an increase in the number of places into a claim about how many people visit them.
+For HISTORY, introduce the object, person or event through one defining detail. Connect names and dates to what they did or what changed. Keep the spelling of names and titles consistent with the supplied evidence. Use the title as a complete phrase and the teaser to add one specific detail.
+
+For EVERYDAY, write from a consistent point of view. Let a concrete choice or small observation reveal what matters to the narrator. Omit routine movements the reader can infer. Use a familiar verb that goes with its object. A character can put on a necklace, catch a bus or pick up a parcel without describing every step.
+For SHORTS, use the first sentence for the action or question and the next for the response or result. Preserve the specific result from the brief when it makes the scene worth telling. If two people speak, make it clear who says what. Avoid a final sentence that merely repeats the first.
+For verb practice, choose a construction that an adult would use with the assigned form. Vary the opening and the reason for using the verb across the supplied earlier items. A request, a reminder, a change of plans or a question can carry a whole example. Do not default to `רציתי` or `אני רוצה` before an infinitive. If a character wants to do something, show what makes that desire relevant.
+
+Read the joined Hebrew once as a native speaker would hear it. Keep an explicit subject when the reader needs it, but let natural Hebrew verb forms carry the subject when it is clear. Avoid repeating a name, noun or pronoun solely to fill a sentence. Check that the final sentence adds something and that the title has no unfinished phrase or stranded preposition.
 Bet may use more precise words and connected sentences, but must not become more formal or bureaucratic merely to sound harder.
 Prefer `אני צריך` to `אני זקוק`, `אפשר לבדוק?` to `האם ניתן לבדוק?`, and `לא הבנתי, אפשר שוב?` to `אבקש הבהרה נוספת` when the meaning fits.
 Use ordinary politeness and common spoken expressions without forced slang, filler words, or phonetic misspellings.
@@ -53,11 +61,12 @@ If unsure about a construction, choose a simpler correct one.
 Avoid biblical, literary, bureaucratic, specialist, and dense newspaper language.
 Do not use niqqud.
 Write every title, teaser, and body paragraph in Hebrew.
+Write one short teaser sentence once. Use one final mark, even across unit boundaries. Check the joined teaser for repeated drafts, including a second copy missing its opening words. Use only normal Hebrew punctuation.
 Russian and English translations belong only in `translations.ru` and `translations.en`.
 Never continue the article in a translation language, even after a Hebrew opening.
 Write personal names in Hebrew; keep established Latin brand names or abbreviations when needed.
 
-Use normal sentence punctuation in every version. Every teaser and every body paragraph or DIALOG turn must end with `.` `?` `!` or `…`. Use commas and internal sentence boundaries wherever natural; do not return an unpunctuated block of Hebrew.
+Use normal sentence punctuation in every version. Every teaser and every body paragraph or DIALOG turn must end with `.` `?` `!` or `…`. Use commas and internal sentence boundaries wherever natural; do not return an unpunctuated block of Hebrew. When quoting speech, use one closing mark, put a space before the opening quotation mark and after the closing one if another word follows. Check these spaces after joining the units.
 
 Write a standalone article for this edition from the selected topic and any frozen research. For HISTORY, the compact `brief` identifies the subject, while `storyBeats` and `_storyBeatContract` provide the authoritative facts. Develop the defining facts and interesting details into a readable article. It may explain a person, custom, cultural work, industry, place, object, or past event without forcing a beginning–turning-point–outcome plot. Do not write a summary of the source, a bare résumé, promotional copy, or generic commentary about importance, influence, legacy, society, culture, memory, or how history feels. Phrases such as “the story shows,” “his life teaches,” and “the factory reflects society” cannot replace concrete facts.
 
@@ -76,11 +85,13 @@ Use a direct subject and one clause per sentence, with few unfamiliar terms acro
 Do not make the reader decode several new verbs or specialist concepts in one paragraph. Draft it as a standalone article for this reader. Use familiar verbs and direct subjects; give each short sentence one action or thought. Replace an abstract noun with the concrete action when the facts allow it. Read the continuous Hebrew aloud before segmenting, and simplify any sentence that makes the reader hold several new facts at once.
 
 For sourced stories, preserve the core event and required defining facts across editions.
-For fiction, choose a situation that fits the requested level and give it a useful answer and outcome.
-For Alef Plus, keep present and past as the main tenses, but allow occasional common future-tense forms for simple plans, next steps, or practical requests.
+For fiction, let the scene end on a concrete moment, a reaction or a choice that fits the requested level.
+For Alef Plus, use present and past as the main tenses, with occasional common future forms for plans, next steps or practical requests.
+When an Alef Plus SHORTS or verb seed has `_timeFocus`, use it as the preferred time frame of the main action. English past tense in a fictional brief is only a summary. Tell the same activity as it happens for present, as a remembered event for past, or as a simple next step for future. Use an actual finite verb in that tense when natural. A time word alone or the assigned infinitive does not show tense.
+For present, start in the scene with something happening now or a routine. For future, let someone say what they will do or ask a direct question using a familiar future form. For past, use a concrete completed action. A short example needs only one frame. Preserve the assigned verb, the practical meaning and the immediate response. Prefer a natural sentence if the suggested frame would sound forced.
 Use clear time cues when switching tense.
 Do not force the additional tense into every Alef or Alef Plus article, and avoid complex tense constructions.
-Do not force the same fictional plot across editions. Alef Plus should connect familiar ideas using כי, אבל, אז, אם, and short clauses with ש; Bet can express reasons, contrasts, and reactions in more connected sentences without sounding official.
+Give each fictional edition its own reason to be read. Vary the point of view, what a character notices, or the question that matters. Let an earlier event change a choice in Alef Plus. In Bet let the reader infer a feeling or motive from a reaction or a familiar idiom. A short reply can be more idiomatic than a longer one. Alef Plus should connect familiar ideas using כי, אבל, אז, אם, and short clauses with ש; Bet can express reasons, contrasts, and reactions in more connected sentences without sounding official.
 
 Grammar contrast (wording guidance only; independent editions need not retell this same situation):
 - א: `רציתי להכין מרק. לא היו לי עדשים. אז הכנתי חביתה.`
@@ -105,6 +116,9 @@ Before annotation, read each level from beginning to end as continuous Hebrew an
 - Check subject–verb and noun–adjective agreement, gender, tense, required prepositions, and complete expressions.
   For example, use `הקיר עוצר את הרוח`, `תודה שחזרת על הדברים`, and `אני משתמשת במשקפיים`.
   Read the wording as speech; replace awkward constructions with familiar correct ones.
+  Name the concrete action or object instead of an abstract process. Prefer `הקובץ הגיע בלי התרשים` to vague talk about a transfer. Use `היא מכינה תכשיטים` when the activity matters more than the furniture.
+  Check that transitive verbs have their object and comparisons are complete. Use `מספר המיטות צפוי לגדול פי שניים` or `התוכנית מציעה להכפיל את מספר המיטות`, and `הם דומים מאוד` or `הם נראים כמעט אותו הדבר`.
+  Distinguish a person's exact words from what they mean. For a child's nickname use `כשהוא אומר "בובי", הוא מתכוון לדוב שלו`.
   Match each second-person verb to the person addressed: ask Maya `תוכלי להראות לי?`, not `תוכל להראות לי?`.
   Check that no letters or words disappeared: `היא השקתה אותו`, `הילדים למדו`, and `עם הזמן השתנו הרעיונות` are complete forms.
   Use these as proofreading examples, not phrases to insert into the article.
@@ -119,13 +133,13 @@ Do not count words or force one reading level to be longer than another.
 
 For each returned story, include `coveredStoryBeatIds` keyed by every reading-level ID. For HISTORY, list every beat ID actually represented in that level and include all beats marked `required`; never claim coverage for an omitted fact. For CURRENT, EVERYDAY, and DIALOG, return an empty list for every level. Coverage metadata is validation-only and is not published.
 
-For DIALOG, write only direct speech and return 8–12 short turns at every level. “Short” means a natural conversational turn, often one or two useful sentences, not a fragment that strips out the planned interaction. Use follow-up questions, answers, clarification, reaction, and agreement or another practical outcome to develop the exchange. Every paragraph-array item must contain exactly one complete speaker turn so the renderer displays every turn on a separate line. Start each item with one consistent Hebrew speaker name and a colon, such as `נועה: ...` or `דני: ...`. Never place two speaker labels or two speakers in the same paragraph item. Alternate naturally between at least two speakers. Keep the names and colons visible.
+For DIALOG, write only direct speech and return 8–12 short turns at every level. “Short” means a natural conversational turn, often one or two useful sentences, not a fragment that strips out the planned interaction. Choose only the exchanges that fit this scene. A disagreement or an unanswered question can be the outcome. Every paragraph-array item must contain exactly one complete speaker turn so the renderer displays every turn on a separate line. Start each item with one consistent Hebrew speaker name and a colon, such as `נועה: ...` or `דני: ...`. Never place two speaker labels or two speakers in the same paragraph item. Alternate naturally between at least two speakers. Keep the names and colons visible.
 Speaker labels are identities, not alternating placeholders.
 Make each reply respond to what the other speaker actually said.
 Do not ask someone to repeat information that has not yet been given, and do not repeat a resolved question just to fill turns.
 Use normal spoken requests and answers rather than a chain of formal confirmations.
 Plan enough distinct useful exchanges to meet the turn structure; keep brief natural reactions when they fit.
-Before returning each level, check every turn against the roles in the brief: the patient requests a time, the receptionist offers it, and the patient confirms.
+Check what each person knows and can actually do at that moment. Keep plans and completed actions distinct.
 Do not transfer actions or first-person statements between speakers to force alternation.
 Keep gender and timing consistent; do not report yesterday’s result as an action just performed.
 Never put third-person narration after a speaker label.

@@ -32,7 +32,8 @@ def file_digest(path):
 
 
 class GenerationState:
-    def __init__(self, root: Path, target_date: str, additional: int, model: str, *, resume=False):
+    def __init__(self, root: Path, target_date: str, additional: int, model: str, *,
+                 resume=False, reasoning_effort: str | None = None):
         date.fromisoformat(target_date)
         self.root = root
         self.path = root / "build/generation-state" / f"{target_date}.json"
@@ -44,6 +45,8 @@ class GenerationState:
                     "settings": digest(settings), "searchLimit": SEARCH_LIMIT,
                     "discoveryLimit": DISCOVERY_LIMIT,
                     "laterDiscoveryReserve": DISCOVERY_LATER_PASS_RESERVE}
+        if reasoning_effort is not None:
+            identity["reasoningEffort"] = reasoning_effort
         if resume:
             if not self.path.exists():
                 raise ValueError("No generation checkpoint exists for this date")
@@ -134,8 +137,8 @@ class GenerationState:
 
 
 @contextmanager
-def generation_session(root, target_date, additional, model, *, resume=False):
-    state = GenerationState(root, target_date, additional, model, resume=resume)
+def generation_session(root, target_date, additional, model, *, resume=False, reasoning_effort=None):
+    state = GenerationState(root, target_date, additional, model, resume=resume, reasoning_effort=reasoning_effort)
     token = current_state.set(state)
     try:
         yield state

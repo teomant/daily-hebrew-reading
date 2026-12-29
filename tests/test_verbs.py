@@ -152,6 +152,7 @@ class VerbTests(unittest.TestCase):
         for fail_first_bet in (False, True):
             with self.subTest(fail_first_bet=fail_first_bet):
                 previous = {level_id: [] for level_id in level_ids}
+                time_frames = []
 
                 def respond(model, instructions, request, schema, **kwargs):
                     self.assertFalse(kwargs["use_web_search"])
@@ -163,6 +164,10 @@ class VerbTests(unittest.TestCase):
                     self.assertNotIn(self.day, seed["brief"])
                     level_id, = schema["properties"]["adaptations"]["items"]["properties"]["levels"]["required"]
                     self.assertNotIn("_scenarioContextByLevel", seed)
+                    if level_id == "alefPlus":
+                        time_frames.append(seed["_timeFocus"])
+                    else:
+                        self.assertNotIn("_timeFocus", seed)
                     context = seed["_scenarioContext"]
                     self.assertEqual([record["id"] for record in context[:2]],
                                      [f"selected-everyday-{level_id}", f"selected-shorts-{level_id}"])
@@ -190,6 +195,8 @@ class VerbTests(unittest.TestCase):
                 self.assertEqual(bet_page['verbItems'], items[1:] if fail_first_bet else items)
                 self.assertEqual(len(bet_page['levels']['bet']['paragraphs']), 9 if fail_first_bet else 10)
                 self.assertNotIn("_scenarioContext", json.dumps(result))
+                self.assertNotIn("_timeFocus", json.dumps(result))
+                self.assertCountEqual(time_frames, ["present"] * 5 + ["past"] * 3 + ["future"] * 2)
                 self.assertEqual(selected, original)
 
     def test_annotation_repair_cannot_hide_missing_body_translations_behind_title(self):

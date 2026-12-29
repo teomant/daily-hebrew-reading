@@ -81,7 +81,8 @@ Before annotation, one final prose check covers repeated events, complete senten
 New generation checks Hebrew titles, teasers, and paragraphs for Cyrillic leakage and retries only the affected edition within the existing limits.
 The check does not inspect translation fields or reject Latin brand names and abbreviations.
 It is a targeted script check, not a general language detector.
-Accidental repeated punctuation is normalized locally while ellipses remain intact.
+The generator normalizes repeated punctuation within and across lexical units before restoring missing terminal marks. It converts full-width stops and preserves intentional ellipses. A repeated teaser or long repeated ending is trimmed at an annotation boundary. If the repetition falls inside a unit, the generator requests a corrected edition with aligned translations.
+Narrow wording checks flag incomplete comparisons and a missing object after להכפיל. The checks run on the same joined Hebrew the reader sees.
 Grammar remains a prompt-guided quality goal, not a new publication gate.
 The [wording reference](prompts/frequent-hebrew.md) includes short calibration examples.
 Difficulty remains a writing judgment, without a numeric vocabulary gate.
@@ -122,6 +123,8 @@ Newly generated and appended issues use EVERYDAY, DIALOG, CURRENT, HISTORY after
 
 ## Content and configuration
 
+The public archive starts on December 1, 2026. The legacy sample used by offline tests lives in `tests/fixtures/legacy-issue.json`.
+
 - `content/YYYY-MM-DD.json` — schema-2 issue with ordered articles under `editions[levelId].stories`.
 - `content/index.json` — schema-2 dates with story counts and reading times per edition.
 - `content/everyday-history.json` — EVERYDAY, DIALOG, and individual SHORTS scenario history used to reduce repetition.
@@ -141,7 +144,7 @@ The repository owner needs to configure these once:
 
 1. In **Settings → Pages**, keep **Source: GitHub Actions**. No custom or verified domain is required for the free `github.io` address.
 2. In **Settings → Environments**, use the environment named `daily-hebrew-reading`.
-3. In that environment, add secret `OPENAI_API_KEY`. The workflow pins every generation phase to `gpt-6-luna` at low reasoning effort; no GitHub `OPENAI_MODEL` variable is required.
+3. In that environment, add secret `OPENAI_API_KEY`. The workflow pins `gpt-6-luna`. Every request uses medium reasoning effort, including search, planning, all article formats, retries and annotation repairs. The generator logs the effort and includes it in the checkpoint identity and request key.
 4. Under **Settings → Actions → General → Workflow permissions**, allow **Read and write permissions** so the generator can commit `content/` to `master`.
 
 The OpenAI API is billed separately from ChatGPT Plus. The API uses the credits on the API account; GitHub Pages is free for a public repository under GitHub's normal Pages/Actions quotas.
@@ -174,9 +177,9 @@ The ranking favors domains absent from the most recent issue, then domains used 
 Planning gives priority to domains unused in the current issue, including on retries and appends.
 Python rotates concrete starters by issue date and offers up to three per planned item, favoring varied domains and topic groups. All three formats share one rotation during a run, so retries and SHORTS replacements draw from fresh suggestions. Planners may choose another fresh situation and report the actual scenario in the existing metadata.
 EVERYDAY, DIALOG, and SHORTS use the concrete starters as their first choice and fall back to broad domain guidance when the catalog supplies no options. A fresh, useful activity takes precedence over a pool target. The shared guide sets aside overused plots across formats, including older examples outside the recent window.
-Planners choose a specific activity and a communicative purpose, such as declining an offer or proposing a compromise, before expanding `everydayMeta.storyPattern` into a brief.
+Each numbered catalog line supplies alternatives for one story or short item. Choose one activity with its domain per line and use a fresh alternative when none fits. Planners choose a specific activity and a communicative purpose, such as declining an offer or proposing a compromise, before expanding `everydayMeta.storyPattern` into a brief.
 Seven days of detailed scenario history and same-issue context help planners give narrow activities and repeated plot patterns a break across formats.
-These preferences are editorial guidance within the existing planning calls.
+The existing duplicate check also compares goal, interaction and outcome in `storyPattern` across recent history and selected stories. A close match on all three triggers the existing replacement path. The shared prompt varies the sequence of actions so a change of venue alone does not count as variety.
 HISTORY discovery receives up to four open search questions per pass. Each Israeli pass gives early attention to up to two rotating areas from generals, politicians, journalists, landmarks, toys and games, music, modern technology, and modern companies. The final pass uses questions about Jewish communities outside Israel. A verified anniversary near publication can suggest a lead. Evidence determines the names, places, and dates.
 HISTORY excludes fourteen days of recent subjects; CURRENT and generated scenarios use seven days.
 Older stored content without pattern metadata remains supported.
@@ -185,11 +188,13 @@ Writing runs one story or SHORTS item for one level at a time.
 Topic selection and research run once.
 Fictional editions keep the selected topic, goal, relationship, and interaction while varying details, complications, and outcomes.
 They record their actual scenario metadata.
+For Alef Plus, SHORTS and VERBS receive a preferred time frame per item. The date shifts the starting point of a ten-item sequence with five present, three past and two future suggestions. These are writing cues. Each example should sound natural in context, with no tense-based rejection.
 News and history retain a shared factual contract.
 Valid levels are retained; only unresolved levels are requested again within the existing two-attempt limit, or three for DIALOG and SHORTS.
 DIALOG planning identifies exactly two speakers and their roles in the brief.
 Code can restore a colon after an unambiguous separate name unit, but never assigns identities by paragraph position.
-Unknown labels, nonalternating turns, and detectable third-person narration receive correction attempts.
+A dialogue stays in one scene. If a brief covers two visits, the writer chooses one and keeps future actions pending. Alef Plus can connect an earlier event to a choice now. Bet can convey a reaction with a short idiomatic reply.
+Unknown labels, nonalternating turns, detectable narration, repeated sentences and selected role or timing conflicts trigger bounded retries. These signals cover specific wording patterns. Naturalness and broader semantic consistency still require editorial judgment.
 After retries, retain the latest usable level with a warning if public structure, translation coverage, identity, and required factual coverage pass.
 Only failures of those core contracts omit that edition's article or item.
 Semantic role consistency and reading-level fit still require observation of future output.

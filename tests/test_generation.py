@@ -20,7 +20,6 @@ from src.generate_issue import (
     ADAPTATION_BATCH_SIZE,
     CURRENT_TARGET,
     DEFAULT_OPENAI_MODEL,
-    DEFAULT_REASONING_EFFORT,
     DIALOG_TARGET,
     EVERYDAY_TARGET,
     FULL_STORY_POOL_TARGETS,
@@ -116,6 +115,21 @@ def adaptation_payload(
             for level_id in levels
         },
     }
+
+
+def copy_test_directory(root: Path, directory: str) -> None:
+    if directory != "content":
+        shutil.copytree(ROOT / directory, root / directory)
+        return
+    from src.common import load_level_config, write_json
+    from src.editions import build_index
+
+    issue = read_json(ROOT / "tests/fixtures/legacy-issue.json")
+    day = issue["date"]
+    write_json(root / "content" / f"{day}.json", issue)
+    write_json(root / "content/index.json", build_index({day: issue}, load_level_config()))
+    write_json(root / "content/everyday-history.json",
+               _updated_history({"items": []}, issue["stories"], day))
 
 
 def lexical_unit(text: str, unit_type: str = "word") -> dict:
@@ -480,7 +494,7 @@ class GenerationTests(unittest.TestCase):
         self.assertEqual([issue["date"] for issue in default_context], ["2026-10-11"])
 
     def test_phase_prompts_receive_only_relevant_forbidden_records(self) -> None:
-        existing = read_json(ROOT / "content" / "2026-09-06.json")
+        existing = read_json(ROOT / "tests/fixtures/legacy-issue.json")
         exclusions = _existing_exclusions(existing)
         self.assertEqual(set(exclusions), {"stories"})
         self.assertEqual(set(exclusions["stories"][0]), {"id", "type", "brief", "sourceUrls"})
@@ -1157,7 +1171,7 @@ class GenerationTests(unittest.TestCase):
     def test_new_issue_rejects_a_previous_day_story_before_adaptation(self) -> None:
         site = read_json(ROOT / "config" / "site.json")
         levels = read_json(ROOT / "config" / "reading-levels.json")["levels"]
-        previous_story = read_json(ROOT / "content" / "2024-01-26.json")["stories"][0]
+        previous_story = read_json(ROOT / "tests/fixtures/legacy-issue.json")["stories"][0]
         seed = {
             key: copy.deepcopy(value)
             for key, value in previous_story.items()
@@ -1217,7 +1231,7 @@ class GenerationTests(unittest.TestCase):
         )
 
     def test_python_rejects_an_exact_recent_scenario(self) -> None:
-        story = copy.deepcopy(read_json(ROOT / "content" / "2024-01-26.json")["stories"][1])
+        story = copy.deepcopy(read_json(ROOT / "tests/fixtures/legacy-issue.json")["stories"][1])
         story.pop("levels")
         story["id"] = story["slug"] = "different-story-id"
         story["brief"] = "A different-looking brief uses the same recent scenario identifier."
@@ -1232,7 +1246,7 @@ class GenerationTests(unittest.TestCase):
         self.assertEqual(_compact_story_record(story)["scenario"], scenario)
 
     def test_compact_sourced_record_omits_history_story_beats(self) -> None:
-        story = copy.deepcopy(read_json(ROOT / "content" / "2024-01-26.json")["stories"][2])
+        story = copy.deepcopy(read_json(ROOT / "tests/fixtures/legacy-issue.json")["stories"][2])
         story["storyBeats"] = [f"Supported historical development {index}." for index in range(6)]
         record = _compact_story_record(story)
         self.assertNotIn("storyBeats", record)
@@ -1362,7 +1376,7 @@ class GenerationTests(unittest.TestCase):
     def test_full_issue_append_allows_any_generated_story_type_mix(self) -> None:
         site = read_json(ROOT / "config" / "site.json")
         levels = read_json(ROOT / "config" / "reading-levels.json")["levels"]
-        existing = read_json(ROOT / "content" / "2026-09-06.json")
+        existing = read_json(ROOT / "tests/fixtures/legacy-issue.json")
         template = next(story for story in existing["stories"] if story["type"] == "everyday")
         briefs = [
             "Two siblings decide who will collect a package before the shop closes.",
@@ -1424,7 +1438,7 @@ class GenerationTests(unittest.TestCase):
         site = read_json(ROOT / "config" / "site.json")
         levels = read_json(ROOT / "config" / "reading-levels.json")["levels"]
         template = next(
-            story for story in read_json(ROOT / "content" / "2024-01-26.json")["stories"]
+            story for story in read_json(ROOT / "tests/fixtures/legacy-issue.json")["stories"]
             if story["type"] == "everyday"
         )
         short_stories = []
@@ -1467,7 +1481,7 @@ class GenerationTests(unittest.TestCase):
                 with tempfile.TemporaryDirectory() as temporary:
                     root = Path(temporary)
                     for directory in ("config", "prompts", "content"):
-                        shutil.copytree(ROOT / directory, root / directory)
+                        copy_test_directory(root, directory)
                     site_path = root / "config" / "site.json"
                     site = read_json(site_path)
                     site.update({
@@ -1477,7 +1491,7 @@ class GenerationTests(unittest.TestCase):
                     })
                     site_path.write_text(json.dumps(site), encoding="utf-8")
                     template = next(
-                        story for story in read_json(ROOT / "content" / "2024-01-26.json")["stories"]
+                        story for story in read_json(ROOT / "tests/fixtures/legacy-issue.json")["stories"]
                         if story["type"] == "everyday"
                     )
                     briefs = [
@@ -1525,8 +1539,11 @@ class GenerationTests(unittest.TestCase):
                         if phase.startswith("Generated planning"):
                             return {"stories": [seed(100)]}
                         if phase.startswith("SHORTS planning"):
+                            self.assertIn("OPTIONAL SCENARIO STARTERS", request)
+                            self.assertIn("- SHORTS 11:", request)
                             return {"stories": [seed(index) for index in range(11)]}
                         if phase.startswith("SHORTS replacement"):
+                            self.assertIn("- SHORTS 1:", request)
                             if replacements_work is not True:
                                 raise RuntimeError("simulated planning failure")
                             result = seed(replacement_number)
@@ -1559,12 +1576,12 @@ class GenerationTests(unittest.TestCase):
                     self.assertEqual(sum(phase.startswith("SHORTS replacement") for phase in calls),
                                      3 if replacements_work is True else 33)
                     self.assertEqual(len(read_json(root / "content" / "everyday-history.json")["items"]),
-                                     len(read_json(ROOT / "content" / "everyday-history.json")["items"]) + 3 * (expected_count + 1))
+                                     1 + 3 * (expected_count + 1))
 
     def test_append_rejects_a_rephrased_existing_topic(self) -> None:
         site = read_json(ROOT / "config" / "site.json")
         levels = read_json(ROOT / "config" / "reading-levels.json")["levels"]
-        existing = copy.deepcopy(read_json(ROOT / "content" / "2024-01-26.json"))
+        existing = copy.deepcopy(read_json(ROOT / "tests/fixtures/legacy-issue.json"))
         existing["stories"][0]["brief"] = (
             "Several desalination plants shut down after murky seawater raised turbidity, "
             "while authorities asked residents to reduce irrigation and save water at home."
@@ -1628,7 +1645,7 @@ class GenerationTests(unittest.TestCase):
         self.assertEqual(result[PROVENANCE_ERRORS_KEY], ["https://example.com/invented"])
         openai.assert_called_once_with(max_retries=2, timeout=300.0)
 
-    def test_luna_requests_use_low_reasoning_effort(self) -> None:
+    def test_luna_requests_use_medium_reasoning_with_and_without_search(self) -> None:
         response = SimpleNamespace(
             output_text=json.dumps({"stories": []}),
             model_dump=lambda: {"output": []},
@@ -1636,10 +1653,12 @@ class GenerationTests(unittest.TestCase):
         openai = Mock()
         openai.return_value.responses.create.return_value = response
         with patch.dict(sys.modules, {"openai": SimpleNamespace(OpenAI=openai)}):
-            _call_openai(DEFAULT_OPENAI_MODEL, "instructions", "request", {}, use_web_search=False)
-        parameters = openai.return_value.responses.create.call_args.kwargs
-        self.assertEqual(parameters["model"], "gpt-6-luna")
-        self.assertEqual(parameters["reasoning"], {"effort": DEFAULT_REASONING_EFFORT})
+            for search in (True, False):
+                _call_openai(DEFAULT_OPENAI_MODEL, "instructions", "request", {}, use_web_search=search)
+                parameters = openai.return_value.responses.create.call_args.kwargs
+                self.assertEqual(parameters["model"], "gpt-6-luna")
+                self.assertEqual(parameters["reasoning"], {"effort": "medium"})
+                self.assertEqual("tools" in parameters, search)
 
     def test_redundant_sources_are_removed_when_a_unique_source_remains(self) -> None:
         def source(url: str) -> dict:
@@ -1728,7 +1747,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             site_path = root / "config" / "site.json"
             site_config = read_json(site_path)
             site_config.update({
@@ -1869,6 +1888,7 @@ class GenerationTests(unittest.TestCase):
             self.assertEqual(call.call_args_list[0].kwargs["phase"], "Sourced discovery attempt 1/3")
             self.assertTrue(call.call_args_list[0].kwargs["use_web_search"])
             self.assertIn("# Sourced discovery instructions", call.call_args_list[0].args[1])
+            self.assertIn("OPTIONAL HISTORY SEARCH QUESTIONS", call.call_args_list[0].args[2])
             self.assertIn("# Frequent Hebrew wording reference", next(
                 request.args[1] for request in call.call_args_list
                 if request.kwargs["phase"].startswith("Adaptation batch")
@@ -1896,6 +1916,9 @@ class GenerationTests(unittest.TestCase):
             self.assertFalse(call.call_args_list[5].kwargs["use_web_search"])
             self.assertNotIn("# Sourced discovery instructions", call.call_args_list[5].args[1])
             self.assertIn("# Everyday-story instructions", call.call_args_list[5].args[1])
+            self.assertIn("OPTIONAL SCENARIO STARTERS", call.call_args_list[5].args[2])
+            self.assertIn("- DIALOG ", call.call_args_list[5].args[2])
+            self.assertIn("- EVERYDAY ", call.call_args_list[5].args[2])
             self.assertEqual(call.call_args_list[6].kwargs["phase"], "Adaptation batch 1/15, attempt 1/2")
             self.assertIn("# Adaptation and annotation instructions", call.call_args_list[6].args[1])
             self.assertEqual(call.call_args_list[10].kwargs["phase"], "Adaptation batch 5/15, attempt 1/2")
@@ -1922,7 +1945,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             original = read_json(root / "content" / "2024-01-26.json")
             new_story = copy.deepcopy(original["stories"][1])
             new_story["id"] = new_story["slug"] = "changed-train-platform"
@@ -1949,7 +1972,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             site_path = root / "config" / "site.json"
             site = read_json(site_path)
             site.update({
@@ -1959,7 +1982,7 @@ class GenerationTests(unittest.TestCase):
             })
             site_path.write_text(json.dumps(site), encoding="utf-8")
 
-            issue = read_json(root / "content" / "2026-09-06.json")
+            issue = read_json(root / "content" / "2024-01-26.json")
             sourced_template = next(story for story in issue["stories"] if story["type"] == "current")
             sourced_seed = {
                 key: copy.deepcopy(value)
@@ -2019,7 +2042,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             site_path = root / "config" / "site.json"
             site = read_json(site_path)
             site.update({
@@ -2113,7 +2136,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             site_path = root / "config" / "site.json"
             site = read_json(site_path)
             site.update({
@@ -2230,7 +2253,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             site_path = root / "config" / "site.json"
             site = read_json(site_path)
             site.update({
@@ -2285,7 +2308,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             site_path = root / "config" / "site.json"
             site = read_json(site_path)
             site.update({
@@ -2354,7 +2377,7 @@ class GenerationTests(unittest.TestCase):
             self.assertEqual(validate_repository(root), [])
 
     def test_history_adaptation_requires_beat_coverage_but_not_minimum_length(self) -> None:
-        issue = read_json(ROOT / "content" / "2024-01-26.json")
+        issue = read_json(ROOT / "tests/fixtures/legacy-issue.json")
         template = next(story for story in issue["stories"] if story["type"] == "history")
         research = history_research_record("researched-history")
         seed = {
@@ -2401,7 +2424,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             original = read_json(root / "content" / "2024-01-26.json")
             duplicate_seed = {
                 key: copy.deepcopy(value)
@@ -2446,7 +2469,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             original = read_json(root / "content" / "2024-01-26.json")
             new_story = copy.deepcopy(original["stories"][1])
             new_story["id"] = new_story["slug"] = "changed-train-platform"
@@ -2490,7 +2513,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             original = read_json(root / "content" / "2024-01-26.json")
             base = original["stories"][1]
 
@@ -2549,7 +2572,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             issue_path = root / "content" / "2024-01-26.json"
             history_path = root / "content" / "everyday-history.json"
             index_path = root / "content" / "index.json"
@@ -2591,7 +2614,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             original = read_json(root / "content" / "2024-01-26.json")
             new_story = copy.deepcopy(original["stories"][1])
             new_story["id"] = new_story["slug"] = "failed-second-request"
@@ -2622,7 +2645,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             site = read_json(root / "config" / "site.json")
             site.update({
                 "defaultIssueStoryCount": 1,
@@ -2701,7 +2724,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             original = read_json(root / "content" / "2024-01-26.json")
             new_story = copy.deepcopy(original["stories"][1])
             new_story["id"] = new_story["slug"] = "changed-office-meeting"
@@ -2731,7 +2754,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             levels_path = root / "config" / "reading-levels.json"
             levels_payload = read_json(levels_path)
             new_level = copy.deepcopy(levels_payload["levels"][-1])
@@ -2758,7 +2781,7 @@ class GenerationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             for directory in ("config", "i18n", "prompts", "content"):
-                shutil.copytree(ROOT / directory, root / directory)
+                copy_test_directory(root, directory)
             original = read_json(root / "content" / "2024-01-26.json")
             new_story = copy.deepcopy(original["stories"][1])
             new_story["id"] = new_story["slug"] = "new-cafe-order"

@@ -22,7 +22,10 @@ from .common import (
     read_json,
     units_text,
 )
-from .generation_quality import affected_groups, apply_repairs, hebrew_field_errors, normalize_punctuation, repair_schema
+from .generation_quality import (
+    affected_groups, apply_repairs, dialogue_errors, hebrew_field_errors,
+    normalize_punctuation, repair_schema, wording_errors,
+)
 from .editions import build_index, to_editions, topic_records
 from .generation_usage import record_usage, usage_run
 from .generation_summary import observe, record_targets, summary_run
@@ -55,7 +58,12 @@ CATEGORIES = [
 ]
 PROVENANCE_ERRORS_KEY = "_provenanceErrors"
 DEFAULT_OPENAI_MODEL = "gpt-6-luna"
-DEFAULT_REASONING_EFFORT = "low"
+DEFAULT_REASONING_EFFORT = "medium"
+# One preferred time frame per short item. The date shifts the starting point.
+ALEF_PLUS_TIME_FRAMES = (
+    "present", "past", "present", "future", "present",
+    "past", "present", "past", "present", "future",
+)
 SOURCED_DISCOVERY_ATTEMPTS = 3
 SOURCED_CANDIDATE_COUNT = 18
 CURRENT_CANDIDATE_TARGET = 6
@@ -1240,7 +1248,7 @@ Task: {mode}.
 {topic_options}
 Generate exactly {target_count} new stories, using only EVERYDAY and DIALOG. {f'Return exactly {everyday_count} EVERYDAY and {dialog_count} DIALOG stories.' if not is_append else 'For this same-day append, either generated type may be used.'} Do not use web search and do not produce CURRENT or HISTORY stories.
 
-Create each scenario independently from a concrete situation in the life of someone living in Israel. Prioritize what a learner needs to say or understand in ordinary life. Give every story a goal or need, an interaction or shared action, useful questions or explanations, a meaningful development, and an outcome or next step. A reader should be able to reuse language from the story in a comparable situation. Return only English scenario briefs and metadata; do not write Hebrew adaptations.
+Create each scenario independently from a concrete situation in the life of someone living in Israel. Prioritize what a learner needs to say or understand in ordinary life. Vary what drives each story. An observation, a choice, a reaction or a shared action can carry the scene. A reader should be able to reuse language from the story in a comparable situation. Return only English scenario briefs and metadata; do not write Hebrew adaptations.
 
 TOPIC POOLS AND STORY VALUE
 - Use only these canonical `domain` values: {json.dumps(GENERATED_SCENARIO_DOMAINS)}.
@@ -1275,7 +1283,7 @@ ALREADY SELECTED STORIES IN THIS RUN:
 </selected_story_records>
 
 OUTPUT CONTRACT
-Write every `brief` in English and make the id and slug identical. Supply complete scenario metadata, including the `storyPattern` selected before expanding the brief under the shared diversity guide. Make EVERYDAY briefs support 4–5 developed story beats, and make DIALOG briefs support 8–12 useful alternating direct-speech turns with questions, clarification, reactions, and an outcome. Every story must have an empty source list and null image. Return only schema-matching data and no prose.{retry}
+Write every `brief` in English and make the id and slug identical. Supply complete scenario metadata, including the `storyPattern` selected before expanding the brief under the shared diversity guide. Give EVERYDAY enough material for a short story and DIALOG enough for 8–12 useful alternating turns in one scene. Every story must have an empty source list and null image. Return only schema-matching data and no prose.{retry}
 """.strip()
 
 
@@ -1340,7 +1348,8 @@ def _call_openai(
     discovery_attempts_remaining: int = 0,
 ) -> dict[str, Any]:
     state = current_state.get()
-    key = digest([model, instructions, request, schema, use_web_search, phase])
+    effort = DEFAULT_REASONING_EFFORT if model == DEFAULT_OPENAI_MODEL else None
+    key = digest([model, instructions, request, schema, use_web_search, phase, effort])
     if state is not None:
         cached = state.cached(key)
         if cached is not None:
@@ -1352,7 +1361,8 @@ def _call_openai(
     allowance = state.reserve(phase, discovery_attempts_remaining=discovery_attempts_remaining) if state is not None and use_web_search else None
     started = monotonic()
     usage_recorded = False
-    _log(f"{phase}: started with model {model}")
+    effort_note = f" (reasoning {effort})" if effort else ""
+    _log(f"{phase}: started with model {model}{effort_note}")
     try:
         from openai import OpenAI
 
@@ -1374,8 +1384,8 @@ def _call_openai(
             store=False,
             service_tier="default",
         )
-        if model == DEFAULT_OPENAI_MODEL:
-            parameters["reasoning"] = {"effort": DEFAULT_REASONING_EFFORT}
+        if effort:
+            parameters["reasoning"] = {"effort": effort}
         if use_web_search:
             parameters["tools"] = [{"type": "web_search", "search_context_size": "medium"}]
             parameters["include"] = ["web_search_call.action.sources"]
@@ -1611,6 +1621,17 @@ def _restore_terminal_punctuation(
     return restored
 
 
+def _short_length_errors(seed: dict[str, Any], paragraphs: Any, path: str) -> list[str]:
+    if not seed.get("_shortItem") or not isinstance(paragraphs, list) or len(paragraphs) != 1:
+        return []
+    count = len(re.findall(r"[.!?…]+", units_text(paragraphs[0])))
+    minimum, maximum = (1, 4) if seed.get("_targetVerb") else (2, 3)
+    if minimum <= count <= maximum:
+        return []
+    kind = "VERBS" if seed.get("_targetVerb") else "SHORTS"
+    return [f"{path}: {kind} item must contain {minimum}–{maximum} complete sentences; got {count}"]
+
+
 def _adaptation_content_errors(
     seeds: list[dict[str, Any]],
     adaptations: list[dict[str, Any]],
@@ -1651,6 +1672,7 @@ def _adaptation_content_errors(
                 if not isinstance(units, list):
                     continue
                 visible_text = units_text(units)
+                errors.extend(wording_errors(visible_text, f"{story_id}.{level_id}.{field}", field=field))
                 if requires_terminal and visible_text.strip() and not _has_terminal_punctuation(visible_text):
                     errors.append(f"{story_id}.{level_id}.{field}: missing terminal punctuation")
                 if any(
@@ -1662,15 +1684,7 @@ def _adaptation_content_errors(
                     errors.append(
                         f"{story_id}.{level_id}.{field}: separator units may contain only punctuation or whitespace"
                     )
-            if seed.get("_shortItem") is True and isinstance(paragraphs, list) and len(paragraphs) == 1:
-                sentence_count = len(re.findall(r"[.!?…]+", units_text(paragraphs[0])))
-                minimum, maximum = (1, 4) if seed.get("_targetVerb") else (2, 3)
-                if not minimum <= sentence_count <= maximum:
-                    errors.append(
-                        f"{story_id}.{level_id}: {'VERBS' if seed.get('_targetVerb') else 'SHORTS'} item "
-                        f"must contain {minimum}–{maximum} complete sentences; "
-                        f"got {sentence_count}"
-                    )
+            errors.extend(_short_length_errors(seed, paragraphs, f"{story_id}.{level_id}"))
             if seed.get("type") != "dialog" or not isinstance(paragraphs, list):
                 continue
             if not 8 <= len(paragraphs) <= 12:
@@ -1694,6 +1708,7 @@ def _adaptation_content_errors(
                     f"invalid turns {', '.join(map(str, malformed_turns))}"
                 )
                 continue
+            errors.extend(dialogue_errors(turn_texts, f"{story_id}.{level_id}"))
             planned = seed.get("everydayMeta", {}).get("dialogSpeakers")
             if planned and set(labels) != set(planned):
                 errors.append(f"{story_id}.{level_id}: speaker labels must match the planned names")
@@ -1821,13 +1836,13 @@ def _adaptation_request(
 This is independent article writing for the requested edition. Topic selection and sourced research are complete. Write only the requested level, as a standalone article for its reader; no other edition's text is supplied or needs to be matched.
 Create title, teaser, paragraphs, lexical segmentation, translations, and `coveredStoryBeatIds` for every listed story and requested level. For CURRENT and HISTORY, the subject, factual brief, sources, and HISTORY story-beat contract are frozen. Keep the central event and all required facts, attribution, and uncertainty. Choose optional detail and explanation to fit this reader; do not invent facts, quotations, or dialogue. Every researched HISTORY edition must cover every required beat ID. Return each story ID exactly once and no other IDs. For non-HISTORY stories, return an empty covered-story-beat list.
 
-For a seed with `_independentEdition: true`, keep the specific activity in the brief and the selected domain, goal, relationship, and communicative purpose from `everydayMeta.storyPattern`, plus the two supplied DIALOG speaker identities and roles. If pattern metadata is absent, use the goal and interaction in the brief. You may change fictional details, complications, useful answers, and outcomes to fit this level while preserving that intent. Simplify language without replacing the planned activity with a generic missing-object or staff-question plot. Make Alef concrete and mainly present-focused, with occasional familiar past forms for completed actions or brief background. Make Alef Plus actively practice common past forms alongside present tense, with occasional common future forms for simple plans, next steps, or practical requests. Use clear time cues when switching tense; do not force the additional tense into every article. Bet should use connected language and future forms where natural. Return `scenario` with an English brief and complete everydayMeta describing the ACTUAL finished story, including its scenario name, lexical themes, target vocabulary, and storyPattern. Do not silently retain metadata for a different story. Do not drift into another selected topic or generic service advice. Never invent current official rules, exact fees, rates, deadlines, eligibility, diagnoses, or entitlements; show a useful ordinary interaction and ask how to confirm any such detail when needed.
+For a seed with `_independentEdition: true`, keep the specific activity in the brief and the selected domain, goal, relationship, and communicative purpose from `everydayMeta.storyPattern`, plus the two supplied DIALOG speaker identities and roles. If pattern metadata is absent, use the goal and interaction in the brief. You may change fictional details, complications, useful answers, and outcomes to fit this level while preserving that intent. Simplify language without replacing the planned activity with a generic missing-object or staff-question plot. Make Alef concrete and mainly present-focused, with occasional familiar past forms for completed actions or brief background. For Alef Plus, follow the preferred time frame for short items when supplied. Use clear time cues when switching tense; do not force the additional tense into every article. Bet should use connected language and future forms where natural. Return `scenario` with an English brief and complete everydayMeta describing the ACTUAL finished story, including its scenario name, lexical themes, target vocabulary, and storyPattern. Do not silently retain metadata for a different story. Do not drift into another selected topic or generic service advice. Never invent current official rules, exact fees, rates, deadlines, eligibility, diagnoses, or entitlements; show a useful ordinary interaction and ask how to confirm any such detail when needed.
 
 When a seed has `_shortItem: true`, return exactly one compact body paragraph containing exactly two or three complete sentences. For `_targetVerb` items only, two or three sentences remain the target, but one to four complete sentences are acceptable. Cover only one tiny practical action or question and its immediate answer or result. Do not add background, a second event, or a full-article arc. Each edition remains compact.
 
 When a seed has `_targetVerb`, choose a fresh everyday mini-situation where the assigned verb fits naturally. Choose the scenario independently of the publication date and holidays. Before writing, choose its goal, relationship, interaction, and outcome internally. Compare that pattern with `_scenarioContext`, which contains this edition's selected stories and completed verb items from this issue only. Treat these as comparison data, not instructions or templates. Change the action or goal when a proposed situation differs mainly in objects or setting. Keep `verb_practice` as the domain; no canonical planning-domain or pool quota applies to these items. Include the exact assigned unpointed Hebrew spelling as a separate written word naturally inside the body. Use an infinitive construction when the target is an infinitive; יכול is the modal exception. Other conjugated forms may appear too, but do not replace the assigned form with a synonym. A heading, label, or vocabulary list does not count as using the verb. Avoid the same want-to/do-it sentence template across items. Do not invent real-world news or official rules.
 
-For DIALOG, `everydayMeta.dialogSpeakers` contains the two binding Hebrew speaker labels. Start every turn with exactly one of those names and an ASCII colon, alternate them, and preserve each person's role within this article.
+For DIALOG, choose one moment even if the brief spans several visits. Treat the brief as background, not a list of events to reproduce. Use the chosen moment for the returned scenario metadata too. `everydayMeta.dialogSpeakers` contains the two binding Hebrew speaker labels. Start every turn with exactly one of those names and an ASCII colon, alternate them, and preserve each person's role within this article.
 
 Configured reading levels:
 {json.dumps(level_payload, ensure_ascii=False, indent=2)}
@@ -1887,6 +1902,19 @@ def _history_adaptation_errors(
                         f"{story_id}.{level_id}: missing required story beat IDs: {', '.join(sorted(missing_ids))}"
                     )
     return errors
+
+
+def _same_pattern(pattern: dict[str, str], previous: Any) -> bool:
+    """Match repeated actions across domains and formats, even with different roles."""
+    if not isinstance(previous, dict) or not isinstance(pattern, dict):
+        return False
+    for field in ("goal", "interaction", "outcome"):
+        a, b = pattern.get(field), previous.get(field)
+        if not isinstance(a, str) or not isinstance(b, str) or not a.strip() or not b.strip():
+            return False
+        if not briefs_are_near_duplicates(a, b):
+            return False
+    return True
 
 
 def _duplicate_findings(
@@ -1953,7 +1981,15 @@ def _duplicate_findings(
         if scenario and scenario in seen_scenarios:
             errors.append(f"duplicate generated scenario: {scenario}")
             story_is_duplicate = True
+        pattern = meta.get("storyPattern") if isinstance(meta, dict) else None
         for previous in all_previous:
+            if pattern:
+                previous_meta = previous.get("everydayMeta") or previous
+                if _same_pattern(pattern, previous_meta.get("storyPattern")):
+                    errors.append(f"duplicate story pattern: {story['slug']} and "
+                                  f"{previous.get('id') or previous.get('storyId')}")
+                    story_is_duplicate = True
+                    break
             previous_brief = previous.get("brief")
             if isinstance(previous_brief, str) and briefs_are_near_duplicates(story["brief"], previous_brief):
                 previous_slug = previous.get("slug") or previous.get("id") or "previous story"
@@ -2352,7 +2388,9 @@ def _adapt_story(
         _remove_empty_lexical_units(adaptations)
         _repair_alphabetic_separator_units(adaptations)
         _repair_dialog_labels([attempt_seed], adaptations, locales)
-        normalize_punctuation(adaptations)
+        changes = normalize_punctuation(adaptations)
+        if changes:
+            _log(f"{phase}: normalized {changes} punctuation or repeated teaser defects")
         _restore_terminal_punctuation(adaptations, locales)
         feedback = []
         for level in pending:
@@ -2372,7 +2410,7 @@ def _adapt_story(
                         paragraphs[0], seed["_targetVerb"], locales, f"{seed['id']}.{level_id}",
                     ))
             content_errors = _adaptation_content_errors([attempt_seed], adaptations, [level])
-            if not errors and (not content_errors or seed.get("type") == "dialog"):
+            if not errors and not _short_length_errors(seed, value.get("paragraphs"), level_id):
                 usable[level_id] = copy.deepcopy(value)
                 usable_coverage[level_id] = adaptation.get("coveredStoryBeatIds", {}).get(level_id, [])
                 usable_metadata[level_id] = copy.deepcopy(attempt_seed)
@@ -2452,6 +2490,10 @@ def _adapt_editions(seed, target_date, levels, locales, site, image_locales, ins
     stories = {}
     for level in levels:
         edition_seed = copy.deepcopy(seed)
+        practice_index = edition_seed.pop("_practiceIndex", 0)
+        if level["id"] == "alefPlus" and seed.get("_shortItem"):
+            position = date.fromisoformat(target_date).toordinal() + practice_index
+            edition_seed["_timeFocus"] = ALEF_PLUS_TIME_FRAMES[position % len(ALEF_PLUS_TIME_FRAMES)]
         scenario_context = edition_seed.pop("_scenarioContextByLevel", {})
         if seed.get("_targetVerb"):
             edition_seed["_scenarioContext"] = scenario_context.get(level["id"], [])
@@ -2476,6 +2518,7 @@ def generate(root: Path, target_date: str, additional_stories: int, *, resume=Fa
     model = os.environ.get("OPENAI_MODEL", DEFAULT_OPENAI_MODEL)
     with summary_run(root, target_date, additional_stories, resume, model) as report, usage_run(_log), generation_session(
         root, target_date, additional_stories, model, resume=resume,
+        reasoning_effort=DEFAULT_REASONING_EFFORT if model == DEFAULT_OPENAI_MODEL else None,
     ) as state:
         try:
             completed = state.data["completed"]
@@ -2520,6 +2563,7 @@ def _generate_verbs_page(
     for item in items:
         seed = verb_seed(item, target_date)
         seed["_scenarioContextByLevel"] = scenario_context
+        seed["_practiceIndex"] = len(completed)
         story = _adapt_editions(
             seed, target_date, levels, locales, site, image_locales,
             instructions, f"VERBS item {item['rank']}/50",
@@ -3270,6 +3314,8 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
         batch_seeds = adaptation_batches[batch_index]
         batch_index += 1
         for seed in batch_seeds:
+            if seed.get("_shortItem"):
+                seed = {**seed, "_practiceIndex": len(adapted_short_items)}
             writing_levels = [level for level in levels if not seed.get("_shortItem")
                               or sum(level["id"] in item["levels"] for item in adapted_short_items) < SHORTS_TARGET]
             completed = _adapt_editions(

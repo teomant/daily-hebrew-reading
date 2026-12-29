@@ -1,5 +1,68 @@
 # Implementation log
 
+## 2026-12-29
+
+### Medium reasoning for all phases
+
+- Extended medium reasoning to all Luna requests, including web research, duplicate review, planning, writing, retries and annotation repairs. The shared request path logs the effort and keys saved responses by it. Resume now checks the run's reasoning effort before making requests, preventing older checkpoints from silently replaying paid work under a new setting.
+- The earlier cost comparison covered DIALOG only. The new setting keeps existing call and search limits. Full-issue cost awaits production usage data.
+
+### Follow-up on writing quality and topic selection
+
+- Enabled medium reasoning for Luna DIALOG writing and content retries after the two-scenario comparison below. The observed total was about 8% lower with medium because the low arm needed an extra writing attempt and three annotation repairs. The sample is small. Planning, other article formats and standalone repairs use low. The effort appears in the start log and the checkpoint request key.
+- Updated the dialogue example to show two separate moments in a delivery. The writer chooses one and ends on the last useful reply. Added examples of natural phrasing for everyday situations, brief exchanges, verb practice, news and history. The writer checks that the claim matches the source, including the distinction between more restaurants and more customers. Added focused signals for unfinished headlines and extra punctuation around closing quotes. The short-item length and assigned verb checks still apply.
+- Reconstructed December 29 topic suggestions offline using the original settings, verified against the checkpoint hash, and the preceding 28 days of domain history. Compared the resulting offers with the saved plans. Four of five full fictional stories matched proposed activities, including the parcel, necklace, torn bag and library. Nine of the first eleven SHORTS matched, including the playground glass, book shelf, rug, tour map and parking ticket. The umbrella replacement came from outside the offered line. Two full stories took options from the same line, as did two SHORTS. Clarified the one-activity-per-line instruction and preserved the fallback for unsuitable options. HISTORY questions about technology, musical collaboration and a station aligned with the WEIZAC, musical and railway leads. These are search directions. The catalog does not guarantee publication of any lead.
+- The isolated Alef Plus writing requests favored past-tense narration. Added a preferred time frame for each SHORTS and VERBS item, with a date offset and a repeating sequence of five present, three past and two future cues. These are preferences, with no new calls or tense rejection. Revised the December 29 exercises and mini-scenes by hand. The practice page keeps all ten assigned verbs. Replaced repeated `רציתי` openings in Bet. Restored the missing outcomes in the parking and hearing-assistance scenes.
+- Corrected the restaurant story using the stored factual brief and the musical title and character spelling using the [National Library of Israel catalog](https://www.nli.org.il/he/items/NNL_MUSIC_AL990034574870205171/NLI). Updated the corresponding bilingual units, scenario history and reading times.
+- Verified prompt routing, effort selection, retries, topic suggestions and time-frame rotation offline. No further paid generation or deployment was run.
+
+### Initial audit and local comparison
+
+- Checked the December 27–29 samples against the original issue files at `0cf7ae4`. All 18 dialogues passed the previous structural checks. The December 29 generation checkpoint already contained the malformed musical teaser, duplicate stops and the library plan spanning a promise and the delivery. The edition writer and site render the stored units in order. The first source of repeated prose was the model output. Punctuation cleanup missed a stop attached to a word followed by a separator, and terminal restoration did not recognize a full-width stop.
+- Corrected the flagged Hebrew, the conflicting apartment numbers and actions in the neighbors’ dialogue, and the composer’s name using the stored history brief. Removed five repeated teasers or repeated endings. Updated the affected annotations, scenario history and reading times. Retained all 99 articles across the three dates. Removed 89 earlier issues and their index and history entries. Offline tests now use the legacy fixture.
+- Changed the shared planning prompt to vary how events unfold. The old four-to-five-beat sequence encouraged a problem, a suggestion and an agreement. Domain rotation varied the activity while duplicate detection compared slugs, sources, scenario identifiers and briefs. It now also compares the existing goal, interaction and outcome across formats. Dialogue writing chooses a continuous moment and checks what each person knows and has. The new local checks use the existing bounded attempts and log unresolved warnings.
+- Compared the two original December 29 DIALOG plans from the saved checkpoint using the new adaptation prompts, three editions per plan and both reasoning settings. Each arm used the same inputs, model and validation limits. Annotation repair stayed on low. No search or other article types were involved. The two runs finished locally with complete usage reports.
+
+| Effort | Writing requests | Writing retries | Annotation repairs | Input tokens | Output tokens | Reasoning tokens | Estimated USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| low | 7 | 1 | 3 | 54,064 | 35,727 | 1,776 | 0.02275528 |
+| medium | 6 | 0 | 0 | 43,230 | 33,412 | 9,743 | 0.02102900 |
+
+The estimates use observed usage and the rates in `src/generation_usage.py`. Reasoning is included in output. The low arm used 5,718 cached input tokens. Its writing alone cost an estimated $0.01524788, with $0.00750740 for annotation repair. The single writing retry was for missing speaker labels in two Alef Plus cooking turns. The local total was $0.04378428. The earlier cancelled Actions run returned one low response with 187 reasoning tokens and an estimated $0.00239110. A second request started without a usage record. The provider’s billing total is unknown.
+
+### Matched dialogue excerpts
+
+The examples below are from the original issue and the two local outputs before manual editing. Each comparison uses the same topic and edition.
+
+**Library, Alef Plus**
+
+- Original — `נועה: אז אביא רק את הספרים האחרים לבדיקה.` Two turns later `נועה: הבאתי את הספרים האחרים בשקית קטנה.`
+- Low — `גיל: נכון. תביאי את השאר בשקית קטנה, וצוות האוסף יעבור עליהם.` The next reply starts `נועה: הבאתי אותם היום.`
+- Medium — `בפעם שעברה הבאתי יותר מדי, אז היום הבאתי רק שקית קטנה.` The past experience explains today’s choice. The ending still repeats the library’s conditions.
+
+**Library, Bet**
+
+- Original — `גיל: רעיון טוב. תוכלי להביא אותם בתיק קטן יותר.` The next reply starts `נועה: הבאתי את התיק הקטן.`
+- Low — `נועה: אז אביא רק את הספרים שלא מצאתם ברשימה. יש לי אותם בתיק קטן, כך שלא אצטרך להביא את כל הארגז!`
+- Medium — `נועה: אז אביא רק את שאר הספרים בשקית קטנה, ותוכלו לבדוק אם הם מתאימים.` Two turns later she says `הנה השקית`.
+- Final edit — `נועה: מזל שהבאתי רק שקית קטנה! אפשר להשאיר את אלה לבדיקה?` The books are present from the start. The local timing check now flags both the request followed by a completed delivery and the promise followed by the bag appearing.
+
+**Cooking, Alef Plus**
+
+- Original — `מאיה: נכון, אני רוצה שהכול יהיה שחום, אבל הקישוא לא יתפרק.`
+- Low — `מאיה: אולי. אני רוצה שהכול ישחים, אבל שלא יתפרק.`
+- Medium — `מאיה: נכון. אתמול חתכתי אותו קטן מדי, והוא כמעט התפרק.` The previous attempt gives Maya a reason to change the cut.
+
+**Cooking, Bet**
+
+- Original — `מאיה: אני רוצה שהכול ישחים, אבל לא רוצה שהקישוא יתפרק.`
+- Low — `אני רוצה שהכול ישחים, רק שלא יתפרק.`
+- Medium — `מאיה: אני רוצה שהכול יהיה שחום, אבל לא בא לי שהקישוא יהפוך לעיסה.` This wording survived the edit. The conversation ends with Oren remembering the salt.
+
+The two examples favor medium for conversational detail in the kitchen. Both settings missed continuity in the library. The sample covers adaptation of fixed plans only. The production default remains low. The final issue uses edited dialogue variants, preserving the other topics and their sources.
+
+- Passed 154 offline tests, repository validation, JavaScript syntax checks and a local static build.
+
 ## 2026-12-20
 
 - Added print and handwriting buttons to the article settings panel, synchronized with the shared header selector and its saved preference. The button labels follow the chosen interface language.

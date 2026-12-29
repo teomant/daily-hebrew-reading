@@ -32,6 +32,8 @@ Do not invent conversations in sourced articles.
 
 Write each topic separately for each configured level.
 Each writing request receives only that level's guidance and response fields.
+All Luna requests use medium reasoning, including discovery, research, planning, writing, retries and separate annotation repairs.
+Alef Plus SHORTS and VERBS rotate the suggested time of the main action. The date offsets the starting point in a sequence of five present, three past and two future suggestions per ten items. The writer may choose another tense when the scene calls for it.
 EVERYDAY, DIALOG, and SHORTS keep the activity in the brief and the selected goal, relationship, and communicative purpose from `everydayMeta.storyPattern`.
 When a seed has no pattern metadata, use the goal and interaction in its brief.
 Details, complications, useful answers, and outcomes may differ by level.
@@ -39,6 +41,8 @@ Keep the topic domain and the planned dialogue participants and roles.
 Simplify the language without replacing the selected activity with a generic plot.
 Return the actual English brief and scenario metadata for the finished fictional article.
 Record each edition's scenario in repetition history.
+Compare the existing story patterns across formats. Each fictional edition may change the viewpoint, reaction or ending while keeping the selected activity and the speakers’ roles.
+The archive and its index and scenario history start on December 1, 2026. Offline tests use the separate legacy fixture.
 Past archived records without an edition remain valid and continue to inform topic selection.
 
 Keep the existing bounded content retries and annotation repair for each article.
@@ -145,7 +149,7 @@ python -m src.generate_issue --date 2026-11-12 --resume
 ```
 
 For an append, include its original `--additional-stories` value.
-Resume requires matching model, prompts, configuration, and baseline content.
+Resume requires matching model, reasoning effort, prompts, configuration, and baseline content. Luna checkpoints created before the switch to medium lack the new effort field and require a fresh run.
 It rejects conflicting content changes instead of overwriting them.
 If the saved final content was already written, resume returns that content without appending it again.
 Completed API responses are reused and still pass the normal validation.

@@ -14,6 +14,20 @@ Bet can use more precise ordinary verbs and connected clauses, without bureaucra
 These examples illustrate our beginner target; they are not a certified curriculum or a word-frequency test.
 Do not copy their situations into an unrelated article.
 
+Choose a verb that fits the object and the situation. These pairs illustrate editing decisions:
+
+- Everyday: `ענדת את השרשרת?` or `שמתי את השרשרת על הצוואר` for jewelry. Use `לבשתי` for clothing.
+- A short reply: `המכונה בלעה לי את הכרטיס. העובד פתח את המכסה והכרטיס יצא.` The second sentence gives the result.
+- Verb practice: `לפני שיוצאים, צריך לכבות את האור.` / `שכחנו לכבות את האור. חזרתי הביתה.` The infinitive belongs to a real reminder or discovery.
+- News: `לפי הדוח, יותר אנשים מחפשים מוצרי חלב עם הרבה חלבון.` Use this wording only when the source describes demand. For a plan, `לפי התוכנית, יוסיפו עוד כיתות` keeps the change in the future.
+- History: `פעם עצרו כאן רכבות. היום יש בתחנה מרכז מבקרים.` Let the reader see what changed between the two periods.
+
+For an Alef Plus mini-scene, change the time of the main action, keeping the useful expression:
+
+- Present: `אני מחכה לאוטובוס. אני צריכה לשאול את הנהג איפה לרדת.`
+- Past: `אתמול שכחתי לשאול את הנהג איפה לרדת. ירדתי תחנה אחת מוקדם מדי.`
+- Future: `מחר אסע לשוק. בדרך אשאל את הנהג איפה לרדת.`
+
 - Alef: `יש לי תור ביום שני. ביום שני אני עובד. אפשר לבוא ביום שלישי?`
 - Alef Plus: `יש לי תור ביום שני, אבל אני עובד באותו יום. אפשר להעביר את התור ליום שלישי?`
 - Bet: `התור שלי נקבע ליום שני, אבל לא אוכל לצאת מהעבודה. אפשר להעביר אותו ליום שלישי?`

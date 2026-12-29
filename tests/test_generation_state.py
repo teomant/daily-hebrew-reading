@@ -87,6 +87,13 @@ class GenerationStateTests(unittest.TestCase):
             with self.session(resume=True):
                 pass
 
+    def test_resume_rejects_different_reasoning_effort(self):
+        with self.session(reasoning_effort="low"):
+            pass
+        with self.assertRaisesRegex(ValueError, "does not match"):
+            with self.session(resume=True, reasoning_effort="medium"):
+                pass
+
     def test_resume_reuses_results_without_requests_or_extra_search_charges(self):
         client = Mock()
         client.return_value.responses.create.return_value = self.response(2, {"stories": [{"sources": [{"url": "https://example.com/unverified"}]}]})

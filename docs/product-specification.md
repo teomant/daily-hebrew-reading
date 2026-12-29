@@ -82,7 +82,7 @@ A specially generated short conversation for practical Hebrew learning. A new is
 
 The exchange should sound like ordinary contemporary Israeli conversation, not a classroom exercise, interview, screenplay, dramatic scene, or narrated story. Use 8–12 short turns at every reading level. Planning freezes two Hebrew speaker names, and every paragraph-array item contains exactly one direct-speech turn beginning with one of those names and a colon. Adaptation receives a dialogue-specific example and focused retries; code restores a missing colon only after an unambiguous separate name unit.
 Code must never assign a speaker by paragraph position or replace an existing identity.
-The brief binds each of the two active participants to a role and responsibility. Use natural questions, answers, clarifications, reactions, and a simple practical outcome. Do not describe the conversation in third-person prose; a mainly narrated result belongs to EVERYDAY. DIALOG uses the same scenario metadata and repetition history as EVERYDAY and has no external sources or images.
+The brief binds each of the two active participants to a role and responsibility. Choose one continuous scene and establish what each person already knows and has. If a delivery is still planned, leave it pending. A discovery, a refusal or a question can end the exchange. Let Alef Plus connect past and present through a familiar detail. Let Bet use a concise, idiomatic response when the situation calls for one. Do not describe the conversation in third-person prose; a mainly narrated result belongs to EVERYDAY. DIALOG uses the same scenario metadata and repetition history as EVERYDAY and has no external sources or images.
 
 ### VERBS — 50 most used verbs
 
@@ -196,7 +196,7 @@ The wording reference contains editorial calibration examples; it is not a certi
 
 ### Alef Plus — א+
 
-Use common everyday vocabulary, actively practice common past forms alongside present tense, and connect short sentences naturally.
+Use common everyday vocabulary, practice present and past forms, and connect short sentences naturally. Give each short exercise a preferred time frame from the date-shifted sequence. Use present for routines or actions in progress, past for completed events and familiar future forms for plans and requests.
 Allow occasional common future forms for simple plans, next steps, and practical requests.
 Use clear time cues when switching tense, and avoid complex future constructions.
 Do not force the additional tense into every Alef or Alef Plus article.
@@ -441,8 +441,8 @@ It favors domains absent from the most recent issue, then domains used on fewer 
 Both planners receive up to six preferred domains per pool after removing domains already present in existing or retained scenarios for this issue.
 This applies to retries, replacement short items, and same-day appends.
 The planners can choose any allowed domain for a fresher situation or a better fit with the requested pool mix.
-Before expanding briefs, choose a concrete activity and a communicative purpose useful in ordinary adult life in Israel. Reflect both in the brief and the selected `everydayMeta.storyPattern`.
-Compare goals, relationships, interactions, and outcomes across formats. Vary purposes such as admitting a mistake, declining an offer, explaining a choice, or passing on what someone said.
+Use one activity per numbered line, keeping its domain. Pick a fresh activity when all options on that line conflict with the format or recent history. Before expanding briefs, choose a concrete activity and a communicative purpose useful in ordinary adult life in Israel. Reflect both in the brief and the selected `everydayMeta.storyPattern`.
+Compare goals, relationships, interactions, and outcomes across formats. Use the existing near-duplicate check on the goal, interaction and outcome together. Vary the sequence of events even when the activities are distinct. Vary purposes such as admitting a mistake, declining an offer, explaining a choice, or passing on what someone said.
 Give narrow activities and practical problems from the detailed recent and same-issue records a break. Apply this preference across different venues, domains, and formats.
 Exclude shared calendars and organizing digital files as topics.
 The prompt treats health appointments, symptoms, and pharmacy scenarios as one medical cluster.
@@ -457,7 +457,8 @@ Store every direct-speech turn as its own paragraph-array item.
 Keep speaker identity stable; never relabel turns by array position to force alternation.
 Missing or unknown labels, adjacent repeated speakers, and clear narration after a label trigger focused level retries.
 The local narration check conservatively detects a known speaker name followed by a reporting/action verb at the start of speech.
-It does not prove semantic role consistency; the prompt also checks roles, gender, timing, and answers.
+Additional signals flag repeated sentences, conflicting commitments and a switch from a promised delivery to a completed one without a time cue. The prompt covers broader role consistency, gender, timing and answers.
+Before annotation repair, normalize repeated marks across unit boundaries and remove a repeated teaser at a safe boundary. Preserve intentional ellipses and translations. Flag incomplete comparisons and missing objects for correction within the same writing budget.
 Remaining dialogue-style errors become logged warnings after bounded retries when the core public and factual contracts pass.
 
 ## 29a. SHORTS generation
@@ -504,7 +505,7 @@ The private `_scenarioContextByLevel` seed field is narrowed to `_scenarioContex
 Only successful items enter the context, and private context is excluded from stored articles.
 This reuses existing writing calls and adds current-issue input tokens, with no additional historical data, planning calls, or review calls.
 
-Use `gpt-6-luna` for every discovery, research, planning, adaptation, annotation, and translation request, with low reasoning effort. Supply the key through `OPENAI_API_KEY`; a local `OPENAI_MODEL` override may be used for tests or explicit experiments. Store the key only in a GitHub Actions secret or runtime environment. It must never enter Git, frontend assets, JSON content, HTML output, logs, or error messages.
+Use `gpt-6-luna` with medium reasoning effort for every request, including discovery, research, duplicate review, planning, writing, translation, retries and separate annotation repairs. Supply the key through `OPENAI_API_KEY`; a local `OPENAI_MODEL` override may be used for tests or explicit experiments. Store the key only in a GitHub Actions secret or runtime environment. It must never enter Git, frontend assets, JSON content, HTML output, logs, or error messages.
 
 API requests explicitly use the standard `default` service tier.
 Each response is recorded before output parsing with phase, requested/returned model, input/cached-input/output/reasoning tokens, web-search calls, and estimated USD.

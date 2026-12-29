@@ -8,7 +8,7 @@ from unittest.mock import Mock, patch
 
 from src.common import ROOT, read_json, units_text
 from src.generate_issue import (_adapt_story, _adaptation_content_errors, _compact_story_record,
-    _existing_exclusions, _recent_history, _recent_issue_context, _shorts_page, _updated_history)
+    _duplicate_findings, _existing_exclusions, _recent_history, _recent_issue_context, _shorts_page, _updated_history)
 from src.generation_quality import affected_groups, apply_repairs, hebrew_field_errors, normalize_punctuation, segmentation_errors
 from src.validation import validate_issue
 from tests.test_generation import adaptation_payload, lexical_unit, valid_dialog_levels
@@ -29,7 +29,7 @@ class QualityTests(unittest.TestCase):
     def setUp(self):
         self.site = read_json(ROOT / 'config/site.json')
         self.levels = read_json(ROOT / 'config/reading-levels.json')['levels']
-        self.story = copy.deepcopy(next(s for s in read_json(ROOT / 'content/2024-01-26.json')['stories'] if s['type'] == 'everyday'))
+        self.story = copy.deepcopy(next(s for s in read_json(ROOT / 'tests/fixtures/legacy-issue.json')['stories'] if s['type'] == 'everyday'))
         self.story['levels'] = adaptation_payload(self.story['id'], self.story['levels'])['levels']
         self.seed = {k: v for k, v in self.story.items() if k != 'levels'}
 
@@ -80,6 +80,64 @@ class QualityTests(unittest.TestCase):
             broken = copy.deepcopy(value)
             broken[field] = words('Русский текст')
             self.assertTrue(hebrew_field_errors(broken, 'test'))
+
+    def test_repeated_teaser_and_mixed_marks_across_units(self):
+        teaser = words('רינה ואחותה בוחרות שולחן בבית קפה, כדי שהעגלה לא תחסום את המעבר.')
+        first = copy.deepcopy(teaser)
+        teaser.extend(words('רינה ואחותה בוחרות שולחן בבית קפה כדי שהעגלה לא תחסום את המעבר'))
+        teaser.append(lexical_unit('。.', 'separator'))
+        paragraph = [lexical_unit('הן מכילות חלב.', 'expression'), lexical_unit('.', 'separator')]
+        value = {'teaser': teaser, 'paragraphs': [paragraph, words('הוא חושב...')]}
+        batch = [{'levels': {'alef': value}}]
+        normalize_punctuation(batch)
+        self.assertEqual(teaser, first)
+        self.assertEqual(units_text(paragraph), 'הן מכילות חלב.')
+        self.assertEqual(units_text(value['paragraphs'][1]), 'הוא חושב...')
+        self.assertEqual(normalize_punctuation(batch), 0)
+
+    def test_targeted_rewrites_detect_switches_but_allow_explicit_time_cues(self):
+        seed = {'id': 'library', 'type': 'dialog'}
+        adaptation = adaptation_payload(seed['id'], valid_dialog_levels())
+        level = adaptation['levels']['alef']
+        level['teaser'] = words('הם נראים כמעט אותו.')
+        turns = level['paragraphs']
+        turns[4] = words('נועה: אביא את הספרים מחר.')
+        turns[6] = words('נועה: הבאתי את הספרים.')
+        errors = _adaptation_content_errors([seed], [adaptation], self.levels)
+        self.assertTrue(any('promised delivery' in e for e in errors))
+        self.assertTrue(any('incomplete comparison' in e for e in errors))
+        turns[6] = words('נועה: חזרתי. הבאתי את הספרים.')
+        level['teaser'] = words('הם נראים כמעט אותו הדבר.')
+        self.assertEqual(_adaptation_content_errors([seed], [adaptation], self.levels), [])
+        turns[5] = words('דני: אביא את הספרים.')
+        self.assertTrue(any('check roles' in e for e in _adaptation_content_errors([seed], [adaptation], self.levels)))
+        turns[4] = words('נועה: יש לי ספרים בספרדית.')
+        turns[5] = words('דני: תביאי את השאר בשקית קטנה.')
+        turns[6] = words('נועה: הבאתי אותם היום.')
+        self.assertTrue(any('promised delivery' in e for e in _adaptation_content_errors([seed], [adaptation], self.levels)))
+
+    def test_wording_checks_preserve_usable_non_dialogue_after_retries(self):
+        adaptation = adaptation_payload(self.seed['id'], self.story['levels'])
+        adaptation['levels']['alef']['teaser'] = words('מספר המיטות בבית החולים אמור להכפיל.')
+        errors = _adaptation_content_errors([self.seed], [adaptation], self.levels)
+        self.assertTrue(any('missing object' in e for e in errors))
+        retry = copy.deepcopy(adaptation)
+        retry['levels'] = {'alef': retry['levels']['alef']}
+        call = Mock(side_effect=[{'adaptations': [adaptation]}, {'adaptations': [retry]}])
+        result = self.adapt(call)
+        self.assertEqual(call.call_count, 2)
+        self.assertEqual(result['levels'], adaptation['levels'])
+
+    def test_pattern_comparison_uses_recent_metadata_across_formats(self):
+        pattern = {'goal': 'Return a lost item', 'interaction': 'Check the name on the tag',
+                   'outcome': 'Leave it with the owner', 'relationship': 'neighbors'}
+        self.seed['everydayMeta']['storyPattern'] = pattern
+        recent = [{'storyId': 'short-item', 'storyPattern': {**pattern, 'relationship': 'friends'}}]
+        errors, rejected = _duplicate_findings([self.seed], None, recent)
+        self.assertEqual(rejected, {0})
+        self.assertIn('duplicate story pattern', errors[0])
+        recent[0]['storyPattern']['outcome'] = 'Find out it is a present'
+        self.assertEqual(_duplicate_findings([self.seed], None, recent), ([], set()))
 
     def test_repeated_punctuation_is_cleaned_without_changing_words_or_ellipses(self):
         value = {'title': words('מנוחה'), 'teaser': words('אני נח..'),

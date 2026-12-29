@@ -52,14 +52,14 @@ class BuildTests(unittest.TestCase):
         self.assertNotIn(">ירושלים </button>", rendered)
 
     def test_home_does_not_keep_image_column_without_an_image(self) -> None:
-        issue = copy.deepcopy(read_json(ROOT / "content" / "2024-01-26.json"))
+        issue = copy.deepcopy(read_json(ROOT / "tests/fixtures/legacy-issue.json"))
         issue["stories"][0]["image"] = None
         rendered = build_home(issue, read_json(ROOT / "content" / "index.json"), load_site_config(), load_level_config(), load_locales())
         self.assertIn('class="home-hero"', rendered)
         self.assertNotIn('class="home-hero has-image"', rendered)
 
     def test_home_lists_the_complete_issue(self) -> None:
-        issue = copy.deepcopy(read_json(ROOT / "content" / "2024-01-26.json"))
+        issue = copy.deepcopy(read_json(ROOT / "tests/fixtures/legacy-issue.json"))
         template = issue["stories"][1]
         for index in range(3):
             story = copy.deepcopy(template)
@@ -100,7 +100,7 @@ class BuildTests(unittest.TestCase):
         self.assertNotIn("footer.schedule", rendered)
 
     def test_article_pagination_offers_a_random_article_other_than_the_current_one(self) -> None:
-        issue = read_json(ROOT / "content" / "2024-01-26.json")
+        issue = read_json(ROOT / "tests/fixtures/legacy-issue.json")
         current_path = "/daily-hebrew-reading/2024-01-26/late-furniture-delivery/"
         other_day_path = "/daily-hebrew-reading/2026-09-09/israel-whatsapp-blocks-legal-claim/"
         rendered = build_article(
@@ -122,19 +122,19 @@ class BuildTests(unittest.TestCase):
         self.assertNotIn(current_path, random_articles)
 
     def test_everyday_story_is_disclosed_as_ai_generated(self) -> None:
-        issue = read_json(ROOT / "content" / "2024-01-26.json")
+        issue = read_json(ROOT / "tests/fixtures/legacy-issue.json")
         rendered = build_home(issue, read_json(ROOT / "content" / "index.json"), load_site_config(), load_level_config(), load_locales())
         self.assertIn("ПОЛНОСТЬЮ СОЗДАНО ИИ", rendered)
 
     def test_dialog_has_its_own_type_and_ai_disclosure(self) -> None:
-        issue = copy.deepcopy(read_json(ROOT / "content" / "2024-01-26.json"))
+        issue = copy.deepcopy(read_json(ROOT / "tests/fixtures/legacy-issue.json"))
         issue["stories"][1]["type"] = "dialog"
         rendered = build_home(issue, read_json(ROOT / "content" / "index.json"), load_site_config(), load_level_config(), load_locales())
         self.assertIn("DIALOG", rendered)
         self.assertIn("ПОЛНОСТЬЮ СОЗДАНО ИИ", rendered)
 
     def test_shorts_page_renders_numbered_items_and_ai_disclosure(self) -> None:
-        issue = copy.deepcopy(read_json(ROOT / "content" / "2024-01-26.json"))
+        issue = copy.deepcopy(read_json(ROOT / "tests/fixtures/legacy-issue.json"))
         story = issue["stories"][1]
         story["type"] = "shorts"
         story["everydayMeta"] = None
@@ -169,7 +169,7 @@ class BuildTests(unittest.TestCase):
         self.assertIn("ПОЛНОСТЬЮ СОЗДАНО ИИ", rendered)
 
     def test_old_issue_builds_when_a_new_level_becomes_default(self) -> None:
-        issue = read_json(ROOT / "content" / "2024-01-26.json")
+        issue = read_json(ROOT / "tests/fixtures/legacy-issue.json")
         site = {**load_site_config(), "defaultReadingLevel": "gimel"}
         levels = [*load_level_config(), {"id": "gimel", "label": "ג", "name": "Gimel", "approximateCefr": "B1", "learnerWordsPerMinute": 75}]
         rendered = build_day(issue, site, levels, load_locales())
@@ -182,10 +182,10 @@ class BuildTests(unittest.TestCase):
             expected = [
                 "index.html",
                 "archive/index.html",
-                "2024-01-26/index.html",
-                "2024-01-26/ingenuity-final-flight/index.html",
-                "2024-01-26/late-furniture-delivery/index.html",
-                "2024-01-26/baird-first-television-demo/index.html",
+                "2026-12-01/index.html",
+                "2026-12-01/patient-describes-a-small-hand-injury/index.html",
+                "2026-12-01/resident-chooses-a-neighborhood-book-club-book/index.html",
+                "2026-12-01/cat-owner-clarifies-a-veterinary-visit/index.html",
                 "assets/styles.css",
                 "assets/app.js",
                 "assets/fonts/GveretLevin-Regular.ttf",
