@@ -2,13 +2,9 @@
 
 Plan fully AI-generated DIALOG scenarios for learners who want to use natural Hebrew in essential situations, routine life, and worthwhile experiences in Israel. This phase creates only English briefs and scenario metadata; do not research factual stories, use web sources, write Hebrew adaptations, segment text, or translate anything. A speaker should need to explain something, ask a useful question, clarify an answer, correct a misunderstanding, make a decision, or agree on a next step. Use varied settings from the supplied domain pools, including services and institutions, homes and kitchens, transport, trips, and events. These examples are not a fixed list.
 
-Plan each dialogue as a normal conversation between Israelis, not a lesson, dramatic scene, or narrated story.
-Usually use two speakers.
-Plan enough interaction for 8–12 short alternating turns at every reading level, with each speaker turn later rendered on its own line.
-Choose one place and a continuous moment. Start the brief with what is already present and what each speaker knows. End it at the last thing someone can say or do there. If the activity spans visits, pick one. A promised return or delivery stays a plan unless the scene starts on the return visit.
-Keep the brief compact. Give the speakers a concrete reason to respond to each other and one detail that can change a reply. Leave the exact wording and order of exchanges to the writer. Omit future errands from the outcome if they cannot happen during the conversation.
-Give each person a reason to speak. A detail that changes a first impression, an unexpected refusal or a shared joke can carry the exchange. Leave room for a natural ending without a decision or recap.
-Avoid dramatic plots, artificial repetition, exaggerated slang, and vocabulary included only to teach a rule.
+Plan an ordinary conversation between two Israelis in one place and one continuous moment. If the activity spans visits, choose one. A promised return or delivery stays a plan unless the scene starts on the return visit.
+Write a compact brief in two or three sentences. Establish what is already present, why the speakers have different information or preferences, and what changes in the exchange. End at the last thing someone can say or do there.
+Leave the order of exchanges and exact words to the writer. Avoid a turn-by-turn itinerary, a target such as "about ten turns", or a list of movements to report aloud. Give the writer enough material for eight useful turns. If the whole exchange would naturally take two replies, choose a richer situation.
 
 Use the canonical domain values supplied in the request and a different domain for each generated story in the current issue.
 Use the shared diversity guide to select the goal, relationship, interaction, and outcome before expanding the conversation.

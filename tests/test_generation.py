@@ -1645,7 +1645,7 @@ class GenerationTests(unittest.TestCase):
         self.assertEqual(result[PROVENANCE_ERRORS_KEY], ["https://example.com/invented"])
         openai.assert_called_once_with(max_retries=2, timeout=300.0)
 
-    def test_luna_requests_use_medium_reasoning_with_and_without_search(self) -> None:
+    def test_luna_requests_use_medium_by_default_and_high_for_review(self) -> None:
         response = SimpleNamespace(
             output_text=json.dumps({"stories": []}),
             model_dump=lambda: {"output": []},
@@ -1659,6 +1659,9 @@ class GenerationTests(unittest.TestCase):
                 self.assertEqual(parameters["model"], "gpt-6-luna")
                 self.assertEqual(parameters["reasoning"], {"effort": "medium"})
                 self.assertEqual("tools" in parameters, search)
+            _call_openai(DEFAULT_OPENAI_MODEL, "instructions", "request", {},
+                         use_web_search=False, reasoning_effort="high")
+            self.assertEqual(openai.return_value.responses.create.call_args.kwargs["reasoning"], {"effort": "high"})
 
     def test_redundant_sources_are_removed_when_a_unique_source_remains(self) -> None:
         def source(url: str) -> dict:
@@ -1896,6 +1899,7 @@ class GenerationTests(unittest.TestCase):
             self.assertNotIn("# Everyday-story instructions", call.call_args_list[0].args[1])
             self.assertEqual(call.call_args_list[1].kwargs["phase"], "Sourced discovery attempt 1/3 duplicate review")
             self.assertFalse(call.call_args_list[1].kwargs["use_web_search"])
+            self.assertEqual(call.call_args_list[1].kwargs["reasoning_effort"], "high")
             self.assertIn("# Sourced-story duplicate review", call.call_args_list[1].args[1])
             self.assertEqual(call.call_args_list[2].kwargs["phase"], "Sourced discovery attempt 2/3")
             self.assertTrue(call.call_args_list[2].kwargs["use_web_search"])

@@ -1,4 +1,4 @@
-"""Generation-only annotation checks and atomic, text-preserving repairs."""
+"""Generation-only wording checks and atomic repairs of selected lexical groups."""
 from __future__ import annotations
 
 import copy
@@ -114,19 +114,35 @@ def wording_errors(text: str, path: str, *, field: str) -> list[str]:
     return errors
 
 
-def dialogue_errors(turns: list[str], path: str) -> list[str]:
+def dialogue_errors(turns: list[str], path: str, *, targets: dict[str, list[str]] | None = None) -> list[str]:
     """Flag repeated information and unmarked reversals of a speaker's own plan."""
     errors = []
     seen = set()
     plans = {}
     commitments = {}
     requested_delivery = None
+    order_speaker = None
+
+    def flag(index: int, message: str) -> None:
+        error = f"{path}: {message}"
+        errors.append(error)
+        if targets is not None:
+            targets.setdefault(f"paragraphs/{index - 1}", []).append(error)
+
     for index, turn in enumerate(turns, 1):
         speaker, speech = turn.split(":", 1)
+        if re.search(r"\b(?:לקחת|לשים|לקנות|לשקול|לקבל) (?:בה |בו )?[א-ת]+ ו[א-ת]+\?", speech):
+            order_speaker = speaker
+        if order_speaker and speaker != order_speaker and re.search(r"\b(?:איזה|אילו) [א-ת]+ (?:תרצי|תרצה)\?", speech):
+            flag(index, f"turn {index} asks which items after both were named; ask about amount or mix")
+        if index > 1 and re.search(r"\b(?:המעבר|השביל|הדרך)\b[^?]*\?", speech):
+            reply = turns[index - 2].split(":", 1)[1]
+            if re.search(r"\b(?:בלי להפריע|בלי לחסום|מקום לעבור|לא חוסמים|המעבר פנוי)\b", reply):
+                flag(index, f"turn {index} asks again about passage; use the preceding answer")
         for sentence in re.split(r"[.!?…]+", speech):
             words = WORD.findall(sentence)
             if len(words) >= 4 and tuple(words) in seen:
-                errors.append(f"{path}: repeated sentence in turn {index}; give a new response")
+                flag(index, f"repeated sentence in turn {index}; give a new response")
             seen.add(tuple(words))
         if re.search(r"\b(?:למחרת|אחר כך|אחרי זה|כעבור|חזרתי|חזרנו|בפעם הבאה)\b", speech):
             plans.clear()
@@ -137,8 +153,8 @@ def dialogue_errors(turns: list[str], path: str) -> list[str]:
             previous = previous or requested_delivery[1]
         completed = re.search(r"\b(?:הבאתי|הבאנו|הנה (?:השקית|התיק|הארגז))\b", speech)
         if previous and completed:
-            errors.append(f"{path}: turns {previous} and {index} switch from a promised delivery "
-                          "to a completed one; establish what is here now or mark the time change")
+            flag(index, f"turns {previous} and {index} switch from a promised delivery "
+                 "to a completed one; establish what is here now or mark the time change")
         if re.search(r"\b(?:תביאי|תביא|תביאו)\b", speech):
             requested_delivery = (speaker, index)
         if re.search(r"\b(?:אביא|נביא)\b", speech) and not completed:
@@ -146,7 +162,7 @@ def dialogue_errors(turns: list[str], path: str) -> list[str]:
         # A second speaker claiming the very same action can signal a role swap.
         for action in re.findall(r"\b(א(?:כניס|שלח|שאיר|קח|ביא|חזיר|שלם|מסור) את [א-ת]{3,})\b", speech):
             if action in commitments and commitments[action] != speaker:
-                errors.append(f"{path}: turn {index} changes who will perform {action}; check roles")
+                flag(index, f"turn {index} changes who will perform {action}; check roles")
             commitments[action] = speaker
     return errors
 
@@ -209,7 +225,8 @@ def repair_schema(groups: list[dict[str, Any]], unit_schema: dict[str, Any]) -> 
     }
 
 
-def apply_repairs(story: dict[str, Any], groups: list[dict[str, Any]], payload: dict[str, Any], locales: list[str]) -> tuple[dict[str, Any] | None, list[str]]:
+def apply_repairs(story: dict[str, Any], groups: list[dict[str, Any]], payload: dict[str, Any],
+                  locales: list[str], *, rewrite: bool = False) -> tuple[dict[str, Any] | None, list[str]]:
     repairs = payload.get("repairs") if isinstance(payload, dict) else None
     if not isinstance(repairs, list) or any(not isinstance(r, dict) for r in repairs):
         return None, ["expected repair records"]
@@ -228,11 +245,20 @@ def apply_repairs(story: dict[str, Any], groups: list[dict[str, Any]], payload: 
         if structural:
             errors.extend(structural)
             continue
-        if units_text(units) != group["text"]:
+        if not rewrite and units_text(units) != group["text"]:
             errors.append(f"{group['id']}: repair changed frozen Hebrew")
+        if rewrite and story["type"] == "dialog" and group["field"].startswith("paragraphs/"):
+            original = LABEL.match(group["text"])
+            updated = LABEL.match(units_text(units))
+            if not original or not updated or original.group().strip() != updated.group().strip():
+                errors.append(f"{group['id']}: repair changed speaker identity")
         for unit in units:
             if unit["type"] == "separator" and any(c.isalpha() for c in unit["text"]):
                 errors.append(f"{group['id']}: language-bearing separator")
+            if rewrite and unit["type"] != "separator" and any(
+                not unit["translations"][locale].strip() for locale in locales
+            ):
+                errors.append(f"{group['id']}: missing translation in replacement")
         field = group["field"]
         level = candidate["levels"][group["level"]]
         if field.startswith("paragraphs/"):
@@ -241,6 +267,8 @@ def apply_repairs(story: dict[str, Any], groups: list[dict[str, Any]], payload: 
             level[field] = units
     if errors:
         return None, errors
+    if rewrite:
+        return candidate, []
     remaining = affected_groups(candidate)
     if remaining:
         return None, [f"{g['id']}: {'; '.join(g['errors'])}" for g in remaining]

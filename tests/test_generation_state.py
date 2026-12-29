@@ -88,10 +88,10 @@ class GenerationStateTests(unittest.TestCase):
                 pass
 
     def test_resume_rejects_different_reasoning_effort(self):
-        with self.session(reasoning_effort="low"):
+        with self.session(reasoning_effort={"default": "medium", "review": "medium"}):
             pass
         with self.assertRaisesRegex(ValueError, "does not match"):
-            with self.session(resume=True, reasoning_effort="medium"):
+            with self.session(resume=True, reasoning_effort={"default": "medium", "review": "high"}):
                 pass
 
     def test_resume_reuses_results_without_requests_or_extra_search_charges(self):

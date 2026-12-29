@@ -452,12 +452,14 @@ The ranking and preferences operate within existing planning calls and publicati
 ## 29. DIALOG generation
 
 Generate two short dialogues for each new issue.
-Planning supplies exactly two binding Hebrew speaker names and identifies their roles in the brief.
+Planning supplies exactly two binding Hebrew speaker names and identifies their roles in the brief. Use two or three sentences to establish the situation, the difference in knowledge or preferences, and the stopping point. Leave individual replies to the writer.
+Start with eight turns. Add a turn only if it changes the exchange. Answer a question about quantity with an amount, carry forward facts already established and give a procedure one explanation. End on the last useful response.
 Store every direct-speech turn as its own paragraph-array item.
 Keep speaker identity stable; never relabel turns by array position to force alternation.
 Missing or unknown labels, adjacent repeated speakers, and clear narration after a label trigger focused level retries.
 The local narration check conservatively detects a known speaker name followed by a reporting/action verb at the start of speech.
-Additional signals flag repeated sentences, conflicting commitments and a switch from a promised delivery to a completed one without a time cue. The prompt covers broader role consistency, gender, timing and answers.
+Additional signals flag repeated sentences, selected questions that repeat a settled choice or answer, conflicting commitments and a switch from a promised delivery to a completed one without a time cue. The prompt covers broader role consistency, gender, timing and answers.
+For a usable edition with only localized wording or dialogue findings, use the next existing content attempt for a fresh no-web editing request. Supply the complete Hebrew text, the brief, the applicable constraints and the exact findings. Accept only the marked groups with their translations and original speaker labels. Keep the other passages and scenario unchanged. Recheck the whole edition and require a reduction in findings without new defects. For researched HISTORY, require fresh coverage of the frozen beat contract. Keep the previous usable draft if the edit fails. Structural failures still use the ordinary edition retry.
 Before annotation repair, normalize repeated marks across unit boundaries and remove a repeated teaser at a safe boundary. Preserve intentional ellipses and translations. Flag incomplete comparisons and missing objects for correction within the same writing budget.
 Remaining dialogue-style errors become logged warnings after bounded retries when the core public and factual contracts pass.
 
@@ -505,7 +507,7 @@ The private `_scenarioContextByLevel` seed field is narrowed to `_scenarioContex
 Only successful items enter the context, and private context is excluded from stored articles.
 This reuses existing writing calls and adds current-issue input tokens, with no additional historical data, planning calls, or review calls.
 
-Use `gpt-6-luna` with medium reasoning effort for every request, including discovery, research, duplicate review, planning, writing, translation, retries and separate annotation repairs. Supply the key through `OPENAI_API_KEY`; a local `OPENAI_MODEL` override may be used for tests or explicit experiments. Store the key only in a GitHub Actions secret or runtime environment. It must never enter Git, frontend assets, JSON content, HTML output, logs, or error messages.
+Use `gpt-6-luna` with medium reasoning effort for discovery, research, planning, writing, translation and full writing retries. Use high for sourced duplicate review, targeted text edits and separate annotation repairs. Supply the key through `OPENAI_API_KEY`; a local `OPENAI_MODEL` override may be used for tests or explicit experiments. Store the key only in a GitHub Actions secret or runtime environment. It must never enter Git, frontend assets, JSON content, HTML output, logs, or error messages.
 
 API requests explicitly use the standard `default` service tier.
 Each response is recorded before output parsing with phase, requested/returned model, input/cached-input/output/reasoning tokens, web-search calls, and estimated USD.

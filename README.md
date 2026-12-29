@@ -144,7 +144,7 @@ The repository owner needs to configure these once:
 
 1. In **Settings → Pages**, keep **Source: GitHub Actions**. No custom or verified domain is required for the free `github.io` address.
 2. In **Settings → Environments**, use the environment named `daily-hebrew-reading`.
-3. In that environment, add secret `OPENAI_API_KEY`. The workflow pins `gpt-6-luna`. Every request uses medium reasoning effort, including search, planning, all article formats, retries and annotation repairs. The generator logs the effort and includes it in the checkpoint identity and request key.
+3. In that environment, add secret `OPENAI_API_KEY`. The workflow pins `gpt-6-luna`. Search, research, planning and writing, including full writing retries, use medium reasoning. Sourced duplicate review, targeted text edits and annotation repairs use high. The generator logs the effort for each request, includes it in the request key and stores both settings in the checkpoint identity.
 4. Under **Settings → Actions → General → Workflow permissions**, allow **Read and write permissions** so the generator can commit `content/` to `master`.
 
 The OpenAI API is billed separately from ChatGPT Plus. The API uses the credits on the API account; GitHub Pages is free for a public repository under GitHub's normal Pages/Actions quotas.
@@ -191,10 +191,11 @@ They record their actual scenario metadata.
 For Alef Plus, SHORTS and VERBS receive a preferred time frame per item. The date shifts the starting point of a ten-item sequence with five present, three past and two future suggestions. These are writing cues. Each example should sound natural in context, with no tense-based rejection.
 News and history retain a shared factual contract.
 Valid levels are retained; only unresolved levels are requested again within the existing two-attempt limit, or three for DIALOG and SHORTS.
-DIALOG planning identifies exactly two speakers and their roles in the brief.
+DIALOG planning gives two speakers a reason to talk in a compact brief. The writer starts with eight turns and adds more only when the exchange changes. Each reply uses what the other person just said. Visible actions can stay implicit.
 Code can restore a colon after an unambiguous separate name unit, but never assigns identities by paragraph position.
 A dialogue stays in one scene. If a brief covers two visits, the writer chooses one and keeps future actions pending. Alef Plus can connect an earlier event to a choice now. Bet can convey a reaction with a short idiomatic reply.
-Unknown labels, nonalternating turns, detectable narration, repeated sentences and selected role or timing conflicts trigger bounded retries. These signals cover specific wording patterns. Naturalness and broader semantic consistency still require editorial judgment.
+Local checks flag unknown labels, nonalternating turns, detectable narration, repeated sentences, selected redundant questions and role or timing conflicts. These signals cover specific wording patterns. Naturalness and broader semantic consistency still require editorial judgment.
+When the checks can isolate a wording problem in a usable edition, the next writing attempt opens a fresh no-web request with the full Hebrew text, the brief and the flagged passages. The editor returns only those titles, teasers or paragraphs with new lexical units and translations. The generator preserves the other passages and scenario, checks speaker identity and revalidates the complete edition. A failed edit leaves the usable draft available. Missing content and structural failures still use the edition retry.
 After retries, retain the latest usable level with a warning if public structure, translation coverage, identity, and required factual coverage pass.
 Only failures of those core contracts omit that edition's article or item.
 Semantic role consistency and reading-level fit still require observation of future output.

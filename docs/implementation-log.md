@@ -2,6 +2,23 @@
 
 ## 2026-12-29
 
+### Higher reasoning for review and repair
+
+- Set Luna to high for sourced duplicate review, targeted text edits and annotation repairs. Discovery, research, planning, writing and full writing retries use medium. The existing attempt limits and web budget still apply.
+- Record both settings in the checkpoint identity and the selected effort in each request key and start log. A checkpoint from the single-setting policy requires a fresh run. Checked request parameters and resume behavior offline.
+
+### Targeted editing within the writing budget
+
+- Added narrow checks for a repeated choice and a question about passage immediately after the answer. When all findings in a usable edition point to specific passages, use the next existing attempt to edit those passages in a fresh request. The editor sees the complete Hebrew text and returns only the replacements and translations. The generator checks identity, required factual coverage and the complete result before accepting a change. Failed edits retain the usable draft.
+- Replayed the six published dialogues offline with simulated responses. Two requested one turn each and four passed on the first attempt. The other turns, translations and scenario metadata were preserved. The two editing requests measured about 5 KB each versus 42 KB for full retries, including instructions and schemas. This is a payload comparison. The normal usage log will report token counts and estimated cost on live runs.
+
+### Follow-up audit of the regenerated edition
+
+- Compared the saved generation result with commit `7441301` and the live Pages HTML. The three issue pages and all 36 individual articles matched, including the full bodies and lexical translations. The Spanish library dialogue and the reported malformed teasers belong to `0cf7ae4`. The new issue covers different topics. The comparison establishes the live version at the time of inspection.
+- Read all six new dialogues and the nine EVERYDAY articles. In Alef, the seller asks which nuts the customer wants after she names them. In Alef Plus, the speaker asks about passage after the other person has already explained that there is room to pass. The structural checks passed both. The plans themselves listed every step and asked for about ten turns. Three titles ended in full stops. The current issue also showed missing spaces around a quoted name and after grade labels.
+- Updated the planning and writing prompts only. The dialogue brief now gives the situation, the difference in knowledge or preferences and the stopping point. The writer starts with eight turns and checks the actual question, the answer and the next reaction. The shared guide asks for varied endings across the three everyday stories. Added a final check for headline stops, missing words, repeated punctuation and spaces after joining annotated units.
+- Kept the published issue intact. The latest prompt revision was checked offline. The earlier low and medium comparison covered two fixed dialogue plans and is recorded below.
+
 ### Medium reasoning for all phases
 
 - Extended medium reasoning to all Luna requests, including web research, duplicate review, planning, writing, retries and annotation repairs. The shared request path logs the effort and keys saved responses by it. Resume now checks the run's reasoning effort before making requests, preventing older checkpoints from silently replaying paid work under a new setting.

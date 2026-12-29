@@ -12,7 +12,8 @@ If several differ mainly in objects or locations, change what happens before exp
 A new domain or format alone does not make a new plot.
 Keep useful repeated vocabulary while varying goals, relationships, actions, and results.
 
-Compare the sequence of actions before deciding on a setting. If the batch already has a problem, suggestion and agreement, give the next story a different shape. Try an observation that changes a memory, a preference that surprises a friend, an unsuccessful attempt, or a moment of recognition. Let the outcome record what actually happens, including uncertainty or disagreement. Vary the ending even when the activities are different.
+For the full fictional stories, compare the sequence of actions before returning the batch. In a normal issue with three EVERYDAY stories, give at least one person an ordinary experience with no problem to solve. Let them notice something, share a memory or demonstrate a skill. In another scene, let a choice remain open or two preferences stand. If a third story resolves a difficulty, give the others different endings.
+Use the existing interaction and outcome fields to show what changes for the person. For instance, a shopper looking at two colors in daylight may suddenly recognize the color of a childhood kitchen. The story can end on that memory. A friend may still prefer the other color. Keep the vocabulary of the activity even when the outcome changes.
 
 Choose a specific thing the learner needs to say or understand, independently of the domain. Reflect it in the pattern's interaction.
 Across the issue, vary that purpose: express a preference and give a reason, decline an offer politely, admit a mistake, disagree and propose a compromise, explain how something works, react to a discovery, or pass on what someone said.

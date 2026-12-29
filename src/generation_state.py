@@ -33,7 +33,7 @@ def file_digest(path):
 
 class GenerationState:
     def __init__(self, root: Path, target_date: str, additional: int, model: str, *,
-                 resume=False, reasoning_effort: str | None = None):
+                 resume=False, reasoning_effort: str | dict[str, str] | None = None):
         date.fromisoformat(target_date)
         self.root = root
         self.path = root / "build/generation-state" / f"{target_date}.json"

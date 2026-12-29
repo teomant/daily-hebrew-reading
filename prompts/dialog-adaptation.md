@@ -1,25 +1,35 @@
 # Binding DIALOG structure example
 
-Use 8–12 items, one complete turn per item. The two names identify real participants with different knowledge and intentions. Start at the first thing one actually needs to say. Imagine the room, what both people can see and what each has heard. Let shared context do some work. A reply may be a short question, a correction, a reaction, a refusal or a specific answer. Use ordinary Israeli speech, natural ellipsis, with no forced slang.
+Write a conversation in everyday Israeli Hebrew. Use 8–12 items, one turn per item. Start with the first thing one speaker needs to say to the other. Let the reader infer the setting from what the speakers say. Use the planned names, roles and form of address throughout.
 
-Choose one continuous scene. Use the brief to understand the people and their purpose. Leave events outside the scene off the page, even if the brief describes them. Before drafting, silently decide what each speaker knows, what is present and what is still elsewhere. Check speaker, addressee, gender and ownership.
+## Keep the scene continuous
 
-If a brief covers a request and a later delivery, choose one of these openings:
-- Before the trip: `להביא את כל הארגז?` / `רגע, יש לך תמונה?` The box stays at home. End with what the person will bring.
-- At the counter: `הבאתי כמה ספרים. איפה לשים אותם?` / `כאן. רגע, את זה כבר יש לנו.` The books are here from the start. A question about a second box must make it clear that it is still at home.
-Do not combine the two openings. Check every future action against the last turn. A character can hand over something already in reach, but cannot leave, fetch it and return between replies.
+Read the brief as background. Before drafting, silently decide where the speakers are, what each can see, what each already knows and what remains to be done. Choose a single moment if the brief spans several visits. Use only that moment in the dialogue and the final scenario metadata.
 
-Read the turns aloud without the brief. For each reply, ask what the speaker wants the other person to know or do now. If the listener already knows it, cut it unless the repetition expresses surprise, doubt or a correction. Let the other person react to a detail, not the whole plan. A person can change their mind, ask for a favor, leave a choice open or end with a joke.
+For a delivery, choose one of these situations:
+- Before the trip: `להביא את כל הארגז?` / `רגע, יש לך תמונה?` The box stays at home. A promise to bring it later remains a plan.
+- At the counter: `הבאתי כמה ספרים. איפה לשים אותם?` / `כאן. רגע, את זה כבר יש לנו.` The books are here from the start. If there is another box at home, distinguish it from the books on the counter.
 
-Draft eight useful turns first. Add a turn only if it changes the exchange. If the conversation ends early, give the speakers a more specific question or a real difference of opinion earlier in the scene. End on the last useful reply. After `איפה לשים את זה?` / `ליד הדלת, תודה.` stop. Do not add a recap, a second confirmation or a lesson.
+Never move a person or an object between locations without a reason the listener can follow. A proposed action is still pending. An action that takes place in front of both speakers can happen silently.
 
-Let the level affect what the speakers notice and how they respond. Alef can point, ask a short question and name a concrete object. Alef Plus can connect an earlier experience to a choice now, or give a simple reason for changing a plan. Bet can use a tactful objection, an implied contrast or a familiar expression that fits the relationship. Use short turns at all levels.
+## Make the replies depend on each other
 
-After `אפשר לשלם במזומן?` the reply should move the exchange forward.
-BAD: `רות: כן, אנחנו מקבלים גם מזומן. את יכולה לשלם במזומן.` repeats the question as an explanation.
-GOOD: `רות: בטח. יש לך אולי שטר של עשרה שקלים?` answers and asks for something she needs.
+Draft eight turns first. Read each reply together with the preceding line. Answer the actual question, react to a detail or ask for the one thing still missing. If someone asked how much, give an amount. If a customer named two items, ask about the mix or quantity. If a speaker has already answered, use that answer in the next turn.
 
-Example of a continuous exchange. Use the format only, with the supplied names.
+After `אפשר חצי קילו ענבים?`:
+BAD: `רות: בטח. איזה פרי את רוצה?` The fruit is already known.
+GOOD: `רות: ירוקים או שחורים?` The variety is still open.
+
+Keep one explanation of a procedure. Cut reports of visible movements and reminders of facts both people know. Repetition can express surprise, doubt or correction. If a turn merely confirms the last one, replace it with a meaningful reaction or cut it. Add turns beyond eight only when the exchange changes.
+
+End on the last useful answer, request or reaction. After `איפה לשים את זה?` / `ליד הדלת, תודה.` stop. Do not summarize the result or announce the next step again.
+
+For Alef, use short, concrete questions and answers. For Alef Plus, let a past experience explain a choice now. For Bet, allow a tactful objection, an implied contrast or a familiar expression that fits the relationship. Keep all three conversational.
+
+## Example of a continuous exchange
+
+The example illustrates the format and how a reply can change the next question. Use the supplied topic and names.
+
 1. `רות: את באה איתי?`
 2. `תמר: רגע, איפה המשקפיים שלי?`
 3. `רות: על הראש שלך.`
@@ -29,4 +39,4 @@ Example of a continuous exchange. Use the format only, with the supplied names.
 7. `רות: אצלי? אז איפה הם?`
 8. `תמר: תבדקי בכיס של המעיל.`
 
-Every item starts with the speaker's name and an ASCII colon, contains only that person's direct words, alternates speakers and ends with normal punctuation.
+Before annotation, read the full exchange aloud. Verify that each speaker can know and do what the line implies. Check who has each object, whether each action is planned or completed, and whether the reply fits the question. Keep the names and an ASCII colon, alternate speakers and end each turn with normal punctuation.

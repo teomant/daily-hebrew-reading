@@ -61,6 +61,7 @@ If unsure about a construction, choose a simpler correct one.
 Avoid biblical, literary, bureaucratic, specialist, and dense newspaper language.
 Do not use niqqud.
 Write every title, teaser, and body paragraph in Hebrew.
+Use a complete headline without a final full stop. Keep a question mark for a real question.
 Write one short teaser sentence once. Use one final mark, even across unit boundaries. Check the joined teaser for repeated drafts, including a second copy missing its opening words. Use only normal Hebrew punctuation.
 Russian and English translations belong only in `translations.ru` and `translations.en`.
 Never continue the article in a translation language, even after a Hebrew opening.
@@ -118,6 +119,7 @@ Before annotation, read each level from beginning to end as continuous Hebrew an
   Read the wording as speech; replace awkward constructions with familiar correct ones.
   Name the concrete action or object instead of an abstract process. Prefer `הקובץ הגיע בלי התרשים` to vague talk about a transfer. Use `היא מכינה תכשיטים` when the activity matters more than the furniture.
   Check that transitive verbs have their object and comparisons are complete. Use `מספר המיטות צפוי לגדול פי שניים` or `התוכנית מציעה להכפיל את מספר המיטות`, and `הם דומים מאוד` or `הם נראים כמעט אותו הדבר`.
+  For a date, give a supported year after `משנת` or omit the whole date phrase. Prefer `אושר לקדם את התוכנית` when approval concerns the next step of a plan. Check the teaser independently for missing words.
   Distinguish a person's exact words from what they mean. For a child's nickname use `כשהוא אומר "בובי", הוא מתכוון לדוב שלו`.
   Match each second-person verb to the person addressed: ask Maya `תוכלי להראות לי?`, not `תוכל להראות לי?`.
   Check that no letters or words disappeared: `היא השקתה אותו`, `הילדים למדו`, and `עם הזמן השתנו הרעיונות` are complete forms.
@@ -146,6 +148,7 @@ Never put third-person narration after a speaker label.
 Use only the two planned active speakers; show the useful service answer through the person who provides it. Do not add third-person narration such as “נועה ראתה”, “היא שאלה”, “הם בדקו”, or “בסוף הם החליטו”. Give the actual useful answer or explanation before the other speaker reacts; do not substitute “now it is clear” or “follow the instruction here” for its content. Keep roles and the direction of payments or other actions consistent with the brief. Put necessary context and actions into what the speakers say, and never use long speeches merely to reach the word target.
 
 During the segmentation phase, treat the supplied Hebrew wording and punctuation as immutable. Apply the same chunk-size guidance to titles, teasers, and paragraphs. Default to one written Hebrew word per meaningful lexical unit.
+After joining units, read the headline, teaser and body separately. A sentence-ending mark attached to a word must not appear again in a separator. Check spaces around quoted names and after grade labels such as `ג׳ עד ו׳`. Keep an abbreviation such as `רמב״ם` intact.
 Keep two or three words together only for an indivisible expression or proper name; four is the maximum.
 Do not classify a sentence as a proper name to avoid splitting it. Keep a longer fixed expression, proper name, or indivisible phrase together only when splitting it would make the meaning worse. Never put a complete sentence into one translation target; split it into useful words and short phrases at natural grammatical boundaries. If unsure, split more rather than returning the sentence as one unit.
 

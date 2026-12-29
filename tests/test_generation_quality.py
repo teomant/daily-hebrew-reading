@@ -121,12 +121,47 @@ class QualityTests(unittest.TestCase):
         adaptation['levels']['alef']['teaser'] = words('מספר המיטות בבית החולים אמור להכפיל.')
         errors = _adaptation_content_errors([self.seed], [adaptation], self.levels)
         self.assertTrue(any('missing object' in e for e in errors))
-        retry = copy.deepcopy(adaptation)
-        retry['levels'] = {'alef': retry['levels']['alef']}
-        call = Mock(side_effect=[{'adaptations': [adaptation]}, {'adaptations': [retry]}])
+        retry = {'repairs': [{'id': 'alef/teaser', 'units': words('מספר המיטות בבית החולים אמור להכפיל.')}]}
+        call = Mock(side_effect=[{'adaptations': [adaptation]}, retry])
         result = self.adapt(call)
         self.assertEqual(call.call_count, 2)
         self.assertEqual(result['levels'], adaptation['levels'])
+
+    def test_dialogue_repair_uses_full_context_and_only_replaces_the_flagged_turn(self):
+        self.seed['type'] = 'dialog'
+        self.seed['everydayMeta']['dialogSpeakers'] = ['נועה', 'דני']
+        first = adaptation_payload(self.seed['id'], valid_dialog_levels())
+        turns = first['levels']['alef']['paragraphs']
+        turns[0] = words('נועה: אפשר לשים בה שקדים וקשיו?')
+        turns[5] = words('דני: כן. איזה אגוזים תרצי?')
+        replacement = words('דני: כמה מכל סוג?')
+        repair = {'repairs': [{'id': 'alef/paragraphs/5', 'units': replacement}]}
+        call = Mock(side_effect=[{'adaptations': [first]}, repair])
+        result = self.adapt(call)
+        self.assertEqual(call.call_count, 2)
+        request = json.loads(call.call_args_list[1].args[2])
+        self.assertEqual([target['id'] for target in request['targets']], ['alef/paragraphs/5'])
+        self.assertEqual(request['fullText']['paragraphs/0'], units_text(turns[0]))
+        self.assertEqual(request['fullText']['paragraphs/6'], units_text(turns[6]))
+        self.assertFalse(call.call_args_list[1].kwargs['use_web_search'])
+        self.assertEqual(call.call_args_list[1].kwargs['reasoning_effort'], 'high')
+        expected = copy.deepcopy(first['levels'])
+        expected['alef']['paragraphs'][5] = replacement
+        self.assertEqual(result['levels'], expected)
+
+    def test_invalid_dialogue_repair_keeps_original_within_attempt_limit(self):
+        self.seed['type'] = 'dialog'
+        self.seed['everydayMeta']['dialogSpeakers'] = ['נועה', 'דני']
+        first = adaptation_payload(self.seed['id'], valid_dialog_levels())
+        turns = first['levels']['alef']['paragraphs']
+        turns[4] = words('נועה: יש מקום לשבת בלי להפריע לאנשים שעוברים.')
+        turns[5] = words('דני: המעבר נשאר פתוח?')
+        wrong_speaker = {'repairs': [{'id': 'alef/paragraphs/5', 'units': words('נועה: יופי.')}]}
+        new_error = {'repairs': [{'id': 'alef/paragraphs/5', 'units': words('דני: דני קיבל פתק.')}]}
+        call = Mock(side_effect=[{'adaptations': [first]}, wrong_speaker, new_error])
+        result = self.adapt(call)
+        self.assertEqual(call.call_count, 3)
+        self.assertEqual(result['levels'], first['levels'])
 
     def test_pattern_comparison_uses_recent_metadata_across_formats(self):
         pattern = {'goal': 'Return a lost item', 'interaction': 'Check the name on the tag',
@@ -198,6 +233,7 @@ class QualityTests(unittest.TestCase):
         self.assertEqual([g['id'] for g in request['groups']], ['alef/teaser'])
         self.assertEqual(set(request['contextByLevel']), {'alef'})
         self.assertFalse(call.call_args_list[1].kwargs['use_web_search'])
+        self.assertEqual(call.call_args_list[1].kwargs['reasoning_effort'], 'high')
         for failed in ({'repairs': []}, RuntimeError('unavailable')):
             call = Mock(side_effect=[{'adaptations': [first]}, failed])
             retained = self.adapt(call)

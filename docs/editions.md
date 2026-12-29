@@ -32,7 +32,7 @@ Do not invent conversations in sourced articles.
 
 Write each topic separately for each configured level.
 Each writing request receives only that level's guidance and response fields.
-All Luna requests use medium reasoning, including discovery, research, planning, writing, retries and separate annotation repairs.
+Luna uses medium reasoning for discovery, research, planning, writing and full writing retries. Sourced duplicate review, targeted text edits and annotation repairs use high.
 Alef Plus SHORTS and VERBS rotate the suggested time of the main action. The date offsets the starting point in a sequence of five present, three past and two future suggestions per ten items. The writer may choose another tense when the scene calls for it.
 EVERYDAY, DIALOG, and SHORTS keep the activity in the brief and the selected goal, relationship, and communicative purpose from `everydayMeta.storyPattern`.
 When a seed has no pattern metadata, use the goal and interaction in its brief.
@@ -149,7 +149,7 @@ python -m src.generate_issue --date 2026-11-12 --resume
 ```
 
 For an append, include its original `--additional-stories` value.
-Resume requires matching model, reasoning effort, prompts, configuration, and baseline content. Luna checkpoints created before the switch to medium lack the new effort field and require a fresh run.
+Resume requires matching model, reasoning settings, prompts, configuration, and baseline content. Luna checkpoints with a single effort setting require a fresh run under the two-setting policy.
 It rejects conflicting content changes instead of overwriting them.
 If the saved final content was already written, resume returns that content without appending it again.
 Completed API responses are reused and still pass the normal validation.
