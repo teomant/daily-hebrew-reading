@@ -1,5 +1,13 @@
 # Implementation log
 
+## 2026-12-30
+
+### Independent Hebrew reading and editing
+
+- Added a fresh high-reasoning Hebrew review after writing and page assembly. Each edition sends all new pages together, including every SHORTS and VERBS item. The reviewer judges natural language, conversational flow, coherence and reading level. It gives a reason and proposed Hebrew wording for each change.
+- Reused the targeted editor for one follow-up per flagged page. It receives the complete article and the feedback, and supplies translations for the revised passages. Keep the usable original if the review fails, the rewrite is incomplete or the edited page fails validation. Appended editions review only the additions. The run summary shows review and editing costs separately.
+- Replayed the 36 pages from the December 30 issue with simulated API responses. All 171 paragraphs reached the review. Two example edits passed validation and the remaining content was preserved. Tested missing feedback, incomplete rewrites and failed requests offline.
+
 ## 2026-12-29
 
 ### Higher reasoning for review and repair

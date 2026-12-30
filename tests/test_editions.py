@@ -54,6 +54,9 @@ class EditionTests(unittest.TestCase):
         return path
 
     def response(self, model, instructions, request, schema, **kwargs):
+        if kwargs["phase"].startswith("Hebrew review"):
+            return {key: {"verdict": "ready", "reason": "Natural speech", "edits": []}
+                    for key in schema["required"]}
         if "stories" in schema["properties"]:
             return {"stories": [copy.deepcopy(self.seed)]}
         contract = schema["properties"]["adaptations"]["items"]
@@ -124,8 +127,12 @@ class EditionTests(unittest.TestCase):
             root = self.root(Path(directory))
             migrate(root, write=True)
             before = read_json(root / "content/2024-01-26.json")
-            with patch.dict(os.environ, OPENAI_MODEL="test"), patch("src.generate_issue._call_openai", side_effect=self.response), redirect_stdout(StringIO()):
+            with patch.dict(os.environ, OPENAI_MODEL="test"), patch("src.generate_issue._call_openai", side_effect=self.response) as call, redirect_stdout(StringIO()):
                 result = generate(root, "2024-01-26", 1)
+            reviews = [c for c in call.call_args_list if c.kwargs["phase"].startswith("Hebrew review")]
+            self.assertEqual(len(reviews), 3)
+            for review in reviews:
+                self.assertEqual(list(json.loads(review.args[2])["articles"]), [self.seed["id"]])
             self.assertEqual(result["schemaVersion"], 2)
             for level_id, edition in result["editions"].items():
                 by_id = {article["id"]: article for article in edition["stories"]}

@@ -83,7 +83,7 @@ The check does not inspect translation fields or reject Latin brand names and ab
 It is a targeted script check, not a general language detector.
 The generator normalizes repeated punctuation within and across lexical units before restoring missing terminal marks. It converts full-width stops and preserves intentional ellipses. A repeated teaser or long repeated ending is trimmed at an annotation boundary. If the repetition falls inside a unit, the generator requests a corrected edition with aligned translations.
 Narrow wording checks flag incomplete comparisons and a missing object after להכפיל. The checks run on the same joined Hebrew the reader sees.
-Grammar remains a prompt-guided quality goal, not a new publication gate.
+Grammar and readability are editorial goals. A weak assessment never blocks publication of a usable article.
 The [wording reference](prompts/frequent-hebrew.md) includes short calibration examples.
 Difficulty remains a writing judgment, without a numeric vocabulary gate.
 New dialogue structure and lexical segmentation receive local checks and bounded repairs.
@@ -144,7 +144,7 @@ The repository owner needs to configure these once:
 
 1. In **Settings → Pages**, keep **Source: GitHub Actions**. No custom or verified domain is required for the free `github.io` address.
 2. In **Settings → Environments**, use the environment named `daily-hebrew-reading`.
-3. In that environment, add secret `OPENAI_API_KEY`. The workflow pins `gpt-6-luna`. Search, research, planning and writing, including full writing retries, use medium reasoning. Sourced duplicate review, targeted text edits and annotation repairs use high. The generator logs the effort for each request, includes it in the request key and stores both settings in the checkpoint identity.
+3. In that environment, add secret `OPENAI_API_KEY`. The workflow pins `gpt-6-luna`. Search, research, planning and writing, including full writing retries, use medium reasoning. Sourced duplicate review, Hebrew review, targeted text edits and annotation repairs use high. The generator logs the effort for each request, includes it in the request key and stores both settings in the checkpoint identity.
 4. Under **Settings → Actions → General → Workflow permissions**, allow **Read and write permissions** so the generator can commit `content/` to `master`.
 
 The OpenAI API is billed separately from ChatGPT Plus. The API uses the credits on the API account; GitHub Pages is free for a public repository under GitHub's normal Pages/Actions quotas.
@@ -205,7 +205,10 @@ One additional no-web annotation repair is allowed per story or SHORTS item, con
 Repair must preserve the rendered Hebrew exactly and produce valid contextual translations.
 Invalid or failed annotation repair preserves the original usable article and logs the remaining quality defect.
 SHORTS retain the existing eleven replacement-cycle limit and publish any valid items up to eleven.
-No unconditional AI review stage or extra research stage is added.
+
+After writing, a fresh [Hebrew review](prompts/hebrew-review.md) reads every new page in each edition, including all SHORTS and VERBS items. One request per edition judges natural phrasing, readability, dialogue flow and level fit. The editor gives each page a verdict and proposes specific Hebrew replacements for weak passages.
+Each flagged page gets at most one separate editing request with the full text and feedback. Only the requested passages and their translations may change. The generator checks the result against the original speaker, factual, practice and translation requirements. Incomplete or rejected edits leave the original usable page in the issue. Appends review only new pages.
+Both steps use high reasoning without web search. The run report lists their reasoning tokens and estimated cost separately.
 
 Each API response logs input, cached-input, output, reasoning, and web-search counts with an estimated USD cost.
 Reasoning tokens are included in output tokens and are not charged twice in the estimate.

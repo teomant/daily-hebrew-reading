@@ -47,6 +47,12 @@ class GenerationSummaryTests(unittest.TestCase):
                           "output_tokens_details": {"reasoning_tokens": 100}},
                 "output": [{"type": "web_search_call"}] * 9,
             }, _log)
+            record_usage("gpt-6-luna", "Hebrew review alef", {
+                "usage": {"input_tokens": 500, "output_tokens": 100,
+                          "input_tokens_details": {"cached_tokens": 0},
+                          "output_tokens_details": {"reasoning_tokens": 50}},
+                "output": [],
+            }, _log)
             return issue
 
         self.assertEqual(self.run_generation(action), issue)
@@ -56,12 +62,14 @@ class GenerationSummaryTests(unittest.TestCase):
         self.assertEqual(report["editions"]["alef"]["counts"]["history"], 1)
         self.assertEqual(report["editions"]["bet"]["total"], 0)
         self.assertEqual(report["budget"]["usedOrReserved"], 12)
-        self.assertEqual(report["usage"]["requests"], 1)
+        self.assertEqual(report["usage"]["requests"], 2)
+        self.assertEqual(report["editorialRequests"][0]["reasoning_tokens"], 50)
         self.assertEqual(report["researchRequests"][0]["web_search_calls"], 9)
         for path in self.folder.iterdir():
             self.assertNotIn("PRIVATE", path.read_text())
         markdown = (self.folder / f"{self.day}.md").read_text()
         self.assertIn("discovery budget exhausted", markdown)
+        self.assertIn("Hebrew review alef", markdown)
         self.assertIn("12/25", markdown)
         self.assertIn("| alef | 1 | 0 | 1 |", markdown)
 

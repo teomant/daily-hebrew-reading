@@ -213,6 +213,9 @@ class GenerationTests(unittest.TestCase):
         patcher = patch("src.generate_issue._adapt_editions", side_effect=_adapt_story)
         patcher.start()
         self.addCleanup(patcher.stop)
+        review = patch("src.generate_issue._review_new_articles")
+        review.start()
+        self.addCleanup(review.stop)
 
     def test_default_issue_mix_matches_the_product_contract(self) -> None:
         site = read_json(ROOT / "config" / "site.json")

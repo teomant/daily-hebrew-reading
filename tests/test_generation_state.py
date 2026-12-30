@@ -195,6 +195,9 @@ class GenerationStateTests(unittest.TestCase):
                 return {"stories": candidates}
             if phase.startswith("HISTORY research"):
                 raise ResearchBudgetExhausted("budget spent")
+            if phase.startswith("Hebrew review"):
+                self.assertFalse(kwargs["use_web_search"])
+                return {key: {"verdict": "ready", "reason": "Clear", "edits": []} for key in args[3]["required"]}
             self.fail(f"Unexpected paid call: {phase}")
 
         def adapt(seed, *args):

@@ -7,8 +7,10 @@ import unittest
 from unittest.mock import Mock, patch
 
 from src.common import ROOT, read_json, units_text
+from src.editions import to_editions
 from src.generate_issue import (_adapt_story, _adaptation_content_errors, _compact_story_record,
-    _duplicate_findings, _existing_exclusions, _recent_history, _recent_issue_context, _shorts_page, _updated_history)
+    _duplicate_findings, _existing_exclusions, _recent_history, _recent_issue_context, _review_new_articles,
+    _shorts_page, _updated_history)
 from src.generation_quality import affected_groups, apply_repairs, hebrew_field_errors, normalize_punctuation, segmentation_errors
 from src.validation import validate_issue
 from tests.test_generation import adaptation_payload, lexical_unit, valid_dialog_levels
@@ -36,6 +38,56 @@ class QualityTests(unittest.TestCase):
     def adapt(self, call):
         with patch.dict(os.environ, {'OPENAI_MODEL': 'test-model'}), patch('src.generate_issue._call_openai', call):
             return _adapt_story(self.seed, '2099-01-01', self.levels, ['ru', 'en'], self.site, ['ru', 'en'], 'instructions', 'Adaptation test')
+
+    def review(self, issue, call):
+        with patch.dict(os.environ, {'OPENAI_MODEL': 'gpt-6-luna'}), patch('src.generate_issue._call_openai', call):
+            _review_new_articles(issue, self.levels, self.site, [], 'editor instructions')
+
+    def test_editor_reads_clean_dialogue_and_returns_feedback_for_a_separate_edit(self):
+        story = {**self.story, 'type': 'dialog', 'levels': adaptation_payload(
+            self.seed['id'], valid_dialog_levels())['levels']}
+        story['everydayMeta']['dialogSpeakers'] = ['נועה', 'דני']
+        turns = story['levels']['alef']['paragraphs']
+        turns[5] = words('דני: אני רוצה לקבל מידע על מה שחסר לנו.')
+        self.assertEqual(_adaptation_content_errors([story], [story], self.levels), [])
+        issue = to_editions({'schemaVersion': 1, 'date': '2026-12-30', 'translationLocales': ['ru', 'en'],
+                             'availableLevels': ['alef', 'bet'], 'stories': [story]})
+        expected = copy.deepcopy(issue)
+        replacement = words('דני: חסר לנו משהו?')
+        expected['editions']['alef']['stories'][0]['content']['paragraphs'][5] = replacement
+        feedback = {'verdict': 'polish', 'reason': 'Stiff speech', 'edits': [
+            {'field': 'paragraphs/5', 'reason': 'Sounds like a report', 'replacement': 'דני: חסר לנו משהו?'}]}
+        call = Mock(side_effect=[{story['id']: feedback},
+            {'repairs': [{'id': 'alef/paragraphs/5', 'units': replacement}]},
+            {story['id']: {'verdict': 'ready', 'reason': 'Natural exchange', 'edits': []}}])
+        self.review(issue, call)
+        self.assertEqual(issue, expected)
+        self.assertEqual(call.call_count, 3)
+        review, edit, _ = call.call_args_list
+        self.assertEqual(review.args[1], 'editor instructions')
+        text = json.loads(review.args[2])['articles'][story['id']]['text']
+        self.assertEqual(text['paragraphs/7'], units_text(turns[7]))
+        self.assertEqual(json.loads(edit.args[2])['fullText'], text)
+        self.assertIn('Sounds like a report', edit.args[2])
+        self.assertIn('חסר לנו משהו?', edit.args[2])
+        for request in call.call_args_list:
+            self.assertFalse(request.kwargs['use_web_search'])
+            self.assertEqual(request.kwargs['reasoning_effort'], 'high')
+
+    def test_bad_review_or_incomplete_rewrite_keeps_the_article(self):
+        issue = to_editions({'schemaVersion': 1, 'date': '2026-12-30', 'translationLocales': ['ru', 'en'],
+                             'availableLevels': ['alef'], 'stories': [self.story]})
+        original = copy.deepcopy(issue)
+        review = {self.story['id']: {'verdict': 'rewrite', 'reason': 'Stiff prose', 'edits': [
+            {'field': f'paragraphs/{i}', 'reason': 'Stiff', 'replacement': 'אני כאן.'}
+            for i in range(len(self.story['levels']['alef']['paragraphs']))]}}
+        for responses in ([RuntimeError('offline')], [{}], [review, RuntimeError('offline')],
+                          [review, {'repairs': []}], [review, {'repairs': [
+                              {'id': 'alef/paragraphs/0', 'units': words('אני כאן.')}]}]):
+            call = Mock(side_effect=responses)
+            self.review(issue, call)
+            self.assertEqual(issue, original)
+            self.assertEqual(call.call_count, len(responses))
 
     def test_sentence_spans_include_separate_punctuation_and_dialog_labels(self):
         for units in ([lexical_unit('אני הולך הביתה.')],

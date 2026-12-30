@@ -218,7 +218,8 @@ The standards and writing profiles are documented in [Separate reading editions]
 
 ## 8. Do not pad articles
 
-Interest, naturalness, and reading-level fit remain prompt-guided judgments without an unconditional AI review stage.
+After drafting and annotation, review the full Hebrew of every new page in one fresh request per edition. Include the assembled SHORTS and VERBS pages. Evaluate idiomatic expression, readability, conversational logic and fit for the reader. For each page return a verdict, its reason and concrete Hebrew suggestions for any weak passages.
+For each flagged page allow one editing request with the full article and the feedback. Preserve unmarked passages and the actual scenario. Recheck speaker identity, structure, translations, assigned verbs, practice length and required HISTORY coverage. Missing feedback, an incomplete rewrite or an unsuccessful edit preserves the usable draft. Editorial verdicts never remove articles.
 Correct speaker structure and useful translation targets are quality goals for newly generated content.
 After bounded correction attempts, retain usable imperfect articles and log remaining quality defects.
 Existing structural, translation, identity, and HISTORY beat-coverage validation remains in place.
@@ -251,7 +252,7 @@ Write and proofread Hebrew before segmentation and translation.
 
 Allow two content attempts per article, or three for DIALOG, SHORTS, and verb pieces.
 Retain usable content after bounded quality repairs when structure, translation coverage, identity, and required factual coverage pass.
-A failed article or request omits only that edition's article or item.
+An article or item that fails the required writing checks after retries is omitted only in that edition.
 Keep successful editions and continue with the other topics.
 SHORTS and VERBS are assembled separately for each edition.
 
@@ -507,7 +508,7 @@ The private `_scenarioContextByLevel` seed field is narrowed to `_scenarioContex
 Only successful items enter the context, and private context is excluded from stored articles.
 This reuses existing writing calls and adds current-issue input tokens, with no additional historical data, planning calls, or review calls.
 
-Use `gpt-6-luna` with medium reasoning effort for discovery, research, planning, writing, translation and full writing retries. Use high for sourced duplicate review, targeted text edits and separate annotation repairs. Supply the key through `OPENAI_API_KEY`; a local `OPENAI_MODEL` override may be used for tests or explicit experiments. Store the key only in a GitHub Actions secret or runtime environment. It must never enter Git, frontend assets, JSON content, HTML output, logs, or error messages.
+Use `gpt-6-luna` with medium reasoning effort for discovery, research, planning, writing, translation and full writing retries. Use high for sourced duplicate review, Hebrew review, targeted text edits and separate annotation repairs. Supply the key through `OPENAI_API_KEY`; a local `OPENAI_MODEL` override may be used for tests or explicit experiments. Store the key only in a GitHub Actions secret or runtime environment. It must never enter Git, frontend assets, JSON content, HTML output, logs, or error messages.
 
 API requests explicitly use the standard `default` service tier.
 Each response is recorded before output parsing with phase, requested/returned model, input/cached-input/output/reasoning tokens, web-search calls, and estimated USD.
@@ -549,7 +550,7 @@ Append batches contain only EVERYDAY or DIALOG stories in any mix; the fixed new
 The combined issue is stably reordered VERBS, SHORTS, EVERYDAY, DIALOG, CURRENT, HISTORY, preserving order within each type.
 It recalculates issue metadata and navigation, updates generated-scenario history, validates the combined issue, and only then commits it.
 
-Generation separates sourced discovery, sourced duplicate review, selected-HISTORY research, full generated planning, SHORTS planning, and adaptation.
+Generation separates sourced discovery, sourced duplicate review, selected-HISTORY research, full generated planning, SHORTS planning, adaptation, Hebrew review and editing.
 Writing receives shared topic context, frozen sourced briefs and required HISTORY beats, and only the requested level's guidance.
 Fictional writers return metadata for the actual edition-specific scenario.
 The reference includes attribution and license for its word-frequency basis, alongside editorial calibration examples.
@@ -637,6 +638,7 @@ The owner selected Direction 1, **Jerusalem Journal**, on 4 September 2026. The 
 Each generator invocation saves a compact JSON and Markdown report under `build/generation-summary/YYYY-MM-DD` with the corresponding file extension.
 The report includes generation status, run identity, targets, final article counts by edition and type, history subject IDs, discovery and research decisions, omissions, bounded diagnostic samples, research budgets, observed API usage, and estimated cost.
 Reports exclude full prompts, full article bodies, and raw exception details.
+List Hebrew review and editing requests with their reasoning tokens and estimated costs.
 Diagnostic groups retain at most 20 events of 350 characters each and count further omitted events.
 Handled generation failures still produce a report; interruption of the process can prevent report creation.
 A report write failure must not invalidate saved content or replace the generation error.
@@ -671,4 +673,4 @@ This targeted check does not classify all languages and permits Latin names and 
 Successful editions remain intact, and archived content remains readable.
 Local punctuation cleanup removes accidental doubled full stops and repeated question or exclamation marks, including adjacent separator units, while preserving ellipses.
 The existing prose check now emphasizes missing letters and words, second-person gender, and the final paragraph’s language.
-Grammar improvements do not add a new publication gate or an extra model review call.
+Grammar and editorial quality findings do not add a publication gate.

@@ -239,6 +239,9 @@ class VerbTests(unittest.TestCase):
             def respond(model, instructions, request, schema, **kwargs):
                 phase = kwargs['phase']
                 calls.append(phase)
+                if phase.startswith('Hebrew review'):
+                    return {key: {'verdict': 'ready', 'reason': 'Clear', 'edits': []}
+                            for key in schema['required']}
                 if phase.startswith('SHORTS planning'):
                     return {'stories': [short]}
                 if phase.startswith('VERBS item'):
@@ -338,6 +341,9 @@ class VerbTests(unittest.TestCase):
 
     def verb_response(self, model, instructions, request, schema, **kwargs):
         self.assertFalse(kwargs['use_web_search'])
+        if kwargs['phase'].startswith('Hebrew review'):
+            return {key: {'verdict': 'ready', 'reason': 'Clear', 'edits': []}
+                    for key in schema['required']}
         if not kwargs['phase'].startswith('VERBS item'):
             raise RuntimeError('offline planning failure')
         contract = schema['properties']['adaptations']['items']['properties']

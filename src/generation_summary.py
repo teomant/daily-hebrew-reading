@@ -42,7 +42,7 @@ class GenerationSummary:
             "startedAt": datetime.now(UTC).isoformat(), "status": "running",
             "targets": {}, "editions": {}, "research": [], "diagnostics": [], "omissions": [],
             "eventCounts": {}, "omittedEvents": {}, "usage": None,
-            "researchRequests": [], "budget": None,
+            "researchRequests": [], "editorialRequests": [], "budget": None,
         }
 
     def observe(self, message):
@@ -53,6 +53,8 @@ class GenerationSummary:
             record = json.loads(message.removeprefix("API usage: "))
             if record["phase"].startswith(("Sourced discovery", "HISTORY research")):
                 self.data["researchRequests"].append(record)
+            elif record["phase"].startswith("Hebrew review "):
+                self.data["editorialRequests"].append(record)
             return
         # Only operational messages reach this observer; prompt logging bypasses it.
         if message.startswith(("Sourced discovery", "HISTORY research")):
@@ -61,6 +63,8 @@ class GenerationSummary:
             group = "research"
         elif "omitting" in message or "writing requests exhausted" in message:
             group = "omissions"
+        elif message.startswith("Hebrew review ") and " articles, " in message:
+            group = "diagnostics"
         elif any(text in message for text in (
             "omitting", "exhausted", "failed", "quality warning", "below the target",
             "Preparing ", "Planning completed", "Restored completed issue",
@@ -139,6 +143,13 @@ class GenerationSummary:
             for record in data["researchRequests"]:
                 calls, cost = record["web_search_calls"], record["estimated_usd"]
                 lines.append(f"| {safe(record['phase'])} | {calls if calls is not None else 'unknown'} | "
+                             f"{f'{cost:.4f}' if cost is not None else 'unknown'} |")
+        if data["editorialRequests"]:
+            lines += ["", "| Hebrew review or edit | Reasoning tokens | Estimated USD |",
+                      "| --- | ---: | ---: |"]
+            for record in data["editorialRequests"]:
+                reasoning, cost = record["reasoning_tokens"], record["estimated_usd"]
+                lines.append(f"| {safe(record['phase'])} | {reasoning if reasoning is not None else 'unknown'} | "
                              f"{f'{cost:.4f}' if cost is not None else 'unknown'} |")
         for group in ("research", "omissions", "diagnostics"):
             lines += ["", f"### {group.capitalize()}", ""]

@@ -32,7 +32,7 @@ Do not invent conversations in sourced articles.
 
 Write each topic separately for each configured level.
 Each writing request receives only that level's guidance and response fields.
-Luna uses medium reasoning for discovery, research, planning, writing and full writing retries. Sourced duplicate review, targeted text edits and annotation repairs use high.
+Luna uses medium reasoning for discovery, research, planning, writing and full writing retries. Sourced duplicate review, Hebrew review, targeted text edits and annotation repairs use high.
 Alef Plus SHORTS and VERBS rotate the suggested time of the main action. The date offsets the starting point in a sequence of five present, three past and two future suggestions per ten items. The writer may choose another tense when the scene calls for it.
 EVERYDAY, DIALOG, and SHORTS keep the activity in the brief and the selected goal, relationship, and communicative purpose from `everydayMeta.storyPattern`.
 When a seed has no pattern metadata, use the goal and interaction in its brief.
@@ -57,7 +57,7 @@ The ordered `verbItems` subset matches the body paragraphs and retains the origi
 Visible item numbering remains consecutive within the page.
 Verb pieces target two or three sentences but accept one to four.
 Target usage and per-item translation coverage remain required.
-No new paid review, research stage, model, or deployment step is introduced.
+After assembling the new pages, send one fresh, no-web Hebrew review request per edition. Include complete titles, teasers, paragraphs and practice items. The reviewer evaluates how the Hebrew reads in context and suggests replacements for weak passages. One further request per flagged page applies the feedback and updates translations. Preserve the original usable page if review or editing fails. The review covers only added pages on append.
 Usage logs include the edition in writing phases and retain cost estimates.
 
 ## Stored format
