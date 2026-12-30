@@ -36734,6 +36734,1302 @@
         "outcome": "Agree to rest in the shade beside the path before continuing"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "tailor-deepens-jacket-pocket",
+      "domain": "personal_services",
+      "scenario": "customer_asks_tailor_to_deepen_jacket_pocket_so_phone_stays_inside",
+      "lexicalThemes": [
+        "clothing alterations",
+        "pockets",
+        "fit and function"
+      ],
+      "targetVocabulary": [
+        "pocket",
+        "deeper",
+        "phone",
+        "slip out",
+        "pin"
+      ],
+      "brief": "A customer asks a tailor to make her jacket pocket deeper because her phone slips out. The tailor pins a little extra depth inside the pocket, and the phone sits below the opening.",
+      "storyPattern": {
+        "goal": "Make a jacket pocket deep enough to hold a phone securely",
+        "relationship": "Customer and tailor discussing the customer's jacket",
+        "interaction": "The customer explains that her phone slips out and asks whether the pocket can be made deeper",
+        "outcome": "The tailor pins a little extra depth inside the pocket, and the phone sits below the opening"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "visitor-gets-larger-event-route-map",
+      "domain": "municipal_services",
+      "scenario": "visitor_requests_and_traces_route_on_larger_event_map",
+      "lexicalThemes": [
+        "public events",
+        "maps",
+        "reading labels",
+        "routes"
+      ],
+      "targetVocabulary": [
+        "map",
+        "larger",
+        "letters",
+        "volunteer",
+        "trace the route"
+      ],
+      "brief": "At a neighborhood event, a visitor finds the map labels too small to read, asks the volunteer for a larger map, and traces the route on it with a finger.",
+      "storyPattern": {
+        "goal": "Read the route map at a neighborhood event more easily",
+        "relationship": "Visitor and event volunteer",
+        "interaction": "The visitor says the letters on the map are too small and asks for a larger map",
+        "outcome": "The volunteer unfolds a larger map, and the visitor traces the route with a finger"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "friends-split-shared-expenses",
+      "domain": "banking_credit",
+      "scenario": "two_friends_split_a_shared_meal_bill_with_cash",
+      "lexicalThemes": [
+        "shared costs",
+        "paying friends back",
+        "cash"
+      ],
+      "targetVocabulary": [
+        "split",
+        "evenly",
+        "cost",
+        "notes",
+        "coins"
+      ],
+      "brief": "After sharing a meal, two friends agree to split the bill evenly and count their cash together, making two equal piles of notes and coins on the table.",
+      "storyPattern": {
+        "goal": "Settle a shared meal expense fairly between friends",
+        "relationship": "Two friends who have shared a meal",
+        "interaction": "Agree to split the bill evenly and count out the cash together",
+        "outcome": "Make two equal piles of notes and coins on the table"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "passenger-agrees-on-short-stop",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_and_driver_take_a_short_break_in_a_nearby_parking_area",
+      "lexicalThemes": [
+        "car journeys",
+        "making a request",
+        "short breaks"
+      ],
+      "targetVocabulary": [
+        "short stop",
+        "meet friends",
+        "parking area",
+        "thermos",
+        "before continuing"
+      ],
+      "brief": "On the way to meet friends, the passenger asks for a short stop. The driver pulls into a nearby parking area, and they set the thermos between them before continuing.",
+      "storyPattern": {
+        "goal": "Take a brief break during a drive before continuing",
+        "relationship": "Passenger and driver traveling together",
+        "interaction": "The passenger asks for a short stop, and the driver agrees",
+        "outcome": "The driver pulls into a nearby parking area, and they set the thermos between them"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "resident-finds-signature-line-on-form",
+      "domain": "government_documents",
+      "scenario": "resident_asks_clerk_where_to_sign_and_signs_on_labeled_line",
+      "lexicalThemes": [
+        "forms",
+        "signatures",
+        "office counters"
+      ],
+      "targetVocabulary": [
+        "טופס",
+        "לחתום",
+        "חתימה",
+        "שורה",
+        "להצביע"
+      ],
+      "brief": "At a document counter, a resident asks the clerk where to sign on a form she is reviewing. The clerk points to the line beside the word “signature,” and the resident signs there.",
+      "storyPattern": {
+        "goal": "Find the correct place to sign a form",
+        "relationship": "Resident and office clerk reviewing a form",
+        "interaction": "The resident asks the clerk where to sign, and the clerk points to the labeled line",
+        "outcome": "The resident signs on the indicated line"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "shopper-asks-fishmonger-to-clean-whole-fish",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_a_fish_cleaned_and_left_whole_for_baking",
+      "lexicalThemes": [
+        "fish counter",
+        "food preparation",
+        "cooking"
+      ],
+      "targetVocabulary": [
+        "fish",
+        "clean",
+        "whole",
+        "bake",
+        "tray"
+      ],
+      "brief": "At the fish counter, a shopper asks the worker to clean the fish but leave it whole for baking. The worker places the cleaned fish on a paper-lined tray.",
+      "storyPattern": {
+        "goal": "Get a fish prepared whole for baking",
+        "relationship": "Shopper and fish-counter worker",
+        "interaction": "The shopper asks for the fish to be cleaned but left whole",
+        "outcome": "The worker sets the cleaned fish on a tray"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "child-hands-gift-to-aunt",
+      "domain": "family_friends",
+      "scenario": "boy_hands_wrapped_gift_to_aunt_during_visit",
+      "lexicalThemes": [
+        "family visits",
+        "gifts",
+        "polite gestures"
+      ],
+      "targetVocabulary": [
+        "wrapped gift",
+        "give",
+        "hold out",
+        "take",
+        "aunt"
+      ],
+      "brief": "During a visit to his aunt, a boy receives a wrapped gift from his mother, holds it out to his aunt, and she takes it from him.",
+      "storyPattern": {
+        "goal": "Let a child give a family member a gift directly",
+        "relationship": "Parent, child, and aunt at a family visit",
+        "interaction": "The parent hands the gift to the child and lets him give it himself",
+        "outcome": "The child holds out the gift, and the aunt takes it"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "visitor-finds-locker-in-public-building",
+      "domain": "municipal_services",
+      "scenario": "visitor_finds_and_opens_locker_in_public_building",
+      "lexicalThemes": [
+        "public buildings",
+        "lockers",
+        "finding a place"
+      ],
+      "targetVocabulary": [
+        "locker",
+        "tote",
+        "entrance",
+        "row",
+        "open"
+      ],
+      "brief": "A visitor enters a public building with a canvas tote, asks a staff member where the lockers are, and opens one after he points out the row beside the entrance.",
+      "storyPattern": {
+        "goal": "Find a locker for a tote inside a public building",
+        "relationship": "Visitor and building staff member",
+        "interaction": "The visitor asks where the lockers are, and the staff member points them out",
+        "outcome": "The visitor reaches the lockers and opens one"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "riders-take-turns-through-narrow-opening",
+      "domain": "sports_recreation",
+      "scenario": "Two friends take turns at a narrow opening on a bike ride",
+      "lexicalThemes": [
+        "cycling",
+        "taking turns",
+        "shared paths"
+      ],
+      "targetVocabulary": [
+        "narrow opening",
+        "go first",
+        "pedal through",
+        "wait",
+        "rail"
+      ],
+      "brief": "Two friends riding bikes reach a narrow opening. One asks the other to go through first, then waits beside the rail as his friend pedals through.",
+      "storyPattern": {
+        "goal": "Pass through a narrow opening without crowding each other",
+        "relationship": "Two friends traveling together on a bike ride",
+        "interaction": "One rider asks his friend to go through first",
+        "outcome": "The friend pedals through while the first rider waits beside the rail"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "shopper-tests-folding-stool-lock",
+      "domain": "shopping_returns",
+      "scenario": "shopper_asks_how_folding_stool_locks_when_folded",
+      "lexicalThemes": [
+        "household shopping",
+        "folding furniture",
+        "demonstrations"
+      ],
+      "targetVocabulary": [
+        "folding stool",
+        "lock",
+        "button",
+        "beneath",
+        "lift"
+      ],
+      "brief": "At a homewares shop, a shopper asks how a folding stool locks when folded. The assistant presses a small button beneath the seat and lifts the stool; it stays folded.",
+      "storyPattern": {
+        "goal": "See how a folding stool stays closed when carried",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "The shopper asks how to lock the stool when it is folded, and the assistant demonstrates",
+        "outcome": "The assistant presses a small button beneath the seat and lifts the stool; it stays folded"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "volunteer-collects-leftover-bread",
+      "domain": "community_activities",
+      "scenario": "volunteer_takes_leftover_bread_to_community_fridge_after_event",
+      "lexicalThemes": [
+        "community events",
+        "volunteering",
+        "sharing food"
+      ],
+      "targetVocabulary": [
+        "leftover bread",
+        "event organizer",
+        "community fridge",
+        "crate with a note",
+        "loaves"
+      ],
+      "brief": "At the end of a neighborhood event, I ask the organizer who can take the leftover bread to the community fridge. He gives me a crate with a note for the fridge, and I put the loaves inside.",
+      "storyPattern": {
+        "goal": "Gather leftover bread for a community fridge after an event",
+        "relationship": "Volunteer and event organizer",
+        "interaction": "The volunteer asks who can take the leftover bread",
+        "outcome": "The organizer gives her a crate with a note for the community fridge, and she puts the loaves inside"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "pet-owner-checks-carrier-fit-for-family-trip",
+      "domain": "pets_veterinary",
+      "scenario": "maya_and_her_sister_check_car_space_for_a_weekend_trip_with_the_cat",
+      "lexicalThemes": [
+        "pet travel",
+        "car space",
+        "luggage",
+        "packing choices"
+      ],
+      "targetVocabulary": [
+        "cat carrier",
+        "back seat",
+        "trunk",
+        "fit",
+        "put",
+        "blanket",
+        "bag"
+      ],
+      "brief": "Maya is preparing for a weekend drive with her cat to visit family. Her sister lets her use the car. They put the cat carrier on the back seat, fit Maya's bag in the trunk, and keep a small blanket beside her.",
+      "storyPattern": {
+        "goal": "Check that the cat carrier and trip bag fit in the car before leaving",
+        "relationship": "A pet owner and her sister, who lends her the car",
+        "interaction": "Explain what needs space, try the layout together, and adjust where the bag goes",
+        "outcome": "Put the carrier on the back seat, fit the bag in the trunk, and keep a blanket within reach"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "friends-begin-lunch-with-shared-dishes",
+      "domain": "food_service_orders",
+      "scenario": "friends_order_two_shareable_dishes_before_deciding_on_a_main",
+      "lexicalThemes": [
+        "sharing a meal",
+        "menu choices",
+        "different preferences",
+        "tasting dishes"
+      ],
+      "targetVocabulary": [
+        "share",
+        "dish",
+        "main dish",
+        "taste",
+        "order",
+        "portion"
+      ],
+      "brief": "Dana and two friends have different preferences at lunch. They ask the server about dishes they can share, order two, and wait to decide on a main until they have tasted them.",
+      "storyPattern": {
+        "goal": "Choose a way to order lunch when friends have different preferences about sharing",
+        "relationship": "Friends deciding what to order with help from a server",
+        "interaction": "Ask which dishes can be shared, state different preferences, and start with a few dishes",
+        "outcome": "Order two shared dishes and leave the choice of a main open until after tasting them"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "traveler-picks-up-breakfast-before-day-trip",
+      "domain": "travel_day_trips",
+      "scenario": "Lior picks up breakfast to take on a day trip",
+      "lexicalThemes": [
+        "takeaway breakfast",
+        "food choices",
+        "packing food separately",
+        "sesame and family memories"
+      ],
+      "targetVocabulary": [
+        "breakfast",
+        "take on the road",
+        "cheese roll",
+        "fruit",
+        "pack separately",
+        "sesame",
+        "day trip"
+      ],
+      "brief": "Before a day trip, Lior stops at a small café before her bus ride. She asks the worker what she can take on the road, chooses a cheese roll and fruit, and asks for them to be packed separately. The smell of sesame reminds her of early morning car rides with her family, and she leaves with breakfast in hand.",
+      "storyPattern": {
+        "goal": "Get a simple breakfast to carry before a day outing",
+        "relationship": "Traveler and café worker",
+        "interaction": "Ask what is ready, choose food, and explain how she would like it packed",
+        "outcome": "Leave with breakfast for the trip and a memory sparked by its smell"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "clerk-corrects-swapped-names-on-document-draft",
+      "domain": "government_documents",
+      "scenario": "resident_and_clerk_compare_form_and_correct_swapped_names_at_counter",
+      "lexicalThemes": [
+        "reviewing a document",
+        "names and fields",
+        "comparing a form with a draft",
+        "checking a corrected copy"
+      ],
+      "targetVocabulary": [
+        "טיוטה",
+        "שדה",
+        "שם",
+        "התחלפו",
+        "להשוות",
+        "לתקן",
+        "עותק"
+      ],
+      "brief": "At an office counter, Yael notices that her name and her husband's name are in each other's fields on a draft. She shows Uri the form she submitted; he compares the two, corrects the names, and checks the rest of the page with her before giving her a new copy.",
+      "storyPattern": {
+        "goal": "Correct a transposed pair of names in a document draft",
+        "relationship": "Resident reviewing her document with the clerk who entered its details",
+        "interaction": "Point out the mismatch, compare the draft with the submitted form, and check what was changed",
+        "outcome": "The clerk corrects the names, checks the remaining details with the resident, and gives her a new copy"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "trainee-clarifies-who-to-ask-during-training",
+      "domain": "employment_jobs",
+      "scenario": "new_employee_asks_shift_lead_how_to_handle_questions_during_training",
+      "lexicalThemes": [
+        "workplace training",
+        "asking for help",
+        "task questions",
+        "check-ins"
+      ],
+      "targetVocabulary": [
+        "training guide",
+        "unclear",
+        "pause",
+        "ask",
+        "check-in",
+        "shift lead",
+        "rather than guess"
+      ],
+      "brief": "During a quiet moment at a neighborhood shop, new employee Noa asks Avi, her shift lead and trainer, which questions can wait for their check-in and when she should stop and ask him rather than guess. She marks a question in her training guide, and Avi tells her to call him if she needs help while he prepares the next exercise.",
+      "storyPattern": {
+        "goal": "Know how to get timely answers while learning a new job",
+        "relationship": "New employee Noa and Avi, the shift lead guiding her training",
+        "interaction": "Noa asks whether questions about the training guide can wait and what to do when she is unsure how to do a task; Avi distinguishes questions for their check-in from situations where she should pause and ask him rather than guess",
+        "outcome": "Noa marks a question in her guide and knows to call Avi for help if she is unsure while he prepares the next exercise"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "tailor-deepens-jacket-pocket",
+      "domain": "personal_services",
+      "scenario": "customer_asks_tailor_to_deepen_jacket_pocket_so_phone_stays_inside",
+      "lexicalThemes": [
+        "clothing alterations",
+        "pockets",
+        "fit and function"
+      ],
+      "targetVocabulary": [
+        "pocket",
+        "deeper",
+        "phone",
+        "slip out",
+        "pin"
+      ],
+      "brief": "A customer asks a tailor to deepen her jacket pocket because her phone slips out. The tailor folds the pocket fabric inward and pins it, so the phone sits below the pocket opening.",
+      "storyPattern": {
+        "goal": "Make a jacket pocket deep enough to hold a phone securely",
+        "relationship": "Customer and tailor discussing the customer's jacket",
+        "interaction": "The customer explains that the phone slips out and asks whether the pocket can be made deeper",
+        "outcome": "The tailor pins the pocket fabric to add depth, and the phone sits below the opening"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "visitor-gets-larger-event-route-map",
+      "domain": "municipal_services",
+      "scenario": "visitor_requests_and_uses_a_larger_route_map_at_a_neighborhood_event",
+      "lexicalThemes": [
+        "neighborhood events",
+        "maps",
+        "reading labels",
+        "following a route"
+      ],
+      "targetVocabulary": [
+        "larger map",
+        "small letters",
+        "marked route",
+        "follow with a finger"
+      ],
+      "brief": "At a neighborhood event, I asked a volunteer for a larger route map because the letters on the map were small and hard to read. She unfolded a larger map, and I followed the marked route with my finger.",
+      "storyPattern": {
+        "goal": "Read the route map at a neighborhood event more easily",
+        "relationship": "Visitor and event volunteer",
+        "interaction": "The visitor explains that the letters on the map are small and hard to read and asks for a larger map",
+        "outcome": "The volunteer unfolds a larger map, and the visitor follows the marked route with a finger"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "friends-split-shared-expenses",
+      "domain": "banking_credit",
+      "scenario": "two_friends_split_the_meal_bill_and_count_cash_together",
+      "lexicalThemes": [
+        "shared costs",
+        "paying friends back",
+        "cash"
+      ],
+      "targetVocabulary": [
+        "split",
+        "evenly",
+        "bill",
+        "banknotes",
+        "coins"
+      ],
+      "brief": "After a meal, Chen and a friend agree to split the bill evenly. They count the cash together and make two equal piles of notes and coins on the table.",
+      "storyPattern": {
+        "goal": "Settle a shared expense fairly between friends",
+        "relationship": "Two friends who have shared a meal",
+        "interaction": "Agree to split the bill evenly and count the cash together",
+        "outcome": "Make two equal piles of banknotes and coins on the table"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "passenger-agrees-on-short-stop",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_and_driver_agree_on_a_brief_stop_during_a_drive",
+      "lexicalThemes": [
+        "car journeys",
+        "making a request",
+        "short breaks"
+      ],
+      "targetVocabulary": [
+        "short stop",
+        "before we continue",
+        "pull in",
+        "parking area",
+        "thermos"
+      ],
+      "brief": "On the way to meet friends, the passenger will ask the driver to stop for a few minutes before they continue. The driver will agree and pull into a nearby parking area, where they will pause with a thermos.",
+      "storyPattern": {
+        "goal": "Take a brief break during a drive before continuing",
+        "relationship": "Passenger and driver traveling together",
+        "interaction": "The passenger asks for a short stop, and the driver agrees",
+        "outcome": "The driver pulls into a nearby parking area, and they pause with a thermos"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "resident-finds-signature-line-on-form",
+      "domain": "government_documents",
+      "scenario": "resident_checks_form_and_signs_on_the_labeled_line_at_the_counter",
+      "lexicalThemes": [
+        "forms",
+        "signatures",
+        "office counters"
+      ],
+      "targetVocabulary": [
+        "form",
+        "sign",
+        "signature",
+        "line",
+        "point to"
+      ],
+      "brief": "At a document counter, a resident checks a form, asks the clerk where to sign, and signs on the line beside the word \"signature\" after the clerk points it out.",
+      "storyPattern": {
+        "goal": "Find the correct place to sign a form",
+        "relationship": "Resident and office clerk reviewing a form",
+        "interaction": "The resident asks the clerk to point out where the signature belongs",
+        "outcome": "The clerk indicates the labeled line, and the resident signs there"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "shopper-asks-fishmonger-to-clean-whole-fish",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_a_fish_cleaned_and_left_whole_for_baking",
+      "lexicalThemes": [
+        "fish counter",
+        "food preparation",
+        "cooking"
+      ],
+      "targetVocabulary": [
+        "fish",
+        "clean",
+        "whole",
+        "bake",
+        "tray"
+      ],
+      "brief": "Yesterday, a shopper asked the fish-counter worker to clean a fish but leave it whole for baking. The worker put the cleaned fish on a tray with paper.",
+      "storyPattern": {
+        "goal": "Get a fish prepared whole for baking",
+        "relationship": "Shopper and fish-counter worker",
+        "interaction": "The shopper asks for the fish to be cleaned but left whole",
+        "outcome": "The worker sets the cleaned fish on a tray"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "child-hands-gift-to-aunt",
+      "domain": "family_friends",
+      "scenario": "parent_lets_child_hand_wrapped_gift_to_aunt",
+      "lexicalThemes": [
+        "family visits",
+        "gifts",
+        "polite gestures"
+      ],
+      "targetVocabulary": [
+        "wrapped gift",
+        "give",
+        "hold out",
+        "take",
+        "aunt"
+      ],
+      "brief": "At a family visit, the mother gives her son a wrapped gift, and he hands it directly to his aunt, who takes it from his hands.",
+      "storyPattern": {
+        "goal": "Let a child give a family member a gift directly",
+        "relationship": "Parent, child, and aunt at a family visit",
+        "interaction": "The parent gives the wrapped gift to the child, who offers it to his aunt himself",
+        "outcome": "The child holds out the gift, and the aunt takes it from his hands"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "visitor-finds-locker-in-public-building",
+      "domain": "municipal_services",
+      "scenario": "visitor_finds_locker_for_tote_near_public_building_entrance",
+      "lexicalThemes": [
+        "public buildings",
+        "lockers",
+        "finding a place"
+      ],
+      "targetVocabulary": [
+        "locker",
+        "tote",
+        "entrance",
+        "row",
+        "open"
+      ],
+      "brief": "Yesterday, a woman entered a public building with a large fabric tote. She asked a staff member where the lockers were; the staff member pointed to a row near the entrance, and the visitor opened one and put her tote inside.",
+      "storyPattern": {
+        "goal": "Find a locker for a tote inside a public building",
+        "relationship": "Visitor and building staff member",
+        "interaction": "The visitor asks where the lockers are, and the staff member points them out",
+        "outcome": "The visitor reaches the lockers, opens one, and puts her tote inside"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "riders-take-turns-through-narrow-opening",
+      "domain": "sports_recreation",
+      "scenario": "friends_take_turns_at_a_narrow_opening_on_a_bike_ride",
+      "lexicalThemes": [
+        "cycling",
+        "taking turns",
+        "shared paths"
+      ],
+      "targetVocabulary": [
+        "narrow opening",
+        "go first",
+        "pedal through",
+        "wait",
+        "rail"
+      ],
+      "brief": "Two friends riding bikes reach a narrow opening by a rail. One asks the other to go first; he pedals through while she waits beside the rail.",
+      "storyPattern": {
+        "goal": "Pass through a narrow opening without crowding each other",
+        "relationship": "Two friends riding bikes together",
+        "interaction": "One rider asks the other to go through first",
+        "outcome": "He pedals through the opening while she waits beside the rail"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "shopper-tests-folding-stool-lock",
+      "domain": "shopping_returns",
+      "scenario": "shopper_asks_assistant_to_demonstrate_how_folding_stool_locks_closed",
+      "lexicalThemes": [
+        "household shopping",
+        "folding furniture",
+        "demonstrations"
+      ],
+      "targetVocabulary": [
+        "folding stool",
+        "lock",
+        "catch",
+        "beneath",
+        "lift"
+      ],
+      "brief": "Tomorrow, a shopper will ask a homewares shop assistant to show how a folding stool stays closed when lifted. The assistant will press the catch beneath the seat and lift the stool; it will stay folded.",
+      "storyPattern": {
+        "goal": "See how a folding stool stays closed when carried",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "The shopper asks the assistant to show how the stool locks",
+        "outcome": "The assistant presses the catch, and the stool stays folded when lifted"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "volunteer-collects-leftover-bread",
+      "domain": "community_activities",
+      "scenario": "volunteer_collects_leftover_bread_for_community_fridge_after_event",
+      "lexicalThemes": [
+        "community events",
+        "volunteering",
+        "sharing food"
+      ],
+      "targetVocabulary": [
+        "leftover bread",
+        "organizer",
+        "community fridge",
+        "labeled crate",
+        "loaf"
+      ],
+      "brief": "As a neighborhood event ends, a volunteer asks the organizer who can take the leftover bread to the community fridge. The organizer gives her a labeled crate, and she puts the loaves inside.",
+      "storyPattern": {
+        "goal": "Gather leftover bread for a community fridge after an event",
+        "relationship": "Volunteer and event organizer",
+        "interaction": "The volunteer asks who can take the leftover bread",
+        "outcome": "The organizer gives her a labeled crate, and she puts the loaves inside"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "pet-owner-checks-carrier-fit-for-family-trip",
+      "domain": "pets_veterinary",
+      "scenario": "maya_and_her_sister_test_the_car_layout_for_a_weekend_visit_with_the_cat",
+      "lexicalThemes": [
+        "pet travel",
+        "car space",
+        "luggage",
+        "packing choices"
+      ],
+      "targetVocabulary": [
+        "carrier",
+        "back seat",
+        "trunk",
+        "fit",
+        "move",
+        "blanket",
+        "overnight bag"
+      ],
+      "brief": "Maya is preparing to drive with her cat to visit family for the weekend. Her sister lends her a car, and they test the layout together: the carrier goes on the back seat, the overnight bag moves to the trunk, and a small blanket stays within Maya's reach.",
+      "storyPattern": {
+        "goal": "Check whether a pet carrier and trip luggage can fit in a shared vehicle before departure",
+        "relationship": "Pet owner and a family member lending a vehicle",
+        "interaction": "Explain which items need space, test the layout together, and suggest an adjustment",
+        "outcome": "Fit the carrier in the passenger area and move the overnight bag to the trunk"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "friends-begin-lunch-with-shared-dishes",
+      "domain": "food_service_orders",
+      "scenario": "friends_order_salad_and_eggplant_to_share_before_deciding_on_main_dishes",
+      "lexicalThemes": [
+        "sharing a meal",
+        "portions",
+        "menu choices",
+        "different preferences"
+      ],
+      "targetVocabulary": [
+        "share",
+        "plate",
+        "portion",
+        "main dish",
+        "to start",
+        "taste",
+        "separate"
+      ],
+      "brief": "At lunch with two friends, Dana asks the server which dishes are good for sharing. Noa wants to taste several things, while Yoav prefers a main dish of his own. They order salad and eggplant to share first and will decide about main dishes after tasting them.",
+      "storyPattern": {
+        "goal": "Choose a way to order a meal when diners have different preferences about sharing",
+        "relationship": "Friends deciding what to order with help from a server",
+        "interaction": "Ask which choices work for sharing, state contrasting preferences, and suggest starting with a few dishes",
+        "outcome": "Order shared dishes first while leaving the choice of a main open"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "traveler-picks-up-breakfast-before-day-trip",
+      "domain": "travel_day_trips",
+      "scenario": "Lior_picks_up_a_separate_cheese_roll_and_fruit_breakfast_before_a_day_trip",
+      "lexicalThemes": [
+        "takeaway breakfast",
+        "food choices",
+        "packing food separately",
+        "sesame and family memories",
+        "day trip"
+      ],
+      "targetVocabulary": [
+        "breakfast",
+        "take away",
+        "cheese roll",
+        "fruit",
+        "pack separately",
+        "sesame",
+        "day trip",
+        "bus"
+      ],
+      "brief": "Before a day trip, Lior stops at a small café, asks the worker what she can take for the road, and chooses a cheese roll and fruit. She asks to have them packed separately; the smell of sesame reminds her of early drives with her family as she heads to the bus with breakfast in hand.",
+      "storyPattern": {
+        "goal": "Get a simple breakfast to carry before a day outing",
+        "relationship": "Traveler and café worker",
+        "interaction": "Lior asks what she can take for the road, chooses a cheese roll and fruit, and asks the worker to pack them separately",
+        "outcome": "Lior leaves for the bus with breakfast in hand, and the smell of sesame reminds her of early drives with her family"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "clerk-corrects-swapped-names-on-document-draft",
+      "domain": "government_documents",
+      "scenario": "yael_and_uri_review_the_corrected_document_copy_at_the_counter",
+      "lexicalThemes": [
+        "reviewing a document",
+        "names and fields",
+        "explaining a discrepancy",
+        "checking a corrected copy"
+      ],
+      "targetVocabulary": [
+        "draft",
+        "field",
+        "name",
+        "swapped",
+        "compare",
+        "correct",
+        "copy"
+      ],
+      "brief": "At the office counter, Yael spots that her name and her spouse’s name were swapped in the document draft. Uri, the clerk who entered the details, compares it with her submitted form, corrects the names, and reviews the updated copy with her.",
+      "storyPattern": {
+        "goal": "Correct a transposed pair of names in a document draft",
+        "relationship": "Resident reviewing her document with the clerk who entered its details",
+        "interaction": "Point out the mismatch, compare the draft with the submitted form, and clarify what was changed",
+        "outcome": "Correct the names and review the updated copy together"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "trainee-clarifies-who-to-ask-during-training",
+      "domain": "employment_jobs",
+      "scenario": "new_employee_clarifies_when_to_pause_and_ask_shift_lead_during_training",
+      "lexicalThemes": [
+        "workplace training",
+        "asking for help",
+        "customer questions",
+        "check-ins"
+      ],
+      "targetVocabulary": [
+        "training guide",
+        "unclear",
+        "pause",
+        "ask for help",
+        "shift lead",
+        "wait",
+        "rather than guess"
+      ],
+      "brief": "At a quiet moment in the neighborhood shop, new employee Noa asks her shift lead Avi when to save training questions for their upcoming conversation and when to pause and ask for help. Avi explains that she should call him if she is unsure during a customer interaction, even while he prepares the next exercise nearby. Noa marks the relevant place in her training guide.",
+      "storyPattern": {
+        "goal": "Know how to get timely answers while learning a new job",
+        "relationship": "New employee and the shift lead guiding her training",
+        "interaction": "Noa asks when questions can wait and whom to ask if she is unsure while helping a customer; Avi explains when to pause and call him",
+        "outcome": "Noa understands that exercise questions can wait for their conversation, while uncertainty during a customer interaction means she should pause and ask Avi; she marks the relevant place in her guide"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "tailor-deepens-jacket-pocket",
+      "domain": "personal_services",
+      "scenario": "customer_asks_tailor_to_deepen_jacket_pocket_so_phone_stays_inside",
+      "lexicalThemes": [
+        "clothing alterations",
+        "pockets",
+        "fit and function"
+      ],
+      "targetVocabulary": [
+        "pocket",
+        "deeper",
+        "phone",
+        "slip out",
+        "pin"
+      ],
+      "brief": "A customer shows the tailor that her phone slips out of her jacket pocket and asks if it can be made deeper. The tailor folds a little fabric and pins it in place; the phone now sits below the pocket opening.",
+      "storyPattern": {
+        "goal": "Make a jacket pocket deep enough to hold a phone securely",
+        "relationship": "Customer and tailor discussing the customer's jacket",
+        "interaction": "The customer explains that the phone slips out and asks for a deeper pocket",
+        "outcome": "The tailor pins extra depth, and the phone sits below the opening"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "visitor-gets-larger-event-route-map",
+      "domain": "municipal_services",
+      "scenario": "visitor_requests_larger_route_map_at_neighborhood_event",
+      "lexicalThemes": [
+        "public events",
+        "maps",
+        "reading signs"
+      ],
+      "targetVocabulary": [
+        "route map",
+        "larger",
+        "labels",
+        "marked route",
+        "trace"
+      ],
+      "brief": "At a neighborhood event, a visitor asks a volunteer for a larger route map because the labels are hard to read. The volunteer unfolds a large map, and the visitor traces the marked route with a finger.",
+      "storyPattern": {
+        "goal": "Read the route map at a neighborhood event more easily",
+        "relationship": "Visitor and event volunteer",
+        "interaction": "The visitor asks the volunteer for a larger map because the labels are hard to read",
+        "outcome": "The volunteer unfolds a larger map, and the visitor traces the marked route with a finger"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "friends-split-shared-expenses",
+      "domain": "banking_credit",
+      "scenario": "Two friends split a shared meal bill and count their cash together",
+      "lexicalThemes": [
+        "shared costs",
+        "paying friends back",
+        "cash"
+      ],
+      "targetVocabulary": [
+        "split",
+        "evenly",
+        "cost",
+        "notes",
+        "coins"
+      ],
+      "brief": "After a meal, two friends agree to split the bill evenly. They take out their cash, count the notes and coins together, and make two equal piles on the table.",
+      "storyPattern": {
+        "goal": "Settle a shared expense fairly between friends",
+        "relationship": "Two friends who have shared a meal",
+        "interaction": "Agree to split the bill evenly and count the cash together",
+        "outcome": "Make two equal piles of notes and coins on the table"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "passenger-agrees-on-short-stop",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_and_driver_take_a_short_thermos_break_on_the_way_to_friends",
+      "lexicalThemes": [
+        "car journeys",
+        "making a request",
+        "short breaks"
+      ],
+      "targetVocabulary": [
+        "short stop",
+        "before we continue",
+        "pull into a parking area",
+        "thermos",
+        "a few sips"
+      ],
+      "brief": "On the drive to meet friends, the passenger asks the driver to stop briefly before they continue. The driver pulls into a nearby parking area, and they set the thermos between them, drink a few sips, and continue the drive.",
+      "storyPattern": {
+        "goal": "Take a brief break during a drive before continuing",
+        "relationship": "Passenger and driver traveling together",
+        "interaction": "The passenger asks for a short stop, and the driver agrees",
+        "outcome": "The driver pulls into a nearby parking area; they pause with the thermos and then continue driving"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "resident-finds-signature-line-on-form",
+      "domain": "government_documents",
+      "scenario": "resident_asks_clerk_to_point_out_signature_line_on_form",
+      "lexicalThemes": [
+        "forms",
+        "signatures",
+        "office counters"
+      ],
+      "targetVocabulary": [
+        "form",
+        "sign",
+        "signature",
+        "line",
+        "point to"
+      ],
+      "brief": "At a document counter, a resident asks the clerk to point out where to sign on a form. The clerk indicates the line labeled “signature,” and the resident signs there.",
+      "storyPattern": {
+        "goal": "Find the correct place to sign a form",
+        "relationship": "Resident and office clerk reviewing a form",
+        "interaction": "The resident asks the clerk to point out where the signature belongs",
+        "outcome": "The clerk indicates the labeled line, and the resident signs there"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "shopper-asks-fishmonger-to-clean-whole-fish",
+      "domain": "supermarket_queues",
+      "scenario": "shopper_requests_a_fish_cleaned_and_left_whole_for_baking",
+      "lexicalThemes": [
+        "fish counter",
+        "food preparation",
+        "cooking"
+      ],
+      "targetVocabulary": [
+        "fish",
+        "clean",
+        "whole",
+        "bake",
+        "tray"
+      ],
+      "brief": "At the fish counter, a shopper asks the worker to clean a fish but leave it whole so she can bake it. The worker cleans it and sets it on a tray with baking paper.",
+      "storyPattern": {
+        "goal": "Get a fish prepared whole for baking",
+        "relationship": "Shopper and fish-counter worker",
+        "interaction": "The shopper asks for the fish to be cleaned but left whole",
+        "outcome": "The worker cleans the fish and sets it on a tray with baking paper"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "child-hands-gift-to-aunt",
+      "domain": "family_friends",
+      "scenario": "noam_hands_wrapped_gift_to_aunt",
+      "lexicalThemes": [
+        "family visits",
+        "gifts",
+        "polite gestures"
+      ],
+      "targetVocabulary": [
+        "wrapped gift",
+        "give",
+        "hold out",
+        "take",
+        "aunt"
+      ],
+      "brief": "At a family visit, Noam's mother gives him a wrapped gift and lets him hand it directly to his aunt. He holds it out, and she takes it from him with a smile.",
+      "storyPattern": {
+        "goal": "Let a child give a family member a gift directly",
+        "relationship": "Mother, child, and aunt at a family visit",
+        "interaction": "The mother gives the wrapped gift to her son and encourages him to give it to his aunt himself",
+        "outcome": "The child holds out the gift, and the aunt takes it from him with a smile"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "visitor-finds-locker-in-public-building",
+      "domain": "municipal_services",
+      "scenario": "visitor_finds_and_opens_locker_in_public_building",
+      "lexicalThemes": [
+        "public buildings",
+        "lockers",
+        "finding a place"
+      ],
+      "targetVocabulary": [
+        "locker",
+        "tote",
+        "lobby",
+        "row",
+        "open"
+      ],
+      "brief": "A visitor enters a public building, asks a staff member where she can leave her cloth tote, then opens a locker beside the lobby and puts the tote inside.",
+      "storyPattern": {
+        "goal": "Find a locker for a tote inside a public building",
+        "relationship": "Visitor and building staff member",
+        "interaction": "The visitor asks a staff member where she can leave her tote, and the staff member points out the lockers",
+        "outcome": "The visitor reaches the lockers beside the lobby, opens one, and puts her tote inside"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "riders-take-turns-through-narrow-opening",
+      "domain": "sports_recreation",
+      "scenario": "two_cyclists_take_turns_at_a_narrow_opening",
+      "lexicalThemes": [
+        "cycling",
+        "taking turns",
+        "shared paths"
+      ],
+      "targetVocabulary": [
+        "narrow opening",
+        "go first",
+        "pedal through",
+        "wait",
+        "rail"
+      ],
+      "brief": "On a bike ride, two riders reach a narrow opening. One asks Noa to go through first; she pedals through while the other waits beside the rail.",
+      "storyPattern": {
+        "goal": "Pass through a narrow opening without crowding each other",
+        "relationship": "Two riders traveling together on a bike ride",
+        "interaction": "One rider asks the other to go through first",
+        "outcome": "Noa pedals through while the other rider waits beside the rail"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "shopper-tests-folding-stool-lock",
+      "domain": "shopping_returns",
+      "scenario": "Shopper asks a homewares sales assistant to demonstrate the folding stool's catch",
+      "lexicalThemes": [
+        "household shopping",
+        "folding furniture",
+        "demonstrations"
+      ],
+      "targetVocabulary": [
+        "folding stool",
+        "lock",
+        "catch",
+        "beneath",
+        "lift"
+      ],
+      "brief": "At a homewares shop, a shopper asks how a folding stool stays closed. The sales assistant presses a small catch beneath the seat and lifts the stool; it stays folded.",
+      "storyPattern": {
+        "goal": "See how a folding stool stays closed when carried",
+        "relationship": "Shopper and shop assistant",
+        "interaction": "The shopper asks the assistant to show how the stool locks",
+        "outcome": "The assistant presses the catch, and the stool stays folded when lifted"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "volunteer-collects-leftover-bread",
+      "domain": "community_activities",
+      "scenario": "volunteer_gathers_leftover_bread_for_community_fridge_after_neighborhood_gathering",
+      "lexicalThemes": [
+        "community gatherings",
+        "volunteering",
+        "sharing food"
+      ],
+      "targetVocabulary": [
+        "leftover bread",
+        "organizer",
+        "community fridge",
+        "labeled crate",
+        "loaf"
+      ],
+      "brief": "After a neighborhood gathering, a volunteer asks the organizer who will take the leftover bread to the community fridge. The organizer hands her a labeled crate, and the volunteer puts the loaves inside.",
+      "storyPattern": {
+        "goal": "Gather the leftover bread for the community fridge",
+        "relationship": "Volunteer and event organizer",
+        "interaction": "The volunteer asks the organizer who will take the leftover bread to the community fridge",
+        "outcome": "The organizer hands her a labeled crate, and she puts the loaves inside"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "pet-owner-checks-carrier-fit-for-family-trip",
+      "domain": "pets_veterinary",
+      "scenario": "maya_and_sister_check_car_space_for_cat_and_weekend_bag",
+      "lexicalThemes": [
+        "pet travel",
+        "car space",
+        "luggage",
+        "packing choices"
+      ],
+      "targetVocabulary": [
+        "carrier",
+        "back seat",
+        "trunk",
+        "fit",
+        "move",
+        "blanket",
+        "overnight bag"
+      ],
+      "brief": "Maya and her sister test the car layout before Maya drives with her cat to visit family for the weekend. They place the carrier on the back seat, move the overnight bag to the trunk, and leave a small blanket within Maya's reach.",
+      "storyPattern": {
+        "goal": "Check whether a pet carrier and trip luggage can fit in a shared vehicle before departure",
+        "relationship": "Pet owner and a family member lending a vehicle",
+        "interaction": "Explain which items need space, test the layout together, and suggest an adjustment",
+        "outcome": "Fit the carrier in the passenger area and move the overnight bag to the trunk, leaving a small blanket within reach"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "friends-begin-lunch-with-shared-dishes",
+      "domain": "food_service_orders",
+      "scenario": "friends_start_lunch_with_shareable_plates_before_deciding_on_mains",
+      "lexicalThemes": [
+        "sharing a meal",
+        "portions",
+        "menu choices",
+        "different preferences"
+      ],
+      "targetVocabulary": [
+        "share",
+        "plate",
+        "portion",
+        "main dish",
+        "to start",
+        "taste",
+        "separate"
+      ],
+      "brief": "Dana and two friends meet for a casual lunch. One friend prefers ordering a main dish for himself, while the other wants to try several dishes. Dana asks the waiter which dishes work well for sharing. They order two dishes to start and leave the choice of a main dish open until they have tasted them.",
+      "storyPattern": {
+        "goal": "Choose how to order lunch when diners have different preferences about sharing",
+        "relationship": "Friends deciding what to order with help from a waiter",
+        "interaction": "Ask which dishes are suitable for sharing, express different preferences, and start with a few dishes",
+        "outcome": "Order two shared dishes first and decide about main dishes after tasting them"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "traveler-picks-up-breakfast-before-day-trip",
+      "domain": "travel_day_trips",
+      "scenario": "lior_gets_a_separate_takeaway_breakfast_before_a_day_trip",
+      "lexicalThemes": [
+        "takeaway breakfast",
+        "food choices",
+        "packing food separately",
+        "sesame and family memories",
+        "day trips"
+      ],
+      "targetVocabulary": [
+        "ארוחת בוקר",
+        "לקחת לדרך",
+        "לחמנייה עם גבינה",
+        "פירות",
+        "לארוז בנפרד",
+        "שומשום",
+        "טיול יום"
+      ],
+      "brief": "Before a day trip, Lior stops at a small café, asks what is ready to take away, chooses a cheese roll and fruit, and asks for them to be packed separately. The smell of sesame reminds her of early trips with her family as she leaves for the bus with breakfast in hand.",
+      "storyPattern": {
+        "goal": "Get a simple breakfast to carry before a day outing",
+        "relationship": "Traveler and café worker",
+        "interaction": "Ask what is ready, choose food, and explain how she would like it packed",
+        "outcome": "Leave for the bus with breakfast in hand and a memory prompted by the smell of sesame"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "clerk-corrects-swapped-names-on-document-draft",
+      "domain": "government_documents",
+      "scenario": "resident_and_clerk_compare_form_and_correct_swapped_names_at_counter",
+      "lexicalThemes": [
+        "reviewing a document",
+        "names and fields",
+        "comparing a draft with a submitted form",
+        "checking a corrected copy"
+      ],
+      "targetVocabulary": [
+        "draft",
+        "field",
+        "name",
+        "swapped",
+        "compare",
+        "correct",
+        "copy"
+      ],
+      "brief": "At an office counter, Yael reviews a draft document with Uri, the clerk who entered its details. She notices their names are in each other's fields, asks him to compare the draft with her submitted form, and he corrects the names. They review the updated copy together, and Yael takes it.",
+      "storyPattern": {
+        "goal": "Correct a transposed pair of names in a document draft",
+        "relationship": "Resident reviewing her document with the clerk who entered its details",
+        "interaction": "Point out the mismatch, ask for a comparison with the submitted form, and clarify what was changed",
+        "outcome": "Correct the names, review the updated copy together, and have the resident take it"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-30",
+      "storyId": "trainee-clarifies-who-to-ask-during-training",
+      "domain": "employment_jobs",
+      "scenario": "trainee_and_shift_lead_clarify_when_to_pause_and_whom_to_ask",
+      "lexicalThemes": [
+        "workplace training",
+        "asking for help",
+        "task questions",
+        "check-ins"
+      ],
+      "targetVocabulary": [
+        "training guide",
+        "unclear",
+        "pause",
+        "ask",
+        "check-in",
+        "shift lead",
+        "rather than guess"
+      ],
+      "brief": "At a quiet moment in the neighborhood shop, new employee Noa asks her trainer and shift lead, Avi, which questions can wait for their next check-in and when she should stop and ask for help rather than guess. Avi explains whom to ask if he is not nearby, and Noa marks the distinction in her training guide.",
+      "storyPattern": {
+        "goal": "Know how to get timely answers while learning a new job",
+        "relationship": "New employee and the shift lead guiding her training",
+        "interaction": "Noa asks which questions can wait and what to do when she is unsure during a task; Avi explains when to pause and whom to ask",
+        "outcome": "Noa marks the guidance in her training guide and knows when to bring a question to their next check-in"
+      },
+      "edition": "bet"
     }
   ]
 }
