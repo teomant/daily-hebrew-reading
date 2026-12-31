@@ -38030,6 +38030,1325 @@
         "outcome": "Noa marks the guidance in her training guide and knows when to bring a question to their next check-in"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "diner-returns-misdelivered-order",
+      "domain": "food_service_orders",
+      "scenario": "A diner politely points out a similar-looking order at the wrong table and receives her vegetable sandwich.",
+      "lexicalThemes": [
+        "café meals",
+        "similar dishes",
+        "polite correction"
+      ],
+      "targetVocabulary": [
+        "order",
+        "table",
+        "plate",
+        "waitress",
+        "sandwich"
+      ],
+      "brief": "At a café, I notice that the plate on my table looks like another table’s order. I tell the waitress I ordered a vegetable sandwich. She takes the plate to the neighboring table and brings me my sandwich.",
+      "storyPattern": {
+        "goal": "Get the correct meal after a similar-looking order reaches the wrong table",
+        "relationship": "Diner and café waitress",
+        "interaction": "The diner points out the mix-up; the waitress takes the plate to the neighboring table and brings the right order",
+        "outcome": "The diner sees the vegetable sandwich she ordered on her table"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "dog-owner-explains-sensitive-paw-to-groomer",
+      "domain": "pets_veterinary",
+      "scenario": "A dog owner explains the dog's sensitive front left paw to a groomer",
+      "lexicalThemes": [
+        "pet grooming",
+        "body parts",
+        "explaining a preference"
+      ],
+      "targetVocabulary": [
+        "groomer",
+        "paw",
+        "front left",
+        "pull away",
+        "brush"
+      ],
+      "brief": "A dog owner tells a groomer that her dog pulls away when anyone touches his front left paw. The groomer starts by brushing his back and leaves that paw until last.",
+      "storyPattern": {
+        "goal": "Help the groomer handle the dog in a way that accounts for the paw he avoids",
+        "relationship": "Dog owner and groomer",
+        "interaction": "The owner identifies the paw and describes the dog's reaction; the groomer begins with another part of the dog's grooming",
+        "outcome": "The groomer brushes the dog's back and leaves the paw for last"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "customer-chooses-coat-lining",
+      "domain": "personal_services",
+      "scenario": "A customer chooses a lighter lining for her coat",
+      "lexicalThemes": [
+        "clothing alterations",
+        "fabric",
+        "stating a preference"
+      ],
+      "targetVocabulary": [
+        "coat",
+        "lining",
+        "fabric",
+        "swatch",
+        "thin"
+      ],
+      "brief": "At a tailor’s shop, a customer says her coat lining feels heavy and she wants a lighter one. The tailor lays two fabric swatches inside the coat, and she points to the thinner blue one.",
+      "storyPattern": {
+        "goal": "Choose a lighter lining for a coat",
+        "relationship": "Customer and tailor",
+        "interaction": "The customer explains that her current lining feels heavy; the tailor lays two fabric swatches inside the coat",
+        "outcome": "The customer points to the thinner blue swatch"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "traveler-joins-tour-at-partway-point",
+      "domain": "travel_day_trips",
+      "scenario": "A traveler joins a guided tour partway along the route and walks to the landmark the leader points out.",
+      "lexicalThemes": [
+        "guided outings",
+        "meeting points",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "tour",
+        "leader",
+        "group",
+        "fountain",
+        "parasol"
+      ],
+      "brief": "A traveler joins a tour partway along its route, asks the tour leader where to meet the group, and walks to the yellow parasol beside a stone fountain.",
+      "storyPattern": {
+        "goal": "Join a tour group at a point along its route",
+        "relationship": "Traveler and tour leader",
+        "interaction": "The traveler asks where to meet the group; the leader points out a visible landmark",
+        "outcome": "The traveler walks to the yellow parasol beside the stone fountain"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "passenger-recovers-scarf-from-taxi",
+      "domain": "transport_fares_routes",
+      "scenario": "A passenger asks a taxi driver to check the back seat for her blue scarf after a ride",
+      "lexicalThemes": [
+        "taxi rides",
+        "lost belongings",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "taxi",
+        "back seat",
+        "scarf",
+        "check",
+        "hand back"
+      ],
+      "brief": "After the ride, the passenger notices her blue scarf is missing, asks the taxi driver to check the back seat, and gets the scarf back when he finds it there.",
+      "storyPattern": {
+        "goal": "Recover a scarf left in a taxi",
+        "relationship": "Passenger and taxi driver",
+        "interaction": "The passenger asks the driver to look in the back seat",
+        "outcome": "The driver finds the scarf and hands it back"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "shopper-chooses-sliced-bread-for-freezing",
+      "domain": "supermarket_queues",
+      "scenario": "A shopper chooses a sliced loaf that is easy to freeze a little at a time",
+      "lexicalThemes": [
+        "bread",
+        "shopping",
+        "food storage"
+      ],
+      "targetVocabulary": [
+        "loaf",
+        "sliced",
+        "portion",
+        "freeze",
+        "basket"
+      ],
+      "brief": "At the supermarket bakery counter, a shopper says she wants bread that she can freeze a little at a time. The worker shows her a sliced loaf whose slices separate easily, and the shopper puts it in her basket.",
+      "storyPattern": {
+        "goal": "Choose bread that can be divided into small portions for freezing",
+        "relationship": "Shopper and bakery-counter worker",
+        "interaction": "The shopper explains how she wants to store the bread; the worker shows her a suitable sliced loaf",
+        "outcome": "The shopper places the loaf in her basket"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "friend-helps-gather-dropped-shopping",
+      "domain": "family_friends",
+      "scenario": "Helping a friend pick up oranges after she drops her shopping bag",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "everyday objects"
+      ],
+      "targetVocabulary": [
+        "shopping bag",
+        "orange",
+        "roll",
+        "pavement",
+        "cloth bag"
+      ],
+      "brief": "A friend drops her shopping bag, and two oranges roll across the pavement. I offer to help, and we pick up the oranges and put them back in the cloth bag.",
+      "storyPattern": {
+        "goal": "Get two scattered oranges back into the dropped shopping bag",
+        "relationship": "Two friends together on the pavement",
+        "interaction": "One friend offers to help after the other drops her bag",
+        "outcome": "They pick up the oranges and put them in the cloth bag"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "resident-separates-two-family-document-sets",
+      "domain": "government_documents",
+      "scenario": "Dalia separates her parents’ papers at an office counter",
+      "lexicalThemes": [
+        "documents",
+        "family members",
+        "keeping papers separate"
+      ],
+      "targetVocabulary": [
+        "bundle",
+        "papers",
+        "name",
+        "tray",
+        "separate"
+      ],
+      "brief": "Dalia gives an office clerk two separate bundles of papers, one for her mother and one for her father. She identifies each bundle, and the clerk puts them in different trays with a name card beside each tray.",
+      "storyPattern": {
+        "goal": "Keep two family members’ paper sets distinct at a shared counter",
+        "relationship": "Resident and office clerk",
+        "interaction": "The resident hands over separate bundles and identifies whose papers are in each",
+        "outcome": "The clerk places the bundles in separate trays with name cards"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "visitor-finds-director-discussion-room",
+      "domain": "arts_events",
+      "scenario": "A visitor finds the room for a discussion with the director after a screening",
+      "lexicalThemes": [
+        "film events",
+        "asking for directions",
+        "event rooms"
+      ],
+      "targetVocabulary": [
+        "film",
+        "discussion",
+        "director",
+        "usher",
+        "sign",
+        "lobby",
+        "chairs"
+      ],
+      "brief": "After the film, a visitor asks the usher where the discussion with the director is. The usher points to a signed room at the far end of the lobby, and the visitor enters and sees chairs arranged in a circle.",
+      "storyPattern": {
+        "goal": "Find the room for a post-screening discussion",
+        "relationship": "Visitor and event usher",
+        "interaction": "The visitor asks where the discussion with the director is; the usher points out the signed room",
+        "outcome": "The visitor enters the room and sees chairs arranged in a circle"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "story-circle-chairs-face-the-storyteller",
+      "domain": "community_activities",
+      "scenario": "A participant suggests turning the chairs before a neighborhood storytelling circle",
+      "lexicalThemes": [
+        "community gatherings",
+        "giving a suggestion",
+        "seating"
+      ],
+      "targetVocabulary": [
+        "מעגל סיפורים",
+        "מארגנת",
+        "כיסאות",
+        "לסובב",
+        "חצי עיגול"
+      ],
+      "brief": "Before the neighborhood storytelling circle, a participant notices that the chairs face the wrong way and suggests turning them. The organizer arranges them in a semicircle facing the storyteller.",
+      "storyPattern": {
+        "goal": "Arrange the seating so everyone can face the storyteller",
+        "relationship": "A participant and the organizer at a community gathering",
+        "interaction": "The participant points out that the chairs face the wrong way and suggests turning them",
+        "outcome": "The organizer arranges the chairs in a semicircle facing the storyteller"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "niece-labels-old-family-photo",
+      "domain": "family_friends",
+      "scenario": "A niece asks her aunt about an old family photograph and labels its location",
+      "lexicalThemes": [
+        "family memories",
+        "photographs",
+        "identifying places"
+      ],
+      "targetVocabulary": [
+        "album",
+        "photograph",
+        "bridge",
+        "river",
+        "back"
+      ],
+      "brief": "A niece looks through an old family album with her aunt, asks where a photograph was taken, and writes the remembered location on the back of the photograph.",
+      "storyPattern": {
+        "goal": "Identify and label the location in an old family photograph",
+        "relationship": "A niece and her aunt look through a family album together",
+        "interaction": "The niece points to a photograph and asks where it was taken; her aunt recognizes the stone bridge by the river",
+        "outcome": "The niece writes the place name on the back of the photograph"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "friends-switch-book-language-exchange-to-voice-notes",
+      "domain": "books_reading",
+      "scenario": "friends_discuss_a_character_in_a_short_story_and_begin_exchanging_voice_messages",
+      "lexicalThemes": [
+        "reading a short story",
+        "talking about a character",
+        "different work schedules",
+        "voice messages",
+        "gentle language feedback"
+      ],
+      "targetVocabulary": [
+        "short story",
+        "character",
+        "voice message",
+        "send a message",
+        "one correction at a time",
+        "work hours"
+      ],
+      "brief": "Two friends learning each other’s languages meet to discuss a short story. Since their work schedules make regular meetings difficult, they agree to exchange short voice messages after reading, with just one gentle correction at a time, and record their first messages about the story’s character.",
+      "storyPattern": {
+        "goal": "Keep a shared reading and language exchange going despite mismatched schedules",
+        "relationship": "Friends learning each other’s languages through reading",
+        "interaction": "Suggest voice messages after reading and agree on gentle, limited feedback",
+        "outcome": "Record and listen to first short messages about the story’s character"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "employee-tells-supervisor-she-has-not-used-stock-scanner",
+      "domain": "work_pay",
+      "scenario": "employee_learns_to_use_handheld_stock_scanner_during_stock_check",
+      "lexicalThemes": [
+        "stock check",
+        "handheld scanner",
+        "admitting unfamiliarity",
+        "demonstrating a task",
+        "trying a tool"
+      ],
+      "targetVocabulary": [
+        "I haven't used it before",
+        "handheld scanner",
+        "scan a box",
+        "beep",
+        "show me once",
+        "try it myself",
+        "continue"
+      ],
+      "brief": "During a stock check, an employee tells her supervisor she has not used the handheld scanner before. The supervisor scans a box and explains that the beep means the scan worked. The employee scans the next box herself and continues checking the stock.",
+      "storyPattern": {
+        "goal": "Start an unfamiliar work task without pretending to know the tool",
+        "relationship": "Employee and supervisor working side by side",
+        "interaction": "Admit lack of experience and receive a brief practical demonstration",
+        "outcome": "Try the tool independently and continue the task"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "adult-piano-learner-asks-teacher-to-slow-passage",
+      "domain": "creative_hobbies",
+      "scenario": "piano_learner_requests_slower_demonstration_of_short_passage",
+      "lexicalThemes": [
+        "music lesson",
+        "piano passage",
+        "rhythm",
+        "asking for a slower demonstration",
+        "practicing again"
+      ],
+      "targetVocabulary": [
+        "passage",
+        "rhythm",
+        "more slowly",
+        "play it again",
+        "tap the beat",
+        "try again",
+        "steadier"
+      ],
+      "brief": "At an evening piano lesson, an adult learner loses the rhythm in a short passage. She asks her teacher to play it more slowly, taps the rhythm on the music stand, and tries again with steadier timing.",
+      "storyPattern": {
+        "goal": "Work through a difficult musical phrase at a manageable pace",
+        "relationship": "Adult learner and music teacher",
+        "interaction": "Explain what is difficult and request a slower demonstration",
+        "outcome": "Mark the rhythm and try the phrase again with steadier timing"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "hiker-and-trail-steward-find-water-refill-point",
+      "domain": "nature_outdoors",
+      "scenario": "hiker_chooses_refill_point_before_uphill_trail_section",
+      "lexicalThemes": [
+        "marked trail",
+        "refilling a water bottle",
+        "map symbols",
+        "directions at a junction",
+        "choosing whether to take a detour"
+      ],
+      "targetVocabulary": [
+        "refill",
+        "water bottle",
+        "trail junction",
+        "footbridge",
+        "picnic benches",
+        "fork in the path",
+        "detour",
+        "uphill stretch"
+      ],
+      "brief": "At a marked trail junction, hiker Noa asks route steward Gil where she can refill her nearly empty bottle before the long uphill stretch. Gil explains that the refill point is by the picnic benches just past the footbridge and gives her the route through the fork. Noa chooses the short detour to refill before climbing.",
+      "storyPattern": {
+        "goal": "Find a convenient refill point before continuing along a route",
+        "relationship": "Hiker asking a route steward who knows the trail map",
+        "interaction": "Clarify which uphill stretch she means, compare route options, and explain a preference",
+        "outcome": "Identify the refill point before the climb and choose to stop there"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "driver-and-passenger-agree-on-nearby-dropoff",
+      "domain": "driving_parking",
+      "scenario": "friends_agree_on_same_side_street_dropoff_near_community_hall",
+      "lexicalThemes": [
+        "asking for a drop-off",
+        "crowded curb",
+        "nearby side street",
+        "walking distance",
+        "getting out with a poster tube"
+      ],
+      "targetVocabulary": [
+        "להוריד אותי",
+        "ליד הכניסה",
+        "המדרכה מלאה",
+        "רחוב צדדי",
+        "באותו צד",
+        "לעצור",
+        "צינור פוסטרים",
+        "הליכה קצרה"
+      ],
+      "brief": "Noa asks her friend Amir to let her out near the community hall. The entrance curb is crowded, and she wants to avoid crossing the road with her poster tube. They agree to use a quiet stopping place on the nearby side street, on the same side, and Amir prepares to turn there.",
+      "storyPattern": {
+        "goal": "Choose a convenient place to drop off a passenger without stopping at a crowded entrance",
+        "relationship": "Friends traveling together, with Amir driving and Noa carrying a poster tube",
+        "interaction": "Noa explains that she wants to avoid crossing the road; Amir suggests a quiet nearby stopping place, and they clarify its distance and exit side",
+        "outcome": "They agree on a same-side stopping place, and Amir prepares to turn there"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "diner-returns-misdelivered-order",
+      "domain": "food_service_orders",
+      "scenario": "A diner politely points out that a similar-looking order belongs at the neighboring table and receives her vegetable sandwich.",
+      "lexicalThemes": [
+        "café meals",
+        "similar dishes",
+        "polite correction"
+      ],
+      "targetVocabulary": [
+        "order",
+        "table",
+        "plate",
+        "server",
+        "sandwich"
+      ],
+      "brief": "At a café, a diner notices that the similar-looking plate on her table is probably meant for the neighboring table. She tells the server, who takes it there and brings her the vegetable sandwich she ordered.",
+      "storyPattern": {
+        "goal": "Get the correct meal after a similar-looking order reaches the wrong table",
+        "relationship": "Diner and café server",
+        "interaction": "The diner tells the server that the similar-looking dish is probably for the neighboring table; the server takes it there and brings the ordered sandwich",
+        "outcome": "The diner gets the vegetable sandwich she ordered"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "dog-owner-explains-sensitive-paw-to-groomer",
+      "domain": "pets_veterinary",
+      "scenario": "The owner explains the dog's sensitive front left paw while grooming begins",
+      "lexicalThemes": [
+        "pet grooming",
+        "body parts",
+        "explaining a preference"
+      ],
+      "targetVocabulary": [
+        "ספרית כלבים",
+        "כף רגל",
+        "קדמית שמאלית",
+        "למשוך את הרגל",
+        "להבריש"
+      ],
+      "brief": "A dog owner tells a groomer that her dog pulls his front left paw away when anyone touches it. The groomer starts brushing his back and leaves that paw until last.",
+      "storyPattern": {
+        "goal": "Help the groomer handle the dog in a way that accounts for one paw he avoids",
+        "relationship": "Dog owner and groomer",
+        "interaction": "The owner identifies the paw and describes the dog's reaction; the groomer starts with another part of the grooming",
+        "outcome": "The groomer brushes the dog's back and leaves the paw for last"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "customer-chooses-coat-lining",
+      "domain": "personal_services",
+      "scenario": "Choosing a light lining for a coat at the tailor's shop",
+      "lexicalThemes": [
+        "clothing alterations",
+        "fabric",
+        "stating a preference"
+      ],
+      "targetVocabulary": [
+        "coat",
+        "lining",
+        "fabric",
+        "swatch",
+        "thin",
+        "blue"
+      ],
+      "brief": "Tomorrow, a customer will visit a tailor with her coat. Its lining feels heavy, so she will ask for a lighter one. The tailor will show her two fabric swatches, and she will choose the thinner blue one.",
+      "storyPattern": {
+        "goal": "Choose a lighter lining for a coat",
+        "relationship": "Customer and tailor",
+        "interaction": "The customer explains that the current lining feels heavy; the tailor shows two fabric swatches inside the coat",
+        "outcome": "The customer chooses the thinner blue swatch"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "traveler-joins-tour-at-partway-point",
+      "domain": "travel_day_trips",
+      "scenario": "Joining a tour partway along its route",
+      "lexicalThemes": [
+        "guided outings",
+        "meeting points",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "tour",
+        "guide",
+        "group",
+        "fountain",
+        "parasol"
+      ],
+      "brief": "A traveler joins a tour partway along its route, asks the guide where to meet the group, and walks to the yellow parasol beside a stone fountain.",
+      "storyPattern": {
+        "goal": "Join a tour group at a point along its route",
+        "relationship": "Traveler and tour guide",
+        "interaction": "The traveler asks where to meet the group, and the guide points out a visible landmark",
+        "outcome": "The traveler walks to the yellow parasol beside a stone fountain"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "passenger-recovers-scarf-from-taxi",
+      "domain": "transport_fares_routes",
+      "scenario": "A passenger asks a driver to check the back seat after a ride",
+      "lexicalThemes": [
+        "taxi rides",
+        "lost belongings",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "taxi",
+        "back seat",
+        "scarf",
+        "check",
+        "hand back"
+      ],
+      "brief": "After getting out of a taxi, a passenger noticed her blue scarf was missing. She asked the driver to check the back seat, and he lifted the scarf from the seat and handed it back to her.",
+      "storyPattern": {
+        "goal": "Recover a scarf left in a taxi",
+        "relationship": "Passenger and taxi driver",
+        "interaction": "The passenger asks the driver to look in the back seat",
+        "outcome": "The driver finds the scarf and hands it back"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "shopper-chooses-sliced-bread-for-freezing",
+      "domain": "supermarket_queues",
+      "scenario": "Choosing sliced bread to freeze in small portions",
+      "lexicalThemes": [
+        "bread",
+        "shopping",
+        "food storage"
+      ],
+      "targetVocabulary": [
+        "loaf",
+        "sliced",
+        "portion",
+        "freeze",
+        "basket"
+      ],
+      "brief": "At the supermarket bread counter, a shopper tells the worker she wants to freeze a few slices at a time. The worker shows her a sliced loaf whose slices come apart easily, and the shopper puts it in her basket.",
+      "storyPattern": {
+        "goal": "Choose bread that can be divided into small portions for freezing",
+        "relationship": "Shopper and bakery-counter worker",
+        "interaction": "The shopper explains how she wants to store the bread; the worker shows her a suitable sliced loaf",
+        "outcome": "The shopper places the loaf in her basket"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "friend-helps-gather-dropped-shopping",
+      "domain": "family_friends",
+      "scenario": "A friend drops her shopping bag on the way home, and another friend helps gather the oranges",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "everyday objects"
+      ],
+      "targetVocabulary": [
+        "shopping bag",
+        "orange",
+        "roll",
+        "pavement",
+        "cloth bag"
+      ],
+      "brief": "On the way home, a friend dropped her shopping bag and two oranges rolled onto the pavement. I helped her gather them and we put them back in her cloth bag.",
+      "storyPattern": {
+        "goal": "Get scattered groceries back into a dropped shopping bag",
+        "relationship": "Two friends together on the pavement",
+        "interaction": "One friend helps after the other drops her bag",
+        "outcome": "They gather the oranges and put them back in the cloth bag"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "resident-separates-two-family-document-sets",
+      "domain": "government_documents",
+      "scenario": "A resident labels two family members’ paper piles at an office counter",
+      "lexicalThemes": [
+        "documents",
+        "family members",
+        "keeping papers separate"
+      ],
+      "targetVocabulary": [
+        "pile",
+        "papers",
+        "name",
+        "tray",
+        "separate"
+      ],
+      "brief": "At an office counter, a resident brings two separate piles of papers for her mother and father. She identifies each pile, and the clerk places them in separate trays with a name card beside each tray.",
+      "storyPattern": {
+        "goal": "Keep two family members’ paper sets distinct at a shared counter",
+        "relationship": "Resident and office clerk",
+        "interaction": "The resident hands over separate piles and identifies whose papers are in each",
+        "outcome": "The clerk places the piles in separate trays with a name card beside each tray"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "visitor-finds-director-discussion-room",
+      "domain": "arts_events",
+      "scenario": "A visitor asks the usher where the post-screening discussion will be and finds the marked room",
+      "lexicalThemes": [
+        "film events",
+        "asking for directions",
+        "event rooms"
+      ],
+      "targetVocabulary": [
+        "screening",
+        "discussion",
+        "director",
+        "usher",
+        "sign",
+        "chairs"
+      ],
+      "brief": "After a screening, a visitor asks the usher where the discussion with the director will take place. The usher points across the lobby to a marked room, and the visitor enters and sees chairs arranged in a circle.",
+      "storyPattern": {
+        "goal": "Find the room for a post-screening discussion",
+        "relationship": "Visitor and event usher",
+        "interaction": "The visitor asks where the discussion will be; the usher points out the marked room",
+        "outcome": "The visitor enters the room and sees chairs arranged in a circle"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "story-circle-chairs-face-the-storyteller",
+      "domain": "community_activities",
+      "scenario": "A participant suggests arranging chairs at a neighborhood storytelling circle",
+      "lexicalThemes": [
+        "community gatherings",
+        "giving a suggestion",
+        "seating"
+      ],
+      "targetVocabulary": [
+        "storytelling",
+        "organizer",
+        "chair",
+        "face",
+        "semicircle"
+      ],
+      "brief": "At a neighborhood storytelling circle, a participant notices that the chairs face away from the storyteller and suggests arranging them in a semicircle. The organizer turns them so everyone can face the storyteller.",
+      "storyPattern": {
+        "goal": "Arrange the seating so everyone can face the storyteller",
+        "relationship": "Participant and organizer at a community gathering",
+        "interaction": "The participant explains that the chairs face the wrong way and suggests turning them",
+        "outcome": "The organizer turns the chairs into a semicircle facing the storyteller"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "niece-labels-old-family-photo",
+      "domain": "family_friends",
+      "scenario": "A niece labels an old family photograph with her aunt's help",
+      "lexicalThemes": [
+        "family memories",
+        "photographs",
+        "identifying places"
+      ],
+      "targetVocabulary": [
+        "album",
+        "photograph",
+        "stone bridge",
+        "river",
+        "back of a photograph"
+      ],
+      "brief": "A niece and her aunt look through an old family album. The aunt recognizes the stone bridge by the river in a photograph, and the niece writes the place on its back.",
+      "storyPattern": {
+        "goal": "Identify and label the location in an old family photograph",
+        "relationship": "Niece and aunt looking through a family album",
+        "interaction": "The niece asks where the photograph was taken, and her aunt recognizes a visible landmark",
+        "outcome": "The niece writes the place on the back of the photograph"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "friends-switch-book-language-exchange-to-voice-notes",
+      "domain": "books_reading",
+      "scenario": "friends_exchange_voice_messages_about_a_short_story",
+      "lexicalThemes": [
+        "reading a short story",
+        "discussing a character",
+        "work schedules",
+        "voice messages",
+        "gentle language correction"
+      ],
+      "targetVocabulary": [
+        "short story",
+        "voice message",
+        "work schedule",
+        "read together",
+        "send a message",
+        "one correction at a time"
+      ],
+      "brief": "Two friends learning Hebrew and Russian keep discussing a short story despite their work schedules by exchanging brief voice messages and giving one gentle correction at a time.",
+      "storyPattern": {
+        "goal": "Keep a shared reading and language exchange going despite mismatched work schedules",
+        "relationship": "Friends learning each other's languages through reading",
+        "interaction": "Switch to short voice messages and agree to give one gentle correction at a time",
+        "outcome": "Exchange their first voice messages about a character and listen to each other's reactions"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "employee-tells-supervisor-she-has-not-used-stock-scanner",
+      "domain": "work_pay",
+      "scenario": "employee_learns_handheld_scanner_during_stock_check",
+      "lexicalThemes": [
+        "stock check",
+        "handheld scanner",
+        "admitting unfamiliarity",
+        "demonstrating a task",
+        "trying a tool",
+        "continuing work with confidence"
+      ],
+      "targetVocabulary": [
+        "check the stock",
+        "scanner",
+        "I haven't used it before",
+        "show me how",
+        "scan a box",
+        "beep",
+        "scan the next box myself",
+        "continue"
+      ],
+      "brief": "During a stock check, an employee tells her supervisor she has not used the handheld scanner before. He shows her how to scan one box and explains that the beep confirms the scan. She scans the next box herself and continues checking the stock with more confidence.",
+      "storyPattern": {
+        "goal": "Start an unfamiliar work task without pretending to know the tool",
+        "relationship": "An employee and her male supervisor work side by side",
+        "interaction": "The employee says she has not used the scanner before and asks him to show her how to scan a box; he demonstrates and explains the beep",
+        "outcome": "She scans the next box on her own and continues checking the stock with more confidence"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "adult-piano-learner-asks-teacher-to-slow-passage",
+      "domain": "creative_hobbies",
+      "scenario": "adult_learner_taps_rhythm_while_teacher_repeats_piano_passage_slowly",
+      "lexicalThemes": [
+        "evening piano lesson",
+        "short musical passage",
+        "rhythm",
+        "asking for a slower demonstration",
+        "practicing again"
+      ],
+      "targetVocabulary": [
+        "piano lesson",
+        "passage",
+        "rhythm",
+        "more slowly",
+        "tap the rhythm",
+        "try to play it again",
+        "steadier timing"
+      ],
+      "brief": "During an evening piano lesson, an adult learner gets stuck on a short passage and asks her teacher to play it more slowly. He plays it again at a slower pace while she taps the rhythm on the music stand, then she tries it herself and keeps steadier time.",
+      "storyPattern": {
+        "goal": "Work through a difficult musical phrase at a manageable pace",
+        "relationship": "Adult learner and music teacher",
+        "interaction": "Explain what is difficult and request a slower demonstration",
+        "outcome": "Mark the rhythm and try the phrase again with steadier timing"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "hiker-and-trail-steward-find-water-refill-point",
+      "domain": "nature_outdoors",
+      "scenario": "hiker_chooses_refill_point_before_uphill_trail_section",
+      "lexicalThemes": [
+        "marked trail",
+        "refilling a water bottle",
+        "map symbols",
+        "directions at a junction",
+        "choosing whether to take a detour"
+      ],
+      "targetVocabulary": [
+        "refill",
+        "water bottle",
+        "trail junction",
+        "footbridge",
+        "picnic benches",
+        "fork in the path",
+        "detour",
+        "uphill stretch"
+      ],
+      "brief": "At a marked trail junction, hiker Noa asks route steward Gil where she can refill her nearly empty bottle before an uphill stretch. After Noa clarifies which climb she means, Gil shows her the refill symbol by the picnic benches just past the footbridge and explains which fork reaches it before the climb. Noa chooses the short detour to refill there.",
+      "storyPattern": {
+        "goal": "Find a convenient refill point before continuing along the route",
+        "relationship": "Hiker asking a route steward who knows the trail map",
+        "interaction": "Clarify which uphill stretch she means, locate the refill point on the map, and compare the detour with continuing on",
+        "outcome": "Noa chooses the short detour to refill at the picnic benches before the climb"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "driver-and-passenger-agree-on-nearby-dropoff",
+      "domain": "driving_parking",
+      "scenario": "friends_choose_same_side_street_dropoff_near_community_hall",
+      "lexicalThemes": [
+        "asking for a drop-off",
+        "crowded curb",
+        "nearby side street",
+        "walking distance",
+        "getting out with a large item"
+      ],
+      "targetVocabulary": [
+        "drop me off",
+        "near the entrance",
+        "crowded curb",
+        "side street",
+        "same side",
+        "pull in",
+        "poster tube",
+        "a short walk"
+      ],
+      "brief": "Noa asks her friend Amir to drop her near the community hall without making her cross the road with her poster tube. They choose a quiet place to pull in on the same side; Amir confirms it is a short walk and that she can get out on the right, then turns toward it.",
+      "storyPattern": {
+        "goal": "Choose a convenient place to drop off a passenger without stopping at a crowded entrance",
+        "relationship": "Friends traveling together, with one driving and one carrying a bulky item",
+        "interaction": "Explain competing preferences about closeness and crossing, then clarify a workable alternative",
+        "outcome": "Agree on a nearby same-side pull-in and prepare for the passenger to get out"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "diner-returns-misdelivered-order",
+      "domain": "food_service_orders",
+      "scenario": "A diner politely points out that a similar-looking dish is meant for another table, and receives her vegetable sandwich",
+      "lexicalThemes": [
+        "café meals",
+        "similar dishes",
+        "polite correction"
+      ],
+      "targetVocabulary": [
+        "order",
+        "table",
+        "plate",
+        "waitress",
+        "sandwich"
+      ],
+      "brief": "A diner orders a vegetable sandwich, notices that a plate placed on her table looks like a dish meant for another table, and tells the waitress. The waitress takes the plate to the neighboring table and brings the diner her sandwich.",
+      "storyPattern": {
+        "goal": "Get the correct meal after a similar-looking order reaches the wrong table",
+        "relationship": "Diner and café waitress",
+        "interaction": "The diner tells the waitress that the plate seems meant for another table; the waitress takes it to the neighboring table and brings the ordered sandwich",
+        "outcome": "The diner has her vegetable sandwich at her table"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "dog-owner-explains-sensitive-paw-to-groomer",
+      "domain": "pets_veterinary",
+      "scenario": "A dog owner explains that her dog pulls away when someone touches his front left paw",
+      "lexicalThemes": [
+        "pet grooming",
+        "body parts",
+        "explaining a preference"
+      ],
+      "targetVocabulary": [
+        "groomer",
+        "paw",
+        "front left",
+        "pull away",
+        "brush"
+      ],
+      "brief": "A dog owner tells the groomer that her dog pulls away when anyone touches his front left paw. The groomer starts by brushing the dog's back and leaves that paw until last.",
+      "storyPattern": {
+        "goal": "Help the groomer handle the dog in a way that accounts for one paw he avoids",
+        "relationship": "Dog owner and groomer",
+        "interaction": "The owner identifies the paw and describes the dog's reaction; the groomer starts grooming another part",
+        "outcome": "The groomer brushes the dog's back and leaves the paw until last"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "customer-chooses-coat-lining",
+      "domain": "personal_services",
+      "scenario": "A customer chooses a lighter lining for her coat at a tailor’s shop",
+      "lexicalThemes": [
+        "clothing alterations",
+        "fabric",
+        "stating a preference"
+      ],
+      "targetVocabulary": [
+        "coat",
+        "lining",
+        "fabric",
+        "swatch",
+        "thin"
+      ],
+      "brief": "At a tailor’s shop, I explained that the lining in my coat felt heavy and asked for a lighter one. The tailor placed two fabric swatches inside the coat, and I pointed to the thinner blue one.",
+      "storyPattern": {
+        "goal": "Choose a lighter lining for a coat",
+        "relationship": "Customer and tailor",
+        "interaction": "The customer explains that the current lining feels heavy; the tailor places two fabric swatches inside the coat for her to compare",
+        "outcome": "The customer points to the thinner blue swatch"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "traveler-joins-tour-at-partway-point",
+      "domain": "travel_day_trips",
+      "scenario": "A traveler joins a tour at a meeting point along the route",
+      "lexicalThemes": [
+        "guided outings",
+        "meeting points",
+        "directions"
+      ],
+      "targetVocabulary": [
+        "tour",
+        "guide",
+        "group",
+        "fountain",
+        "parasol"
+      ],
+      "brief": "A traveler joins a guided tour partway along its route. The traveler asks the guide where to meet the group, the guide points out a yellow parasol beside a stone fountain, and the traveler walks there.",
+      "storyPattern": {
+        "goal": "Join a tour group at a point along its route",
+        "relationship": "Traveler and tour guide",
+        "interaction": "The traveler asks where to meet the group, and the guide identifies a visible landmark",
+        "outcome": "The traveler walks to the yellow parasol beside the stone fountain"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "passenger-recovers-scarf-from-taxi",
+      "domain": "transport_fares_routes",
+      "scenario": "A passenger gets her blue scarf back from a taxi driver",
+      "lexicalThemes": [
+        "taxi rides",
+        "lost belongings",
+        "polite requests"
+      ],
+      "targetVocabulary": [
+        "taxi",
+        "back seat",
+        "scarf",
+        "check",
+        "hand back"
+      ],
+      "brief": "After getting out of a taxi, a passenger notices her blue scarf is missing and asks the driver to check the back seat. He lifts the scarf from the seat and hands it back to her.",
+      "storyPattern": {
+        "goal": "Recover a scarf left in a taxi",
+        "relationship": "Passenger and taxi driver",
+        "interaction": "The passenger asks the driver to look in the back seat",
+        "outcome": "The driver finds the scarf and hands it back"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "shopper-chooses-sliced-bread-for-freezing",
+      "domain": "supermarket_queues",
+      "scenario": "A shopper chooses an easily separated sliced loaf for freezing in small portions",
+      "lexicalThemes": [
+        "bread",
+        "shopping",
+        "food storage"
+      ],
+      "targetVocabulary": [
+        "loaf",
+        "sliced",
+        "portion",
+        "freeze",
+        "basket"
+      ],
+      "brief": "At the supermarket bakery counter, a shopper explains that she wants bread she can freeze in small portions. The worker points out a sliced loaf whose slices separate easily, and the shopper puts it in her basket.",
+      "storyPattern": {
+        "goal": "Choose bread that can be divided into small portions for freezing",
+        "relationship": "Shopper and bakery-counter worker",
+        "interaction": "The shopper explains how she wants to store the bread, and the worker points out a suitable sliced loaf",
+        "outcome": "The shopper puts the loaf in her basket"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "friend-helps-gather-dropped-shopping",
+      "domain": "family_friends",
+      "scenario": "A friend helps Michal gather oranges after her shopping bag falls",
+      "lexicalThemes": [
+        "offering help",
+        "shopping",
+        "everyday objects"
+      ],
+      "targetVocabulary": [
+        "shopping bag",
+        "orange",
+        "roll",
+        "pavement",
+        "cloth bag"
+      ],
+      "brief": "Michal's shopping bag fell, and two oranges rolled across the pavement. Her friend offered to help; they picked up the oranges and put them back in the cloth bag.",
+      "storyPattern": {
+        "goal": "Get scattered groceries back into a dropped shopping bag",
+        "relationship": "Two friends together on the pavement",
+        "interaction": "One friend offers help after the other drops her bag",
+        "outcome": "They put the oranges back in the cloth bag"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "resident-separates-two-family-document-sets",
+      "domain": "government_documents",
+      "scenario": "A resident keeps his mother’s and brother’s document bundles separate at an office counter",
+      "lexicalThemes": [
+        "documents",
+        "family members",
+        "keeping papers separate"
+      ],
+      "targetVocabulary": [
+        "bundle",
+        "papers",
+        "name",
+        "tray",
+        "separate"
+      ],
+      "brief": "At an office counter, a resident gives a clerk two separate bundles of documents, naming his mother Rachel and his brother Ido. The clerk puts the bundles in different trays and places a matching name card beside each tray.",
+      "storyPattern": {
+        "goal": "Keep two family members’ paper sets distinct at a shared counter",
+        "relationship": "Resident and office clerk",
+        "interaction": "The resident hands over the separate bundles and identifies whose papers are in each",
+        "outcome": "The clerk places the bundles in separate trays with name cards"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "visitor-finds-director-discussion-room",
+      "domain": "arts_events",
+      "scenario": "A visitor finds the room for a post-screening discussion with the director",
+      "lexicalThemes": [
+        "film events",
+        "asking for directions",
+        "event rooms"
+      ],
+      "targetVocabulary": [
+        "screening",
+        "discussion",
+        "director",
+        "usher",
+        "sign"
+      ],
+      "brief": "After the screening, I asked the usher where the discussion with the director would take place. He pointed to a room across the lobby with a sign on its door. I went in and saw chairs arranged in a circle.",
+      "storyPattern": {
+        "goal": "Find the room for a post-screening discussion",
+        "relationship": "Visitor and event usher",
+        "interaction": "The visitor asks where the discussion will take place, and the usher points out the marked room",
+        "outcome": "The visitor enters the room and sees chairs arranged in a circle"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "story-circle-chairs-face-the-storyteller",
+      "domain": "community_activities",
+      "scenario": "A participant suggests changing the chairs before a neighborhood storytelling gathering",
+      "lexicalThemes": [
+        "community gatherings",
+        "giving a suggestion",
+        "seating"
+      ],
+      "targetVocabulary": [
+        "storytelling",
+        "organizer",
+        "chair",
+        "face",
+        "semicircle"
+      ],
+      "brief": "Before a neighborhood storytelling circle, a participant tells the organizer that the chairs are not facing the storyteller. The organizer turns and arranges the chairs in a semicircle facing the storyteller.",
+      "storyPattern": {
+        "goal": "Arrange the seating so everyone can face the storyteller",
+        "relationship": "Participant and organizer at a community gathering",
+        "interaction": "The participant explains that the chairs are not facing the storyteller, and the organizer changes their arrangement",
+        "outcome": "The organizer turns the chairs into a semicircle facing the storyteller"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "niece-labels-old-family-photo",
+      "domain": "family_friends",
+      "scenario": "A niece and her aunt identify the bridge in an old family photograph and label its location.",
+      "lexicalThemes": [
+        "family memories",
+        "photographs",
+        "identifying places"
+      ],
+      "targetVocabulary": [
+        "family album",
+        "photograph",
+        "stone bridge",
+        "river",
+        "back of a photo"
+      ],
+      "brief": "While looking through an old family album, a niece asks her aunt where a photograph was taken. Her aunt recognizes the stone bridge in it, and the niece writes the location, by the river, on the back of the photograph.",
+      "storyPattern": {
+        "goal": "Identify and label the location in an old family photograph.",
+        "relationship": "A niece and her aunt looking through a family album.",
+        "interaction": "The niece asks where the photograph was taken, and her aunt recognizes the stone bridge by the river.",
+        "outcome": "The niece writes that the photograph was taken by the river on its back."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "friends-switch-book-language-exchange-to-voice-notes",
+      "domain": "books_reading",
+      "scenario": "friends_exchange_first_voice_messages_about_a_short_story",
+      "lexicalThemes": [
+        "reading a short story",
+        "work schedules",
+        "voice messages",
+        "discussing a character",
+        "gentle language feedback"
+      ],
+      "targetVocabulary": [
+        "סיפור קצר",
+        "קטע",
+        "הודעה קולית",
+        "לשלוח הודעה",
+        "תיקון עדין",
+        "בכל פעם",
+        "שעות העבודה"
+      ],
+      "brief": "Yael and Amir, friends learning each other's languages through reading, keep discussing a short story despite different work schedules. They agree to exchange short voice messages after reading and to give only one gentle correction at a time. After their first passage, each records a message about the main character, listens to the other's message, and Yael appreciates Amir's correction of one word.",
+      "storyPattern": {
+        "goal": "Keep a shared reading and language exchange going despite mismatched schedules",
+        "relationship": "Friends learning each other's languages through reading",
+        "interaction": "Suggest voice messages as a flexible format and agree on one gentle correction at a time",
+        "outcome": "Exchange and listen to first short voice messages about the story; one friend appreciates a gentle correction"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "employee-tells-supervisor-she-has-not-used-stock-scanner",
+      "domain": "work_pay",
+      "scenario": "employee_learns_to_use_a_handheld_stock_scanner_during_a_stock_check",
+      "lexicalThemes": [
+        "stock check",
+        "handheld scanner",
+        "admitting unfamiliarity",
+        "demonstrating a task",
+        "trying a tool"
+      ],
+      "targetVocabulary": [
+        "I haven't used it before",
+        "handheld scanner",
+        "scan a box",
+        "beep",
+        "show me once",
+        "try it myself",
+        "continue"
+      ],
+      "brief": "During a stock check in the warehouse, an employee tells her supervisor she has not used the handheld scanner before. He scans one box to demonstrate and explains that the beep confirms a successful scan. She scans the next box herself and continues with greater confidence.",
+      "storyPattern": {
+        "goal": "Start an unfamiliar work task without pretending to know the tool",
+        "relationship": "Employee and supervisor working side by side",
+        "interaction": "Admit lack of experience and receive a brief practical demonstration",
+        "outcome": "Try the tool independently and continue the task"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "adult-piano-learner-asks-teacher-to-slow-passage",
+      "domain": "creative_hobbies",
+      "scenario": "adult_learner_marks_beats_during_evening_piano_lesson",
+      "lexicalThemes": [
+        "evening piano lesson",
+        "short piano passage",
+        "losing the rhythm",
+        "asking for a slower demonstration",
+        "tapping beats on a music stand",
+        "trying the passage again"
+      ],
+      "targetVocabulary": [
+        "קטע",
+        "קצב",
+        "לאט יותר",
+        "לנגן שוב",
+        "הפעימות",
+        "מעמד התווים",
+        "קצב יציב"
+      ],
+      "brief": "During an evening piano lesson, an adult learner loses the rhythm in a short passage. She asks her teacher to play it more slowly, taps the beats on the music stand, and tries again with steadier timing.",
+      "storyPattern": {
+        "goal": "Work through a difficult musical phrase at a manageable pace",
+        "relationship": "Adult piano learner and music teacher",
+        "interaction": "Explain what is difficult and request a slower demonstration",
+        "outcome": "Mark the rhythm and try the phrase again with steadier timing"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "hiker-and-trail-steward-find-water-refill-point",
+      "domain": "nature_outdoors",
+      "scenario": "hiker_chooses_refill_point_before_uphill_trail_section",
+      "lexicalThemes": [
+        "marked trail",
+        "refilling a water bottle",
+        "map symbols",
+        "directions at a junction",
+        "choosing whether to take a detour"
+      ],
+      "targetVocabulary": [
+        "refill",
+        "water bottle",
+        "trail junction",
+        "footbridge",
+        "picnic benches",
+        "fork in the path",
+        "detour",
+        "uphill stretch"
+      ],
+      "brief": "At a marked trail junction, hiker Noa asks route steward Gil where to refill her nearly empty water bottle before an uphill stretch. Gil first suggests continuing without taking a short detour. Noa clarifies that she means the climb after the footbridge. Gil points to the refill symbol by the picnic benches just past the bridge and explains that the right-hand path reaches it before the climb, while going straight skips it. Noa decides to refill at the benches.",
+      "storyPattern": {
+        "goal": "Find a convenient refill point before continuing along a route",
+        "relationship": "Hiker asking a route steward who knows the trail map",
+        "interaction": "Clarify the location needed, compare route options, and explain a preference",
+        "outcome": "Identify the refill point before the climb and choose to stop there"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2026-12-31",
+      "storyId": "driver-and-passenger-agree-on-nearby-dropoff",
+      "domain": "driving_parking",
+      "scenario": "friends_agree_on_same_side_street_pull_in_near_community_hall",
+      "lexicalThemes": [
+        "asking for a drop-off",
+        "crowded curb",
+        "nearby side street",
+        "walking distance",
+        "getting out with a poster tube"
+      ],
+      "targetVocabulary": [
+        "drop me off",
+        "near the entrance",
+        "crowded curb",
+        "side street",
+        "same side",
+        "pull in",
+        "poster tube",
+        "a short walk"
+      ],
+      "brief": "Noa asks her friend Amir to drop her near the community hall while she carries a poster tube. Since the curb by the entrance is crowded and she wants to avoid crossing the main road, they agree on a nearby pull-in on the same side street. Amir describes the short walk and confirms she can exit on the right; he prepares to turn there.",
+      "storyPattern": {
+        "goal": "Choose a convenient place to drop off a passenger without stopping at a crowded entrance",
+        "relationship": "Friends traveling together, with one driving and one carrying a bulky item",
+        "interaction": "Explain competing preferences about closeness and crossing, then clarify a workable alternative",
+        "outcome": "Agree on a nearby same-side pull-in and prepare for the passenger to get out"
+      },
+      "edition": "bet"
     }
   ]
 }
