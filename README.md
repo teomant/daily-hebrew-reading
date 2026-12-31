@@ -130,7 +130,7 @@ The public archive starts on December 1, 2026. The legacy sample used by offline
 - `content/everyday-history.json` — EVERYDAY, DIALOG, and individual SHORTS scenario history used to reduce repetition.
 - `config/site.json` — base path, enabled locales, defaults, flexible new-issue count range, and prompt lookback windows: fourteen days for HISTORY, seven for CURRENT and generated scenarios.
 - `config/common-verbs.json` — 50 ordered verbs with meanings and source attribution.
-- `config/scenario-topics.json` — 320 concrete scenario starters grouped by activity, domain, and eligible formats.
+- `config/scenario-topics.json` — 432 concrete scenario starters in 51 groups covering all 36 generated domains, with eligible formats for each group.
 - `config/history-search-topics.json` — 96 open HISTORY search questions grouped by geographic scope and angle.
 - `config/reading-levels.json` — ordered level IDs, wording guidance, and reading speeds.
 - `i18n/*.json` — interface dictionaries. Adding a locale requires a matching dictionary and adding its code to `site.json`.
@@ -175,7 +175,7 @@ Full-story planning aims to include a fresh experience with useful spoken langua
 EVERYDAY, DIALOG, and SHORTS receive ranked domains from the previous 28 calendar days and a shared [diversity guide](prompts/scenario-diversity.md).
 The ranking favors domains absent from the most recent issue, then domains used on fewer issue dates. Each domain counts once per date across editions and formats.
 Planning gives priority to domains unused in the current issue, including on retries and appends.
-Python rotates concrete starters by issue date and offers up to three per planned item, favoring varied domains and topic groups. All three formats share one rotation during a run, so retries and SHORTS replacements draw from fresh suggestions. Planners may choose another fresh situation and report the actual scenario in the existing metadata.
+Python shuffles the groups and the starters within each group using the issue date and existing story IDs as a reproducible seed. It offers up to three starters per planned item, favoring varied domains and topic groups. All three formats share one rotation during a run, so retries and SHORTS replacements draw from fresh suggestions. Planners may choose another fresh situation and report the actual scenario in the existing metadata.
 EVERYDAY, DIALOG, and SHORTS use the concrete starters as their first choice and fall back to broad domain guidance when the catalog supplies no options. A fresh, useful activity takes precedence over a pool target. The shared guide sets aside overused plots across formats, including older examples outside the recent window.
 Each numbered catalog line supplies alternatives for one story or short item. Choose one activity with its domain per line and use a fresh alternative when none fits. Planners choose a specific activity and a communicative purpose, such as declining an offer or proposing a compromise, before expanding `everydayMeta.storyPattern` into a brief.
 Seven days of detailed scenario history and same-issue context help planners give narrow activities and repeated plot patterns a break across formats.

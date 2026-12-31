@@ -37,6 +37,8 @@ If several ideas share the same sequence of actions, change what people do befor
 
 Set aside recurring plots even after they fall out of the recent records. These include watering potted plants or asking someone to water them, tightening a loose handle, choosing which date belongs on a form, setting aside an unexplained entry on a bill, payslip, estimate, or form, folding origami, and arranging a routine shift handover. Pick a different practical goal and give it a concrete result.
 
+Give the recurring lesson about slowing down and practicing a difficult musical passage a break. For a music scene, choose a different goal and interaction.
+
 Expand the selected patterns into briefs that meet each format's length and interaction needs.
 Keep each planned goal, relationship, and interaction clear enough to guide independent writing at every level.
 Before returning the batch, check that a short item does not retell a full story or another short item.

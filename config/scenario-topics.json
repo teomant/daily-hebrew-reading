@@ -161,6 +161,41 @@
       "Ask how to move a recurring payment to another account"
     ]
   },
+  "household_bills_and_receipts": {
+    "domain": "bills_taxes",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Notice that a bill covers two months and explain why the total looks larger",
+      "Ask a shopkeeper for a receipt that shows the name of the item you bought",
+      "Tell a housemate you paid for the whole year and ask them to send their share monthly",
+      "Show a relative how to tell a payment reminder from a receipt",
+      "Ask an accountant how to record a purchase made partly for work and partly for home",
+      "Tell a clerk you accidentally paid the same bill twice and show both confirmations",
+      "Explain that the paper bill arrived after you had already paid online",
+      "Ask for a receipt in the name of the person who actually paid"
+    ]
+  },
+  "benefits_and_support": {
+    "domain": "social_benefits",
+    "formats": [
+      "dialog",
+      "everyday"
+    ],
+    "topics": [
+      "Ask a benefits adviser to explain the difference between two kinds of assistance mentioned in a leaflet",
+      "Explain that you have started working fewer hours and ask how to report the change",
+      "Ask whether your parent can join a conversation about their application by phone",
+      "Tell an adviser you can manage the shopping but need help carrying it upstairs",
+      "Ask a clerk to show where to describe the help you already receive at home",
+      "Explain that a family member can help in the mornings but you are alone in the evenings",
+      "Ask a caseworker how to arrange a conversation in a language you understand well",
+      "Describe the difference between your usual routine and what you can manage on a difficult day"
+    ]
+  },
   "insurance_and_damage": {
     "domain": "insurance_claims",
     "formats": [
@@ -286,6 +321,24 @@
       "Find where to get a dispatch receipt or postal stamp"
     ]
   },
+  "deliveries_and_customer_service": {
+    "domain": "delivery_customer_service",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Explain to a courier that the building numbers run in reverse on your side of the street",
+      "Ask a shop to send the item that is ready now and keep the rest for pickup",
+      "Tell a delivery driver that you can see their van and wave from the balcony",
+      "Describe the difference between the color you ordered and the one that arrived",
+      "Ask whether the person delivering a table will also put it together",
+      "Explain that you are sending flowers as a surprise and ask the florist to call you first",
+      "Tell a customer how to return a borrowed crate on the next delivery",
+      "Notice that the driver has two bags with your name and check which one contains the cold food"
+    ]
+  },
   "hotels_and_stays": {
     "domain": "travel_day_trips",
     "formats": [
@@ -320,6 +373,23 @@
       "Arrange where to join a tour group partway through",
       "Ask if there will be a place to rest briefly on a tour",
       "Choose where to wait after screening for a companion who takes longer"
+    ]
+  },
+  "travel_papers": {
+    "domain": "travel_documents",
+    "formats": [
+      "dialog",
+      "everyday"
+    ],
+    "topics": [
+      "Explain at the check-in desk that your old passport has a visa and your new one has your current name",
+      "Ask a travel agent which document to show when the return trip is booked separately",
+      "Find out how to get a replacement boarding pass after the ink on the printed one fades",
+      "Ask whether the name of the town on a form should be the town of birth or the current address",
+      "Show a relative how to distinguish a booking confirmation from a boarding pass",
+      "Explain that the hotel reservation is in your partner's name and ask what to show on arrival",
+      "Ask a clerk how to report a passport lost abroad while you still have a photo of it",
+      "Check which page of a travel document contains the number requested by the airline"
     ]
   },
   "apartment_rental": {
@@ -446,6 +516,24 @@
       "Change the language on a self-service terminal"
     ]
   },
+  "calls_and_connections": {
+    "domain": "phone_internet",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Tell a friend you can hear them but their picture keeps freezing",
+      "Explain that a call always cuts out when you walk into the stairwell",
+      "Help a visitor join the guest network by reading the password aloud",
+      "Ask a caller to wait while you move away from the noise of the street",
+      "Discover that your phone is still sending sound to the car speakers",
+      "Ask a relative to turn the camera around so you can see their new kitchen",
+      "Tell a technician that the internet works in one room but stops at the bedroom door",
+      "Notice a missed call from an unfamiliar number and ask a colleague if they recognize it"
+    ]
+  },
   "health_services": {
     "domain": "health_appointments",
     "formats": [
@@ -462,6 +550,42 @@
       "Ask a pharmacist to point out the name on a package",
       "Find out where to obtain a copy of test results",
       "Ask someone at the clinic to write down whom to contact with follow-up questions"
+    ]
+  },
+  "describing_symptoms": {
+    "domain": "injuries_symptoms",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Describe a cough that wakes you at night but rarely bothers you during the day",
+      "Explain to a nurse how you fell and which part of your body hit the ground first",
+      "Show a doctor how far you can lift your arm before it starts to hurt",
+      "Tell a clinician that the dizziness started while you were sitting down",
+      "Describe how a patch of red skin has changed since you took a photo yesterday",
+      "Explain that you can hold a cup but have trouble turning the key in the door",
+      "Tell a doctor when you started losing your voice and what your work involves",
+      "Compare how you felt on the way to the clinic with how you feel now"
+    ]
+  },
+  "at_the_pharmacy": {
+    "domain": "pharmacy_prescriptions",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Ask the pharmacist to show you where the expiry date is printed on the box",
+      "Explain that the new box looks different and ask the pharmacist to check the name against your prescription",
+      "Ask for help reading the storage instructions before a long journey",
+      "Show the pharmacist a list of medicines you already take and ask what to clarify with your doctor",
+      "Ask the pharmacist to write the instructions in larger letters for a relative",
+      "Explain that you cannot open the bottle and ask the pharmacist to demonstrate the cap",
+      "Ask where to bring unused medicine after clearing a family medicine cabinet",
+      "Tell the pharmacist that two people in the family have similar names and check whose prescription is on the counter"
     ]
   },
   "accessibility": {
@@ -570,6 +694,42 @@
       "Ask someone to repeat their surname more slowly before an introduction"
     ]
   },
+  "cooking_together": {
+    "domain": "food_cooking",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Taste a soup and recognize the spice your grandmother used",
+      "Show a friend how to roll a stuffed vine leaf without tearing it",
+      "Disagree about whether to put the lemon in the salad or serve it on the side",
+      "Explain why you always make a little extra rice for breakfast the next day",
+      "Find out why your father's recipe says to use a glass instead of a measuring cup",
+      "Hear the first kernels of popcorn pop and call the children into the kitchen",
+      "Teach a friend to tell when the bottom of a pancake is ready by looking at the bubbles",
+      "Compare the names your two families use for the same dish"
+    ]
+  },
+  "books_and_storytelling": {
+    "domain": "books_reading",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Recognize your own handwriting in the margin of a book at a secondhand stall",
+      "Explain why you read the last page first and hear a friend's objection",
+      "Find a dedication in a children's book and ask the person who wrote it about the occasion",
+      "Recommend a funny book to someone who usually reads detective stories",
+      "Show a child how the illustrations tell a different story from the words",
+      "Recognize the street in a novel and point out what has changed since the story takes place",
+      "Read a funny line aloud at home and notice that someone in the next room is laughing too",
+      "Try to remember a book title by describing a scene that made you laugh"
+    ]
+  },
   "pets": {
     "domain": "pets_veterinary",
     "formats": [
@@ -655,9 +815,53 @@
       "Ask a photographer where to place the light",
       "Compare two fasteners for a piece of jewelry",
       "Agree where to leave an unfinished project after a class",
-      "Ask a music teacher to play a passage more slowly",
+      "Compare the sound of a drum played with a hand and with a stick",
       "Ask how to get a print of something you made",
-      "Choose a project that can be finished during one trial lesson"
+      "Choose a project that can be finished during one trial lesson",
+      "Show a friend how to make a shadow puppet with two hands",
+      "Draw the same view from opposite sides of a park bench and compare the sketches",
+      "Recognize a tune a neighbor is humming and remember where you first heard it",
+      "Try to make a stamp from a potato and discover the letters print backwards",
+      "Use a kitchen bowl to show a child how to make a deep sound and a high one",
+      "Compare two photos of the same street taken in the morning and at night",
+      "Tell a friend why you left a crooked line in a drawing of your old house",
+      "Give a name to a handmade puppet after seeing the face it makes"
+    ]
+  },
+  "neighborhood_discoveries": {
+    "domain": "nature_outdoors",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Hear a bird in a tree and follow the sound until you spot it",
+      "Find the first orange on a tree you pass every morning",
+      "Compare the smell of two leaves and recognize the herb in your tea",
+      "Watch a cat find a sunny spot as the shadow of a building moves",
+      "Notice that a familiar path looks different after the first rain",
+      "Show a friend the sea reflected in the windows of a building",
+      "Look for the source of a sweet smell and discover a flowering tree around the corner",
+      "Explain why you take the longer way home when the jacarandas are in bloom"
+    ]
+  },
+  "city_life_and_local_events": {
+    "domain": "arts_events",
+    "formats": [
+      "dialog",
+      "everyday",
+      "shorts"
+    ],
+    "topics": [
+      "Recognize a neighbor in a street band and stay to hear the next song",
+      "Find a familiar face in a photograph at a neighborhood exhibition",
+      "Explain why you laughed at a scene that made your friend sad",
+      "Ask a mural painter why a small blue fish appears on every wall",
+      "Hear a story about the old cinema from someone who went there as a child",
+      "Choose a picture for your kitchen and explain why it reminds you of home",
+      "Discover that a friend knows the dance everyone is doing in the square",
+      "Compare what two people heard from different sides of a street performance"
     ]
   },
   "visits_celebrations_and_gifts": {
@@ -675,7 +879,15 @@
       "Let a child hand over a gift themselves",
       "Check if someone would enjoy a surprise involving people they do not know",
       "Suggest muting a family video before showing it to guests",
-      "Send a gift with a friend and ask them to say who it is from"
+      "Send a gift with a friend and ask them to say who it is from",
+      "Introduce two guests who grew up on the same street at different times",
+      "Ask your grandfather why he always tells the same story at family dinners",
+      "Explain why you want to celebrate your birthday with a walk instead of a party",
+      "Recognize your aunt's cake by the smell before you see it",
+      "Tell a guest the family story behind a funny nickname",
+      "Offer a toast to someone who just moved into their first apartment",
+      "Show a visitor the view from the balcony and let them guess which building is your old school",
+      "Remember the first time you met a friend and discover they remember it differently"
     ]
   },
   "volunteering_and_exchange": {
@@ -711,7 +923,15 @@
       "Tell a friend you only want them to listen for a moment",
       "Offer help to someone who dropped their shopping",
       "Admit that you did not recognize someone when you met",
-      "End a conversation politely because you have to leave"
+      "End a conversation politely because you have to leave",
+      "Congratulate a friend on news they wanted to keep quiet and apologize for saying it aloud",
+      "Learn that the person you waved to was waving at someone behind you",
+      "Explain to a friend that you asked for a second helping because you liked the food, not because the first portion was small",
+      "Explain that you were talking to someone on the phone when a stranger answered you",
+      "Ask a friend to stop telling a story about you in front of people you just met",
+      "Realize you have been calling a neighbor by the wrong name and ask how to say it correctly",
+      "Tell a guest you are glad to see them but need a few minutes to finish a work call",
+      "Find out that you and a friend have been waiting for each other at opposite ends of the same bench"
     ]
   }
 }

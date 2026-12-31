@@ -77,6 +77,7 @@ from src.generate_issue import (
 )
 from src.validation import validate_issue, validate_repository
 from src.generation_quality import segmentation_errors
+from src.topic_guidance import ScenarioTopicRotation
 
 from tests.legacy_support import read_legacy_view as read_json
 from tests.legacy_support import generate_legacy_view as generate
@@ -1129,6 +1130,20 @@ class GenerationTests(unittest.TestCase):
         self.assertEqual([domain for domain in ranked if domain in used_domains], [
             "community_activities", "creative_hobbies", "books_reading", "food_cooking", "arts_events",
         ])
+
+    def test_eight_day_spacing_does_not_repeat_the_same_hobby_starter(self) -> None:
+        catalog = read_json(ROOT / "config/scenario-topics.json")
+        group = {"workshops_and_hobbies": catalog["workshops_and_hobbies"]}
+        starters = []
+        for day in (15, 23, 31):
+            target = date(2026, 12, day)
+            ranked = _rank_generated_domains({}, target)
+            rotation = ScenarioTopicRotation(group, target, ranked)
+            first = rotation.guidance(["everyday"], set())
+            starters.append(first.splitlines()[-1])
+            self.assertEqual(first, ScenarioTopicRotation(group, target, ranked).guidance(["everyday"], set()))
+            self.assertNotEqual(first, rotation.guidance(["everyday"], set()))
+        self.assertEqual(len(set(starters)), 3)
 
     def test_topic_guidance_accounts_for_existing_and_retained_scenarios_across_formats(self) -> None:
         ranked_domains = _rank_generated_domains({}, date(2026, 11, 30))

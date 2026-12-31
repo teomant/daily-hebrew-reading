@@ -2,6 +2,12 @@
 
 ## 2026-12-31
 
+### Scenario rotation
+
+- The December 15, 23 and 31 issues each featured an adult asking a music teacher to slow down a difficult passage. The eight-entry hobby group offered the same starter every eight days, just outside the seven-day comparison window.
+- Replaced the calendar offset with a reproducible shuffle within each group. The shared planning guide now sets aside the recurring lesson. Offline replay of the three dates offered an unfinished project, a print and a pottery technique. Added a regression test for the three dates and repeatable selection.
+- Expanded the catalog from 320 to 432 starters in 51 groups. Added 113 ideas and replaced the recurring music lesson. All 36 domains now have catalog suggestions. New scenes include cooking together, neighborhood discoveries, reading, family memories and awkward conversations. The eight previously uncovered domains include travel documents, pharmacy visits, household bills and phone calls.
+
 ### Translation guidance for Hebrew edits
 
 - The December 31 run accepted 23 of 33 editorial changes. Ten rejected responses contained missing translations, including 27 instances of the direct object marker את. One VERBS revision also replaced the required infinitive לעשות with עושה.

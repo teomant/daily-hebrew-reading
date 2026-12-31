@@ -30,16 +30,17 @@ class ScenarioTopicRotation:
         self.domain_offers: Counter[str] = Counter()
         self.group_offers: Counter[str] = Counter()
         ordered_groups = list(groups.items())
-        Random(f"{target}:{existing_story_ids}").shuffle(ordered_groups)
+        seed = f"{target}:{existing_story_ids}"
+        Random(seed).shuffle(ordered_groups)
         self.available: list[ScenarioTopic] = []
         for name, group in ordered_groups:
-            topics = group["topics"]
-            if topics:
-                start = (target.toordinal() + len(existing_story_ids)) % len(topics)
-                self.available.extend(
-                    ScenarioTopic(name, group["domain"], tuple(group["formats"]), text)
-                    for text in topics[start:] + topics[:start]
-                )
+            # A calendar offset repeats the same starter every len(topics) days.
+            topics = list(group["topics"])
+            Random(f"{seed}:{name}").shuffle(topics)
+            self.available.extend(
+                ScenarioTopic(name, group["domain"], tuple(group["formats"]), text)
+                for text in topics
+            )
 
     def guidance(self, slots: list[str], used_domains: set[str]) -> str:
         lines = []
