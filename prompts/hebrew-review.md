@@ -8,7 +8,8 @@ Find the places where the text sounds translated, stiff, repetitive or hard to f
 
 For DIALOG, hear the two people talking. Read each reply as a reaction to the previous one. Does it sound like something this person would say here, knowing what they already know? Watch for characters reporting visible actions, answering questions nobody asked, confirming the same thing twice or explaining a rule to someone who just explained it. Make the response specific to this conversation. A short reaction can do more than a full sentence.
 
-For EVERYDAY, follow one person's experience. Replace a list of steps with a clear account of what happened. For SHORTS and VERBS, read each numbered paragraph as a separate scene. The action and the result should make sense together. Preserve each assigned verb as a separate written word.
+For EVERYDAY, follow one person's experience. Replace a list of steps with a clear account of what happened. For SHORTS and VERBS, read each paragraph as a separate scene. The action and the result should make sense together.
+For VERBS, match paragraphs/0 to verbItems[0], paragraphs/1 to verbItems[1], and so on. Check each proposed replacement against the exact spelling in the corresponding verb field. Keep that form as a separate word in the body. For example, with `לעשות` use `לפני השיחה אני רוצה לעשות בדיקה קצרה.` The form `עושה` alone would lose the practice word.
 
 For CURRENT and HISTORY, make the facts easy to follow. Keep the supported claims, attribution, time, uncertainty, population and required historical details. Keep the meaning of every comparison. Do not add facts. Let the reader understand a term through the surrounding sentence.
 

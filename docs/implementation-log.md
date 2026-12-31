@@ -1,5 +1,13 @@
 # Implementation log
 
+## 2026-12-31
+
+### Translation guidance for Hebrew edits
+
+- The December 31 run accepted 23 of 33 editorial changes. Ten rejected responses contained missing translations, including 27 instances of the direct object marker את. One VERBS revision also replaced the required infinitive לעשות with עושה.
+- Updated the writing and editing prompts to explain grammatical words in both languages, distinguish the pronoun from the object marker and check every edited unit. The reviewer and editor now check each practice item against its exact assigned verb.
+- Replayed the ten rejected responses offline. Simulated glosses for את alone made eight edits pass. Preserving לעשות and completing the remaining translations made all ten pass. The replay used in-memory copies of the issue and no API requests.
+
 ## 2026-12-30
 
 ### Independent Hebrew reading and editing

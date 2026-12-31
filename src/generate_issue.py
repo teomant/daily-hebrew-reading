@@ -2381,6 +2381,9 @@ def _repair_prose(
         "Use the editor's suggested wording when supplied, adapting it for a natural continuation. "
         "Read the result as one piece of contemporary Israeli Hebrew. Preserve each item's assigned "
         "verb and sentence limits, and the meaning of every sourced claim. "
+        "For VERBS, match paragraphs/0 to verbItems[0] and so on. Check the exact assigned spelling "
+        "in each edited paragraph, even if the suggested wording uses another form. "
+        "For example, keep לעשות as a separate word, not just עושה. "
         "Return exactly one replacement per target ID, including its complete lexical units and contextual "
         "translations for every requested language. Keep the original text if the signal was a false alarm. "
         "Rewrite as much of each marked passage as needed for fluent Hebrew. Preserve the facts, attribution, uncertainty, required "
@@ -2388,7 +2391,14 @@ def _repair_prose(
         "For a dialogue, retain the speaker name and colon. Answer the actual question and use what "
         "was already said. Keep the scene continuous. Do not summarize or repeat a resolved question. "
         "Use one written word per unit unless a short expression or name belongs together. "
-        "Use punctuation separators with empty translations. Return only the requested replacements."
+        "Every non-separator unit needs a nonempty translation in every requested language. "
+        "For a grammatical word without a direct equivalent, give a short explanation of its role. "
+        "In אני קוראת את הספר, translate את as ru: «показатель прямого дополнения», "
+        "en: «direct object marker». In את קוראת, translate את as ru: «ты», en: «you». "
+        "Translate prepositions in context, for example על in על השולחן means «на» / «on». "
+        "Keep fixed expressions together, for example בית החולים means «больница» / «hospital». "
+        "Only punctuation and spacing separators have empty translations. Before returning the "
+        "replacements, check every unit in every edited field for missing or blank translations."
         + coverage_instruction,
         request, schema, use_web_search=False, phase=phase,
         reasoning_effort=REVIEW_REASONING_EFFORT,
