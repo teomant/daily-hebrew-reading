@@ -130,7 +130,8 @@ The public archive starts on December 1, 2026. The legacy sample used by offline
 - `content/everyday-history.json` — EVERYDAY, DIALOG, and individual SHORTS scenario history used to reduce repetition.
 - `config/site.json` — base path, enabled locales, defaults, flexible new-issue count range, and prompt lookback windows: fourteen days for HISTORY, seven for CURRENT and generated scenarios.
 - `config/common-verbs.json` — 50 ordered verbs with meanings and source attribution.
-- `config/scenario-topics.json` — 432 concrete scenario starters in 51 groups covering all 36 generated domains, with eligible formats for each group.
+- `config/scenario-topics.json` — 223 activities for EVERYDAY and SHORTS in 51 groups covering all 36 generated domains.
+- `config/dialog-topics.json` — 72 dialogue scenes across 24 domains. Each has a start, a change in direction and a result.
 - `config/history-search-topics.json` — 96 open HISTORY search questions grouped by geographic scope and angle.
 - `config/reading-levels.json` — ordered level IDs, wording guidance, and reading speeds.
 - `i18n/*.json` — interface dictionaries. Adding a locale requires a matching dictionary and adding its code to `site.json`.
@@ -177,7 +178,7 @@ The ranking favors domains absent from the most recent issue, then domains used 
 Planning gives priority to domains unused in the current issue, including on retries and appends.
 Python shuffles the groups and the starters within each group using the issue date and existing story IDs as a reproducible seed. It offers up to three starters per planned item, favoring varied domains and topic groups. All three formats share one rotation during a run, so retries and SHORTS replacements draw from fresh suggestions. Planners may choose another fresh situation and report the actual scenario in the existing metadata.
 EVERYDAY, DIALOG, and SHORTS use the concrete starters as their first choice and fall back to broad domain guidance when the catalog supplies no options. A fresh, useful activity takes precedence over a pool target. The shared guide sets aside overused plots across formats, including older examples outside the recent window.
-Each numbered catalog line supplies alternatives for one story or short item. Choose one activity with its domain per line and use a fresh alternative when none fits. Planners choose a specific activity and a communicative purpose, such as declining an offer or proposing a compromise, before expanding `everydayMeta.storyPattern` into a brief.
+Each numbered line offers alternatives for one story or short item. Choose one option with its domain per line. For a same-day append, each line offers both EVERYDAY and DIALOG choices while both catalogs have options. Use the indicated format. If none fits, create a fresh alternative in that format.
 Seven days of detailed scenario history and same-issue context help planners give narrow activities and repeated plot patterns a break across formats.
 The existing duplicate check also compares goal, interaction and outcome in `storyPattern` across recent history and selected stories. A close match on all three triggers the existing replacement path. The shared prompt varies the sequence of actions so a change of venue alone does not count as variety.
 HISTORY discovery receives up to four open search questions per pass. Each Israeli pass gives early attention to up to two rotating areas from generals, politicians, journalists, landmarks, toys and games, music, modern technology, and modern companies. The final pass uses questions about Jewish communities outside Israel. A verified anniversary near publication can suggest a lead. Evidence determines the names, places, and dates.
@@ -186,12 +187,12 @@ Older stored content without pattern metadata remains supported.
 
 Writing runs one story or SHORTS item for one level at a time.
 Topic selection and research run once.
-Fictional editions keep the selected topic, goal, relationship, and interaction while varying details, complications, and outcomes.
+Fictional editions keep the selected topic, goal, relationship and interaction. EVERYDAY and SHORTS can vary the outcome. DIALOG keeps the planned result and varies the wording, reactions and pacing.
 They record their actual scenario metadata.
 For Alef Plus, SHORTS and VERBS receive a preferred time frame per item. The date shifts the starting point of a ten-item sequence with five present, three past and two future suggestions. These are writing cues. Each example should sound natural in context, with no tense-based rejection.
 News and history retain a shared factual contract.
 Valid levels are retained; only unresolved levels are requested again within the existing two-attempt limit, or three for DIALOG and SHORTS.
-DIALOG planning gives two speakers a reason to talk in a compact brief. The writer starts with eight turns and adds more only when the exchange changes. Each reply uses what the other person just said. Visible actions can stay implicit.
+DIALOG planning turns one complete scene into three short English sentences. The opening establishes the two speakers and why they talk now. The middle gives a detail that changes the exchange. The result sets the stopping point. The writer starts with eight turns and adds more only when the exchange changes. Each reply uses what the other person just said. Visible actions can stay implicit.
 Code can restore a colon after an unambiguous separate name unit, but never assigns identities by paragraph position.
 A dialogue stays in one scene. If a brief covers two visits, the writer chooses one and keeps future actions pending. Alef Plus can connect an earlier event to a choice now. Bet can convey a reaction with a short idiomatic reply.
 Local checks flag unknown labels, nonalternating turns, detectable narration, repeated sentences, selected redundant questions and role or timing conflicts. These signals cover specific wording patterns. Naturalness and broader semantic consistency still require editorial judgment.
@@ -206,7 +207,7 @@ Repair must preserve the rendered Hebrew exactly and produce valid contextual tr
 Invalid or failed annotation repair preserves the original usable article and logs the remaining quality defect.
 SHORTS retain the existing eleven replacement-cycle limit and publish any valid items up to eleven.
 
-After writing, a fresh [Hebrew review](prompts/hebrew-review.md) reads every new page in each edition, including all SHORTS and VERBS items. One request per edition judges natural phrasing, readability, dialogue flow and level fit. The editor gives each page a verdict and proposes specific Hebrew replacements for weak passages.
+After writing, a fresh [Hebrew review](prompts/hebrew-review.md) reads every new page in each edition, including all SHORTS and VERBS items. One request per edition judges natural phrasing, readability, dialogue flow and level fit. The editor gives each page a verdict and proposes specific Hebrew replacements for weak passages. For a dialogue that repeats a settled answer, the reviewer can propose a connected rewrite of several turns and check the resulting exchange in context.
 Each flagged page gets at most one separate editing request with the full text and feedback. Only the requested passages and their translations may change. The generator checks the result against the original speaker, factual, practice and translation requirements. Incomplete or rejected edits leave the original usable page in the issue. Appends review only new pages.
 Both steps use high reasoning without web search. The run report lists their reasoning tokens and estimated cost separately.
 

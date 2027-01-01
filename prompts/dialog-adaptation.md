@@ -1,42 +1,41 @@
 # Binding DIALOG structure example
 
-Write a conversation in everyday Israeli Hebrew. Use 8–12 items, one turn per item. Start with the first thing one speaker needs to say to the other. Let the reader infer the setting from what the speakers say. Use the planned names, roles and form of address throughout.
+Write a conversation in everyday Israeli Hebrew. Use 8–12 items, one turn per item. Keep the two planned speakers, their roles and the three parts of the brief.
 
-## Keep the scene continuous
+## Let the listener hear what changes
 
-Read the brief as background. Before drafting, silently decide where the speakers are, what each can see, what each already knows and what remains to be done. Choose a single moment if the brief spans several visits. Use only that moment in the dialogue and the final scenario metadata.
+Start in the middle of life. The first line should give the other person a reason to answer. Someone can offer a bite, call out a name, say what is bothering them or ask a question. Let the setting come through in what they say.
 
-For a delivery, choose one of these situations:
-- Before the trip: `להביא את כל הארגז?` / `רגע, יש לך תמונה?` The box stays at home. A promise to bring it later remains a plan.
-- At the counter: `הבאתי כמה ספרים. איפה לשים אותם?` / `כאן. רגע, את זה כבר יש לנו.` The books are here from the start. If there is another box at home, distinguish it from the books on the counter.
+Let the first reply reveal something the other speaker did not expect. Give each person a point of view. A friend might tease, a colleague might hesitate, and someone in a hurry might get straight to the point. Let a speaker pick up a word, correct an assumption or change their mind. Make the change in direction audible through the replies. Keep a small detail that makes the scene feel specific.
 
-Never move a person or an object between locations without a reason the listener can follow. A proposed action is still pending. An action that takes place in front of both speakers can happen silently.
+Reach the planned result through something one person says to the other. End on the offer, choice, discovery or reaction that settles the exchange. A promise stays in the future. A visible action can happen silently. Leave out the recap.
 
-## Make the replies depend on each other
+## Make it sound spoken
 
-Draft eight turns first. Read each reply together with the preceding line. Answer the actual question, react to a detail or ask for the one thing still missing. If someone asked how much, give an amount. If a customer named two items, ask about the mix or quantity. If a speaker has already answered, use that answer in the next turn.
+Imagine the speakers without the labels. Would you hear the difference between them? Use the form of address each would choose. Let a short answer rely on the question. A natural pause, a bit of humor or a familiar expression can carry a feeling. Use these sparingly and only when the situation calls for them.
 
 After `אפשר חצי קילו ענבים?`:
 BAD: `רות: בטח. איזה פרי את רוצה?` The fruit is already known.
 GOOD: `רות: ירוקים או שחורים?` The variety is still open.
 
-Keep one explanation of a procedure. Cut reports of visible movements and reminders of facts both people know. Repetition can express surprise, doubt or correction. If a turn merely confirms the last one, replace it with a meaningful reaction or cut it. Add turns beyond eight only when the exchange changes.
+Start with eight turns. If the answer comes too early, develop the detail that changes the conversation. Let each person react to what the other just said. Add a turn only when it changes what someone knows, wants or does. Keep the scene continuous and the speakers' knowledge, actions and possessions consistent.
 
-End on the last useful answer, request or reaction. After `איפה לשים את זה?` / `ליד הדלת, תודה.` stop. Do not summarize the result or announce the next step again.
+For Alef, use short questions, everyday verbs and concrete replies. For Alef Plus, let someone give a reason or explain what happened. For Bet, allow an indirect request, a gentle objection or a familiar idiom. Keep the same opening, change and outcome. Give each level its own natural wording.
 
-For Alef, use short, concrete questions and answers. For Alef Plus, let a past experience explain a choice now. For Bet, allow a tactful objection, an implied contrast or a familiar expression that fits the relationship. Keep all three conversational.
+## Example
 
-## Example of a continuous exchange
+Start: A neighbor offers a ride to someone walking home.
+Direction: The walker wants some time outside after a day at a screen. The driver has been sitting all day too.
+Result: The driver parks and joins the walk.
 
-The example illustrates the format and how a reply can change the next question. Use the supplied topic and names.
+1. `רות: תמר, רוצה טרמפ הביתה?`
+2. `תמר: תודה, הפעם אני הולכת ברגל.`
+3. `רות: עד הבית? זה די רחוק.`
+4. `תמר: כל היום ישבתי מול המחשב. בא לי קצת אוויר.`
+5. `רות: האמת? גם אני לא קמתי מהכיסא כל היום.`
+6. `תמר: אז בואי איתי. נלך דרך הפארק.`
+7. `רות: רגע, יש פה מקום לחנות?`
+8. `תמר: כן, ממש פה ליד העץ.`
+9. `רות: יופי, אני חונה. חכי לי רגע!`
 
-1. `רות: את באה איתי?`
-2. `תמר: רגע, איפה המשקפיים שלי?`
-3. `רות: על הראש שלך.`
-4. `תמר: אוי, גם אתמול חיפשתי אותם ככה!`
-5. `רות: ומה עם המפתחות?`
-6. `תמר: אצלך, לא?`
-7. `רות: אצלי? אז איפה הם?`
-8. `תמר: תבדקי בכיס של המעיל.`
-
-Before annotation, read the full exchange aloud. Verify that each speaker can know and do what the line implies. Check who has each object, whether each action is planned or completed, and whether the reply fits the question. Keep the names and an ASCII colon, alternate speakers and end each turn with normal punctuation.
+Use the supplied scene and names. The example shows how the offer can change hands. Before annotation, read the replies aloud in sequence. Check that the listener can follow the change and that the ending lands once. Keep the names and an ASCII colon, alternate speakers and end each turn with normal punctuation.

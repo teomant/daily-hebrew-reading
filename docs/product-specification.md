@@ -210,7 +210,7 @@ Bet targets A2, not B1.
 Keep connected sentences conversational and avoid dense newspaper prose.
 
 Sourced editions preserve the central subject and required facts.
-Fictional editions retain the selected practical topic, goal, relationship, and interaction while varying details, complications, and outcomes.
+Fictional editions retain the selected practical topic, goal, relationship and interaction. Each dialogue also retains the planned change of direction and result.
 Use simple correct Hebrew at every level.
 Proofread agreement, speaker roles, tense, prepositions, sentence completeness, and lexical annotation.
 The standards and writing profiles are documented in [Separate reading editions](editions.md).
@@ -245,7 +245,7 @@ Keep historical time, attribution, and uncertainty accurate.
 
 EVERYDAY, DIALOG, and SHORTS retain the activity in the brief and the selected goal, relationship, and communicative purpose from `everydayMeta.storyPattern`.
 Use the goal and interaction in the brief when pattern metadata is absent.
-Details, complications, useful answers, and outcomes may differ by level.
+Details, complications, useful answers and outcomes may differ by level for EVERYDAY and SHORTS. DIALOG varies phrasing, reactions and pace within the same scene.
 Keep the domain and planned dialogue participants and roles.
 Return the actual English brief and scenario metadata for each finished article.
 Write and proofread Hebrew before segmentation and translation.
@@ -265,7 +265,7 @@ Missing legacy values remain valid.
 Preserve patterns and individual SHORTS briefs in recent and same-day append context.
 Planners compare patterns across domains and vary the communicative purpose. Detailed scenario context covers seven days plus the existing issue. A separate domain ranking uses 28 prior calendar days and counts each domain once per issue date across editions and formats.
 
-The scenario catalog supplies up to three optional starters per planned EVERYDAY, DIALOG, or SHORTS item. Its 432 situations cover all 36 generated domains, including practical services, errands, travel, home life, work, and recreation. Python shuffles groups and their individual starters reproducibly by date and existing story IDs, spreads suggestions across domains and activity groups, and gives preference to domains absent from the current selections. Retries and replacements draw from the remaining catalog. Planners may use a different suitable scenario and record the actual activity in the ordinary brief and metadata. Catalog matching plays no part in accepting a story.
+The EVERYDAY and SHORTS catalog supplies 223 activities across the 36 generated domains. The DIALOG catalog supplies 72 three-part scenes across 24 domains. Each slot receives up to three alternatives. A mixed append slot offers at least one option of each format while both are available. Python shuffles groups and their starters reproducibly by date and existing story IDs, spreads suggestions across domains and activity groups, and gives preference to unused domains. Retries and replacements draw from the remaining options. If all options conflict with recent or selected scenes, the planner may create a fresh one in the same format. Catalog matching plays no part in accepting a story.
 
 Use concrete starters first and broad domain preferences when no starters are available. Give fresh, useful activities priority over pool balance. Set aside recurring plots flagged in the shared diversity guide across all three formats, including when their last appearance predates the recent context.
 
@@ -453,8 +453,9 @@ The ranking and preferences operate within existing planning calls and publicati
 ## 29. DIALOG generation
 
 Generate two short dialogues for each new issue.
-Planning supplies exactly two binding Hebrew speaker names and identifies their roles in the brief. Use two or three sentences to establish the situation, the difference in knowledge or preferences, and the stopping point. Leave individual replies to the writer.
-Start with eight turns. Add a turn only if it changes the exchange. Answer a question about quantity with an amount, carry forward facts already established and give a procedure one explanation. End on the last useful response.
+Planning supplies exactly two binding Hebrew speaker names and identifies their roles in the brief. Use three sentences to carry one scene from the catalog into the brief. Establish the opening situation, the detail that changes what the speakers say, and the result. Leave individual replies, tone and timing to the writer.
+Choose a scene where the first answer gives the other person something to decide, clarify or respond to. If one dialogue concerns a procedure, favor a different reason to talk for the second. Start with eight turns. Add a turn only if it changes the exchange. Answer a question about quantity with an amount, carry forward facts already established and give a procedure one explanation. End on the last useful response.
+During Hebrew review, locate the first answer that settles the question. If later turns repeat it, revise the exchange together and read the proposed changes in context. Keep the speakers, roles, turn order and count. A short reply may use the context of the preceding question.
 Store every direct-speech turn as its own paragraph-array item.
 Keep speaker identity stable; never relabel turns by array position to force alternation.
 Missing or unknown labels, adjacent repeated speakers, and clear narration after a label trigger focused level retries.

@@ -1,5 +1,19 @@
 # Implementation log
 
+## 2027-01-01
+
+### Dialogue scenes and topic cleanup
+
+- Split the catalog into 72 dialogue scenes in 24 domains and 223 EVERYDAY and SHORTS activities in 51 groups. Trimmed the original 432 activities, including repeated passport, school, service and household plots. All 36 domains remain available for everyday stories.
+- Each dialogue option gives the opening, a detail that changes the conversation and the result. The planner carries them into a three-sentence brief. All levels use that arc with their own Hebrew wording. The reviewer checks whether the change makes sense in the exchange.
+- Kept shared rotation and recent-history checks. Mixed append slots offer both formats while options remain. Added an offline test for scene integrity, format selection, retries and appends. The changes use the existing planning and writing calls.
+
+### Everyday speech and dialogue planning
+
+- Both dialogues in the January 1 issue concerned forms. The Bet review flagged the repeated passport answer, but the edited conversation still explained the same label several times. Planning now checks what each speaker needs after the first answer and favors different reasons to talk across the two dialogues. The Hebrew reviewer can revise related turns together and checks how they read in context.
+- Added examples of direct questions, short spoken replies and natural verb constructions. The shared topic guide asks where a learner could reuse the words. A paragraph containing only punctuation now counts as missing prose in the writing and review prompts. The January 1 Alef notice about Nof HaGalil had such a paragraph.
+- The January 1 run estimated $0.5785 for 144 requests. The changes use the existing calls and retry limits. The estimate covers one invocation. Validated archived content and ran 160 offline tests. No paid generation or deployment.
+
 ## 2026-12-31
 
 ### Scenario rotation

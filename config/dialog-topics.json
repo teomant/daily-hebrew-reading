@@ -1,0 +1,122 @@
+{
+  "family_friends": [
+    {"start": "A friend invites a guest to stay for dinner", "direction": "The guest has an early shift and is about to leave. The host offers to serve the food right away", "result": "The guest accepts and offers to set the table"},
+    {"start": "A sister asks why her brother never calls first", "direction": "He thought she was always busy with the baby. She misses their chats on the way home", "result": "He offers to call on his walk home tomorrow"},
+    {"start": "A friend asks why the other left the party so early", "direction": "The guest felt out of place and thought the host was too busy to notice", "result": "The host says they missed the guest and invites them over for coffee, just the two of them"}
+  ],
+  "neighbors_building": [
+    {"start": "A neighbor asks for quiet because she works nights", "direction": "The other is practicing a speech and needs to hear himself. They compare their schedules", "result": "He moves the practice to the afternoon"},
+    {"start": "A neighbor invites another to sit on the balcony for coffee", "direction": "The guest wants shade. Both balconies get the afternoon sun, but the courtyard has a big tree", "result": "They agree to take their coffee downstairs to the courtyard"},
+    {"start": "A neighbor asks who has been singing in the stairwell", "direction": "The other admits it was her and apologizes for the noise. The neighbor recognizes a song his father used to sing", "result": "He asks her to teach him the words"}
+  ],
+  "food_cooking": [
+    {"start": "A friend reaches for the last egg while making breakfast", "direction": "One wants an omelet, the other needs the egg for pancakes. The first admits the best part of an omelet is the cheese", "result": "They make pancakes and save the cheese for a sandwich"},
+    {"start": "A cook asks a friend to taste the soup", "direction": "The friend thinks it needs salt. The cook has already added some and suspects the soup is too hot to taste", "result": "They cool a spoonful and the friend changes their mind about the salt"},
+    {"start": "A daughter asks her father why he made so much dough", "direction": "He remembers how quickly the bread disappeared last time. She wants to teach her kids to make rolls tomorrow", "result": "They set aside half the dough for the children"}
+  ],
+  "food_service_orders": [
+    {"start": "A customer asks the barista for coffee to go", "direction": "The customer asks where to take a call. The barista points out a quiet table in the back", "result": "The customer stays and asks for a regular cup instead of a paper one"},
+    {"start": "A regular asks for the usual sandwich", "direction": "The server remembers two different orders. The customer describes the one they liked last time", "result": "The server recognizes the toasted one and offers the same filling"},
+    {"start": "Two friends sit down at a café after a long walk", "direction": "One wants a full meal. The other has already eaten but wants to keep talking", "result": "The hungry friend orders a meal and they agree to share dessert"}
+  ],
+  "supermarket_queues": [
+    {"start": "A shopper asks the fruit seller for peaches for a weekend trip", "direction": "The seller offers ripe peaches. The shopper wants to eat one now and save the rest for the journey", "result": "The seller helps choose a ripe peach and firmer ones for the trip"},
+    {"start": "A customer asks a baker for a loaf to take to a picnic", "direction": "The baker suggests slicing the loaf. The customer is making sandwiches for children who all want different fillings", "result": "They choose small rolls so each child can fill one"},
+    {"start": "A shopper offers to let someone with one item go ahead in the queue", "direction": "The other is waiting for a partner with a full cart. The shopper has a bus to catch", "result": "The shopper keeps their place and the other steps aside"}
+  ],
+  "shopping_returns": [
+    {"start": "A customer wants to exchange a gift for a larger size", "direction": "The shop assistant offers a bigger version. The customer says the sleeves are fine but the shoulders are tight", "result": "They try a different cut in the original size"},
+    {"start": "A buyer asks a seller if a secondhand table will fit in a small kitchen", "direction": "The seller demonstrates how the top opens. The buyer needs room for guests only on Fridays", "result": "They measure the table both ways and the buyer decides to take it"},
+    {"start": "A customer asks a sales assistant for a gift for a friend who loves coffee", "direction": "The assistant suggests a mug. The customer laughs because the friend already has a cupboard full of them", "result": "They choose coffee beans in a flavor the friend likes"}
+  ],
+  "transport_fares_routes": [
+    {"start": "A passenger asks a driver to let them know when to get off", "direction": "The driver mentions two stops near the market. The passenger wants the entrance near the bakery", "result": "They agree on a stop and a landmark to watch for"},
+    {"start": "Two friends are at a bus stop with a choice of routes", "direction": "The direct bus comes later. The other route involves a long walk and one friend has a heavy bag", "result": "They wait for the direct bus and share the load"},
+    {"start": "A passenger asks the next passenger if the window can be opened", "direction": "The other feels cold but notices the first passenger feels sick. They discuss opening the window just a little", "result": "They agree to swap seats and leave the window slightly open"}
+  ],
+  "driving_parking": [
+    {"start": "A driving instructor asks a learner to pull over", "direction": "The learner is nervous about parking between two cars. The instructor points out a quieter street nearby", "result": "They agree to start with an empty space on the quieter street"},
+    {"start": "A driver offers to take a colleague home", "direction": "The colleague worries about a detour. The driver is stopping at the same shopping center on the way", "result": "They agree on a lift as far as the center"},
+    {"start": "A driver asks a passenger to help with directions", "direction": "The passenger recognizes the street but the usual turn is blocked. They spot a familiar landmark ahead", "result": "They choose the next turn and the passenger guides the driver"}
+  ],
+  "delivery_customer_service": [
+    {"start": "A courier calls a customer from outside the building", "direction": "The customer can hear the courier but the doorbell is silent. They work out which entrance each is facing", "result": "The customer offers to meet the courier at the gate"},
+    {"start": "A customer asks a delivery worker to leave a new chair in the kitchen", "direction": "The worker notices the doorway is narrow. The customer remembers the kitchen has a second entrance through the balcony", "result": "They choose the wider entrance and clear the way"},
+    {"start": "A customer asks a florist to send flowers to a friend", "direction": "The florist asks what to put on the card. The customer wants to thank the friend without sounding formal", "result": "They settle on a short personal message"}
+  ],
+  "postal_parcels": [
+    {"start": "A sender asks a postal clerk for a box for a book", "direction": "The clerk offers a large one. The sender wants the book to stay still without wasting space", "result": "They find a smaller box and use the spare paper as padding"},
+    {"start": "A friend offers to post a birthday present for another", "direction": "The sender has wrapped it but forgot to put in the note. They discuss whether to open the package", "result": "They attach the note in an envelope on the outside"},
+    {"start": "A customer asks a postal clerk for help sending a letter abroad", "direction": "The clerk notices the address is incomplete. The customer has the full address on a phone but cannot read the small print", "result": "They enlarge the text and the customer copies the missing line"}
+  ],
+  "phone_internet": [
+    {"start": "A friend calls to ask why a voice message sounded so angry", "direction": "The sender was shouting over traffic. The listener thought the complaint was about them", "result": "The sender explains what happened and the friend laughs at the mix-up"},
+    {"start": "A caller asks a friend to repeat the name of a restaurant", "direction": "The name means nothing to the caller until the friend mentions a birthday dinner they had there", "result": "The caller recognizes the place and recommends the dish they had that night"},
+    {"start": "A parent calls a child to ask how a job interview went", "direction": "The child is on a crowded bus and cannot talk freely", "result": "They agree to talk later and the child shares one good sign"}
+  ],
+  "digital_accounts": [
+    {"start": "A friend asks for help sending a photo to a group", "direction": "The other notices a private message in the screenshot. The friend only wants to share the picture", "result": "They choose the original photo instead"},
+    {"start": "A friend asks for help making a video call to a relative", "direction": "The picture looks dark. The other notices the window is behind the caller and suggests turning around", "result": "They find a spot where the relative will be able to see the caller clearly"},
+    {"start": "A relative asks why the family video has no sound", "direction": "The other can hear it on their phone. They compare the two screens and find the mute button", "result": "They replay the part with the birthday song"}
+  ],
+  "housing_landlord": [
+    {"start": "A tenant asks a landlord about putting up shelves", "direction": "The landlord worries about holes in the wall. The tenant needs somewhere to keep books away from the floor", "result": "The landlord offers a spare bookcase and they agree where to put it"},
+    {"start": "A flatmate asks why the kitchen table is in the hallway", "direction": "The other is making room for guests. The hallway is too narrow for anyone to pass", "result": "They agree to bring the table back inside and borrow folding chairs"},
+    {"start": "A prospective tenant asks the current tenant whether the apartment is quiet during the day", "direction": "The current tenant mentions the street noise. The visitor works nights and needs to sleep in the morning", "result": "They check the bedroom facing the courtyard and the visitor hears the difference"}
+  ],
+  "home_repairs_utilities": [
+    {"start": "A resident asks a technician why the washing machine stopped mid-cycle", "direction": "The technician asks what was in the machine. The resident remembers trying to wash a heavy blanket on its own", "result": "They agree to try a cycle without the blanket and see whether the machine runs"},
+    {"start": "A resident asks a technician to check a noisy air conditioner", "direction": "The technician hears nothing at first. The resident demonstrates the setting that makes the noise", "result": "The technician can finally hear it and starts checking the unit"},
+    {"start": "A resident asks a technician to put a new socket beside the bed", "direction": "The technician asks where the bedside table will go. The resident realizes the bed will cover the spot they had in mind", "result": "They mark a place where the resident can reach the socket easily"}
+  ],
+  "work_pay": [
+    {"start": "A colleague asks for help with a few lines of a presentation just before lunch", "direction": "The other discovers that the slides need rewriting. They have a deadline and can only help with the opening", "result": "They agree to work on the opening together and leave the rest to the speaker"},
+    {"start": "A worker asks a manager about a change to the weekly schedule", "direction": "The manager thought the worker wanted mornings. The worker can do mornings only on certain days", "result": "They work out two mornings that suit both"},
+    {"start": "A colleague asks to switch desks for the day", "direction": "The other needs a quiet spot for a call. The first wants to sit by the window to draw a design", "result": "They agree to switch after the call"}
+  ],
+  "employment_jobs": [
+    {"start": "An interviewer asks a candidate why they want to change jobs", "direction": "The candidate likes the work but misses talking to people. The interviewer describes a day spent mostly alone", "result": "The candidate asks about a different role with more contact"},
+    {"start": "A candidate asks what a typical day looks like", "direction": "The interviewer mentions talking to customers. The candidate wants to know how much of the work is on the phone", "result": "The candidate explains why they prefer meeting customers in person and asks about working at the counter"},
+    {"start": "A new employee asks a colleague to show them around", "direction": "The colleague offers a full tour. The newcomer has a meeting in a few minutes and needs to find one room", "result": "The colleague offers to show the newcomer the meeting room now and give the tour later"}
+  ],
+  "school_childcare": [
+    {"start": "A parent asks a teacher why their child wants to stay home", "direction": "The teacher has noticed the child is quiet in a large group but chats easily in pairs", "result": "They agree to try a paired activity and compare notes afterward"},
+    {"start": "A parent asks a babysitter to pick up a child from school tomorrow", "direction": "The sitter can arrive early but has never met the teacher. The parent offers to introduce them by phone", "result": "They agree to make the introduction before pickup"},
+    {"start": "A teacher asks a parent if the child enjoys reading at home", "direction": "The parent says the child prefers comics. The teacher asks which characters keep the child interested", "result": "They choose a comic for the child to share with the class"}
+  ],
+  "health_appointments": [
+    {"start": "A patient calls a clinic about an appointment that clashes with work", "direction": "The receptionist offers a morning slot. The patient needs enough time to get there by bus", "result": "They find a time that works for the patient"},
+    {"start": "A patient asks the receptionist for a quiet place to wait", "direction": "The receptionist offers a chair outside. The patient is worried about missing the call to come in", "result": "They agree on a seat within earshot of the desk"},
+    {"start": "A patient asks a doctor for help remembering the important points after the visit", "direction": "The doctor suggests bringing a relative next time. The patient says the relative lives far away", "result": "They agree to include the relative by phone at the next visit"}
+  ],
+  "bills_taxes": [
+    {"start": "A housemate asks why the other stopped using the dryer", "direction": "The other explains how much the electricity bill has gone up. The first needs a clean shirt by morning", "result": "They agree to dry the shirt now and hang the rest outside"},
+    {"start": "A friend asks a housemate for their share of a household expense", "direction": "The housemate has already paid for another shared purchase. They compare the two amounts", "result": "They agree to transfer only the difference"},
+    {"start": "A housemate asks why the other wants to cancel the internet plan", "direction": "The other pays for a faster connection but still has trouble working in the bedroom. The first notices the signal is fine in the living room", "result": "They decide to try moving the router before changing the plan"}
+  ],
+  "personal_services": [
+    {"start": "A customer asks a hairdresser for a short cut", "direction": "The hairdresser asks how much time the customer spends styling it. The customer needs to tie it back at work", "result": "They agree on a length that still fits into a ponytail"},
+    {"start": "A customer asks a tailor to shorten a dress", "direction": "The tailor learns it will be worn with flat shoes. The customer has only heels on today", "result": "They pin the hem and agree to check the length with the flat shoes"},
+    {"start": "A customer asks a photographer for a picture to send to relatives", "direction": "The photographer suggests a formal pose. The customer wants a picture that looks like an ordinary day", "result": "They try a more relaxed pose and the customer picks a photo with a smile"}
+  ],
+  "travel_day_trips": [
+    {"start": "A traveler asks a hotel receptionist for a place to eat nearby", "direction": "The receptionist suggests a popular restaurant across town. The traveler has tired feet and wants something simple", "result": "The receptionist points out a closer place and describes how to reach it"},
+    {"start": "Two friends are deciding where to spend their last hour in town", "direction": "One wants to see the sea and the other wants to buy a gift", "result": "They choose the little shops along the waterfront"},
+    {"start": "A guest asks a host to recommend a walk", "direction": "The host suggests a steep path with a view. The guest wants to take a stroller", "result": "The host describes a gentler route with the same view"}
+  ],
+  "arts_events": [
+    {"start": "A friend asks why the other disliked the film", "direction": "One found the ending sad. The other thought the main character had finally made a good choice", "result": "They realize they understood the last scene differently and each gives a reason"},
+    {"start": "A visitor asks a friend why they stopped in front of a painting", "direction": "The friend recognizes a street from childhood. The visitor notices a shop that is still there", "result": "They identify the corner and plan to walk past it on the way home"},
+    {"start": "A concertgoer asks a friend if they know the song playing", "direction": "The friend remembers the tune from home but cannot name it", "result": "The friend recognizes the song at the chorus and tells the other who used to sing it at home"}
+  ],
+  "books_reading": [
+    {"start": "A reader asks a librarian for a book in easy Hebrew", "direction": "The librarian asks what the reader likes. The reader prefers a good story to a textbook", "result": "They choose a short novel and read the first lines together"},
+    {"start": "A friend asks for a borrowed book back", "direction": "The reader is almost finished. The friend needs it for a discussion tonight", "result": "They agree to lend it again after the discussion"},
+    {"start": "A friend asks why the other reads on the bus instead of listening to music", "direction": "The reader says a good book makes the ride feel shorter. The friend gets off after just three stops", "result": "The reader offers a collection of stories short enough for a single ride"}
+  ],
+  "sports_recreation": [
+    {"start": "A player asks a friend to come to the next basketball game", "direction": "The friend worries the group takes the game too seriously. The player recalls how nervous they both were the first time they played", "result": "The friend agrees to come if they can play on the same team"},
+    {"start": "A swimmer asks a friend to join a longer swim", "direction": "The friend is tired but wants to stay in the water", "result": "They choose a shorter route and agree on where to turn back"},
+    {"start": "A player asks a teammate to take a turn in goal", "direction": "The teammate is nervous about playing there. The first offers to show them where to stand", "result": "The teammate agrees to try for a few minutes and switch back if needed"}
+  ]
+}

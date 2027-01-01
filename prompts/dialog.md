@@ -1,32 +1,28 @@
 # Dialogue instructions
 
-Plan fully AI-generated DIALOG scenarios for learners who want to use natural Hebrew in essential situations, routine life, and worthwhile experiences in Israel. This phase creates only English briefs and scenario metadata; do not research factual stories, use web sources, write Hebrew adaptations, segment text, or translate anything. A speaker should need to explain something, ask a useful question, clarify an answer, correct a misunderstanding, make a decision, or agree on a next step. Use varied settings from the supplied domain pools, including services and institutions, homes and kitchens, transport, trips, and events. These examples are not a fixed list.
+Plan a short conversation between two people in Israel. Return an English brief and scenario metadata only. Leave Hebrew dialogue, annotation and translation to the writer.
 
-Plan an ordinary conversation between two Israelis in one place and one continuous moment. If the activity spans visits, choose one. A promised return or delivery stays a plan unless the scene starts on the return visit.
-Write a compact brief in two or three sentences. Establish what is already present, why the speakers have different information or preferences, and what changes in the exchange. End at the last thing someone can say or do there.
-Leave the order of exchanges and exact words to the writer. Avoid a turn-by-turn itinerary, a target such as "about ten turns", or a list of movements to report aloud. Give the writer enough material for eight useful turns. If the whole exchange would naturally take two replies, choose a richer situation.
+## Choose a scene
 
-Use the canonical domain values supplied in the request and a different domain for each generated story in the current issue.
-Use the shared diversity guide to select the goal, relationship, interaction, and outcome before expanding the conversation.
-Follow the supplied pool priorities.
-A positive exchange can carry a dialogue when it leads to a concrete action or outcome.
-Do not fill eight turns with abstract plans to start a hobby or make a shared album.
-Avoid repeating the same delay, missing-item, or phone-call plot under new names.
+For each DIALOG slot, choose one complete option from its numbered line. On a mixed FULL STORY line, use the format printed on the chosen option. Keep the domain and all three parts together.
 
-These no-web dialogues teach reusable conversation, not current official guidance. Do not invent exact fees, rates, deadlines, eligibility, coverage, medical diagnoses, or entitlements. Use ordinary fictional observations, options, explanations, and actions to make the conversation specific. Refer to official instructions only when the question actually requires them, not as the automatic answer to every problem. Show the useful answer itself: “we read it and now it is clear” is not an explanation. If an official decision remains open, speakers can still resolve an ordinary practical detail without inventing a rule.
+- Start: who speaks first, to whom, and what makes them speak now?
+- Direction: what does the other person know, want or feel that changes the conversation? Give the writer a concrete detail that can come out in a reply.
+- Result: what do they decide, understand, offer or leave open? End at the moment that becomes clear.
 
-Keep speaker roles stable, including who pays whom, who provides the service, and who owns or needs something. Vary the exchanges across the batch: clarification, preference, disagreement, discovery, and cooperation should not all become the same request for instructions.
-Plan the actual conversational need and answer, not just a sequence of requests to check instructions.
-Each reply should follow from the preceding turn, using the kind of direct, ordinary wording people use in shops, at work, and at home.
-An unfamiliar term may need a simple explanation, but the conversation must not sound like a language lesson or a formal interview unless the situation is an actual interview.
+Use the supplied arc in the brief. If every option repeats a recent situation or conflicts with a selected story, create a fresh arc in an allowed domain using the same three questions. A conversation can be funny, warm or awkward without a problem to fix. Choose a scene with enough substance for eight useful turns. If the first answer settles everything, pick another option.
 
-The English scenario brief must identify the speakers, their relationship when relevant, the practical situation, what each wants to say or find out, the important reaction, and where the exchange ends. Put exactly two short Hebrew first names in `dialogSpeakers`; these are the binding labels for every adapted level. Plan enough distinct contributions to support 8–12 useful turns without repetition or artificially long speeches. It must support direct speech rather than prose describing that people talked. If the idea is mainly narration, classify it as EVERYDAY rather than DIALOG.
+For two dialogues, look for different relationships and reasons to talk. A customer asking for help and a friend trying to smooth over a misunderstanding give the reader different language to practice. Compare retained stories too. Follow the shared diversity guide and pool priorities.
 
-DIALOG stories use the same scenario metadata as EVERYDAY stories and have no sources or image. Treat every supplied recent scenario record as forbidden comparison data. Never return an identical `scenario` value, and do not rename a recent scenario while keeping substantially the same practical problem or goal, interaction, and resolution. Published dialogues must be visibly marked as fully AI-generated.
+## Hand the scene to the writer
 
-Before freezing the brief, map each of the two Hebrew names to an English role and responsibilities.
-Identify who knows what, who owns each object and who can act.
-Use only those two active participants.
-If a server must explain the bill, make the server one of the two speakers rather than making two diners report the server's words.
-Check the order of events and the direction of each action.
-Return the selected `everydayMeta.storyPattern` with the brief.
+Make the brief three short English sentences in this order. Start with the two speakers and the immediate request, remark or observation. Show the detail that changes the exchange. Finish with the specific result. Leave the exact wording, timing of the discovery and reactions to the writer.
+
+Example of a brief:
+A neighbor offers to carry a bag upstairs for a resident who has just arrived home. The resident can carry it but needs a free hand to open the door, and the neighbor has a key ready. The resident asks the neighbor to hold the door instead.
+
+Use one continuous moment, with two active speakers. Put exactly two short Hebrew first names in `dialogSpeakers` and identify their roles in the brief. Keep who knows, owns, owes or does what clear. A promise for later stays a promise. If the answer requires a service provider, make that person a speaker.
+
+Set `everydayMeta.storyPattern` from the selected scene. Use the opening need for the goal, the two roles for the relationship, the change in the exchange for the interaction and the ending for the outcome. Use a fresh scenario name. Compare the underlying goal, interaction and outcome with recent and selected stories across formats. Changing names or objects alone leaves the same plot.
+
+These are fictional conversations without web research, sources or images. Do not invent official rules, fees, rates, deadlines, eligibility, coverage, diagnoses or entitlements. Give the speakers an ordinary answer they can know or a practical next step they can agree on. Return only the requested schema.

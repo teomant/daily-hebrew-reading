@@ -20,6 +20,8 @@ class ScenarioTopicRotation:
         target: date,
         ranked_domains: dict[str, list[str]],
         existing_story_ids: tuple[str, ...] = (),
+        *,
+        dialog_topics: dict | None = None,
     ) -> None:
         self.domain_pool = {
             domain: pool for pool, domains in ranked_domains.items() for domain in domains
@@ -30,6 +32,15 @@ class ScenarioTopicRotation:
         self.domain_offers: Counter[str] = Counter()
         self.group_offers: Counter[str] = Counter()
         ordered_groups = list(groups.items())
+        for domain, scenes in (dialog_topics or {}).items():
+            ordered_groups.append((f"dialog:{domain}", {
+                "domain": domain,
+                "formats": ["dialog"],
+                "topics": [
+                    f"Start: {scene['start']}. Direction: {scene['direction']}. Result: {scene['result']}."
+                    for scene in scenes
+                ],
+            }))
         seed = f"{target}:{existing_story_ids}"
         Random(seed).shuffle(ordered_groups)
         self.available: list[ScenarioTopic] = []
@@ -45,14 +56,18 @@ class ScenarioTopicRotation:
     def guidance(self, slots: list[str], used_domains: set[str]) -> str:
         lines = []
         for index, story_format in enumerate(slots, 1):
-            eligible_formats = ("everyday", "dialog") if story_format == "full story" else (story_format,)
+            eligible_formats = {"everyday", "dialog"} if story_format == "full story" else {story_format}
             options: list[ScenarioTopic] = []
             option_pools = set()
             option_domains = set()
             for _ in range(3):
+                # An append can choose either format. Offer one of each before a third option.
+                remaining_formats = eligible_formats
+                if story_format == "full story" and len(options) == 1:
+                    remaining_formats = eligible_formats.difference(options[0].formats)
                 candidates = (
                     topic for topic in self.available
-                    if any(value in topic.formats for value in eligible_formats)
+                    if remaining_formats.intersection(topic.formats)
                 )
                 topic = min(
                     candidates,
@@ -75,7 +90,11 @@ class ScenarioTopicRotation:
                 option_pools.add(self.domain_pool.get(topic.domain))
                 options.append(topic)
             if options:
-                alternatives = " | ".join(f"[{option.domain}] {option.text}" for option in options)
+                alternatives = " | ".join(
+                    f"[{option.formats[0].upper()} {option.domain}] {option.text}"
+                    if story_format == "full story" else f"[{option.domain}] {option.text}"
+                    for option in options
+                )
                 lines.append(f"- {story_format.upper()} {index}: {alternatives}")
         if not lines:
             return ""

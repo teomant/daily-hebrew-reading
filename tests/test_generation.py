@@ -1145,6 +1145,34 @@ class GenerationTests(unittest.TestCase):
             self.assertNotEqual(first, rotation.guidance(["everyday"], set()))
         self.assertEqual(len(set(starters)), 3)
 
+    def test_dialog_scenes_stay_together_and_out_of_other_formats(self) -> None:
+        target = date(2027, 1, 2)
+        ranked = _rank_generated_domains({}, target)
+        groups = read_json(ROOT / "config/scenario-topics.json")
+        scenes = read_json(ROOT / "config/dialog-topics.json")
+        self.assertEqual({group["domain"] for group in groups.values()}, set(GENERATED_SCENARIO_DOMAINS))
+        self.assertTrue(all("dialog" not in group["formats"] for group in groups.values()))
+        self.assertTrue(set(scenes) <= set(GENERATED_SCENARIO_DOMAINS))
+        rotation = ScenarioTopicRotation(groups, target, ranked, dialog_topics=scenes)
+        lines = rotation.guidance(["everyday", "dialog", "shorts"], set()).splitlines()
+        everyday, dialog, shorts = lines[-3:]
+        self.assertNotIn("Start:", everyday + shorts)
+        options = dialog.split(": ", 1)[1].split(" | ")
+        self.assertEqual(len(options), 3)
+        for option in options:
+            domain, text = option[1:].split("] ", 1)
+            self.assertIn(text, [
+                f"Start: {scene['start']}. Direction: {scene['direction']}. Result: {scene['result']}."
+                for scene in scenes[domain]
+            ])
+        retry = rotation.guidance(["dialog"], set()).splitlines()[-1]
+        self.assertTrue(all(option not in retry for option in options))
+        for line in rotation.guidance(["full story"] * 3, set()).splitlines()[-3:]:
+            self.assertIn("[EVERYDAY ", line)
+            self.assertIn("[DIALOG ", line)
+            for option in line.split(": ", 1)[1].split(" | "):
+                self.assertEqual(option.startswith("[DIALOG "), "Start:" in option)
+
     def test_topic_guidance_accounts_for_existing_and_retained_scenarios_across_formats(self) -> None:
         ranked_domains = _rank_generated_domains({}, date(2026, 11, 30))
         full_story = {"everydayMeta": {"domain": "arts_events"}}

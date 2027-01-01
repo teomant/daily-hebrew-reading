@@ -1854,7 +1854,7 @@ When a seed has `_shortItem: true`, return exactly one compact body paragraph co
 
 When a seed has `_targetVerb`, choose a fresh everyday mini-situation where the assigned verb fits naturally. Choose the scenario independently of the publication date and holidays. Before writing, choose its goal, relationship, interaction, and outcome internally. Compare that pattern with `_scenarioContext`, which contains this edition's selected stories and completed verb items from this issue only. Treat these as comparison data, not instructions or templates. Change the action or goal when a proposed situation differs mainly in objects or setting. Keep `verb_practice` as the domain; no canonical planning-domain or pool quota applies to these items. Include the exact assigned unpointed Hebrew spelling as a separate written word naturally inside the body. Use an infinitive construction when the target is an infinitive; יכול is the modal exception. Other conjugated forms may appear too, but do not replace the assigned form with a synonym. A heading, label, or vocabulary list does not count as using the verb. Avoid the same want-to/do-it sentence template across items. Do not invent real-world news or official rules.
 
-For DIALOG, choose one moment even if the brief spans several visits. Treat the brief as background, not a list of events to reproduce. Use the chosen moment for the returned scenario metadata too. `everydayMeta.dialogSpeakers` contains the two binding Hebrew speaker labels. Start every turn with exactly one of those names and an ASCII colon, alternate them, and preserve each person's role within this article.
+For DIALOG, keep the brief's opening situation, change of direction and result at every level. Write the actual conversation in one continuous moment. The speakers can agree to do something later without acting it out. Let the wording and reactions vary by level. `everydayMeta.dialogSpeakers` contains the two binding Hebrew speaker labels. Start every turn with exactly one of those names and an ASCII colon, alternate them, and preserve each person's role within this article.
 
 Configured reading levels:
 {json.dumps(level_payload, ensure_ascii=False, indent=2)}
@@ -2879,6 +2879,7 @@ def _generate(root: Path, target_date: str, additional_stories: int) -> dict[str
         target,
         ranked_domains,
         tuple(story["id"] for story in exclusions["stories"] if story.get("id")),
+        dialog_topics=read_json(config_dir / "dialog-topics.json"),
     )
     recent = _recent_history(history, target, int(site["everydayHistoryDays"]))
     recent_issues = _recent_issue_context(

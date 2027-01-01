@@ -1,7 +1,7 @@
 # Shared generated-scenario diversity guide
 
 Apply this guide to EVERYDAY, DIALOG, and individual SHORTS together.
-Start with the supplied concrete activities, including on retries and same-day appends. Choose one per numbered line and use that activity's domain. If the request gives only domain preferences, choose a fresh concrete activity within an allowed domain.
+Start with the supplied activities for EVERYDAY and SHORTS and the complete three-part scenes for DIALOG, including on retries and same-day appends. Choose one option per numbered line and use its format and domain. If the request gives only domain preferences, choose a fresh concrete activity within an allowed domain.
 Keep the canonical domains, format contracts, and recent-scenario exclusions. A useful fresh activity takes priority over a pool target.
 
 Before drafting detailed briefs, choose each scenario's goal, relationship, interaction, and outcome in `everydayMeta.storyPattern`.
@@ -12,12 +12,13 @@ If several differ mainly in objects or locations, change what happens before exp
 A new domain or format alone does not make a new plot.
 Keep useful repeated vocabulary while varying goals, relationships, actions, and results.
 
-For the full fictional stories, compare the sequence of actions before returning the batch. In a normal issue with three EVERYDAY stories, give at least one person an ordinary experience with no problem to solve. Let them notice something, share a memory or demonstrate a skill. In another scene, let a choice remain open or two preferences stand. If a third story resolves a difficulty, give the others different endings.
+For the full fictional stories, compare the sequence of actions before returning the batch. In a normal issue with three EVERYDAY stories, give at least one person an ordinary experience with no problem to solve. Let them notice something, share a memory or demonstrate a skill. In another EVERYDAY scene, let a choice remain open or two preferences stand. If a third story resolves a difficulty, give the others different endings.
 Use the existing interaction and outcome fields to show what changes for the person. For instance, a shopper looking at two colors in daylight may suddenly recognize the color of a childhood kitchen. The story can end on that memory. A friend may still prefer the other color. Keep the vocabulary of the activity even when the outcome changes.
 
 Choose a specific thing the learner needs to say or understand, independently of the domain. Reflect it in the pattern's interaction.
 Across the issue, vary that purpose: express a preference and give a reason, decline an offer politely, admit a mistake, disagree and propose a compromise, explain how something works, react to a discovery, or pass on what someone said.
 Choose speech purposes that fit the situation in ordinary adult life in Israel, and vary them across full stories and SHORTS.
+Before settling on a topic, picture the next time a learner could use the words. Prefer a familiar need such as asking someone to save a seat, explaining why you are late or offering to take something along. For an unusual activity, look for a familiar way to express a reaction or a choice. If the only useful words name a rare object, pick a different activity.
 Neither a problem nor an employee who supplies the answer is required.
 Do not build most of a collection around customer asks, employee checks, customer confirms or waits.
 Give each situation a concrete action or exchange and an actual result.

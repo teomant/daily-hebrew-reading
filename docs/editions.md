@@ -36,12 +36,14 @@ Luna uses medium reasoning for discovery, research, planning, writing and full w
 Alef Plus SHORTS and VERBS rotate the suggested time of the main action. The date offsets the starting point in a sequence of five present, three past and two future suggestions per ten items. The writer may choose another tense when the scene calls for it.
 EVERYDAY, DIALOG, and SHORTS keep the activity in the brief and the selected goal, relationship, and communicative purpose from `everydayMeta.storyPattern`.
 When a seed has no pattern metadata, use the goal and interaction in its brief.
-Details, complications, useful answers, and outcomes may differ by level.
+EVERYDAY and SHORTS may vary details, complications, useful answers and outcomes by level.
+For DIALOG, choose one scene from the dialogue catalog. Carry the opening situation, change of direction and result into the English brief. Each edition writes its own Hebrew conversation around those three parts.
 Keep the topic domain and the planned dialogue participants and roles.
+In EVERYDAY, a useful question can appear in the speaker's own words. In DIALOG, a short reply can rely on the preceding question for context, including at Alef. Check familiar combinations of verbs, objects and prepositions in all formats.
 Simplify the language without replacing the selected activity with a generic plot.
 Return the actual English brief and scenario metadata for the finished fictional article.
 Record each edition's scenario in repetition history.
-Compare the existing story patterns across formats. Each fictional edition may change the viewpoint, reaction or ending while keeping the selected activity and the speakers’ roles.
+Compare the existing story patterns across formats. Each fictional edition may change the viewpoint or reaction while keeping the selected activity and the speakers’ roles.
 The archive and its index and scenario history start on December 1, 2026. Offline tests use the separate legacy fixture.
 Past archived records without an edition remain valid and continue to inform topic selection.
 

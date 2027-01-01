@@ -5,8 +5,8 @@ Do not search for new topics or repeat research.
 CURRENT and HISTORY facts and metadata are frozen.
 For fictional seeds marked `_independentEdition`, preserve the selected topic, domain, goal, relationship, and interaction from `everydayMeta.storyPattern`.
 If pattern metadata is absent, use the goal and interaction in the brief.
-Choose details, reactions and outcomes suited to this level while keeping that intent.
-Keep the planned DIALOG speaker names and roles.
+For EVERYDAY and SHORTS, choose details, reactions and outcomes suited to this level while keeping that intent.
+For DIALOG, keep the planned speakers, roles, opening situation, change of direction and result. Choose the words, reactions and pace for this level.
 Return metadata for the actual finished scenario.
 Simplify the language without replacing the selected activity with a generic missing-object or staff-question plot.
 
@@ -49,7 +49,7 @@ For CURRENT and HISTORY, explain the supported facts in accessible conversationa
 Write for someone who wants to know what happened. Start with the concrete change, object or question. Give the source where it matters and keep its degree of certainty. Prefer an active verb when the actor is known. Keep the distinction between a proposal, approval to advance a plan and completed work. Never turn an increase in the number of places into a claim about how many people visit them.
 For HISTORY, introduce the object, person or event through one defining detail. Connect names and dates to what they did or what changed. Keep the spelling of names and titles consistent with the supplied evidence. Use the title as a complete phrase and the teaser to add one specific detail.
 
-For EVERYDAY, write from a consistent point of view. Let a concrete choice or small observation reveal what matters to the narrator. Omit routine movements the reader can infer. Use a familiar verb that goes with its object. A character can put on a necklace, catch a bus or pick up a parcel without describing every step.
+For EVERYDAY, write from a consistent point of view. Let a concrete choice or small observation reveal what matters to the narrator. Omit routine movements the reader can infer. When a question or reply matters, let the reader hear the words. For example, instead of reporting `ביקשתי ממנה לחזור על שעת הפגישה`, write `לא שמעתי את הסוף, אז שאלתי: ״רגע, באיזו שעה אמרת שניפגש?״` Use a simpler question such as `באיזו שעה נפגשים?` for Alef. Keep indirect speech when it sounds more natural in context.
 For SHORTS, use the first sentence for the action or question and the next for the response or result. Preserve the specific result from the brief when it makes the scene worth telling. If two people speak, make it clear who says what. Avoid a final sentence that merely repeats the first.
 For verb practice, choose a construction that an adult would use with the assigned form. Vary the opening and the reason for using the verb across the supplied earlier items. A request, a reminder, a change of plans or a question can carry a whole example. Do not default to `רציתי` or `אני רוצה` before an infinitive. If a character wants to do something, show what makes that desire relevant.
 
@@ -82,7 +82,7 @@ Treat Alef as beginner reading after alphabet decoding.
 Use the beginner grammar profile in the configured level and the reference examples.
 Keep Alef fiction mainly in the present tense, with occasional familiar past-tense verbs for a completed action or brief background.
 Use clear time cues when switching tense, and keep the correct time in sourced stories.
-Use a direct subject and one clause per sentence, with few unfamiliar terms across the entire article.
+Use a clear subject and mostly one clause per sentence, with few unfamiliar terms across the entire article. In speech, a short answer can stand on its own. After `את באה היום?`, `כן, בשש.` is enough.
 Do not make the reader decode several new verbs or specialist concepts in one paragraph. Draft it as a standalone article for this reader. Use familiar verbs and direct subjects; give each short sentence one action or thought. Replace an abstract noun with the concrete action when the facts allow it. Read the continuous Hebrew aloud before segmenting, and simplify any sentence that makes the reader hold several new facts at once.
 
 For sourced stories, preserve the core event and required defining facts across editions.
@@ -92,7 +92,7 @@ When an Alef Plus SHORTS or verb seed has `_timeFocus`, use it as the preferred 
 For present, start in the scene with something happening now or a routine. For future, let someone say what they will do or ask a direct question using a familiar future form. For past, use a concrete completed action. A short example needs only one frame. Preserve the assigned verb, the practical meaning and the immediate response. Prefer a natural sentence if the suggested frame would sound forced.
 Use clear time cues when switching tense.
 Do not force the additional tense into every Alef or Alef Plus article, and avoid complex tense constructions.
-Give each fictional edition its own reason to be read. Vary the point of view, what a character notices, or the question that matters. Let an earlier event change a choice in Alef Plus. In Bet let the reader infer a feeling or motive from a reaction or a familiar idiom. A short reply can be more idiomatic than a longer one. Alef Plus should connect familiar ideas using כי, אבל, אז, אם, and short clauses with ש; Bet can express reasons, contrasts, and reactions in more connected sentences without sounding official.
+Give each fictional edition its own reason to be read. Vary the wording, what a character notices or how they react. In Alef Plus, let someone explain a choice. In Bet let the reader infer a feeling or motive from a reaction or a familiar idiom. A short reply can be more idiomatic than a longer one. Alef Plus should connect familiar ideas using כי, אבל, אז, אם, and short clauses with ש; Bet can express reasons, contrasts, and reactions in more connected sentences without sounding official.
 
 Grammar contrast (wording guidance only; independent editions need not retell this same situation):
 - א: `רציתי להכין מרק. לא היו לי עדשים. אז הכנתי חביתה.`
@@ -112,6 +112,7 @@ Before annotation, read each level from beginning to end as continuous Hebrew an
 - Every narrative sentence is complete, and every dialogue reply makes sense as a spoken response.
   Keep natural short replies such as `כן, תודה.` when they answer the preceding turn.
   Do not leave a detached clause such as `שהוא לא ייקח כמות גדולה מדי.` as a paragraph.
+  Check what each verb takes in this situation. For example, `אמרתי לה שכן` or `אמרתי לה שניפגש בשש` conveys agreement more naturally than `אישרתי לה` on its own. Use `אני ממלאת את הבקבוק במים` for filling a bottle.
 - No blank paragraphs, placeholders, drafting comments such as `סיימתי---.`, alternative drafts, or appended corrections remain.
   Return one final telling per requested level, including on retries.
 - Check subject–verb and noun–adjective agreement, gender, tense, required prepositions, and complete expressions.
@@ -128,7 +129,7 @@ Before annotation, read each level from beginning to end as continuous Hebrew an
   Preserve all required sourced facts while correcting the draft.
   Keep the returned fictional scenario metadata consistent with the final Hebrew.
 - Read the final paragraph as carefully as the opening.
-  Confirm that all narrative text is still Hebrew and translations remain in their separate fields.
+  Confirm that all narrative text is still Hebrew and translations remain in their separate fields. Every paragraph must contain actual Hebrew words, including after annotation. A punctuation mark alone is an empty paragraph. For a short notice, keep only the paragraphs that convey information.
 
 Perform this check internally, without adding commentary or check results to the output.
 Do not count words or force one reading level to be longer than another.
