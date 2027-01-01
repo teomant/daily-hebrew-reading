@@ -39349,6 +39349,1319 @@
         "outcome": "Agree on a nearby same-side pull-in and prepare for the passenger to get out"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "accountant-notes-shared-use-expense",
+      "domain": "bills_taxes",
+      "scenario": "noting_both_work_and_home_uses_of_a_desk_lamp",
+      "lexicalThemes": [
+        "receipts",
+        "work and home",
+        "personal records"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "both",
+        "use",
+        "note"
+      ],
+      "brief": "A customer asks her accountant what to write beside a receipt for a desk lamp she uses both at work and at home. The accountant suggests a plain note, and she writes “for work and home” beside the receipt.",
+      "storyPattern": {
+        "goal": "Record that one purchase has both work and home uses in personal notes",
+        "relationship": "Customer asking her accountant about a shared-use purchase",
+        "interaction": "The customer asks what to write beside the receipt, and the accountant suggests a plain note naming both uses",
+        "outcome": "The customer writes “for work and home” beside the receipt"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "shopper-checks-single-replacement-clasp",
+      "domain": "shopping_returns",
+      "scenario": "shopper_checks_whether_a_single_replacement_clasp_is_available",
+      "lexicalThemes": [
+        "shopping",
+        "replacement parts",
+        "matching"
+      ],
+      "targetVocabulary": [
+        "clasp",
+        "part",
+        "match",
+        "holes"
+      ],
+      "brief": "At a hardware shop, a shopper shows the assistant the broken clasp from her lunch box and asks if she can buy just one replacement. The assistant places a matching clasp beside it, and she sees that the holes line up.",
+      "storyPattern": {
+        "goal": "Find a single replacement part for a broken household item",
+        "relationship": "Shopper and hardware shop assistant",
+        "interaction": "The shopper asks whether the part is sold separately, and the assistant compares a matching piece with the broken one",
+        "outcome": "The shopper sees that the holes line up"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "walker-notices-path-after-rain",
+      "domain": "nature_outdoors",
+      "scenario": "a_walker_notices_a_green_leaf_on_a_familiar_path_after_rain",
+      "lexicalThemes": [
+        "rain",
+        "walking path",
+        "outdoor details"
+      ],
+      "targetVocabulary": [
+        "familiar",
+        "rain",
+        "wet",
+        "leaf"
+      ],
+      "brief": "A walker takes a familiar path through a park after the first rain. The rain washes dust from the stones and darkens the soil, making a bright green leaf stand out on the wet path.",
+      "storyPattern": {
+        "goal": "Notice a fresh visual detail on a familiar outdoor route",
+        "relationship": "Walker experiencing a familiar path alone",
+        "interaction": "Look closely at how the first rain changes the path",
+        "outcome": "A bright green leaf stands out against the dark wet stones"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "rider-compares-two-helmet-fits",
+      "domain": "sports_recreation",
+      "scenario": "rider_compares_two_helmet_fits_by_moving_her_head",
+      "lexicalThemes": [
+        "cycling",
+        "equipment",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "helmet",
+        "try on",
+        "level",
+        "slip"
+      ],
+      "brief": "A rider tries on two helmets at a bike shop and turns her head from side to side in each. One stays level, while the other slips toward her eyebrow, so she returns the slipping helmet to the shelf.",
+      "storyPattern": {
+        "goal": "Choose between two helmets by checking how each sits during movement",
+        "relationship": "Rider choosing equipment for herself",
+        "interaction": "Try on each helmet and turn her head to compare how they stay in place",
+        "outcome": "Keep the level-fitting helmet and return the one that slips"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "customer-shows-stylist-natural-hair-fall",
+      "domain": "personal_services",
+      "scenario": "customer_shows_stylist_natural_hair_fall",
+      "lexicalThemes": [
+        "haircut",
+        "styling",
+        "appearance"
+      ],
+      "targetVocabulary": [
+        "hair",
+        "dry naturally",
+        "part",
+        "mirror"
+      ],
+      "brief": "At a salon, a customer shows her stylist that her hair falls to the left when it dries naturally. She points out the part with her fingers; the stylist combs her damp hair that way, and she sees its shape in the mirror.",
+      "storyPattern": {
+        "goal": "Show a stylist how the customer's hair falls naturally",
+        "relationship": "Customer and hairstylist during a salon visit",
+        "interaction": "The customer explains that her hair falls to the left as it dries naturally and shows the part with her fingers",
+        "outcome": "The stylist combs the damp hair to the left, and the customer sees its shape in the mirror"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "resident-reports-glass-by-playground",
+      "domain": "municipal_services",
+      "scenario": "resident_points_out_broken_glass_near_the_small_slide",
+      "lexicalThemes": [
+        "playground",
+        "public space",
+        "reporting a hazard"
+      ],
+      "targetVocabulary": [
+        "broken glass",
+        "beside",
+        "small slide",
+        "bright marker"
+      ],
+      "brief": "A resident points out broken glass beside the small slide to a municipal worker, who places a bright marker beside it.",
+      "storyPattern": {
+        "goal": "Make broken glass beside a playground visible to a worker",
+        "relationship": "Resident and municipal worker near a playground",
+        "interaction": "The resident points out the broken glass and identifies its location beside the small slide",
+        "outcome": "The worker places a bright marker beside the glass"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "hikers-agree-who-stays-with-bags",
+      "domain": "nature_outdoors",
+      "scenario": "hiking_break_dana_stays_with_bags_while_friend_refills_bottle",
+      "lexicalThemes": [
+        "hiking",
+        "shared belongings",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "bags",
+        "stay with",
+        "refill",
+        "tap"
+      ],
+      "brief": "During a hiking break, the narrator asks Dana to stay with their bags while she walks to the tap to fill her bottle. Dana sits beside the bags as the narrator heads to the tap.",
+      "storyPattern": {
+        "goal": "Leave the shared bags attended while one hiker steps away briefly",
+        "relationship": "Two companions taking a break on a hike",
+        "interaction": "One hiker asks Dana to stay with the bags while she fills her bottle",
+        "outcome": "Dana sits beside the bags as her companion walks to the tap"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "potato-stamp-prints-letters-backwards",
+      "domain": "creative_hobbies",
+      "scenario": "adult_makes_a_potato_stamp_and_checks_the_backwards_print",
+      "lexicalThemes": [
+        "crafts",
+        "printing",
+        "letters"
+      ],
+      "targetVocabulary": [
+        "potato",
+        "stamp",
+        "press",
+        "backwards"
+      ],
+      "brief": "At her kitchen table, an adult carves the word שלום into a potato and presses it onto paper. The print comes out backwards, so she lifts the page toward the light to look at it.",
+      "storyPattern": {
+        "goal": "Make a simple letter stamp from a potato",
+        "relationship": "Adult trying a hands-on craft independently",
+        "interaction": "Carve a word into the potato and press it onto paper",
+        "outcome": "The printed word appears backwards, and she looks at the page in the light"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "library-worker-places-arabic-books-on-shelf",
+      "domain": "community_activities",
+      "scenario": "visitor_offers_an_arabic_book_to_a_library_worker",
+      "lexicalThemes": [
+        "library",
+        "books",
+        "languages"
+      ],
+      "targetVocabulary": [
+        "library",
+        "book",
+        "Arabic",
+        "shelf"
+      ],
+      "brief": "At a library, a visitor asks a worker whether the library accepts books in Arabic. The visitor offers a book, and the worker accepts it and places it on a small shelf for Arabic books.",
+      "storyPattern": {
+        "goal": "Pass along a book in Arabic to a library",
+        "relationship": "A visitor offers a book to a library worker, who receives it",
+        "interaction": "The visitor asks whether the library accepts books in Arabic, and the worker answers yes and takes the offered book",
+        "outcome": "The worker places the book on a small shelf for Arabic books"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "gym-users-take-turns-on-exercise-machine",
+      "domain": "sports_recreation",
+      "scenario": "two_gym_users_agree_to_take_turns_on_the_same_exercise_machine",
+      "lexicalThemes": [
+        "gym",
+        "sharing equipment",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "machine",
+        "take turns",
+        "set",
+        "step aside"
+      ],
+      "brief": "Two gym users want the same exercise machine. One asks if they can take turns after each set. The other agrees and steps aside so the first can begin.",
+      "storyPattern": {
+        "goal": "Share one exercise machine when two people want to use it",
+        "relationship": "Two gym users waiting for the same equipment",
+        "interaction": "One user asks if they can take turns after each set, and the other agrees",
+        "outcome": "The second user steps aside as the first starts a set"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "neighbor-plays-next-song-with-street-band",
+      "domain": "arts_events",
+      "scenario": "dalia_recognizes_her_neighbor_in_a_street_band_and_stays_for_the_next_song",
+      "lexicalThemes": [
+        "street music",
+        "neighbors",
+        "live performance"
+      ],
+      "targetVocabulary": [
+        "recognize",
+        "band",
+        "next song",
+        "beat"
+      ],
+      "brief": "At a street corner, Dalia recognizes her neighbor playing with a band. She waves between songs, then stays by the curb and taps her foot as the drummer counts in the next tune.",
+      "storyPattern": {
+        "goal": "Enjoy another song after spotting a familiar face in a street band",
+        "relationship": "Passerby and neighbor performing with a band",
+        "interaction": "Recognize the neighbor, wave between songs, and stay to listen",
+        "outcome": "The next tune starts, and Dalia taps her foot by the curb"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "family-compares-names-for-lentil-rice-dish",
+      "domain": "food_cooking",
+      "scenario": "partners_make_lentils_and_rice_and_compare_their_families_names_for_the_dish",
+      "lexicalThemes": [
+        "family food traditions",
+        "ingredients and cooking",
+        "names for familiar dishes",
+        "sharing memories"
+      ],
+      "targetVocabulary": [
+        "lentils",
+        "rice",
+        "onions",
+        "pot",
+        "slice",
+        "stir",
+        "recipe",
+        "serve",
+        "family name",
+        "taught me"
+      ],
+      "brief": "A woman and her partner make lentils and rice together. They compare the different names their families use for the dish and share who taught them to prepare it. They serve it while keeping both names in use.",
+      "storyPattern": {
+        "goal": "Compare the names different families use for one familiar dish",
+        "relationship": "Two adult partners cooking a meal together",
+        "interaction": "Ask what the other family calls the dish, explain a different family name, and share how the recipe was learned",
+        "outcome": "Serve the dish while keeping both family names as part of the shared conversation"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "call-cuts-out-in-apartment-stairwell",
+      "domain": "phone_internet",
+      "scenario": "a_friend_repeats_the_meeting_time_after_a_call_cuts_out_in_the_stairwell",
+      "lexicalThemes": [
+        "phone calls",
+        "connection problems",
+        "apartment buildings",
+        "clarifying plans",
+        "recycling"
+      ],
+      "targetVocabulary": [
+        "call",
+        "signal",
+        "stairwell",
+        "floor",
+        "cut out",
+        "hang up",
+        "repeat",
+        "meeting time",
+        "plastic bottles"
+      ],
+      "brief": "A woman’s phone call with a friend cuts out in the apartment stairwell while she is taking plastic bottles to the bin. She goes back to her floor, explains that she did not hang up and asks her friend to repeat their meeting time. After hearing the plan, she continues downstairs with the bottles.",
+      "storyPattern": {
+        "goal": "Finish confirming a plan when a call cuts out in one spot",
+        "relationship": "Two friends arranging to meet",
+        "interaction": "Explain that the call drops in the stairwell and ask for the meeting time again",
+        "outcome": "Hear the meeting time and place from the floor where the call is clear, then continue downstairs with the bottles"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "reader-reconsiders-a-literal-image-in-a-novel",
+      "domain": "books_reading",
+      "scenario": "Two friends reread an image in a translated novel",
+      "lexicalThemes": [
+        "reading fiction",
+        "first impressions",
+        "understanding a passage",
+        "sharing a reaction"
+      ],
+      "targetVocabulary": [
+        "רומן",
+        "מתורגם",
+        "משפט",
+        "סוחב",
+        "דמיינתי",
+        "קטע",
+        "דואג",
+        "משפחה",
+        "תמונה",
+        "בראש"
+      ],
+      "brief": "After reading a translated novel, a woman tells a friend she first imagined a literal house on a man's back. They reread the surrounding passage, and she understands that the image describes his care for his family, though the picture stays in her mind.",
+      "storyPattern": {
+        "goal": "Explain an initial literal interpretation and reconsider a vivid passage",
+        "relationship": "Two friends who have both read the same novel",
+        "interaction": "Describe the first impression, look at the surrounding words together, and share a revised interpretation",
+        "outcome": "Understand the image as describing care for the man's family while keeping the original picture in mind"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "liat-reports-a-change-in-work-hours",
+      "domain": "social_benefits",
+      "scenario": "liat_reports_a_reduction_in_daily_work_hours_at_the_service_counter",
+      "lexicalThemes": [
+        "reporting a change",
+        "work schedule",
+        "explaining dates and hours",
+        "clarifying what is known"
+      ],
+      "targetVocabulary": [
+        "work hours",
+        "schedule",
+        "decrease",
+        "employer note",
+        "date",
+        "current hours",
+        "report",
+        "estimate",
+        "field",
+        "decision"
+      ],
+      "brief": "At the benefits-service counter, Liat shows Oren her employer's note that her work schedule changed from six hours a day to four, starting on the first of the month. Oren points her to the change-description field and explains that she should report the facts rather than guess how they will affect a benefit decision. Liat begins writing the date and hours from the note.",
+      "storyPattern": {
+        "goal": "Report a change in work hours clearly without guessing its effect on benefits",
+        "relationship": "A benefits recipient speaking with a staff member who is helping record her report",
+        "interaction": "Explain the reduced schedule, ask what facts to include, and clarify the difference between reporting a change and predicting a decision",
+        "outcome": "Begin a factual update using the employer note while leaving any benefits decision open"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "noa-finds-the-passport-number-requested-for-check-in",
+      "domain": "travel_documents",
+      "scenario": "noa_and_amir_identify_the_passport_number_during_airline_form_completion_at_home",
+      "lexicalThemes": [
+        "travel documents",
+        "reading an airline form",
+        "passport labels",
+        "entering information"
+      ],
+      "targetVocabulary": [
+        "passport",
+        "passport number",
+        "number",
+        "label",
+        "airline",
+        "form",
+        "field",
+        "enter",
+        "read",
+        "match"
+      ],
+      "brief": "At home, Noa is filling out her own airline form before a flight, with her passport open beside her. She and her friend Amir compare the labels by two numbers on the passport. Noa enters the number beside the passport-number label on her own form and moves to its next section.",
+      "storyPattern": {
+        "goal": "Identify the document number requested on a travel form",
+        "relationship": "Two friends preparing a traveler’s own form together",
+        "interaction": "Read the form request, compare it with the labels beside the passport numbers, and clarify which number matches",
+        "outcome": "Noa enters the number beside the passport-number label on her own form and moves to the next section"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "accountant-notes-shared-use-expense",
+      "domain": "bills_taxes",
+      "scenario": "customer_records_a_desk_lamp_used_for_work_and_home",
+      "lexicalThemes": [
+        "receipts",
+        "work and home",
+        "personal records"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "both",
+        "use",
+        "note"
+      ],
+      "brief": "A customer shows her accountant a receipt for a desk lamp she uses both for work and at home. She asks how to describe the purchase in her personal records, and the accountant suggests a plain note naming both uses. She writes “for work and home” beside the receipt.",
+      "storyPattern": {
+        "goal": "Record that one purchase has both work and home uses in personal notes",
+        "relationship": "A customer asks her accountant about a purchase used both for work and at home",
+        "interaction": "She asks how to record the purchase, and the accountant suggests a plain note that names both uses",
+        "outcome": "She writes “for work and home” beside the receipt"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "shopper-checks-single-replacement-clasp",
+      "domain": "shopping_returns",
+      "scenario": "shopper_checks_a_single_replacement_clasp_at_a_hardware_shop",
+      "lexicalThemes": [
+        "shopping",
+        "replacement parts",
+        "matching"
+      ],
+      "targetVocabulary": [
+        "clasp",
+        "part",
+        "match",
+        "holes"
+      ],
+      "brief": "Tomorrow, a shopper will take the broken clasp from her lunch box to a hardware shop and ask if she can buy just one clasp. The assistant will put a matching clasp beside the broken one, and the shopper will check that the holes line up.",
+      "storyPattern": {
+        "goal": "Find a single replacement part for a broken household item",
+        "relationship": "Shopper and hardware shop assistant",
+        "interaction": "The shopper asks whether the part is sold separately, and the assistant compares a matching piece with the broken one",
+        "outcome": "The shopper checks that the holes line up"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "walker-notices-path-after-rain",
+      "domain": "nature_outdoors",
+      "scenario": "noticing_a_green_leaf_on_a_familiar_park_path_after_the_first_rain",
+      "lexicalThemes": [
+        "rain",
+        "walking path",
+        "outdoor details"
+      ],
+      "targetVocabulary": [
+        "familiar",
+        "rain",
+        "wet",
+        "leaf"
+      ],
+      "brief": "A walker takes a familiar route through the park after the first rain and notices a bright green leaf against the wet stones.",
+      "storyPattern": {
+        "goal": "Notice a fresh visual detail on a familiar outdoor route",
+        "relationship": "Walker experiencing a familiar path alone",
+        "interaction": "Look closely at how the first rain changes the path",
+        "outcome": "A bright green leaf stands out against the dark wet stones"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "rider-compares-two-helmet-fits",
+      "domain": "sports_recreation",
+      "scenario": "rider_compares_two_helmets_at_a_bike_shop",
+      "lexicalThemes": [
+        "cycling",
+        "equipment",
+        "helmet fit",
+        "movement"
+      ],
+      "targetVocabulary": [
+        "helmet",
+        "try on",
+        "level",
+        "slip",
+        "turn one's head"
+      ],
+      "brief": "At a bicycle shop, a rider tried on two helmets and turned her head from side to side in each. One stayed level, while the other slipped toward her eyebrow, so she chose the helmet that stayed in place and returned the slipping one to the shelf.",
+      "storyPattern": {
+        "goal": "Choose between two helmets by checking how each sits during movement",
+        "relationship": "Rider choosing equipment for herself",
+        "interaction": "Try on each helmet and turn her head to compare how they stay in place",
+        "outcome": "Keep the level-fitting helmet and return the one that slips"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "customer-shows-stylist-natural-hair-fall",
+      "domain": "personal_services",
+      "scenario": "Customer demonstrates her natural hair part at the salon",
+      "lexicalThemes": [
+        "hair",
+        "haircut and styling",
+        "appearance"
+      ],
+      "targetVocabulary": [
+        "hair",
+        "dry naturally",
+        "part",
+        "mirror"
+      ],
+      "brief": "At a salon, a customer shows her hairstylist how her hair falls naturally, then sees its shape in the mirror after the stylist combs it in that direction.",
+      "storyPattern": {
+        "goal": "Show a stylist how the customer's hair falls naturally",
+        "relationship": "Customer and hairstylist during a salon visit",
+        "interaction": "The customer explains the direction her hair falls and demonstrates the part with her fingers",
+        "outcome": "The stylist combs the damp hair in that direction, and the customer sees its shape in the mirror"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "resident-reports-glass-by-playground",
+      "domain": "municipal_services",
+      "scenario": "resident_points_out_broken_glass_by_small_playground_slide",
+      "lexicalThemes": [
+        "playground",
+        "public space",
+        "reporting a hazard"
+      ],
+      "targetVocabulary": [
+        "broken glass",
+        "beside",
+        "slide",
+        "bright marker"
+      ],
+      "brief": "Yesterday, a resident pointed out broken glass beside the small playground slide to a municipal worker. The worker placed a bright marker beside it, making the spot easy to see.",
+      "storyPattern": {
+        "goal": "Make a small hazard beside a playground visible to a worker",
+        "relationship": "Resident and municipal worker near a playground",
+        "interaction": "The resident points out broken glass and identifies its location beside the small slide",
+        "outcome": "The worker places a bright marker beside the glass, making the spot easy to see"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "hikers-agree-who-stays-with-bags",
+      "domain": "nature_outdoors",
+      "scenario": "hiking_break_companion_stays_by_shared_packs_while_narrator_refills_bottle",
+      "lexicalThemes": [
+        "hiking",
+        "shared belongings",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "bags",
+        "stay with",
+        "refill",
+        "tap"
+      ],
+      "brief": "During a break on a hiking trail, I ask my friend to stay beside our bags while I refill my bottle at the tap. She sits by the backpacks as I go to the tap.",
+      "storyPattern": {
+        "goal": "Leave shared bags attended while one hiker steps away briefly",
+        "relationship": "Two friends taking a break on a hike",
+        "interaction": "One hiker asks her friend to stay beside their bags while she refills her bottle",
+        "outcome": "The friend sits beside the backpacks as the narrator walks to the tap"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "potato-stamp-prints-letters-backwards",
+      "domain": "creative_hobbies",
+      "scenario": "making_a_potato_word_stamp_and_checking_the_print_in_the_light",
+      "lexicalThemes": [
+        "crafts",
+        "printing",
+        "letters"
+      ],
+      "targetVocabulary": [
+        "potato",
+        "stamp",
+        "press",
+        "backwards"
+      ],
+      "brief": "At home, I will make a potato stamp by cutting a short word into the potato and pressing it onto paper. I will turn the page toward the light and see that the printed letters are backwards.",
+      "storyPattern": {
+        "goal": "Make a simple letter stamp from a potato",
+        "relationship": "An adult trying a hands-on craft independently",
+        "interaction": "Cut letters into a potato and press the homemade stamp onto paper",
+        "outcome": "The printed letters appear backwards on the page"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "library-worker-places-arabic-books-on-shelf",
+      "domain": "community_activities",
+      "scenario": "visitor_brings_an_arabic_book_to_the_library",
+      "lexicalThemes": [
+        "library",
+        "books",
+        "languages"
+      ],
+      "targetVocabulary": [
+        "library",
+        "book",
+        "Arabic",
+        "shelf"
+      ],
+      "brief": "A visitor brings a book in Arabic to a library, asks whether the library accepts books in Arabic, and the worker says yes and places it on a small shelf for Arabic books.",
+      "storyPattern": {
+        "goal": "Pass along a book in Arabic to a library",
+        "relationship": "A visitor offers a book to a library worker",
+        "interaction": "The visitor asks whether the library accepts books in Arabic; the worker says yes and takes the book",
+        "outcome": "The worker places the book on a small shelf for books in Arabic"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "gym-users-take-turns-on-exercise-machine",
+      "domain": "sports_recreation",
+      "scenario": "two_gym_users_agree_to_take_turns_on_the_same_exercise_machine",
+      "lexicalThemes": [
+        "gym",
+        "sharing equipment",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "machine",
+        "take turns",
+        "set",
+        "step aside"
+      ],
+      "brief": "Yesterday, two gym users reached the same exercise machine. The narrator asked if they could take turns after each set. The other user agreed, stepped aside, and let the narrator begin.",
+      "storyPattern": {
+        "goal": "Share one exercise machine when two people want to use it",
+        "relationship": "Two gym users waiting for the same equipment",
+        "interaction": "One user suggests taking turns after each set, and the other agrees",
+        "outcome": "The second user steps aside as the first starts a set"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "neighbor-plays-next-song-with-street-band",
+      "domain": "arts_events",
+      "scenario": "dalia_stays_for_another_song_with_her_neighbor_in_a_street_band",
+      "lexicalThemes": [
+        "street music",
+        "neighbors",
+        "live performance"
+      ],
+      "targetVocabulary": [
+        "recognize",
+        "band",
+        "next song",
+        "beat"
+      ],
+      "brief": "At a street corner, Dalia recognizes her neighbor playing in a band. She waves between songs, stays by the curb when the drummer counts in the next tune, and taps her foot to the beat.",
+      "storyPattern": {
+        "goal": "Enjoy another song after spotting a familiar face in a street band",
+        "relationship": "Passerby and neighbor performing with a band",
+        "interaction": "Recognize the neighbor, wave between songs, and stay to listen",
+        "outcome": "The next tune starts, and Dalia taps her foot by the curb"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "family-compares-names-for-lentil-rice-dish",
+      "domain": "food_cooking",
+      "scenario": "partners_compare_family_names_for_lentils_and_rice_while_cooking",
+      "lexicalThemes": [
+        "family food traditions",
+        "cooking together",
+        "different names for one dish",
+        "who taught a recipe"
+      ],
+      "targetVocabulary": [
+        "lentils",
+        "rice",
+        "onion",
+        "pot",
+        "slice",
+        "stir",
+        "dish",
+        "family name",
+        "teach",
+        "serve"
+      ],
+      "brief": "A woman and her partner prepare lentils and rice together. She asks what his family calls the dish, learns that they call it mujaddara, and explains that her family calls it lentils and rice. They share who taught them to cook it and serve the dish using both family names.",
+      "storyPattern": {
+        "goal": "Compare the names different families use for one familiar dish",
+        "relationship": "Two adult partners cooking a meal together",
+        "interaction": "Ask what the other family calls the dish, explain a different family name, and share how the recipe was learned",
+        "outcome": "Serve the dish while keeping both family names as part of the shared conversation"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "call-cuts-out-in-apartment-stairwell",
+      "domain": "phone_internet",
+      "scenario": "caller_returns_to_landing_to_confirm_meeting_time_after_call_drops_in_stairwell",
+      "lexicalThemes": [
+        "phone calls",
+        "connection problems",
+        "apartment buildings",
+        "clarifying plans",
+        "recycling"
+      ],
+      "targetVocabulary": [
+        "call",
+        "connection",
+        "signal",
+        "stairwell",
+        "landing",
+        "drop out",
+        "hang up",
+        "repeat",
+        "meet",
+        "recycling"
+      ],
+      "brief": "While going downstairs with a bag of recycling, I call a friend. The call cuts out in the stairwell, so I return to the landing, explain that I did not hang up, and ask her to repeat our meeting time. She says six; I confirm and head downstairs with the bag.",
+      "storyPattern": {
+        "goal": "Finish coordinating a plan when a call repeatedly cuts out in one spot",
+        "relationship": "Two friends arranging to meet",
+        "interaction": "Explain where the call drops, clarify that the caller did not hang up, and ask for the missed detail again",
+        "outcome": "Confirm the meeting time from a spot where the call is clear, then continue downstairs with the recycling"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "reader-reconsiders-a-literal-image-in-a-novel",
+      "domain": "books_reading",
+      "scenario": "Friends reconsider a vivid image in a translated novel",
+      "lexicalThemes": [
+        "reading fiction",
+        "describing an interpretation",
+        "context in a story",
+        "sharing a reaction"
+      ],
+      "targetVocabulary": [
+        "novel",
+        "translated",
+        "sentence",
+        "literal",
+        "image",
+        "passage",
+        "context",
+        "responsibility",
+        "at first",
+        "reread"
+      ],
+      "brief": "After reading the same translated novel, one friend tells another that she first pictured a character literally carrying a house on his back. They reread the surrounding passage and understand the image as the character's responsibility for his family, while the literal picture remains vivid to her.",
+      "storyPattern": {
+        "goal": "Explain an initial literal interpretation and reconsider a vivid passage",
+        "relationship": "Two friends who have both read the same novel",
+        "interaction": "Describe the first impression, compare it with the surrounding passage, and share a revised interpretation",
+        "outcome": "Understand the image as figurative while keeping the original picture in mind"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "liat-reports-a-change-in-work-hours",
+      "domain": "social_benefits",
+      "scenario": "liat_reports_reduced_work_hours_using_employer_note",
+      "lexicalThemes": [
+        "reporting a change",
+        "work schedule",
+        "explaining dates and hours",
+        "clarifying what is known"
+      ],
+      "targetVocabulary": [
+        "work hours",
+        "schedule",
+        "decrease",
+        "employer note",
+        "date",
+        "current",
+        "report",
+        "estimate",
+        "field",
+        "decision"
+      ],
+      "brief": "At a benefits-service counter, Liat tells Oren that her work hours have decreased. She uses her employer's note to give the date and her current schedule, asks whether to estimate the effect on her benefits, and begins writing the factual update without predicting a decision.",
+      "storyPattern": {
+        "goal": "Report a change in work hours clearly without guessing its effect on benefits",
+        "relationship": "A benefits recipient speaking with a staff member who is helping record her report",
+        "interaction": "Explain the reduced schedule, ask what facts to include, and clarify the difference between reporting a change and predicting a decision",
+        "outcome": "Begin a factual update using the employer note while leaving any benefits decision open"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "noa-finds-the-passport-number-requested-for-check-in",
+      "domain": "travel_documents",
+      "scenario": "friends_read_the_check_in_form_and_identify_the_passport_number",
+      "lexicalThemes": [
+        "travel documents",
+        "reading a form",
+        "distinguishing printed labels",
+        "checking information before entry"
+      ],
+      "targetVocabulary": [
+        "passport",
+        "passport number",
+        "number",
+        "label",
+        "page",
+        "airline",
+        "check-in form",
+        "field",
+        "enter",
+        "match"
+      ],
+      "brief": "At home, Noa fills out her own airline check-in form while Amir helps her read it. They compare the form’s request for a passport number with the two labeled numbers on her open passport. Noa enters the number beside the matching passport-number label and moves on to the next part of the form.",
+      "storyPattern": {
+        "goal": "Identify the document number requested on a travel form",
+        "relationship": "Two friends preparing the traveler’s own check-in form together",
+        "interaction": "Read the request, compare it with the labels on the document, and clarify which printed number matches",
+        "outcome": "Noa enters the number beside the matching passport-number label and moves to the next part of the form"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "accountant-notes-shared-use-expense",
+      "domain": "bills_taxes",
+      "scenario": "customer_records_shared_use_of_a_desk_lamp",
+      "lexicalThemes": [
+        "receipts",
+        "work and home",
+        "personal records"
+      ],
+      "targetVocabulary": [
+        "receipt",
+        "desk lamp",
+        "both uses",
+        "note"
+      ],
+      "brief": "A customer showed her accountant a receipt for a desk lamp she uses for work and at home. She asked how to record both uses in her own notes, and the accountant suggested writing that the lamp is used for work and home beside the receipt. She wrote the note.",
+      "storyPattern": {
+        "goal": "Record that one purchase has both work and home uses in personal notes",
+        "relationship": "A customer asking her accountant about a shared-use purchase",
+        "interaction": "The customer asks how to describe the purchase in her own records, and the accountant suggests a plain note naming both uses",
+        "outcome": "The customer writes beside the receipt that the lamp is used for work and home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "shopper-checks-single-replacement-clasp",
+      "domain": "shopping_returns",
+      "scenario": "shopper_checks_for_a_single_replacement_clasp_at_a_hardware_shop",
+      "lexicalThemes": [
+        "shopping",
+        "replacement parts",
+        "matching"
+      ],
+      "targetVocabulary": [
+        "clasp",
+        "part",
+        "match",
+        "holes"
+      ],
+      "brief": "At a hardware shop, a shopper shows the assistant the broken clasp from her lunch tin and asks whether she can buy only that part. The assistant places a matching clasp beside it, and she checks that the holes line up.",
+      "storyPattern": {
+        "goal": "Find a single replacement part for a broken household item",
+        "relationship": "Shopper and hardware shop assistant",
+        "interaction": "The shopper asks whether the part is sold separately, and the assistant compares a matching piece with the broken one",
+        "outcome": "The shopper sees that the holes line up"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "walker-notices-path-after-rain",
+      "domain": "nature_outdoors",
+      "scenario": "walker_notices_how_a_familiar_path_looks_after_the_first_rain",
+      "lexicalThemes": [
+        "rain",
+        "walking path",
+        "outdoor details"
+      ],
+      "targetVocabulary": [
+        "familiar",
+        "rain",
+        "wet",
+        "leaf"
+      ],
+      "brief": "After the first rain, a walker follows a familiar path through the park, notices the rain has washed dust from the stones and darkened the soil, and sees a bright green leaf stand out against the wet path.",
+      "storyPattern": {
+        "goal": "Notice a fresh visual detail on a familiar outdoor route",
+        "relationship": "A walker experiencing a familiar path alone",
+        "interaction": "Look closely at how the first rain changes the path",
+        "outcome": "A bright green leaf stands out against the dark, wet path"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "rider-compares-two-helmet-fits",
+      "domain": "sports_recreation",
+      "scenario": "rider_compares_two_helmets_by_turning_her_head",
+      "lexicalThemes": [
+        "cycling",
+        "equipment",
+        "fit"
+      ],
+      "targetVocabulary": [
+        "helmet",
+        "try on",
+        "level",
+        "slip"
+      ],
+      "brief": "At a bike shop, I tried on two helmets and turned my head from side to side in each. One stayed level while the other slipped toward my eyebrow, so I returned the slipping helmet to the shelf and chose the one that stayed level.",
+      "storyPattern": {
+        "goal": "Choose between two helmets by checking how each sits during movement",
+        "relationship": "A rider choosing equipment for herself",
+        "interaction": "Try on each helmet and turn her head to compare how they stay in place",
+        "outcome": "Return the helmet that slips and choose the one that stays level"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "customer-shows-stylist-natural-hair-fall",
+      "domain": "personal_services",
+      "scenario": "Customer shows the stylist how her hair falls when it dries naturally",
+      "lexicalThemes": [
+        "haircut",
+        "styling",
+        "appearance"
+      ],
+      "targetVocabulary": [
+        "hair",
+        "dry naturally",
+        "part",
+        "mirror"
+      ],
+      "brief": "At a salon, a customer explains that her hair usually falls to the left when it dries naturally. She shows the stylist the part with her fingers; the stylist combs the damp hair in that direction, and the customer sees the shape in the mirror.",
+      "storyPattern": {
+        "goal": "Show a stylist how the customer's hair falls naturally",
+        "relationship": "Customer and hairstylist during a salon visit",
+        "interaction": "The customer explains the direction her hair falls and demonstrates the part",
+        "outcome": "The stylist combs the damp hair that way, and its shape appears in the mirror"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "resident-reports-glass-by-playground",
+      "domain": "municipal_services",
+      "scenario": "resident_shows_municipal_worker_glass_beside_small_slide",
+      "lexicalThemes": [
+        "playground",
+        "public space",
+        "reporting a hazard"
+      ],
+      "targetVocabulary": [
+        "broken glass",
+        "beside",
+        "slide",
+        "marker"
+      ],
+      "brief": "I saw broken glass beside the small slide and showed a municipal worker where it was. The worker placed a visible marker beside the shards so the spot was easy to see.",
+      "storyPattern": {
+        "goal": "Make broken glass beside a playground visible to a worker",
+        "relationship": "Resident and municipal worker near a playground",
+        "interaction": "The resident points out the glass and identifies its location beside the small slide",
+        "outcome": "The worker places a visible marker beside the shards"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "hikers-agree-who-stays-with-bags",
+      "domain": "nature_outdoors",
+      "scenario": "two_hikers_pause_on_a_trail_and_agree_one_will_watch_their_bags_while_the_other_refills_her_bottle",
+      "lexicalThemes": [
+        "hiking",
+        "shared belongings",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "bags",
+        "stay with",
+        "refill",
+        "tap"
+      ],
+      "brief": "Two hiking companions stop for a short break. One asks her friend to stay beside their bags while she walks to the tap to refill her bottle; her friend sits by the packs.",
+      "storyPattern": {
+        "goal": "Leave their shared bags attended while one hiker steps away briefly to refill her bottle",
+        "relationship": "Two companions taking a break on a hike",
+        "interaction": "One hiker asks her friend to stay by the bags while she fills her bottle at the tap",
+        "outcome": "The friend sits beside the packs as the first hiker walks to the tap"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "potato-stamp-prints-letters-backwards",
+      "domain": "creative_hobbies",
+      "scenario": "adult_makes_a_potato_stamp_and_checks_the_backwards_print_in_the_light",
+      "lexicalThemes": [
+        "crafts",
+        "printing",
+        "letters"
+      ],
+      "targetVocabulary": [
+        "potato",
+        "stamp",
+        "press",
+        "backwards",
+        "page",
+        "light"
+      ],
+      "brief": "At her kitchen table, an adult carves a short word into a potato to make a stamp and presses it onto paper. The letters appear backwards, so she turns the page toward the light to look at them.",
+      "storyPattern": {
+        "goal": "Make a simple letter stamp from a potato",
+        "relationship": "An adult trying a hands-on craft independently",
+        "interaction": "Carve a short word into a potato and press the homemade stamp onto paper",
+        "outcome": "The printed letters appear backwards, and she turns the page toward the light to look at them"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "library-worker-places-arabic-books-on-shelf",
+      "domain": "community_activities",
+      "scenario": "visitor_offers_an_arabic_book_at_the_library",
+      "lexicalThemes": [
+        "library",
+        "books",
+        "languages"
+      ],
+      "targetVocabulary": [
+        "library",
+        "book",
+        "Arabic",
+        "shelf"
+      ],
+      "brief": "A visitor brings a book in Arabic to the library and asks the worker whether the library accepts books in Arabic. The worker says yes and places it on a small shelf for Arabic books.",
+      "storyPattern": {
+        "goal": "Pass along a book in Arabic to a library",
+        "relationship": "A visitor offers a book and a library worker receives it",
+        "interaction": "The visitor asks whether the library accepts books in Arabic, and the worker answers and accepts the book",
+        "outcome": "The worker places the book on a small shelf for Arabic books"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "gym-users-take-turns-on-exercise-machine",
+      "domain": "sports_recreation",
+      "scenario": "two_gym_users_agree_to_share_an_exercise_machine_by_taking_turns",
+      "lexicalThemes": [
+        "gym",
+        "sharing equipment",
+        "taking turns"
+      ],
+      "targetVocabulary": [
+        "machine",
+        "take turns",
+        "set",
+        "step aside",
+        "wait"
+      ],
+      "brief": "At the gym, I reached an exercise machine that another person was waiting to use. I asked if we could take turns after each set; he agreed, stepped aside, and I started the first set.",
+      "storyPattern": {
+        "goal": "Share one exercise machine when two people want to use it",
+        "relationship": "Two gym users waiting for the same equipment",
+        "interaction": "One user asks to take turns after each set, and the other agrees",
+        "outcome": "The second user steps aside as the first starts a set"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "passenger-chooses-taxi-pickup-side",
+      "domain": "transport_fares_routes",
+      "scenario": "passenger_checks_traffic_direction_and_moves_to_taxi_pickup_curb",
+      "lexicalThemes": [
+        "street directions",
+        "traffic",
+        "taxi pickup"
+      ],
+      "targetVocabulary": [
+        "traffic island",
+        "direction of traffic",
+        "curb",
+        "taxi",
+        "turn signal"
+      ],
+      "brief": "A passenger checks the traffic direction on a divided street before ordering a taxi, moves to the curb where it can stop beside her, and the taxi pulls up with its indicator blinking.",
+      "storyPattern": {
+        "goal": "Choose a curb where a taxi can safely approach",
+        "relationship": "Passenger arranging her own pickup on a divided street",
+        "interaction": "Check the direction of traffic and move to the accessible curb",
+        "outcome": "The taxi stops beside the passenger with its indicator blinking"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "family-compares-names-for-lentil-rice-dish",
+      "domain": "food_cooking",
+      "scenario": "partners_compare_family_names_while_cooking_lentils_and_rice",
+      "lexicalThemes": [
+        "family food traditions",
+        "ingredients and cooking",
+        "different names for a familiar dish",
+        "sharing cooking memories"
+      ],
+      "targetVocabulary": [
+        "lentils",
+        "rice",
+        "onions",
+        "pot",
+        "chop",
+        "stir",
+        "recipe",
+        "serve",
+        "family name",
+        "taught me"
+      ],
+      "brief": "Two adult partners cook lentils and rice together, compare the different names their families use for the dish, and share who taught them to make it. They serve the meal without choosing one family name over the other.",
+      "storyPattern": {
+        "goal": "Compare the names different families use for one familiar dish",
+        "relationship": "Two adult partners cooking a meal together",
+        "interaction": "Ask what the other family calls the dish, explain a different family name, and share how each learned the recipe",
+        "outcome": "Serve the dish while each partner keeps using the name learned at home"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "call-cuts-out-in-apartment-stairwell",
+      "domain": "phone_internet",
+      "scenario": "A caller returns to the apartment landing to finish arranging a meeting after the call drops in the stairwell.",
+      "lexicalThemes": [
+        "phone calls",
+        "connection problems",
+        "apartment buildings",
+        "clarifying plans",
+        "recycling"
+      ],
+      "targetVocabulary": [
+        "call",
+        "connection",
+        "signal",
+        "stairwell",
+        "landing",
+        "drop out",
+        "hang up",
+        "repeat",
+        "meet",
+        "recycling"
+      ],
+      "brief": "While carrying a bag of recycling downstairs, a woman’s call with her friend Dana cuts out in the apartment stairwell. She returns to the landing, explains that the signal drops when she goes downstairs, asks Dana to repeat the agreed meeting time, confirms they will meet at six by the café, and continues downstairs with the recycling.",
+      "storyPattern": {
+        "goal": "Finish coordinating a plan when a call repeatedly cuts out in one spot",
+        "relationship": "Two friends arranging to meet",
+        "interaction": "Explain where the call drops, clarify that the caller did not hang up, and ask for the missed detail again",
+        "outcome": "Confirm the meeting plan from a spot where the call is clear"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "reader-reconsiders-a-literal-image-in-a-novel",
+      "domain": "books_reading",
+      "scenario": "reader_reconsiders_a_literal_image_in_a_translated_novel",
+      "lexicalThemes": [
+        "reading fiction",
+        "describing an interpretation",
+        "context in a story",
+        "sharing a reaction"
+      ],
+      "targetVocabulary": [
+        "novel",
+        "translated",
+        "sentence",
+        "literal",
+        "image",
+        "passage",
+        "context",
+        "responsibility",
+        "at first",
+        "reread"
+      ],
+      "brief": "After reading a translated novel, a woman tells a friend that she first pictured a man literally carrying a house on his back. They reread the surrounding passage and understand that the image describes his responsibility for his family, though the picture stays vivid.",
+      "storyPattern": {
+        "goal": "Explain an initial literal interpretation and reconsider a vivid passage",
+        "relationship": "Two friends who have both read the same novel",
+        "interaction": "Describe the first impression, compare it with the surrounding passage, and share a revised interpretation",
+        "outcome": "Understand the image as figurative while keeping the original picture in mind"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "liat-reports-a-change-in-work-hours",
+      "domain": "social_benefits",
+      "scenario": "liat_reports_reduced_weekly_hours_using_employer_note",
+      "lexicalThemes": [
+        "reporting a change",
+        "work schedule",
+        "explaining dates and hours",
+        "clarifying what is known"
+      ],
+      "targetVocabulary": [
+        "work hours",
+        "schedule",
+        "decrease",
+        "employer note",
+        "date",
+        "current",
+        "report",
+        "estimate",
+        "field",
+        "decision"
+      ],
+      "brief": "At a benefits-service counter, Liat uses her employer's note to report that her weekly work hours have decreased. Oren helps her identify the date and current schedule to write in the change-description field, and clarifies that she should report known facts rather than estimate how the change will affect her benefit. Liat begins writing the update.",
+      "storyPattern": {
+        "goal": "Report a change in work hours clearly without guessing its effect on benefits",
+        "relationship": "A benefits recipient speaking with a staff member who is helping record her report",
+        "interaction": "Explain the reduced schedule, ask what facts to include, and clarify the difference between reporting a change and predicting a decision",
+        "outcome": "Begin a factual update using the employer note while leaving any benefits decision open"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-01",
+      "storyId": "noa-finds-the-passport-number-requested-for-check-in",
+      "domain": "travel_documents",
+      "scenario": "noa_identifies_and_enters_the_passport_number_on_her_check_in_form_at_home",
+      "lexicalThemes": [
+        "travel documents",
+        "reading a form",
+        "distinguishing printed labels",
+        "checking information before entry"
+      ],
+      "targetVocabulary": [
+        "passport",
+        "passport number",
+        "number",
+        "label",
+        "page",
+        "airline",
+        "check-in form",
+        "field",
+        "enter",
+        "match"
+      ],
+      "brief": "At home, Noa is completing her own airline check-in form with her passport open beside her. Amir helps her read the labels so she can identify the passport number requested, enter the number from the matching field herself, and move to the next part of the form.",
+      "storyPattern": {
+        "goal": "Identify the document number requested on a travel form",
+        "relationship": "Two friends preparing a traveler’s own check-in form together",
+        "interaction": "Read the request, compare it with the labels on the document, and clarify which printed number matches",
+        "outcome": "Noa enters the number from the matching field on her own form and moves to the next part"
+      },
+      "edition": "bet"
     }
   ]
 }
