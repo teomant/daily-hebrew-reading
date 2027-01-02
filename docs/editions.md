@@ -59,6 +59,7 @@ The ordered `verbItems` subset matches the body paragraphs and retains the origi
 Visible item numbering remains consecutive within the page.
 Verb pieces target two or three sentences but accept one to four.
 Target usage and per-item translation coverage remain required.
+Check the intended sense as well as spelling. For `לרצות` meaning “want”, a gloss of “please” or “угождать” triggers a targeted wording repair. The same signal guards against introducing this meaning in an editorial or annotation edit.
 The writing and editing prompts ask for a contextual gloss in every language for each meaningful unit. A grammatical particle can take a short explanation of its role. For example, the direct object marker את gets a grammatical gloss, while the pronoun את means “you”. When editing VERBS, check each proposed paragraph against the exact form assigned to that item.
 After assembling the new pages, send one fresh, no-web Hebrew review request per edition. Include complete titles, teasers, paragraphs and practice items. The reviewer evaluates how the Hebrew reads in context and suggests replacements for weak passages. One further request per flagged page applies the feedback and updates translations. Preserve the original usable page if review or editing fails. The review covers only added pages on append.
 Usage logs include the edition in writing phases and retain cost estimates.

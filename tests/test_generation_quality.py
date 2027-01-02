@@ -11,7 +11,9 @@ from src.editions import to_editions
 from src.generate_issue import (_adapt_story, _adaptation_content_errors, _compact_story_record,
     _duplicate_findings, _existing_exclusions, _recent_history, _recent_issue_context, _review_new_articles,
     _shorts_page, _updated_history)
-from src.generation_quality import affected_groups, apply_repairs, hebrew_field_errors, normalize_punctuation, segmentation_errors
+from src.generation_quality import (affected_groups, apply_repairs, dialogue_errors, hebrew_field_errors,
+    join_conjunctions, normalize_punctuation, segmentation_errors)
+from src.verbs import verb_seed
 from src.validation import validate_issue
 from tests.test_generation import adaptation_payload, lexical_unit, valid_dialog_levels
 from datetime import date
@@ -178,6 +180,48 @@ class QualityTests(unittest.TestCase):
         result = self.adapt(call)
         self.assertEqual(call.call_count, 2)
         self.assertEqual(result['levels'], adaptation['levels'])
+
+    def test_verb_repair_checks_meaning_even_when_spelling_is_correct(self):
+        self.seed = verb_seed({'rank': 26, 'verb': 'לרצות', 'meaning': 'want'}, '2099-01-01')
+        first = adaptation_payload(self.seed['id'], self.story['levels'])
+        for value in first['levels'].values():
+            value['paragraphs'] = [words('מותר לרצות קצת שקט.')]
+        wrong = words('אני לא רוצה לרצות את כולם.')
+        wrong[3]['translations'] = {'en': 'to please', 'ru': 'угождать'}
+        first['levels']['alefPlus']['paragraphs'] = [wrong]
+        replacement = words('מותר לרצות קצת שקט. אני יוצאת למרפסת.')
+        replacement[1]['translations'] = {'en': 'to want', 'ru': 'хотеть'}
+        call = Mock(side_effect=[{'adaptations': [first]},
+            {'repairs': [{'id': 'alefPlus/paragraphs/0', 'units': replacement}]}])
+        result = self.adapt(call)
+        self.assertEqual(call.call_count, 2)
+        self.assertIn('must mean want', call.call_args_list[1].args[2])
+        self.assertEqual(result['levels']['alefPlus']['paragraphs'], [replacement])
+        self.assertEqual(result['levels']['alef'], first['levels']['alef'])
+
+    def test_join_conjunction_preserves_both_glosses_and_leaves_letter_names(self):
+        prefix = lexical_unit('ו')
+        prefix['translations'] = {'en': 'and', 'ru': 'и'}
+        day = lexical_unit('ביום חמישי', 'expression')
+        day['translations'] = {'en': 'on Thursday', 'ru': 'в четверг'}
+        space = lexical_unit(' ', 'separator')
+        units = [lexical_unit('שלישי'), lexical_unit(',', 'separator'), space, prefix, space, day]
+        self.assertEqual(join_conjunctions(units), 1)
+        self.assertEqual(units_text(units), 'שלישי, וביום חמישי')
+        self.assertEqual(units[-1]['translations'], {'en': 'and on Thursday', 'ru': 'и в четверг'})
+        self.assertEqual(join_conjunctions(units), 0)
+        self.assertEqual(join_conjunctions(words('האות ו מופיעה כאן.')), 0)
+
+    def test_question_repeats_an_expressed_preference(self):
+        turns = ['דנה: חשוב לי רק ששאר המשמרות יישארו כמו שהן.',
+                 'אמיר: ברור. שאר המשמרות בלוח מתאימות לך כמו שהן?',
+                 'דנה: כן, הן מתאימות לי. צריך לשנות רק את משמרות הבוקר.']
+        targets = {}
+        dialogue_errors(turns, 'bet', targets=targets)
+        self.assertEqual(list(targets), ['paragraphs/1', 'paragraphs/2'])
+        turns[1] = 'אמיר: סגור. באיזו שעה את יכולה להתחיל ביום שלישי?'
+        turns[2] = 'דנה: בשמונה, אחרי שאני לוקחת את הילדים לבית הספר.'
+        self.assertEqual(dialogue_errors(turns, 'bet'), [])
 
     def test_dialogue_repair_uses_full_context_and_only_replaces_the_flagged_turn(self):
         self.seed['type'] = 'dialog'

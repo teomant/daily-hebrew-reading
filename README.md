@@ -195,13 +195,14 @@ Valid levels are retained; only unresolved levels are requested again within the
 DIALOG planning turns one complete scene into three short English sentences. The opening establishes the two speakers and why they talk now. The middle gives a detail that changes the exchange. The result sets the stopping point. The writer starts with eight turns and adds more only when the exchange changes. Each reply uses what the other person just said. Visible actions can stay implicit.
 Code can restore a colon after an unambiguous separate name unit, but never assigns identities by paragraph position.
 A dialogue stays in one scene. If a brief covers two visits, the writer chooses one and keeps future actions pending. Alef Plus can connect an earlier event to a choice now. Bet can convey a reaction with a short idiomatic reply.
-Local checks flag unknown labels, nonalternating turns, detectable narration, repeated sentences, selected redundant questions and role or timing conflicts. These signals cover specific wording patterns. Naturalness and broader semantic consistency still require editorial judgment.
+Local checks flag unknown labels, nonalternating turns, detectable narration, repeated sentences, selected redundant questions and role or timing conflicts. For a question that echoes an explicit wish to keep something unchanged, the repair can include the following confirmation. These signals cover specific wording patterns. Naturalness and broader semantic consistency still require editorial judgment.
 When the checks can isolate a wording problem in a usable edition, the next writing attempt opens a fresh no-web request with the full Hebrew text, the brief and the flagged passages. The editor returns only those titles, teasers or paragraphs with new lexical units and translations. The generator preserves the other passages and scenario, checks speaker identity and revalidates the complete edition. A failed edit leaves the usable draft available. Missing content and structural failures still use the edition retry.
 After retries, retain the latest usable level with a warning if public structure, translation coverage, identity, and required factual coverage pass.
 Only failures of those core contracts omit that edition's article or item.
 Semantic role consistency and reading-level fit still require observation of future output.
 
 Local generation checks flag oversized units and whole multiword sentence targets, including punctuation stored separately.
+Writing and editing join a clearly translated ו after a comma to the following Hebrew word and combine the glosses. The writer and reviewer check the assigned verb meaning. A targeted check catches `לרצות` glossed as “please” or “угождать” when the practice item means “want”.
 One additional no-web annotation repair is allowed per story or SHORTS item, containing only affected groups and their Hebrew context.
 Repair must preserve the rendered Hebrew exactly and produce valid contextual translations.
 Invalid or failed annotation repair preserves the original usable article and logs the remaining quality defect.

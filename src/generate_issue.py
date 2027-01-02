@@ -25,7 +25,7 @@ from .common import (
 )
 from .generation_quality import (
     affected_groups, apply_repairs, dialogue_errors, hebrew_field_errors,
-    normalize_punctuation, repair_schema, wording_errors,
+    join_conjunctions, normalize_punctuation, repair_schema, verb_sense_errors, wording_errors,
 )
 from .editions import build_index, edition_issue, to_editions, topic_records
 from .generation_usage import record_usage, usage_run
@@ -1475,7 +1475,7 @@ def _remove_empty_lexical_units(adaptations: list[dict[str, Any]]) -> int:
 
 
 def _repair_alphabetic_separator_units(adaptations: list[dict[str, Any]]) -> int:
-    """Repair generated Hebrew that was incorrectly marked as non-language punctuation."""
+    """Repair language-bearing separators and unambiguous split conjunctions."""
     repaired = 0
     detachable_prefixes = {"ב", "ו", "כ", "ל", "מ", "ש", "ה"}
     for adaptation in adaptations:
@@ -1492,6 +1492,7 @@ def _repair_alphabetic_separator_units(adaptations: list[dict[str, Any]]) -> int
             for units in groups:
                 if not isinstance(units, list):
                     continue
+                repaired += join_conjunctions(units)
                 index = 0
                 while index < len(units):
                     unit = units[index]
@@ -1677,7 +1678,15 @@ def _adaptation_content_errors(
                 if not isinstance(units, list):
                     continue
                 visible_text = units_text(units)
-                findings = wording_errors(visible_text, f"{story_id}.{level_id}.{field}", field=field)
+                path = f"{story_id}.{level_id}.{field}"
+                findings = wording_errors(visible_text, path, field=field)
+                if field.startswith("paragraphs["):
+                    verb = seed.get("_targetVerb")
+                    if seed.get("type") == "verbs":
+                        index = int(field.removeprefix("paragraphs[").removesuffix("]"))
+                        verb = seed["verbItems"][index]["verb"]
+                    if verb:
+                        findings.extend(verb_sense_errors(units, verb, path))
                 if findings and targets is not None:
                     key = field.replace("[", "/").removesuffix("]")
                     targets[key] = findings
@@ -2380,9 +2389,9 @@ def _repair_prose(
         "Read the whole text, including the preceding and following turns. Diagnose the issue in context. "
         "Use the editor's suggested wording when supplied, adapting it for a natural continuation. "
         "Read the result as one piece of contemporary Israeli Hebrew. Preserve each item's assigned "
-        "verb and sentence limits, and the meaning of every sourced claim. "
+        "verb, its assigned meaning and sentence limits, and the meaning of every sourced claim. "
         "For VERBS, match paragraphs/0 to verbItems[0] and so on. Check the exact assigned spelling "
-        "in each edited paragraph, even if the suggested wording uses another form. "
+        "and the intended sense in each edited paragraph, even if the suggestion uses another form. "
         "For example, keep לעשות as a separate word, not just עושה. "
         "Return exactly one replacement per target ID, including its complete lexical units and contextual "
         "translations for every requested language. Keep the original text if the signal was a false alarm. "
@@ -2390,6 +2399,7 @@ def _repair_prose(
         "history details, scenario, speaker identities, roles and assigned verb. Never add a new fact. "
         "For a dialogue, retain the speaker name and colon. Answer the actual question and use what "
         "was already said. Keep the scene continuous. Do not summarize or repeat a resolved question. "
+        "If a speaker states a preference, respond to it directly. Do not ask them to confirm it again. "
         "Use one written word per unit unless a short expression or name belongs together. "
         "Every non-separator unit needs a nonempty translation in every requested language. "
         "For a grammatical word without a direct equivalent, give a short explanation of its role. "
@@ -2535,6 +2545,7 @@ def _review_new_articles(added, levels, site, seeds, instructions):
             if candidate is None:
                 _log(f"{label}: quality warning; edit failed, retaining draft")
                 continue
+            _restore_terminal_punctuation([candidate], added["translationLocales"])
             errors = _editorial_errors(story, candidate, level, added["date"], added["translationLocales"], site)
             if errors:
                 _log_validation_errors(label, errors)
@@ -2721,6 +2732,9 @@ def _adapt_story(
                     errors.extend(validate_verb_body(
                         value["paragraphs"][0], seed["_targetVerb"], locales,
                         f"segmentation repair.{level_id}",
+                    ))
+                    errors.extend(verb_sense_errors(
+                        value["paragraphs"][0], seed["_targetVerb"], f"segmentation repair.{level_id}",
                     ))
         if errors or repaired is None:
             _log_validation_errors(phase, errors)

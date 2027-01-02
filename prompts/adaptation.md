@@ -20,6 +20,7 @@ Keep the `verb_practice` domain; planning-domain and pool quotas do not apply.
 Create one concrete action and immediate result, preferably in two or three sentences.
 For verb practice only, one to four complete sentences are acceptable when the situation is useful and clear.
 Use the assigned Hebrew spelling as a separate word naturally inside the body at each level.
+Use the meaning in the seed, even when the spelling has several readings. Check the sentence and both glosses against that meaning. For `לרצות` meaning want, use a desire such as `מותר לרצות קצת שקט` (хотеть, want). In `לרצות את כולם` the verb means to please everyone, which teaches a different verb. Give the desire a natural reason in the scene.
 An infinitive target must appear in an infinitive construction; יכול is the modal exception.
 Additional conjugated forms are welcome, but a synonym or heading cannot replace the assigned word.
 Vary the situation and sentence pattern instead of repeating the same want-to/do-it template.
@@ -160,7 +161,7 @@ Literal segmentation anti-example based on a bad production result:
 
 The same rule applies to headings. BAD: one unit containing `מעצרים אחרי פריצות לבתי ספר באזור לכיש`. GOOD: `מעצרים` / `אחרי פריצות` / `לבתי ספר` / `באזור לכיש`.
 
-Keep attached Hebrew prefixes inside their complete written word; never emit forms such as `ב העיר`, `מ מקום`, or `ל רחוב`. Preserve expressions such as מזג אוויר, שם לב, and בסופו של דבר as single units when splitting would harm understanding. Do not emit separator units for ordinary single spaces between meaningful units; the renderer restores those spaces locally. Use separator units only for punctuation or whitespace whose exact placement matters. Never return a lexical unit with an empty `text` value; omit it instead.
+Keep attached Hebrew prefixes inside their complete written word; never emit forms such as `ב העיר`, `מ מקום`, or `ל רחוב`. After a comma, keep the conjunction attached too. In `ביום שלישי, וביום חמישי`, the second day starts with `וביום`, a single unit. Preserve expressions such as מזג אוויר, שם לב, and בסופו של דבר as single units when splitting would harm understanding. Do not emit separator units for ordinary single spaces between meaningful units; the renderer restores those spaces locally. Use separator units only for punctuation or whitespace whose exact placement matters. Never return a lexical unit with an empty `text` value; omit it instead.
 
 After annotation, reconstruct every title, teaser, and paragraph by joining its lexical units exactly as the reader will see them, then proofread again. Confirm that no words were glued together or split apart, attached prefixes remain attached, language-bearing text such as `של`, `לו`, `את`, or a detached `ו` was not classified as a separator, punctuation is present, agreement and prepositions are grammatical, and the Hebrew sounds natural rather than translated word for word. Check missing words, verb and adjective agreement, gender when addressing each speaker, and continuity of who did what. Remove accidental English drafting fragments while retaining legitimate names when needed. Use one appropriate sentence-ending mark, not accidental `..`, `??`, or `.?` sequences (an intentional ellipsis is different). Fix the units before returning the response; segmentation must never damage the Hebrew you wrote.
 

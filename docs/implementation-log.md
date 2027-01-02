@@ -1,5 +1,14 @@
 # Implementation log
 
+## 2027-01-02
+
+### Spoken replies and verb meanings
+
+- Replayed the 36 articles from the January 2 issue in memory. The new dialogue check identified the repeated question and confirmation in Bet turns 8–9 of the shift conversation. Both go to the same targeted edit. The writer and reviewer now check whether a reply uses the preceding preference and whether the speaker has already explained a personal detail.
+- The Alef Plus exercise used `לרצות` for “to please” instead of “to want”. Writing and editing now check the intended sense. The local check uses explicit English or Russian glosses to flag that conflict for the affected practice item. The existing retry limit and usable-draft fallback apply.
+- Joined the detached conjunction in `ו ביום חמישי` and preserved both translations. This repair requires an explicit conjunction after a comma and a following Hebrew word. Restored missing final punctuation on editorial replacements before validation after a market article edit was rejected for this reason.
+- Passed 164 offline tests and repository validation. The January 2 run estimated $0.5174 for 140 requests. The changes use existing calls and bounded repairs. No paid generation or deployment.
+
 ## 2027-01-01
 
 ### Dialogue scenes and topic cleanup

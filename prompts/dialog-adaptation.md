@@ -18,6 +18,10 @@ After `אפשר חצי קילו ענבים?`:
 BAD: `רות: בטח. איזה פרי את רוצה?` The fruit is already known.
 GOOD: `רות: ירוקים או שחורים?` The variety is still open.
 
+When a speaker states a preference, act on it. After `חשוב לי ששאר המשמרות יישארו כמו שהן.`, reply `סגור, אני משנה רק את משמרות הבוקר.` A question about the other shifts would make the speaker repeat the answer. If the decision comes too soon, develop the reason for the preference earlier in the exchange.
+
+Let a personal detail do its work once. After `אבא שלי היה שר את זה.`, a friend might ask `גם אצלכם שרו את זה בשבת?` or say `אצלנו זאת הייתה סבתא.` Choose a response that fits what these two people know. Avoid a second explanation of the same memory.
+
 Start with eight turns. If the answer comes too early, develop the detail that changes the conversation. Let each person react to what the other just said. Add a turn only when it changes what someone knows, wants or does. Keep the scene continuous and the speakers' knowledge, actions and possessions consistent.
 
 For Alef, use short questions, everyday verbs and concrete replies. For Alef Plus, let someone give a reason or explain what happened. For Bet, allow an indirect request, a gentle objection or a familiar idiom. Keep the same opening, change and outcome. Give each level its own natural wording.

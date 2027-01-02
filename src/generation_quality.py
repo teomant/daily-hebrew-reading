@@ -72,6 +72,58 @@ def normalize_punctuation(adaptations: list[dict[str, Any]]) -> int:
     return changes
 
 
+def join_conjunctions(units: list[dict[str, Any]]) -> int:
+    """Join an explicitly translated ו after a comma to its following Hebrew word."""
+    if not all(isinstance(unit, dict) and isinstance(unit.get("text"), str)
+               and isinstance(unit.get("translations"), dict) for unit in units):
+        return 0
+    joined = 0
+    for index in range(len(units) - 2, 0, -1):
+        prefix = units[index]
+        if prefix.get("type") != "word" or prefix.get("text") != "ו":
+            continue
+        before = index - 1
+        after = index + 1
+        if units[before].get("type") == "separator" and units[before]["text"].isspace():
+            before -= 1
+        if units[after].get("type") == "separator" and units[after]["text"].isspace():
+            after += 1
+        if before < 0 or after >= len(units) or not units[before]["text"].rstrip().endswith(","):
+            continue
+        following = units[after]
+        if following.get("type") not in ("word", "expression") or not re.match(r"[א-ת]{2}", following["text"]):
+            continue
+        translations = prefix["translations"]
+        if translations.get("en") != "and" or translations.get("ru") != "и":
+            continue
+        if translations.keys() != following["translations"].keys():
+            continue
+        if not all(isinstance(value, str) and value.strip()
+                   for value in (*translations.values(), *following["translations"].values())):
+            continue
+        following["text"] = "ו" + following["text"]
+        for locale, value in following["translations"].items():
+            following["translations"][locale] = f"{translations[locale]} {value}"
+        del units[index:after]
+        joined += 1
+    return joined
+
+
+def verb_sense_errors(units: list[dict[str, Any]], verb: str, path: str) -> list[str]:
+    """Use explicit glosses as evidence of a different sense, without guessing from spelling."""
+    if verb != "לרצות":
+        return []
+    for unit in units:
+        if verb not in WORD.findall(unit.get("text", "")):
+            continue
+        glosses = unit.get("translations") or {}
+        if (re.search(r"\bplease\b", glosses.get("en") or "", re.I)
+                or re.search(r"\bугождать\b", glosses.get("ru") or "", re.I)):
+            return [f"{path}: לרצות must mean want (хотеть), not please someone. "
+                    "Use a desire in context and translate the assigned meaning."]
+    return []
+
+
 def _remove_repeated_teaser(units: Any) -> bool:
     """Keep the first annotated sentence if the second repeats it or its long suffix."""
     if not isinstance(units, list) or any(not isinstance(u, dict) for u in units):
@@ -139,6 +191,19 @@ def dialogue_errors(turns: list[str], path: str, *, targets: dict[str, list[str]
             reply = turns[index - 2].split(":", 1)[1]
             if re.search(r"\b(?:בלי להפריע|בלי לחסום|מקום לעבור|לא חוסמים|המעבר פנוי)\b", reply):
                 flag(index, f"turn {index} asks again about passage; use the preceding answer")
+        if index > 1 and "?" in speech and re.search(r"\bמתאי(?:ם|מה|מים|מות) לך\b", speech):
+            previous_reply = turns[index - 2].split(":", 1)[1]
+            same_state = re.search(r"\bכמו שה(?:ם|ן|וא|יא)\b", speech)
+            if (same_state and same_state.group() in previous_reply
+                    and re.search(r"\b(?:חשוב לי|אני רוצה|עדיף לי)\b", previous_reply)
+                    and re.search(r"\b(?:יישארו|יישאר|להשאיר)\b", previous_reply)):
+                flag(index, f"turn {index} asks whether to keep what the speaker just asked to keep; "
+                     "respond to the preference or clarify a genuinely open detail")
+                if index < len(turns):
+                    answer = turns[index].split(":", 1)[1].strip()
+                    if re.match(r"כן[, .]+(?:הם|הן|הוא|היא) מתאי(?:ם|מה|מים|מות) לי\b", answer):
+                        flag(index + 1, f"turn {index + 1} repeats the preference; "
+                             "make the reply follow the revised preceding turn")
         for sentence in re.split(r"[.!?…]+", speech):
             words = WORD.findall(sentence)
             if len(words) >= 4 and tuple(words) in seen:
@@ -245,6 +310,8 @@ def apply_repairs(story: dict[str, Any], groups: list[dict[str, Any]], payload: 
         if structural:
             errors.extend(structural)
             continue
+        if rewrite:
+            join_conjunctions(units)
         if not rewrite and units_text(units) != group["text"]:
             errors.append(f"{group['id']}: repair changed frozen Hebrew")
         if rewrite and story["type"] == "dialog" and group["field"].startswith("paragraphs/"):
