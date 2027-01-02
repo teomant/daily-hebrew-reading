@@ -40662,6 +40662,1326 @@
         "outcome": "Noa enters the number from the matching field on her own form and moves to the next part"
       },
       "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "sketcher-notices-hidden-arch-in-photo",
+      "domain": "creative_hobbies",
+      "scenario": "A sketcher adds a small, partly hidden stone arch from a phone photo to her drawing of a park view",
+      "lexicalThemes": [
+        "drawing a view",
+        "comparing a scene with a phone photo",
+        "noticing a hidden detail"
+      ],
+      "targetVocabulary": [
+        "sketch",
+        "bench",
+        "branch",
+        "arch",
+        "hidden"
+      ],
+      "brief": "A woman sits on a park bench, draws the view, and compares it with a photo on her phone. She notices a small stone arch behind a branch in the photo and adds it to her drawing.",
+      "storyPattern": {
+        "goal": "Capture a detail in a scene that is easy to miss",
+        "relationship": "Hobbyist drawing alone outdoors",
+        "interaction": "Compare a view with a photograph and react to a newly noticed detail",
+        "outcome": "Add the partly hidden arch to the drawing"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "customer-moves-recurring-payment-to-another-account",
+      "domain": "banking_credit",
+      "scenario": "A customer changes the account selected for a recurring payment at a bank",
+      "lexicalThemes": [
+        "banking",
+        "recurring payments",
+        "choosing an account"
+      ],
+      "targetVocabulary": [
+        "recurring payment",
+        "account",
+        "screen",
+        "change",
+        "choose"
+      ],
+      "brief": "A customer asks a bank clerk how to change the account linked to a recurring payment. The clerk shows her where to choose an account on the screen. The customer selects another account, and its name appears beside the payment.",
+      "storyPattern": {
+        "goal": "Change the account linked to a recurring payment",
+        "relationship": "Bank customer and clerk",
+        "interaction": "The customer asks how to change the account, and the clerk shows her where to choose one on the screen",
+        "outcome": "The customer selects another account, and its name appears beside the payment"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "host-clears-rug-for-walker-visit",
+      "domain": "housing_landlord",
+      "scenario": "Moving a rug to clear a narrow hallway for a friend using a walker",
+      "lexicalThemes": [
+        "making room",
+        "home access",
+        "visiting a friend"
+      ],
+      "targetVocabulary": [
+        "rug",
+        "hallway",
+        "walker",
+        "clear",
+        "edge"
+      ],
+      "brief": "Before her friend arrives, the host moves a rug out of the narrow hallway. Her friend passes through with her walker without it catching on the rug's edge.",
+      "storyPattern": {
+        "goal": "Clear the hallway so a visitor can move through comfortably",
+        "relationship": "Host and visiting friend",
+        "interaction": "The host moves a rug out of the shared path before the friend arrives",
+        "outcome": "The friend passes through with her walker without it catching on the edge"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "housemates-agree-on-monthly-bill-share",
+      "domain": "bills_taxes",
+      "scenario": "Two housemates agree on monthly payments toward the internet bill after one pays for the year",
+      "lexicalThemes": [
+        "shared household bills",
+        "asking for a contribution",
+        "agreeing on a monthly amount"
+      ],
+      "targetVocabulary": [
+        "internet bill",
+        "for the year",
+        "each month",
+        "share",
+        "amount"
+      ],
+      "brief": "One housemate pays the home internet bill for the year and asks her housemate to send her a share each month. They agree on a monthly amount and write it on a note beside the router.",
+      "storyPattern": {
+        "goal": "Agree on a simple way to share a household bill paid upfront",
+        "relationship": "Two housemates sharing an expense",
+        "interaction": "The housemate who paid explains what she covered and asks for the other housemate's share in monthly portions",
+        "outcome": "They write their agreed monthly amount on a note beside the router"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "relative-messages-before-coming-over",
+      "domain": "family_friends",
+      "scenario": "A woman asks her sister to send a message before visiting; later, her sister messages from a nearby café before walking over.",
+      "lexicalThemes": [
+        "family visits",
+        "polite requests",
+        "giving advance notice"
+      ],
+      "targetVocabulary": [
+        "message",
+        "before",
+        "come over",
+        "nearby",
+        "on my way"
+      ],
+      "brief": "A woman asks her sister to message before coming over because she is often out. The next time her sister is nearby, she sends a message from the café before starting the walk to the apartment.",
+      "storyPattern": {
+        "goal": "Receive notice before a relative visits",
+        "relationship": "Two sisters",
+        "interaction": "One sister asks for a message before a visit because she is often out",
+        "outcome": "The other sister sends a message from a nearby café before walking over"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "technician-tests-wifi-at-bedroom-doorway",
+      "domain": "phone_internet",
+      "scenario": "A resident points out that the internet works by the router but weakens at the bedroom doorway, and a technician tests the signal there.",
+      "lexicalThemes": [
+        "internet connection",
+        "describing where something changes",
+        "testing a signal"
+      ],
+      "targetVocabulary": [
+        "router",
+        "signal",
+        "bedroom",
+        "doorway",
+        "drop"
+      ],
+      "brief": "A resident tells a technician that the internet works beside the router but weakens near the bedroom doorway. The technician tests the signal there, and the bars on the phone screen go down.",
+      "storyPattern": {
+        "goal": "Show where an internet connection stops working well",
+        "relationship": "Resident and technician",
+        "interaction": "The resident describes the difference between two spots, and the technician tests the signal",
+        "outcome": "The phone's signal bars fall at the bedroom doorway"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "worker-sends-corrected-file-after-attachment-mistake",
+      "domain": "work_pay",
+      "scenario": "A worker replaces a report with an old chart by sending a corrected file to her coworker",
+      "lexicalThemes": [
+        "admitting a mistake",
+        "correcting a work file",
+        "checking an updated graph"
+      ],
+      "targetVocabulary": [
+        "by mistake",
+        "old chart",
+        "corrected file",
+        "open a file",
+        "updated graph"
+      ],
+      "brief": "A worker accidentally sends a report with an old chart, then sends a corrected file. Her coworker Yoav opens it and shows her the updated graph on the screen.",
+      "storyPattern": {
+        "goal": "Correct a work file sent with the wrong chart",
+        "relationship": "Coworkers sharing a report",
+        "interaction": "The sender sends a corrected file, and her coworker opens it and shows her the updated graph",
+        "outcome": "The coworker points out the new graph on the screen"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "bird-listener-follows-a-call-through-the-trees",
+      "domain": "nature_outdoors",
+      "scenario": "A woman follows a repeated bird call along a path and spots the bird on a low branch.",
+      "lexicalThemes": [
+        "listening outdoors",
+        "following a sound",
+        "spotting a bird"
+      ],
+      "targetVocabulary": [
+        "bird call",
+        "sound",
+        "path",
+        "branch",
+        "spot"
+      ],
+      "brief": "On a walk, a woman hears a bird call repeat among the trees, follows the sound along the path, and spots a small bird on a low branch calling again.",
+      "storyPattern": {
+        "goal": "Find the source of a bird call",
+        "relationship": "A walker experiencing the outdoors alone",
+        "interaction": "Listen for the repeated call and follow its direction",
+        "outcome": "Spot the bird on a low branch as it calls again"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "maker-turns-an-old-shirt-into-a-pocketed-bag",
+      "domain": "creative_hobbies",
+      "scenario": "Making a cloth bag from an old shirt and keeping the pocket useful",
+      "lexicalThemes": [
+        "reusing clothes",
+        "making a bag",
+        "keeping a pocket useful"
+      ],
+      "targetVocabulary": [
+        "old shirt",
+        "cloth bag",
+        "pocket",
+        "outside",
+        "keys"
+      ],
+      "brief": "At a craft table, I cut and sew an old shirt into a cloth bag, keeping its pocket on the outside so my keys are easy to reach.",
+      "storyPattern": {
+        "goal": "Make a reusable bag while keeping a familiar pocket accessible",
+        "relationship": "Adult maker working on a personal craft",
+        "interaction": "Transform an old shirt and preserve its pocket on the outside",
+        "outcome": "Put keys in the easy-to-reach pocket"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "rider-adjusts-rental-bike-seat",
+      "domain": "sports_recreation",
+      "scenario": "A rider asks a rental worker to lower a rental bicycle seat so her feet reach the pavement comfortably",
+      "lexicalThemes": [
+        "rental bicycles",
+        "seat height",
+        "describing fit and asking for an adjustment"
+      ],
+      "targetVocabulary": [
+        "rental bicycle",
+        "seat",
+        "lower",
+        "feet reach the ground",
+        "pavement"
+      ],
+      "brief": "A woman rents a bicycle, finds that her feet do not reach the ground comfortably from the seat, asks the rental worker to lower it, and can then rest both feet flat on the pavement.",
+      "storyPattern": {
+        "goal": "Set a rental bicycle seat at a comfortable height",
+        "relationship": "Rider and rental worker",
+        "interaction": "The rider describes how the seat fits and asks the worker to lower it",
+        "outcome": "Both feet rest flat on the pavement"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "diner-asks-for-a-mild-dish",
+      "domain": "food_service_orders",
+      "scenario": "A diner asks for a mild lentil dish with herbs and chili sauce on the side",
+      "lexicalThemes": [
+        "ordering food",
+        "expressing a preference",
+        "describing flavors"
+      ],
+      "targetVocabulary": [
+        "mild",
+        "herbs",
+        "chili",
+        "suggest",
+        "on the side"
+      ],
+      "brief": "At a café, a diner asks for a mild dish. She says she likes herbs but not chili, and the server suggests a lentil dish served with chili sauce on the side.",
+      "storyPattern": {
+        "goal": "Choose a dish that suits the diner's taste",
+        "relationship": "Diner and café server",
+        "interaction": "The diner explains that she likes herbs but not chili; the server suggests a lentil dish",
+        "outcome": "The lentil dish arrives with chili sauce on the side"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "customer-checks-which-delivery-bag-holds-cold-food",
+      "domain": "delivery_customer_service",
+      "scenario": "Tamar_identifies_and_puts_away_cold_groceries_first",
+      "lexicalThemes": [
+        "grocery delivery",
+        "sorting bags",
+        "cold food",
+        "putting groceries away"
+      ],
+      "targetVocabulary": [
+        "delivery driver",
+        "bag",
+        "cold food",
+        "groceries",
+        "fridge",
+        "which one",
+        "take inside",
+        "thank you"
+      ],
+      "brief": "When Tamar receives her grocery delivery, she sees two bags labeled with her name and asks the driver which one has the cold food. He points it out, so she takes those groceries straight to the fridge before unpacking the other bag. She thanks him and leaves the empty bags by the door to return later.",
+      "storyPattern": {
+        "goal": "Identify which delivered bag needs to be put away first",
+        "relationship": "Customer receiving groceries from a delivery driver",
+        "interaction": "Notice two bags with the same name and ask which contains the cold items",
+        "outcome": "Take the chilled groceries to the refrigerator and unpack the other bag afterward"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "tasting-soup-and-recognizing-grandmothers-spice",
+      "domain": "food_cooking",
+      "scenario": "sisters_recognize_grandmothers_toasted_spice_in_soup",
+      "lexicalThemes": [
+        "tasting soup",
+        "recognizing a spice",
+        "cooking together",
+        "family food memories"
+      ],
+      "targetVocabulary": [
+        "soup",
+        "taste",
+        "spice",
+        "cumin",
+        "add",
+        "toast",
+        "another spoonful",
+        "remind me of"
+      ],
+      "brief": "At home, Michal tastes soup with her sister and recognizes the familiar cumin flavor. Her sister confirms that she toasted the cumin briefly before adding it to the soup, as their grandmother used to do. Michal takes another spoonful, and the sisters talk about meals at their grandmother's home.",
+      "storyPattern": {
+        "goal": "Describe a familiar taste and connect it to a shared family memory",
+        "relationship": "Adult sisters cooking together",
+        "interaction": "Ask about a flavor, recognize the ingredient, and explain the remembered way it was used",
+        "outcome": "Confirm the shared cooking detail and enjoy the soup while recalling family meals"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "reader-shares-funny-line-and-hears-laughter",
+      "domain": "books_reading",
+      "scenario": "noa_repeats_a_funny_book_sentence_for_her_brother",
+      "lexicalThemes": [
+        "reading aloud",
+        "humor",
+        "reacting to a joke",
+        "sharing a passage"
+      ],
+      "targetVocabulary": [
+        "book",
+        "funny sentence",
+        "read aloud",
+        "next room",
+        "hear",
+        "laugh",
+        "again",
+        "page corner"
+      ],
+      "brief": "At home, Noa reads a funny sentence from a book aloud. She hears her brother laughing in the next room, calls to him, and reads the whole sentence again when he asks. They laugh together, and she folds the page corner so they can find the sentence later.",
+      "storyPattern": {
+        "goal": "Share a funny passage with someone nearby",
+        "relationship": "A reader and her brother at home",
+        "interaction": "Noa notices laughter from the next room, calls out, and responds to her brother's request to hear the whole sentence",
+        "outcome": "She reads the sentence again, they laugh together, and she folds the page corner to find it later"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "neighbor-asks-singer-to-teach-stairwell-song",
+      "domain": "neighbors_building",
+      "scenario": "neighbor_recognizes_stairwell_singing_as_his_fathers_song",
+      "lexicalThemes": [
+        "neighbors",
+        "singing",
+        "apologizing for noise",
+        "remembering a song",
+        "asking someone to teach"
+      ],
+      "targetVocabulary": [
+        "stairwell",
+        "sing",
+        "noise",
+        "sorry",
+        "recognize",
+        "song",
+        "words",
+        "teach"
+      ],
+      "brief": "In the stairwell, Uri asks Maya if she has been singing there. She admits that she has and apologizes for the noise. Uri recognizes the song as one his father sang at home and asks Maya to teach him the words. Maya agrees to go to the entrance with him so they can hear each other well and sing the song together slowly.",
+      "storyPattern": {
+        "goal": "Respond to a neighbor's question about singing in the shared stairwell",
+        "relationship": "Two neighbors who meet in their building",
+        "interaction": "Maya admits to singing and apologizes; Uri recognizes the song from his father and asks her to teach him the words",
+        "outcome": "Maya agrees to go to the entrance with Uri and sing the song slowly together, where they can hear each other"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "worker-and-manager-agree-on-two-morning-shifts",
+      "domain": "work_pay",
+      "scenario": "worker_clarifies_limited_morning_availability_and_agrees_on_two_days",
+      "lexicalThemes": [
+        "weekly schedule",
+        "work availability",
+        "clarifying a misunderstanding",
+        "finding mutually suitable days"
+      ],
+      "targetVocabulary": [
+        "schedule",
+        "morning",
+        "available",
+        "only",
+        "which days",
+        "work out",
+        "suit",
+        "unchanged"
+      ],
+      "brief": "At work, Dana asks her manager Amir about the morning shifts beside her name on the weekly schedule. Amir thought she wanted mornings, but she explains that she can work mornings only on Tuesday and Thursday. They agree that both days fit their needs, and Amir says her other shifts will stay as they are.",
+      "storyPattern": {
+        "goal": "Clarify limited morning availability and agree on workable days",
+        "relationship": "Employee discussing her weekly schedule with her manager",
+        "interaction": "Correct the manager's assumption that she can work mornings every day and compare which mornings fit both needs",
+        "outcome": "Agree on two morning shifts while leaving the rest of the schedule unchanged"
+      },
+      "edition": "alef"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "sketcher-notices-hidden-arch-in-photo",
+      "domain": "creative_hobbies",
+      "scenario": "A sketcher plans to draw a park view from a bench and add a small arch she spots in a phone photo.",
+      "lexicalThemes": [
+        "drawing",
+        "comparing a view with a photo",
+        "noticing a hidden detail"
+      ],
+      "targetVocabulary": [
+        "sketch",
+        "bench",
+        "branch",
+        "arch",
+        "hidden"
+      ],
+      "brief": "Tomorrow, a sketcher will sit on a park bench, draw the view, compare it with a photo on her phone, notice a small arch hidden behind a branch, and add it to her drawing.",
+      "storyPattern": {
+        "goal": "Capture a detail in a scene that is easy to miss",
+        "relationship": "Hobbyist drawing alone outdoors",
+        "interaction": "Compare a view with a photograph and react to a newly noticed detail",
+        "outcome": "Add the partly hidden arch to the drawing"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "customer-moves-recurring-payment-to-another-account",
+      "domain": "banking_credit",
+      "scenario": "A customer changes the account selected for a recurring payment with a bank clerk's help",
+      "lexicalThemes": [
+        "banking",
+        "recurring payments",
+        "choosing an account"
+      ],
+      "targetVocabulary": [
+        "recurring payment",
+        "account",
+        "account selection",
+        "change",
+        "choose"
+      ],
+      "brief": "I ask a bank clerk how to change the account linked to a recurring payment. She points to the account selector on the payment screen, and I choose another account; its name appears beside the payment.",
+      "storyPattern": {
+        "goal": "Change the account linked to a recurring payment",
+        "relationship": "Bank customer and clerk",
+        "interaction": "The customer asks how to change the account, and the clerk points to the on-screen account selector",
+        "outcome": "The customer selects another account, and its name appears beside the payment"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "host-clears-rug-for-walker-visit",
+      "domain": "housing_landlord",
+      "scenario": "A host moves a rug to clear the hallway for a friend using a walker",
+      "lexicalThemes": [
+        "making room",
+        "home access",
+        "visiting a friend"
+      ],
+      "targetVocabulary": [
+        "rug",
+        "hallway",
+        "walker",
+        "clear",
+        "edge"
+      ],
+      "brief": "Yesterday, a woman moved the rug in her hallway before her friend arrived. Her friend uses a walker and passed through without it catching on the rug's edge.",
+      "storyPattern": {
+        "goal": "Clear a hallway so a visitor can move through comfortably",
+        "relationship": "Host and visiting friend",
+        "interaction": "Prepare the shared path by moving an obstacle",
+        "outcome": "The visitor passes through without the walker catching on the rug"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "housemates-agree-on-monthly-bill-share",
+      "domain": "bills_taxes",
+      "scenario": "Housemates agree on monthly contributions after one pays the internet bill for the year",
+      "lexicalThemes": [
+        "shared household bills",
+        "asking for a contribution",
+        "agreeing on a monthly amount"
+      ],
+      "targetVocabulary": [
+        "shared bill",
+        "for the year",
+        "each month",
+        "share",
+        "amount"
+      ],
+      "brief": "One housemate has already paid for the internet for the year. She asks her housemate to send her share each month, and they agree on a monthly amount and write it on a note beside the router.",
+      "storyPattern": {
+        "goal": "Agree on a simple way to share a household bill paid upfront",
+        "relationship": "Two housemates sharing an expense",
+        "interaction": "The payer explains what she covered and asks for the other housemate's share in monthly portions",
+        "outcome": "They write their agreed monthly amount on a note beside the router"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "relative-messages-before-coming-over",
+      "domain": "family_friends",
+      "scenario": "A woman asks her sister to message before visiting; her sister texts from a nearby café before walking over",
+      "lexicalThemes": [
+        "family visits",
+        "polite requests",
+        "giving advance notice"
+      ],
+      "targetVocabulary": [
+        "message",
+        "before",
+        "come over",
+        "nearby",
+        "on my way"
+      ],
+      "brief": "A woman asked her sister to send a message before visiting because she is not always home. The next time her sister was at a nearby café, she sent a message before walking over.",
+      "storyPattern": {
+        "goal": "Receive notice before a relative visits",
+        "relationship": "Two sisters",
+        "interaction": "One sister politely asks for a message before a visit",
+        "outcome": "The other sends a message from a nearby café before walking over"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "technician-tests-wifi-at-bedroom-doorway",
+      "domain": "phone_internet",
+      "scenario": "A resident shows a technician that the internet connection weakens near the bedroom doorway.",
+      "lexicalThemes": [
+        "internet connection",
+        "describing where a signal changes",
+        "testing a signal"
+      ],
+      "targetVocabulary": [
+        "router",
+        "internet",
+        "bedroom",
+        "doorway",
+        "signal bars",
+        "connection weakens"
+      ],
+      "brief": "A resident tells a technician that the internet works near the router but weakens by the bedroom door. The technician tests the connection there, and the signal bars on the phone drop at the doorway.",
+      "storyPattern": {
+        "goal": "Show where an internet connection stops working well.",
+        "relationship": "Resident and technician.",
+        "interaction": "The resident describes how the connection differs between the router and the bedroom doorway, and the technician tests it there.",
+        "outcome": "The signal bars on the phone drop when the technician reaches the bedroom doorway."
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "worker-sends-corrected-file-after-attachment-mistake",
+      "domain": "work_pay",
+      "scenario": "A worker admits attaching an old chart to a report by mistake and says she will send the corrected file for her coworker to open.",
+      "lexicalThemes": [
+        "admitting a mistake",
+        "correcting a work message",
+        "checking an attachment"
+      ],
+      "targetVocabulary": [
+        "by mistake",
+        "older version",
+        "attachment",
+        "corrected file",
+        "updated graph"
+      ],
+      "brief": "A worker notices that she attached an old chart to a report by mistake. She tells her coworker she will send the corrected file, and the coworker will open it and see the updated graph on the screen.",
+      "storyPattern": {
+        "goal": "Correct a work file sent with the wrong attachment",
+        "relationship": "Coworkers sharing a report",
+        "interaction": "The sender admits the mistake and says she will send the right file",
+        "outcome": "The colleague will open the corrected file and see the updated graph on the screen"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "bird-listener-follows-a-call-through-the-trees",
+      "domain": "nature_outdoors",
+      "scenario": "A woman follows a bird's repeated chirp along a path and spots it on a low branch",
+      "lexicalThemes": [
+        "listening outdoors",
+        "following a sound",
+        "spotting a bird"
+      ],
+      "targetVocabulary": [
+        "bird call",
+        "sound",
+        "path",
+        "branch",
+        "spot"
+      ],
+      "brief": "On a walk, a woman hears a bird chirping repeatedly among the trees and follows the sound along the path. She spots a small bird on a low branch, its beak open for another call.",
+      "storyPattern": {
+        "goal": "Find the source of a bird call",
+        "relationship": "A woman experiencing the outdoors alone",
+        "interaction": "Listen for the repeated call and follow its direction",
+        "outcome": "Spot the bird on a low branch as it calls again"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "maker-turns-an-old-shirt-into-a-pocketed-bag",
+      "domain": "creative_hobbies",
+      "scenario": "A maker sews a cloth bag from an old shirt and keeps its pocket useful",
+      "lexicalThemes": [
+        "reusing clothes",
+        "making a bag",
+        "keeping a pocket useful"
+      ],
+      "targetVocabulary": [
+        "old shirt",
+        "cloth bag",
+        "pocket",
+        "outside",
+        "keys"
+      ],
+      "brief": "A woman sewed a cloth bag from an old shirt, kept its pocket on the outside, and put her keys there so they would be easy to reach.",
+      "storyPattern": {
+        "goal": "Make a reusable bag while keeping a familiar pocket accessible",
+        "relationship": "Adult maker working on a personal craft",
+        "interaction": "Transform an old shirt and preserve its pocket on the outside",
+        "outcome": "Put keys in the easy-to-reach pocket"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "rider-adjusts-rental-bike-seat",
+      "domain": "sports_recreation",
+      "scenario": "A rider asks a rental attendant to lower a rental bicycle seat",
+      "lexicalThemes": [
+        "rental equipment",
+        "describing fit",
+        "asking for an adjustment"
+      ],
+      "targetVocabulary": [
+        "rental bicycle",
+        "seat",
+        "lower",
+        "reach the ground",
+        "pavement"
+      ],
+      "brief": "A woman renting a bicycle finds that her feet do not reach the ground comfortably from the seat. She asks the rental attendant to lower it; he adjusts it until both feet rest flat on the pavement.",
+      "storyPattern": {
+        "goal": "Set a rental bicycle seat at a comfortable height",
+        "relationship": "Rider and rental attendant",
+        "interaction": "The rider explains that her feet do not reach the ground comfortably and asks the attendant to lower the seat",
+        "outcome": "The attendant lowers the seat, and both of the rider's feet rest flat on the pavement"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "diner-asks-for-a-mild-dish",
+      "domain": "food_service_orders",
+      "scenario": "A diner plans to order mild lentils with herbs and chili sauce on the side",
+      "lexicalThemes": [
+        "ordering food",
+        "expressing a preference",
+        "describing flavors"
+      ],
+      "targetVocabulary": [
+        "mild",
+        "herbs",
+        "chili",
+        "suggest",
+        "on the side"
+      ],
+      "brief": "Next time she visits a café, the diner will ask for a mild dish with herbs and no chili. The server will suggest lentils, and she will order them; the chili sauce will be served on the side so she can add it only if she wants.",
+      "storyPattern": {
+        "goal": "Choose a dish that suits the diner's taste",
+        "relationship": "Diner and café server",
+        "interaction": "The diner explains that she likes herbs but not chili; the server suggests lentils and she orders them",
+        "outcome": "The server will serve the chili sauce on the side so she can add it only if she wants"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "customer-checks-which-delivery-bag-holds-cold-food",
+      "domain": "delivery_customer_service",
+      "scenario": "tamar_identifies_and_refrigerates_the_cold_grocery_bag",
+      "lexicalThemes": [
+        "grocery delivery",
+        "sorting bags",
+        "cold and room-temperature food",
+        "bringing groceries inside"
+      ],
+      "targetVocabulary": [
+        "delivery",
+        "bag",
+        "cold food",
+        "groceries",
+        "fridge",
+        "which one",
+        "bring inside",
+        "thank you"
+      ],
+      "brief": "Tamar receives a grocery delivery in two bags with her name on them. She asks the delivery driver which bag contains the cold food, puts that bag straight into the refrigerator, then unpacks the other groceries and leaves the empty bags by the door to return later.",
+      "storyPattern": {
+        "goal": "Identify which delivered bag needs to be put away first",
+        "relationship": "Customer receiving groceries from a delivery driver",
+        "interaction": "Notice two bags with the same name and ask which contains the cold items",
+        "outcome": "Take the chilled groceries to the refrigerator and unpack the other bag afterward"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "tasting-soup-and-recognizing-grandmothers-spice",
+      "domain": "food_cooking",
+      "scenario": "sisters_recognize_grandmothers_toasted_spice_in_soup",
+      "lexicalThemes": [
+        "tasting soup",
+        "recognizing a spice",
+        "cooking together",
+        "family food memories"
+      ],
+      "targetVocabulary": [
+        "soup",
+        "taste",
+        "spice",
+        "cumin",
+        "add",
+        "toast",
+        "another spoonful",
+        "remind me of"
+      ],
+      "brief": "At home, Michal and her sister make soup together. Michal tastes it, recognizes a familiar warm flavor, and asks whether her sister added cumin. Her sister confirms that she toasted the cumin in a pan before adding it, as their grandmother used to do. Michal takes another spoonful, and the sisters talk about meals they remember from their grandmother's kitchen.",
+      "storyPattern": {
+        "goal": "Describe a familiar taste and connect it to a shared family memory",
+        "relationship": "Adult sisters cooking together",
+        "interaction": "Ask about a flavor, recognize the ingredient, and explain the remembered way it was used",
+        "outcome": "Confirm the shared cooking detail and enjoy the soup while recalling family meals"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "reader-shares-funny-line-and-hears-laughter",
+      "domain": "books_reading",
+      "scenario": "Noa_reads_a_funny_book_line_again_for_her_brother",
+      "lexicalThemes": [
+        "reading aloud",
+        "humor",
+        "reacting to a joke",
+        "sharing a passage"
+      ],
+      "targetVocabulary": [
+        "book",
+        "line",
+        "read aloud",
+        "next room",
+        "hear",
+        "laugh",
+        "again",
+        "page"
+      ],
+      "brief": "At home, Noa reads a funny line from a book aloud. Hearing laughter from the next room, she calls to her brother, who says he caught only the last words and asks her to read the whole line again. They laugh together, and Noa folds the page corner so she can find the passage later.",
+      "storyPattern": {
+        "goal": "Share a funny passage with someone nearby",
+        "relationship": "A reader and her brother at home",
+        "interaction": "Noa hears laughter from the next room, calls to her brother, and responds to his request to hear the full line",
+        "outcome": "She reads the line again, they laugh together, and she marks the page to find the passage later"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "neighbor-asks-singer-to-teach-stairwell-song",
+      "domain": "neighbors_building",
+      "scenario": "uri_recognizes_his_fathers_song_and_asks_maya_to_teach_him",
+      "lexicalThemes": [
+        "neighbors",
+        "singing",
+        "apologizing for noise",
+        "recognizing a familiar song",
+        "remembering family",
+        "learning song lyrics"
+      ],
+      "targetVocabulary": [
+        "stairwell",
+        "sing",
+        "noise",
+        "apologize",
+        "recognize",
+        "song",
+        "words",
+        "teach",
+        "entrance"
+      ],
+      "brief": "In the stairwell, Uri asks Maya if she is the neighbor singing there. Maya admits it and apologizes for the noise. Uri recognizes the song his father used to sing and asks Maya to teach him the words. They agree to go through the song together by the entrance, where they can hear each other clearly.",
+      "storyPattern": {
+        "goal": "Respond to a neighbor's question about singing in the shared stairwell and learn the song's words",
+        "relationship": "Two neighbors who meet in their building",
+        "interaction": "Maya admits she is singing and apologizes; Uri recognizes the song as one his father used to sing and asks her to teach him the words",
+        "outcome": "They agree to go through the song together by the entrance, where they can hear each other clearly"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "worker-and-manager-agree-on-two-morning-shifts",
+      "domain": "work_pay",
+      "scenario": "employee_clarifies_morning_availability_and_agrees_on_two_shifts",
+      "lexicalThemes": [
+        "weekly work schedule",
+        "morning availability",
+        "clarifying a misunderstanding",
+        "agreeing on workable days"
+      ],
+      "targetVocabulary": [
+        "schedule",
+        "work",
+        "morning",
+        "only",
+        "available",
+        "which days",
+        "suit",
+        "help",
+        "unchanged"
+      ],
+      "brief": "Dana asks her manager Amir about several morning shifts beside her name on the new schedule. She explains that she can work mornings only on Tuesdays and Thursdays. They agree that those two mornings help with coverage, and Amir will leave the rest of her shifts unchanged.",
+      "storyPattern": {
+        "goal": "Clarify limited morning availability and agree on workable days",
+        "relationship": "Employee discussing her weekly schedule with her manager",
+        "interaction": "Dana corrects Amir's assumption that she can work mornings every day; they compare the mornings she can work with the days Amir needs help",
+        "outcome": "They agree on Tuesday and Thursday morning shifts while leaving the rest of Dana's schedule unchanged"
+      },
+      "edition": "alefPlus"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "sketcher-notices-hidden-arch-in-photo",
+      "domain": "creative_hobbies",
+      "scenario": "A sketcher adds a hidden stone arch to her drawing of a park view",
+      "lexicalThemes": [
+        "drawing",
+        "comparing a view with a photo",
+        "noticing a hidden detail"
+      ],
+      "targetVocabulary": [
+        "sketch",
+        "bench",
+        "branch",
+        "arch",
+        "hidden"
+      ],
+      "brief": "A sketcher sits on a park bench, draws the view, and compares it with a photo on her phone. She notices a small stone arch hidden behind a branch in the photo and adds it to her drawing, where it stands out beside the branch.",
+      "storyPattern": {
+        "goal": "Capture a detail in a scene that is easy to miss",
+        "relationship": "Hobbyist drawing alone outdoors",
+        "interaction": "Compare a view with a photograph and react to a newly noticed detail",
+        "outcome": "Add the partly hidden arch to the drawing"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "customer-moves-recurring-payment-to-another-account",
+      "domain": "banking_credit",
+      "scenario": "Choosing another account for a recurring payment",
+      "lexicalThemes": [
+        "banking",
+        "recurring payments",
+        "choosing an account"
+      ],
+      "targetVocabulary": [
+        "recurring payment",
+        "account",
+        "account selector",
+        "change",
+        "choose"
+      ],
+      "brief": "A customer asks a bank clerk how to move a recurring payment to another account. The clerk points to the place on the customer's payment screen where she can choose an account. The customer selects another account, and its name appears beside the payment.",
+      "storyPattern": {
+        "goal": "Change the account linked to a recurring payment",
+        "relationship": "Bank customer and clerk",
+        "interaction": "The customer asks how to change the account, and the clerk points to the place on the payment screen where an account can be selected",
+        "outcome": "The customer selects another account, and its name appears beside the payment"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "host-clears-rug-for-walker-visit",
+      "domain": "housing_landlord",
+      "scenario": "A host clears a narrow hallway by moving a rug before a friend who uses a walker visits.",
+      "lexicalThemes": [
+        "making room",
+        "home access",
+        "visiting a friend"
+      ],
+      "targetVocabulary": [
+        "rug",
+        "hallway",
+        "walker",
+        "clear",
+        "edge"
+      ],
+      "brief": "A woman moves a rug out of a narrow hallway before her friend, who uses a walker, arrives. Her friend passes through the cleared space without the walker’s wheels catching on the rug.",
+      "storyPattern": {
+        "goal": "Clear a hallway so a visitor can move through comfortably.",
+        "relationship": "Host and visiting friend.",
+        "interaction": "The host prepares the shared path by moving a rug out of the way.",
+        "outcome": "The visitor passes through without the walker catching on the rug."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "housemates-agree-on-monthly-bill-share",
+      "domain": "bills_taxes",
+      "scenario": "Housemates agree on monthly contributions after one pays the shared internet bill for the year",
+      "lexicalThemes": [
+        "shared household bills",
+        "asking for a contribution",
+        "agreeing on a monthly amount"
+      ],
+      "targetVocabulary": [
+        "shared bill",
+        "for the year",
+        "each month",
+        "share",
+        "amount"
+      ],
+      "brief": "Two housemates discuss the internet bill. One has paid for the whole year in advance and asks the other to transfer her share each month. They agree on a fixed monthly amount, write it on a note, and stick it beside the router.",
+      "storyPattern": {
+        "goal": "Agree on a simple way to share a household bill paid upfront",
+        "relationship": "Two housemates sharing an expense",
+        "interaction": "The payer explains what she covered and asks for the other housemate's share in monthly portions",
+        "outcome": "They write their agreed monthly amount on a note"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "relative-messages-before-coming-over",
+      "domain": "family_friends",
+      "scenario": "A woman asks her sister to message before visiting; her sister sends a message from a nearby café before walking over.",
+      "lexicalThemes": [
+        "family visits",
+        "polite requests",
+        "giving advance notice"
+      ],
+      "targetVocabulary": [
+        "message",
+        "before",
+        "come over",
+        "nearby",
+        "on my way"
+      ],
+      "brief": "A woman asks her sister to send a message before visiting because she is not always at home. The next time her sister is nearby, she messages from a café before starting to walk over.",
+      "storyPattern": {
+        "goal": "Receive notice before a relative visits",
+        "relationship": "Two sisters",
+        "interaction": "One sister politely asks the other to send a message before coming over",
+        "outcome": "The other sister messages from a nearby café before starting to walk over"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "technician-tests-wifi-at-bedroom-doorway",
+      "domain": "phone_internet",
+      "scenario": "A resident shows a technician how the internet reception weakens at the bedroom doorway",
+      "lexicalThemes": [
+        "internet connection",
+        "describing where reception changes",
+        "testing a signal"
+      ],
+      "targetVocabulary": [
+        "router",
+        "connection",
+        "reception",
+        "bedroom doorway",
+        "signal bars"
+      ],
+      "brief": "A resident explains that the internet works beside the router but the reception weakens at the bedroom doorway. The technician checks the reception there, and the bars on the resident's phone go down as he reaches the doorway.",
+      "storyPattern": {
+        "goal": "Show where an internet connection stops working well",
+        "relationship": "Resident and technician",
+        "interaction": "The resident describes the contrast between two spots, and the technician tests the signal",
+        "outcome": "The phone's signal bars fall at the bedroom doorway"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "worker-sends-corrected-file-after-attachment-mistake",
+      "domain": "work_pay",
+      "scenario": "A worker corrects a report attachment and her colleague checks the updated graph",
+      "lexicalThemes": [
+        "admitting a mistake",
+        "correcting a work message",
+        "checking an attachment"
+      ],
+      "targetVocabulary": [
+        "by mistake",
+        "older version",
+        "attachment",
+        "corrected file",
+        "updated"
+      ],
+      "brief": "A worker notices that she attached an old chart to a report, sends her colleague the corrected file, and he opens it and points to the updated graph on the screen.",
+      "storyPattern": {
+        "goal": "Correct a work file sent with the wrong attachment",
+        "relationship": "Coworkers sharing a report",
+        "interaction": "The sender notices the mistake, admits it through her actions, and sends the correct file",
+        "outcome": "The colleague opens the corrected file and points to the updated graph on the screen"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "bird-listener-follows-a-call-through-the-trees",
+      "domain": "nature_outdoors",
+      "scenario": "A woman follows a repeated bird call and spots the bird on a low branch",
+      "lexicalThemes": [
+        "listening outdoors",
+        "following a sound",
+        "spotting a bird"
+      ],
+      "targetVocabulary": [
+        "bird call",
+        "sound",
+        "path",
+        "branch",
+        "spot"
+      ],
+      "brief": "On a walk, a woman hears a repeated bird chirp among the trees, follows it along the path, and spots a small bird on a low branch with its beak open as it calls again.",
+      "storyPattern": {
+        "goal": "Find the source of a bird call",
+        "relationship": "A woman walking alone outdoors",
+        "interaction": "Listen for the repeated call and follow its direction along the path",
+        "outcome": "Spot a small bird on a low branch as it calls again"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "maker-turns-an-old-shirt-into-a-pocketed-bag",
+      "domain": "creative_hobbies",
+      "scenario": "A maker sews a cloth bag from an old shirt and keeps its chest pocket accessible on the outside.",
+      "lexicalThemes": [
+        "reusing clothes",
+        "sewing a bag",
+        "keeping a pocket useful"
+      ],
+      "targetVocabulary": [
+        "old shirt",
+        "cloth bag",
+        "chest pocket",
+        "outside",
+        "keys"
+      ],
+      "brief": "At a craft table, a woman sews a cloth bag from an old shirt, leaving its chest pocket on the outside. She puts her keys in the pocket so they are easy to reach.",
+      "storyPattern": {
+        "goal": "Make a reusable bag while keeping a familiar pocket accessible.",
+        "relationship": "An adult maker working on a personal craft.",
+        "interaction": "She sews a bag from an old shirt and leaves its chest pocket on the outside.",
+        "outcome": "She puts her keys in the pocket, where they are easy to reach."
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "rider-adjusts-rental-bike-seat",
+      "domain": "sports_recreation",
+      "scenario": "A rider asks for a rental bike seat adjustment so her feet reach the ground",
+      "lexicalThemes": [
+        "rental equipment",
+        "describing fit",
+        "asking for an adjustment"
+      ],
+      "targetVocabulary": [
+        "rental bike",
+        "seat",
+        "lower",
+        "reach the ground",
+        "pavement"
+      ],
+      "brief": "A woman renting a bicycle tells the attendant that her feet do not reach the ground comfortably from the seat. She asks him to lower it, and afterward both feet rest flat on the pavement.",
+      "storyPattern": {
+        "goal": "Set a rental bike seat at a comfortable height",
+        "relationship": "Rider and rental attendant",
+        "interaction": "The rider describes the fit and asks for the seat to be lowered",
+        "outcome": "Both feet rest flat on the pavement"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "diner-asks-for-a-mild-dish",
+      "domain": "food_service_orders",
+      "scenario": "A diner chooses a mild lentil dish with chili sauce served separately",
+      "lexicalThemes": [
+        "ordering food",
+        "expressing a preference",
+        "describing flavors"
+      ],
+      "targetVocabulary": [
+        "mild",
+        "herbs",
+        "chili",
+        "suggest",
+        "on the side"
+      ],
+      "brief": "At a café, a diner asks for a mild dish, explaining that she likes herbs but not chili. The server suggests lentils and says chili sauce can be served on the side; the diner chooses the dish, and it arrives with the sauce in a separate small bowl.",
+      "storyPattern": {
+        "goal": "Choose a dish that suits the diner's taste",
+        "relationship": "Diner and café server",
+        "interaction": "The diner explains that she likes herbs but avoids chili; the server suggests a lentil dish and offers chili sauce on the side",
+        "outcome": "The diner chooses the lentil dish, which arrives with the chili sauce in a separate small bowl"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "customer-checks-which-delivery-bag-holds-cold-food",
+      "domain": "delivery_customer_service",
+      "scenario": "customer_identifies_which_of_two_delivery_bags_contains_cold_food",
+      "lexicalThemes": [
+        "grocery delivery",
+        "sorting bags",
+        "cold and room-temperature food",
+        "bringing groceries inside"
+      ],
+      "targetVocabulary": [
+        "delivery",
+        "bag",
+        "cold food",
+        "groceries",
+        "fridge",
+        "which one",
+        "bring inside",
+        "thank you"
+      ],
+      "brief": "Tamar receives her grocery delivery and sees two bags with her name. She asks the driver which bag contains the cold items, takes that bag straight to the refrigerator, and then unpacks the rest of the groceries. She thanks the driver and leaves the empty bags by the door to return later.",
+      "storyPattern": {
+        "goal": "Identify which delivered bag needs to be put away first",
+        "relationship": "Customer receiving groceries from a delivery driver",
+        "interaction": "Notice two bags with the same name and ask which contains the cold items",
+        "outcome": "Take the chilled groceries to the refrigerator and unpack the other bag afterward"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "tasting-soup-and-recognizing-grandmothers-spice",
+      "domain": "food_cooking",
+      "scenario": "sisters_recognize_grandmothers_toasted_spice_in_soup",
+      "lexicalThemes": [
+        "tasting soup",
+        "recognizing a spice",
+        "cooking together",
+        "family food memories"
+      ],
+      "targetVocabulary": [
+        "soup",
+        "taste",
+        "spice",
+        "cumin",
+        "add",
+        "toast",
+        "another spoonful",
+        "remind me of"
+      ],
+      "brief": "At home, two adult sisters taste the soup they cooked together. One recognizes the familiar warm flavor, asks whether her sister added cumin, and learns that her sister toasted it briefly first, as their grandmother used to do. They take another spoonful and talk about meals from their grandmother’s kitchen.",
+      "storyPattern": {
+        "goal": "Describe a familiar taste and connect it to a shared family memory",
+        "relationship": "Adult sisters cooking together",
+        "interaction": "Ask about a flavor, recognize the ingredient, and explain the remembered way it was used",
+        "outcome": "Confirm the shared cooking detail and enjoy the soup while recalling family meals"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "reader-shares-funny-line-and-hears-laughter",
+      "domain": "books_reading",
+      "scenario": "Noa rereads a funny line from her book for her brother after hearing his laughter from the next room, then marks the page.",
+      "lexicalThemes": [
+        "reading aloud",
+        "humor",
+        "reacting to a joke",
+        "sharing a passage"
+      ],
+      "targetVocabulary": [
+        "book",
+        "line",
+        "read aloud",
+        "next room",
+        "hear",
+        "laugh",
+        "again",
+        "page"
+      ],
+      "brief": "At home, Noa reads a funny line from a book aloud. When she hears her brother laughing in the next room, she calls to him. He says he caught only the last few words and asks her to read the whole line again. They laugh together, and Noa folds the page corner so they can find the passage later.",
+      "storyPattern": {
+        "goal": "Share a funny passage with someone nearby",
+        "relationship": "A reader and her brother at home",
+        "interaction": "Notice laughter from the next room, call out, and respond to a request to hear the full line",
+        "outcome": "Read the line again and share a laugh, marking the page to return to"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "neighbor-asks-singer-to-teach-stairwell-song",
+      "domain": "neighbors_building",
+      "scenario": "uri_recognizes_his_fathers_song_and_asks_maya_to_teach_him",
+      "lexicalThemes": [
+        "neighbors",
+        "singing",
+        "apologizing for noise",
+        "recognizing a familiar tune",
+        "remembering a song",
+        "asking someone to teach",
+        "hearing each other clearly"
+      ],
+      "targetVocabulary": [
+        "stairwell",
+        "sing",
+        "noise",
+        "sorry",
+        "recognize",
+        "tune",
+        "song",
+        "words",
+        "teach",
+        "entrance",
+        "hear"
+      ],
+      "brief": "In the stairwell, Uri asks Maya whether she has been singing the song he heard again on his way home. She admits it was her and apologizes for the noise. Uri recognizes the tune as one his father used to sing and asks Maya to teach him the words. They agree to go through the song together by the entrance, where they can hear each other better.",
+      "storyPattern": {
+        "goal": "Respond to a neighbor's question about singing in the shared stairwell and learn a familiar song's words",
+        "relationship": "Uri and Maya are neighbors who meet in their building",
+        "interaction": "Maya admits she was singing and apologizes for the noise; Uri recognizes the tune as one his father used to sing and asks her to teach him the words",
+        "outcome": "They agree to go through the song together by the entrance, where they can hear each other better"
+      },
+      "edition": "bet"
+    },
+    {
+      "date": "2027-01-02",
+      "storyId": "worker-and-manager-agree-on-two-morning-shifts",
+      "domain": "work_pay",
+      "scenario": "worker_clarifies_limited_morning_availability_and_agrees_on_two_days",
+      "lexicalThemes": [
+        "weekly schedule",
+        "work availability",
+        "clarifying a misunderstanding",
+        "finding mutually suitable days"
+      ],
+      "targetVocabulary": [
+        "schedule",
+        "morning",
+        "available",
+        "only",
+        "which days",
+        "work out",
+        "suit",
+        "unchanged"
+      ],
+      "brief": "At work, Dana notices several morning shifts beside her name on the new schedule. Amir thought she was available every morning, but she explains that she can work mornings only on Tuesday and Thursday. They compare the coverage needs, agree on those two morning shifts, and leave the rest of her schedule unchanged.",
+      "storyPattern": {
+        "goal": "Clarify limited morning availability and agree on workable days",
+        "relationship": "Employee discussing her weekly schedule with her manager",
+        "interaction": "Correct the manager's assumption that she can work mornings every day and compare which mornings fit both needs",
+        "outcome": "Agree on Tuesday and Thursday morning shifts while leaving the rest of the schedule unchanged"
+      },
+      "edition": "bet"
     }
   ]
 }
